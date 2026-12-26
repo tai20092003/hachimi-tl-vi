@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-39e0739c7960-b5c0bcb3bd-2ea67ae9c3",
+  "batch_id": "tr-p3-67f8551f7780-39e0739c7960-b5c0bcb3bd-2ea67ae9c3-b0226",
+  "claim_id": "trc-gpt56sol-20260831T012800Z-b0226",
+  "worker_id": "chatgpt-gpt56sol-20260831T012800Z",
+  "reviewed_at": "2026-08-31T01:32:00Z",
+  "completed_count": 20,
+  "decisions": [
+    {"uid":"zhcn:3396962e4d25d3b39364b475","current_fingerprint":"49ced19e7f1d41218808e036a04df382e00cd31cc123255f1d5956dde60f37a3","action":"keep","reason":"The reset-filter command is accurate, concise, and natural Vietnamese.","confidence":"high"},
+    {"uid":"zhcn:58a828181fd7e8f3e19bfd90","current_fingerprint":"b3f1bbe669e520a3e513e4bc204f3fe7d8a322eade5ff4ae1f1df64553d40a26","action":"keep","reason":"The called/invoked schedule state is preserved in a concise UI message.","confidence":"high"},
+    {"uid":"zhcn:a5c575005b0c989da1cef172","current_fingerprint":"3c331dadd6d295ebb07c47d4af089dab00b696b5df4835efd595d9df0756174b","action":"keep","reason":"The prohibition on scheduling the following races is preserved clearly.","terminology_basis":"Embedded locked term race.generic is satisfied by the current Cuộc đua wording.","confidence":"high"},
+    {"uid":"zhcn:6310e90abc1d9d836a073613","current_fingerprint":"a14c870d1bc9876f19351411e5d94420219bce5874fec408843a05b65ece6222","action":"keep","reason":"The bullet correctly describes a race occurring on a turn that already has a target race.","terminology_basis":"Embedded locked term race.generic is preserved as Cuộc đua.","confidence":"high"},
+    {"uid":"zhcn:3d4a44c70435b277a64660cc","current_fingerprint":"ae542387c9d7e7843b7595ff1bcd78634d3cab7645455ba134a8ef48544c2a13","action":"keep","reason":"The scenario-specific race participation restriction is faithfully expressed.","terminology_basis":"Embedded locked term race.generic is preserved as Cuộc đua.","confidence":"high"},
+    {"uid":"zhcn:9b751ca30d07ad9b30881dcb","current_fingerprint":"9ff2d753ef085ba573f6a6f996d7a37a8fede1627448fd87130b17bfa581beb5","action":"keep","reason":"The ended-race bullet is accurate and concise.","terminology_basis":"Embedded locked term race.generic is preserved as Cuộc đua.","confidence":"high"},
+    {"uid":"zhcn:4b9db8d64831ff3940dfbb82","current_fingerprint":"28c0b3b234151c80be2916d38d92ab45efe6b5f18093b3b026963093f89e2b95","action":"revise","proposed_text":"Mã Nương đội trưởng chỉ có thể được chọn trong Kỳ thi Skill Trainer","reason":"Current text violates two explicit player-facing terminology rules: generic 赛马娘 is rendered as forbidden Uma Musume and generic 技能 as forbidden Kỹ năng.","terminology_basis":"Embedded terms require 赛马娘 → Mã Nương, 技能 → Skill, and 训练员 → Trainer; the proposal preserves all three.","confidence":"high"},
+    {"uid":"zhcn:09956a523caa6fe171ad6733","current_fingerprint":"cdeed534945c11e82fbe042e776bb608c0aca9d3894b1faf2ff59147adcafeee","action":"keep","reason":"The command to use the current formation is accurate and natural.","confidence":"high"},
+    {"uid":"zhcn:d191955698d3d6f963ac0d24","current_fingerprint":"49089ba2f65b44722beff0f61d5c06a7598331ce0df10c99e306171c4c8fd32e","action":"keep","reason":"The first-person slot label preserves the ordinal and numeric value.","confidence":"high"},
+    {"uid":"zhcn:611b59b88ec206d2eac183d5","current_fingerprint":"eceb4c2da4ffcc94e893ff4d21342150786ca33ca4a76a53145cea400e5c35dc","action":"keep","reason":"The second-person slot label preserves the ordinal and numeric value.","confidence":"high"},
+    {"uid":"zhcn:62f6883af970c7f06f4da5af","current_fingerprint":"de94c9bc866046baa110ecd9549862a04ac7cdd4f805d1259f2df21f55747dca","action":"keep","reason":"The save/load formation label is concise and semantically accurate.","confidence":"high"},
+    {"uid":"zhcn:6617ff257370526d4069102b","current_fingerprint":"f7bc741a363159a957be585a0a7f8df0691b5d60249f2dfe3bd49813ebc3341c","action":"revise","proposed_text":"Hãy chọn\nMã Nương kế thừa","reason":"Generic 赛马娘 is currently rendered with the explicitly forbidden Uma Musume term; the line break and imperative structure must be preserved.","terminology_basis":"Embedded common.world.umamusume requires generic 赛马娘 → Mã Nương; proposal preserves the original newline.","confidence":"high"},
+    {"uid":"zhcn:44e0e5f38c84ad2eec683d66","current_fingerprint":"1b5d5ad1f230919c2f9104720bbe029e43f3ceb2d0b7c0f77991292749fa7f7b","action":"keep","reason":"The confirmation message accurately states that the current formation will be saved.","confidence":"high"},
+    {"uid":"zhcn:739ef774ebb570e06e7e5912","current_fingerprint":"4caeb1e05e39240e86fdf1030e7f079a3a4a82edb08f7f28adadf3534f75bbc2","action":"keep","reason":"The irreversible overwrite warning is fully preserved and natural in Vietnamese.","confidence":"high"},
+    {"uid":"zhcn:4c3d421432573469185de744","current_fingerprint":"275382d45a6b6a5cdd239fe14817557b45928d4bb23df43ac11a33fd7e831f99","action":"revise","proposed_text":"Chưa chọn Mã Nương kế thừa","reason":"Generic 赛马娘 is currently rendered with the explicitly forbidden Uma Musume term.","terminology_basis":"Embedded common.world.umamusume requires generic 赛马娘 → Mã Nương.","confidence":"high"},
+    {"uid":"zhcn:e745810c11aa50b7651932ba","current_fingerprint":"c1552bef9c2467f8b67484547c642c6a9f421206a81137c7a453ebb7d3d8ac27","action":"keep","reason":"The formation-list label is accurate and natural.","confidence":"high"},
+    {"uid":"zhcn:14cd909523dba96d4d492cbe","current_fingerprint":"3ec4c652f69d2bd6806f72ff37a454ca9c5801335384b40cfdde5e1547a93431","action":"keep","reason":"The set label preserves placeholder {0} and is appropriately concise.","confidence":"high"},
+    {"uid":"zhcn:99027da77f52dae6e69bc8fd","current_fingerprint":"5acc999b244db2c436fa36ab133aa70a295c7883b0592990566a5de3215aeb11","action":"keep","reason":"The formation label preserves placeholder {0} exactly and is natural Vietnamese.","confidence":"high"},
+    {"uid":"zhcn:96d8269cf294b2bc8300d0c8","current_fingerprint":"f94cedd1d778d8d9480cba3cc714a28041313564cd7baf4b0ede82969df04044","action":"keep","reason":"The command to change formation contents is semantically correct and natural.","confidence":"high"},
+    {"uid":"zhcn:95a9f294294b045147e41dbf","current_fingerprint":"a4b5f0bde89b0bad9c829c2109556db3b40beee4342a4b13392a5e3c233985a3","action":"keep","reason":"The label correctly refers to the formation used in the previous training run.","confidence":"high"}
+  ]
+}

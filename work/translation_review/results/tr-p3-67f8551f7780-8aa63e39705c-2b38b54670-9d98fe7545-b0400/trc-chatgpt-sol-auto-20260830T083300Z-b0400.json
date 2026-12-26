@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-8aa63e39705c-2b38b54670-9d98fe7545",
+  "batch_id": "tr-p3-67f8551f7780-8aa63e39705c-2b38b54670-9d98fe7545-b0400",
+  "claim_id": "trc-chatgpt-sol-auto-20260830T083300Z-b0400",
+  "worker_id": "chatgpt-sol-auto-20260830T082300Z",
+  "reviewed_at": "2026-08-30T08:39:00Z",
+  "completed_count": 20,
+  "decisions": [
+    {"uid":"zhcn:ade486e1670f191ef5ffb7f1","current_fingerprint":"9fd2ff5a3acb6a4af247f4f68ad46ff09d72a6c8c08384859098f2726b669e0a","action":"keep","reason":"Accurate natural ranking label.","confidence":"high"},
+    {"uid":"zhcn:77c5184cb2e1e90db6262f5b","current_fingerprint":"f28ea15bcb87ce47e1b854e10ab37d93fe0e646da1a9384208f373ea40686ec6","action":"keep","reason":"Accurate ranking sentence and placeholder {0} is preserved.","confidence":"high"},
+    {"uid":"zhcn:7b961682b8760a2a652264a2","current_fingerprint":"27cf607a8554b190cb3846d7536bf063c96471f6d27f667403f548e4a99ff213","action":"revise","proposed_text":"Sau khi đạt đánh giá 「Xuất sắc」 trong Khóa Tự do,\nbạn có thể tham gia bảng xếp hạng của từng Mã Nương được huấn luyện","reason":"Use the required generic Mã Nương term and make the training qualifier grammatical while preserving the newline.","terminology_basis":"Manual audit policy: generic ウマ娘/赛马娘 → Mã Nương","confidence":"high"},
+    {"uid":"zhcn:896b61f1263c0f155b7aa58a","current_fingerprint":"716ced1aded80d102653fc08e18594d848fa9b33d9058defe6c6afec07808218","action":"keep","reason":"Meaning and naturalness are correct.","confidence":"high"},
+    {"uid":"zhcn:7e6032c178ebe3860b66f9c4","current_fingerprint":"6466cd543cae3cc3eadeb46ce43e88671bea7892d076a9df8187d8ddd06ab672","action":"revise","proposed_text":"Hãy chọn Mã Nương muốn đăng ký","reason":"Replace forbidden generic Uma Musume wording with the canonical Vietnamese world term.","terminology_basis":"common.world.umamusume → Mã Nương","confidence":"high"},
+    {"uid":"zhcn:72f6444b05f73f174fe2c44a","current_fingerprint":"f764fd0f5f81538ef0b175e4942c9c5c5f27c37d261bd87fd0ceec412174dd3c","action":"keep","reason":"Accurate concise ranking label.","confidence":"high"},
+    {"uid":"zhcn:9d84be3522a8ef6a3058c37f","current_fingerprint":"f3878e27b2b69f55e550e46fdddbdfcb562ce7296cb2a4afe5f9dd3df0f4108e","action":"keep","reason":"Exact natural UI action label.","confidence":"high"},
+    {"uid":"zhcn:623affab85daba2a65184dc2","current_fingerprint":"4d3851daa97d6719fa15502ec6dfd959925136aa75baaebe5ce2549b548b916e","action":"keep","reason":"Meaning is correct and placeholder {0} is preserved.","confidence":"high"},
+    {"uid":"zhcn:07c4778ba1198929518e465b","current_fingerprint":"3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112","action":"keep","reason":"Literal placeholder dash must remain unchanged.","confidence":"high"},
+    {"uid":"zhcn:b9d5e5172abf9c7da4c043cf","current_fingerprint":"2bd672a44710da7a1a3da197ec310e8f27af04cc4f9353f229fb6e09a4e7d97f","action":"revise","proposed_text":"Đối tượng của bảng xếp hạng từng Mã Nương được huấn luyện","reason":"Replace noncanonical Uma shorthand and make the training qualifier grammatical.","terminology_basis":"Manual audit policy: generic ウマ娘/赛马娘 → Mã Nương","confidence":"high"},
+    {"uid":"zhcn:72aaa0847b063252322d1f98","current_fingerprint":"dd7aa3e6c420ac0f02637577a87f531ef7f06f9db19f8b3649c6fcd1a991310b","action":"keep","reason":"Accurately states that leaderboard scores and ranks update periodically.","confidence":"high"},
+    {"uid":"zhcn:aa40c3131b49457063a117ec","current_fingerprint":"90b9664dceb903fbdb4198f34fa3128706015f0f1525049d7dbaac788892e97a","action":"keep","reason":"Accurate translation of the self label.","confidence":"high"},
+    {"uid":"zhcn:f6e901a42f755b8111f8e192","current_fingerprint":"0604cd3138feed202ef293e062da2f4720f77a05d25ee036a7a01c9cfcdd1f0a","action":"keep","reason":"Numeric literal must remain unchanged.","confidence":"high"},
+    {"uid":"zhcn:b5ab44193011be0a81e396e7","current_fingerprint":"615b5ed55b824cb4fc7e32932e17d6f9417431c0c347c0b62f8e1c21031f35ae","action":"keep","reason":"Natural concise Vietnamese preserving the no-leaderboard meaning.","confidence":"high"},
+    {"uid":"zhcn:91758ce5afb29d445affb20c","current_fingerprint":"4a30c54a9d8b4e255f125710b0f28ac4f956488f7ed364dcc207ff3027541a58","action":"keep","reason":"Accurate UI navigation label.","confidence":"high"},
+    {"uid":"zhcn:90e7e5d6c6c9752f8b88d7c1","current_fingerprint":"9665c1b532873fc4ac128169b53e50da8b45fd69143e1c39ac84efe1994d75d8","action":"keep","reason":"Meaning, imperative tone, and newline structure are preserved naturally.","confidence":"high"},
+    {"uid":"zhcn:88f695991c800cf123676e7d","current_fingerprint":"5ca27414c5632c49dad5fa9e6e4a852a5a0354a3265243e2bd97a3abbe98785f","action":"keep","reason":"Accurate event label.","confidence":"high"},
+    {"uid":"zhcn:f5b4fe117b4f8eaec613b9bd","current_fingerprint":"016fb9496782ad5819f40fba7c7aa955053633b44682414ca9e7039659c4f923","action":"keep","reason":"Accurate concise label for expectation level.","confidence":"high"},
+    {"uid":"zhcn:e19aa2eafee417e699b51bab","current_fingerprint":"863247ea7a3fe986dad143d0a9ed23653840cf2615e2eeef329851ce39b324e3","action":"keep","reason":"Matches the canonical compact reward-claim deadline label.","terminology_basis":"common.reward_claim.deadline → Hạn nhận","confidence":"high"},
+    {"uid":"zhcn:bc4b559b8e088f8f1833ec63","current_fingerprint":"7e086d2e0d4bfd696a27e974428dc94d85320ecec46f8d1fd721fca17b30de75","action":"keep","reason":"Natural translation of recruitment details/content in this event UI context.","confidence":"high"}
+  ]
+}

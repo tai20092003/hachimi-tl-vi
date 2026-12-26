@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-8b9478e80ea1-2b38b54670-fe34436d0c",
+  "batch_id": "tr-p3-67f8551f7780-8b9478e80ea1-2b38b54670-fe34436d0c-b0604",
+  "claim_id": "trc-gpt56sol-chat-20260830T1537Z-b0604",
+  "worker_id": "gpt56sol-chat-20260830T1525Z",
+  "reviewed_at": "2026-08-30T15:41:00Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:580e3eb0b0e7ec1bd8a6a7b0",
+      "current_fingerprint": "7e0a6824e7c62e2cda396934276de2fb56b7009c0d4502a069028d16030a262e",
+      "action": "keep",
+      "reason": "Bản dịch tự nhiên và giữ đúng ý 'đúng vào lúc hoa anh đào nở rộ'.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1452609e468a00c3ee713a8f",
+      "current_fingerprint": "ffa43150bde759dee9f05755d1200abbeb632c38565c162d8e9e92e4619f3c57",
+      "action": "keep",
+      "reason": "Giữ đúng nghĩa 'với tư cách cô dâu' và trùng khóa review unique-effect đã nhúng.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.897520ca56f8",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:fa4389ff7908d7e85abb289f",
+      "current_fingerprint": "b8baf090cd80e8ee9d7f0f230fa5ece16f9ff328e4ab7010440c5a92afa18a7c",
+      "action": "keep",
+      "reason": "Truyền đạt đúng lời mời/cầu khiến 'hãy cắn miếng đầu tiên' và trùng khóa review đã nhúng.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.57b94f6d4453",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:62f5796681231f0ef3ba745d",
+      "current_fingerprint": "a640f0cd18e0faa6ff81b125347d6afbcaa193c08679d026c7c02b49442b3cdf",
+      "action": "keep",
+      "reason": "'Nhớ thương, cầu nguyện' giữ đúng hai ý song song 思念 và 祈愿, phù hợp sắc thái tiêu đề.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:8698a086bdc8c0c8a004846d",
+      "current_fingerprint": "bd5125f49052a28f94de28f003c5d543529ce86effb7628d73abd4c6886d2b64",
+      "action": "keep",
+      "reason": "Đây là tiêu đề tiếng Anh cách điệu và đã có khóa unique-effect đúng nguyên văn; giữ nguyên là phù hợp.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.bd5125f49052",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:e566ef14d63af1bbc62f93ad",
+      "current_fingerprint": "5b42e08820235f8c9c8849f4dc1986afdf7db34a961921235ce8ddeefd8fd403",
+      "action": "keep",
+      "reason": "Đây là tiêu đề dạng chuỗi số cách điệu; bản hiện tại bảo toàn chính xác số và dấu phân cách, đồng thời trùng khóa review.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.5b42e0882023",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:6c651f4a11db1a339cabaca9",
+      "current_fingerprint": "72e695a13348c8a664f54b2740aa35e4e897d1e4fcd5ea201d8fb79cabc7b1b3",
+      "action": "keep",
+      "reason": "Two Pieces là tiêu đề tiếng Anh đã được khóa nguyên văn; giữ nguyên là đúng danh xưng.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.72e695a13348",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:6fc6a07d2434cccb267c8ac7",
+      "current_fingerprint": "a60c18dd14e364790e364dfee1c452302df0ab794f0d5a40498141284d62f4c3",
+      "action": "keep",
+      "reason": "'Độc chiếm lạnh lùng?' giữ được ý 冰冷的独占 và sắc thái nghi vấn; tuy hơi cô đọng nhưng phù hợp dạng tiêu đề.",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:d461a63159f2d9d4b19732b1",
+      "current_fingerprint": "c8132e14cb27070cea17db5288b71deefce3c2b2d573f6f0f48ea8adf63ff801",
+      "action": "defer",
+      "reason": "Hai locked term xung đột ngay trong một mục: alias Skill 全力 yêu cầu 'Dốc hết sức', còn khóa unique-effect toàn câu yêu cầu 'Hết sức! Tantrum!'. Không thể thỏa cả hai mà không quyết định canonical scope/overmatch trước.",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "全力",
+        "concept": "Skill-name alias 全力 đang overmatch bên trong tiêu đề Support unique effect 全力！Tantrum！",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "Embedded context simultaneously applies a Skill-name lock and an exact whole-title unique-effect lock with incompatible Vietnamese targets; matching scope must be narrowed before this item can resolve safely.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b80b9778610162599a56a414",
+      "current_fingerprint": "aebdca3ccd82bdc2192d8fbbf722819e57ed932be9253c604327ea2ed13be7fe",
+      "action": "keep",
+      "reason": "TRIFLE☆VACATION là tiêu đề Latin cách điệu đã được khóa nguyên văn; giữ nguyên là phù hợp.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.aebdca3ccd82",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ea11d9d089d20600a1a52574",
+      "current_fingerprint": "9a8aa0071064d6084dc427c886d64766467846ccbe1f5a48a4f123169f753972",
+      "action": "keep",
+      "reason": "'Sảng khoái! Winning Shot!' giữ đúng sắc thái cảm thán của 爽快 và bảo toàn cụm tiếng Anh cách điệu.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:6b1428441bcc8138c7a16a26",
+      "current_fingerprint": "9c87690783dd2ed87476e180fb19e84ba5bb2ca54aca4c299f4a00a0564a51f5",
+      "action": "keep",
+      "reason": "from the GROUND UP là tiêu đề tiếng Anh đã được khóa nguyên văn; giữ nguyên là phù hợp.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.9c87690783dd",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:bf18901fce6d0b4e0080d8e7",
+      "current_fingerprint": "473e8be6f514345e90e48ed89098ab08cebdaebd87e1493fb8486bb81ef65a64",
+      "action": "keep",
+      "reason": "Hands up, crook! là tiêu đề tiếng Anh đã được khóa nguyên văn; giữ nguyên đúng danh xưng.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.473e8be6f514",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ef10e68d86facbe796424a9d",
+      "current_fingerprint": "3792ac35af82933981220c49b4c6b6da8670fbe656adff016753c527638c0fc3",
+      "action": "keep",
+      "reason": "Bản hiện tại giữ đúng cấu trúc 'không lau đi cho đến khi ước nguyện thành hiện thực'; đối tượng bị lược bỏ cũng đã lược trong nguồn, nên không tự bổ sung.",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:748f9aa6064f770ee23aeda9",
+      "current_fingerprint": "17511ce509ee199b83e983aebad2c60d28c4f616155b649351c63029db919ce1",
+      "action": "keep",
+      "reason": "Giữ đúng ý 'ngày mai cả nước sẽ đỏ/nhuộm đỏ' cùng sắc thái ♪, đồng thời trùng khóa review đã nhúng.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.243c99ac59f2",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b1726e5378bb25d721be8c20",
+      "current_fingerprint": "37381b5b25360bf737ad0ab4bf5bf232c35e96662924c5220f8307dcd5751ff5",
+      "action": "keep",
+      "reason": "Bản dịch tự nhiên, giữ đúng lời mời khiêu vũ theo điệu waltz đêm nay và trùng khóa review.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.2a9de18f1208",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d097143a85ada78b91aba52a",
+      "current_fingerprint": "5fc759ad04f08fc41db2c9ffa4545abb982d3d991ab6f0f0ccd8fe007fc0d646",
+      "action": "keep",
+      "reason": "Giữ đúng tiêu đề 'Truyền thuyết Mã Vương・Trở thành kẻ mạnh nhất' và trùng khóa unique-effect đã nhúng.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.73ecaf235059",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1b545977a0239c01eeda4593",
+      "current_fingerprint": "6867932f62d7f15eaea5a8342dad220a4edf68b00ce0b49f056cd5cb82fcf727",
+      "action": "keep",
+      "reason": "'Hai luồng ánh sáng cao quý' giữ đúng lượng từ hai và sắc thái 崇高, đồng thời trùng khóa review.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.c4694f30c870",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:afb66283d35d6850f972a41f",
+      "current_fingerprint": "38929a14bd0486c174bf3ca1483ae61e3fb56b4178282915f3f6b26ad8a29af7",
+      "action": "keep",
+      "reason": "Bản dịch bảo toàn ý phúc lành ví như fugue và trùng khóa unique-effect đã nhúng.",
+      "terminology_basis": "locked_terms: reviewed.support_unique_effect_name.595d2f700b86",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:595d6635efceba5fdf7e250c",
+      "current_fingerprint": "432feba21c29c600fc25c80d4545cbbd4516102085dc5d327474a80ee25fa992",
+      "action": "keep",
+      "reason": "'Hãy tụ hội, quần tinh' giữ đúng lời gọi các vì sao tụ hội và sắc thái thơ của tiêu đề.",
+      "confidence": "medium"
+    }
+  ]
+}

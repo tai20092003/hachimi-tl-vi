@@ -1,0 +1,1541 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "purpose": "Protect Vietnamese review from literal or lossy zh-CN localization bridges when the game/worldbuilding uses a canonical player-facing concept.",
+    "scope": "Applied by translation review in addition to the normal term registry. This file is intentionally item-scoped and is not part of the global context hash, so adding a bridge rule only reopens matching entries.",
+    "resolved_rule": "A bridge-sensitive keep is resolved only when the accepted player-facing form is present and confidence is high.",
+    "untrusted_rule": "Known lossy zh-CN source titles stay deferred until a canonical Vietnamese rendering is curated from JP evidence.",
+    "skill_inheritance_hardening": "Do not add blind source-bridge aliases for 技能点/提示/灵感/因子/继承/传承. Full Skill Pt/Skill Hint compounds and proven Spark/Affinity contexts are enforced by canonical records; bare inheritance/inspiration words remain deferred until JP identity or an exact UI key proves the player-facing concept.",
+    "race_hardening": "zh-CN race titles are identity-risk data, not authority for proper-name form. Resolve JP identity first; proper race names and racecourses are item-scoped. Never add broad aliases for generic 比赛/杯/锦标/德比/冠军/最终. Game-specific 新马/赛马娘 substitutions and scenario/event race labels stay deferred unless a verified player-facing identity exists."
+  },
+  "terms": [
+    {
+      "id": "currency.monies",
+      "category": "currency",
+      "ja": [
+        "マニー"
+      ],
+      "zh_cn": [
+        "金币"
+      ],
+      "preferred": "Monies",
+      "accepted": [
+        "Monies"
+      ],
+      "forbidden": [
+        "xu",
+        "tiền vàng",
+        "đồng vàng"
+      ],
+      "require_accepted": true,
+      "note": "金币 is the zh-CN localization bridge for the game's Monies currency. Enforce it only in player-facing localize/UI data; ordinary story prose about gold, coins, or money must not be canonicalized to Monies.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "match_mode": "contains"
+    },
+    {
+      "id": "resource.cleat",
+      "category": "resource",
+      "ja": [
+        "蹄鉄"
+      ],
+      "zh_cn": [
+        "蹄铁"
+      ],
+      "preferred": "Cleat",
+      "accepted": [
+        "Cleat",
+        "Cleats"
+      ],
+      "forbidden": [
+        "móng ngựa"
+      ],
+      "require_accepted": true,
+      "note": "蹄铁 is the zh-CN bridge for the player-facing Cleat/Cleats resource. Enforce it only in player-facing localize/UI data; ordinary horse/hoof prose must remain natural language.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "match_mode": "contains"
+    },
+    {
+      "id": "system.support_card",
+      "category": "system",
+      "ja": [
+        "サポートカード"
+      ],
+      "zh_cn": [
+        "支援卡"
+      ],
+      "preferred": "Support Card",
+      "accepted": [
+        "Support Card"
+      ],
+      "forbidden": [
+        "Thẻ hỗ trợ"
+      ],
+      "require_accepted": true,
+      "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+    },
+    {
+      "id": "state.mood",
+      "category": "state",
+      "ja": [
+        "やる気"
+      ],
+      "zh_cn": [
+        "干劲"
+      ],
+      "preferred": "Mood",
+      "accepted": [
+        "Mood"
+      ],
+      "forbidden": [
+        "Tinh thần",
+        "Hứng khởi"
+      ],
+      "require_accepted": true,
+      "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'.",
+      "exclude_source_contains": [
+        "干劲十足"
+      ],
+      "basis": "干劲 is the zh-CN bridge for the generic Mood state, but the exact Skill title 干劲十足 corresponds to JP 意気込み十分 and must not be normalized to Mood by substring matching."
+    },
+    {
+      "id": "condition.night_owl",
+      "ja": [
+        "夜ふかし気味"
+      ],
+      "zh_cn": [
+        "熬夜"
+      ],
+      "preferred": "Night Owl",
+      "accepted": [
+        "Night Owl"
+      ],
+      "forbidden": [
+        "Thức khuya"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named negative Condition. Current Global/community name: Night Owl. The plain zh-CN alias is valid only as the exact Condition label in text_data category 142. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.slacker",
+      "ja": [
+        "なまけ癖"
+      ],
+      "zh_cn": [
+        "懒惰成性"
+      ],
+      "preferred": "Slacker",
+      "accepted": [
+        "Slacker"
+      ],
+      "forbidden": [
+        "Lười biếng thành tính"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named negative Condition; established Global name Slacker. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.skin_outbreak",
+      "ja": [
+        "肌荒れ"
+      ],
+      "zh_cn": [
+        "皮肤粗糙"
+      ],
+      "preferred": "Skin Outbreak",
+      "accepted": [
+        "Skin Outbreak"
+      ],
+      "forbidden": [
+        "Da thô ráp"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named negative Condition; established Global name Skin Outbreak. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.slow_metabolism",
+      "ja": [
+        "太り気味"
+      ],
+      "zh_cn": [
+        "变胖"
+      ],
+      "preferred": "Slow Metabolism",
+      "accepted": [
+        "Slow Metabolism"
+      ],
+      "forbidden": [
+        "Tăng cân"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named negative Condition; established Global name Slow Metabolism. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.migraine",
+      "ja": [
+        "片頭痛"
+      ],
+      "zh_cn": [
+        "偏头痛"
+      ],
+      "preferred": "Migraine",
+      "accepted": [
+        "Migraine"
+      ],
+      "forbidden": [
+        "Đau nửa đầu"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named negative Condition; established Global name Migraine. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.practice_poor",
+      "ja": [
+        "練習ベタ"
+      ],
+      "zh_cn": [
+        "不擅长练习"
+      ],
+      "preferred": "Practice Poor",
+      "accepted": [
+        "Practice Poor"
+      ],
+      "forbidden": [
+        "Không giỏi luyện tập",
+        "Poor Practice"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named negative Condition. Use current Global name Practice Poor, not the older community ordering Poor Practice. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.fast_learner",
+      "ja": [
+        "切れ者"
+      ],
+      "zh_cn": [
+        "能人"
+      ],
+      "preferred": "Fast Learner",
+      "accepted": [
+        "Fast Learner"
+      ],
+      "forbidden": [
+        "Người tài"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named positive Condition; established Global name Fast Learner. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.charming_circle",
+      "ja": [
+        "愛嬌○"
+      ],
+      "zh_cn": [
+        "惹人怜爱○"
+      ],
+      "preferred": "Charming ○",
+      "accepted": [
+        "Charming ○"
+      ],
+      "forbidden": [
+        "Đáng yêu○",
+        "Đáng yêu ○"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named positive Condition; established Global name Charming ○. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.hot_topic",
+      "ja": [
+        "注目株"
+      ],
+      "zh_cn": [
+        "潜力股"
+      ],
+      "preferred": "Hot Topic",
+      "accepted": [
+        "Hot Topic"
+      ],
+      "forbidden": [
+        "Ngôi sao tiềm năng"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named positive Condition; established Global name Hot Topic. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.practice_perfect_circle",
+      "ja": [
+        "練習上手○"
+      ],
+      "zh_cn": [
+        "擅长练习○"
+      ],
+      "preferred": "Practice Perfect ○",
+      "accepted": [
+        "Practice Perfect ○"
+      ],
+      "forbidden": [
+        "Thành thạo luyện tập○",
+        "Thành thạo luyện tập ○"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named positive Condition; established Global name Practice Perfect ○. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.practice_perfect_double_circle",
+      "ja": [
+        "練習上手◎"
+      ],
+      "zh_cn": [
+        "擅长练习◎"
+      ],
+      "preferred": "Practice Perfect ◎",
+      "accepted": [
+        "Practice Perfect ◎"
+      ],
+      "forbidden": [
+        "Thành thạo luyện tập◎",
+        "Thành thạo luyện tập ◎"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Named positive Condition; established Global name Practice Perfect ◎. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.under_the_weather",
+      "ja": [
+        "小さなほころび"
+      ],
+      "zh_cn": [
+        "微小的破绽"
+      ],
+      "preferred": "Under the Weather",
+      "accepted": [
+        "Under the Weather"
+      ],
+      "forbidden": [
+        "Kẽ hở nhỏ",
+        "Cracking"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Super Creek named negative Condition. Current Global/community name is Under the Weather; supersedes older community label Cracking. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.shining_brightly",
+      "ja": [
+        "大輪の輝き"
+      ],
+      "zh_cn": [
+        "夺目的光辉"
+      ],
+      "preferred": "Shining Brightly",
+      "accepted": [
+        "Shining Brightly"
+      ],
+      "forbidden": [
+        "Ánh hào quang chói lọi"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Super Creek named positive Condition; established Global name Shining Brightly. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.not_ready",
+      "ja": [
+        "まだまだ準備中"
+      ],
+      "zh_cn": [
+        "仍在准备中"
+      ],
+      "preferred": "Not Ready",
+      "accepted": [
+        "Not Ready"
+      ],
+      "forbidden": [
+        "Vẫn đang chuẩn bị"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Meisho Doto named negative Condition; current established Global/community name Not Ready. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.legs_of_glass",
+      "ja": [
+        "ガラスの脚"
+      ],
+      "zh_cn": [
+        "玻璃般的双脚"
+      ],
+      "preferred": "Legs of Glass",
+      "accepted": [
+        "Legs of Glass"
+      ],
+      "forbidden": [
+        "Đôi chân mong manh như thủy tinh"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Mejiro Ardan named Condition; established international/community name Legs of Glass. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "condition.fan_promise",
+      "ja": [
+        "ファンとの約束・北海道",
+        "ファンとの約束・北東",
+        "ファンとの約束・中山",
+        "ファンとの約束・関西",
+        "ファンとの約束・小倉",
+        "ファンとの約束・川崎"
+      ],
+      "zh_cn": [
+        "与粉丝的约定・北海道",
+        "与粉丝的约定・东北",
+        "与粉丝的约定・中山",
+        "与粉丝的约定・关西",
+        "与粉丝的约定・小仓",
+        "与粉丝的约定・川崎"
+      ],
+      "preferred": "Fan Promise",
+      "accepted": [
+        "Fan Promise"
+      ],
+      "forbidden": [
+        "Lời hứa với fan"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Smart Falcon Condition family. Require the established Fan Promise concept while preserving the region; punctuation/region spelling may be resolved by the reviewer from the exact label. The zh-CN semantic label is not authoritative outside this guarded Condition slot."
+    },
+    {
+      "id": "state.mood.awful",
+      "ja": [
+        "絶不調"
+      ],
+      "zh_cn": [
+        "绝不调"
+      ],
+      "preferred": "Awful",
+      "accepted": [
+        "Awful"
+      ],
+      "forbidden": [
+        "Rất tệ"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Race0630"
+      ],
+      "match_mode": "exact",
+      "note": "Named Mood level. Guard by exact Race0630-Race0634 UI identity so generic prose is not rewritten."
+    },
+    {
+      "id": "state.mood.bad",
+      "ja": [
+        "不調"
+      ],
+      "zh_cn": [
+        "不调"
+      ],
+      "preferred": "Bad",
+      "accepted": [
+        "Bad"
+      ],
+      "forbidden": [
+        "Tệ"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Race0631"
+      ],
+      "match_mode": "exact",
+      "note": "Named Mood level. Guard by exact Race0630-Race0634 UI identity so generic prose is not rewritten."
+    },
+    {
+      "id": "state.mood.normal",
+      "ja": [
+        "普通"
+      ],
+      "zh_cn": [
+        "普通"
+      ],
+      "preferred": "Normal",
+      "accepted": [
+        "Normal"
+      ],
+      "forbidden": [
+        "Bình thường"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Race0632"
+      ],
+      "match_mode": "exact",
+      "note": "Named Mood level. Guard by exact Race0630-Race0634 UI identity so generic prose is not rewritten."
+    },
+    {
+      "id": "state.mood.good",
+      "ja": [
+        "好調"
+      ],
+      "zh_cn": [
+        "好调"
+      ],
+      "preferred": "Good",
+      "accepted": [
+        "Good"
+      ],
+      "forbidden": [
+        "Tốt"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Race0633"
+      ],
+      "match_mode": "exact",
+      "note": "Named Mood level. Guard by exact Race0630-Race0634 UI identity so generic prose is not rewritten."
+    },
+    {
+      "id": "state.mood.great",
+      "ja": [
+        "絶好調"
+      ],
+      "zh_cn": [
+        "绝好调"
+      ],
+      "preferred": "Great",
+      "accepted": [
+        "Great"
+      ],
+      "forbidden": [
+        "Rất tốt"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Race0634"
+      ],
+      "match_mode": "exact",
+      "note": "Named Mood level. Guard by exact Race0630-Race0634 UI identity so generic prose is not rewritten."
+    },
+    {
+      "id": "condition.night_owl.reference",
+      "ja": [],
+      "zh_cn": [
+        "「熬夜」",
+        "“熬夜”",
+        "『熬夜』",
+        "\"熬夜\""
+      ],
+      "preferred": "Night Owl",
+      "accepted": [
+        "Night Owl"
+      ],
+      "forbidden": [
+        "Thức khuya"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named negative Condition. Current Global/community name: Night Owl. The plain zh-CN alias is valid only as the exact Condition label in text_data category 142. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.slacker.reference",
+      "ja": [],
+      "zh_cn": [
+        "「懒惰成性」",
+        "“懒惰成性”",
+        "『懒惰成性』",
+        "\"懒惰成性\""
+      ],
+      "preferred": "Slacker",
+      "accepted": [
+        "Slacker"
+      ],
+      "forbidden": [
+        "Lười biếng thành tính"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named negative Condition; established Global name Slacker. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.skin_outbreak.reference",
+      "ja": [],
+      "zh_cn": [
+        "「皮肤粗糙」",
+        "“皮肤粗糙”",
+        "『皮肤粗糙』",
+        "\"皮肤粗糙\""
+      ],
+      "preferred": "Skin Outbreak",
+      "accepted": [
+        "Skin Outbreak"
+      ],
+      "forbidden": [
+        "Da thô ráp"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named negative Condition; established Global name Skin Outbreak. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.slow_metabolism.reference",
+      "ja": [],
+      "zh_cn": [
+        "「变胖」",
+        "“变胖”",
+        "『变胖』",
+        "\"变胖\""
+      ],
+      "preferred": "Slow Metabolism",
+      "accepted": [
+        "Slow Metabolism"
+      ],
+      "forbidden": [
+        "Tăng cân"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named negative Condition; established Global name Slow Metabolism. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.migraine.reference",
+      "ja": [],
+      "zh_cn": [
+        "「偏头痛」",
+        "“偏头痛”",
+        "『偏头痛』",
+        "\"偏头痛\""
+      ],
+      "preferred": "Migraine",
+      "accepted": [
+        "Migraine"
+      ],
+      "forbidden": [
+        "Đau nửa đầu"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named negative Condition; established Global name Migraine. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.practice_poor.reference",
+      "ja": [],
+      "zh_cn": [
+        "「不擅长练习」",
+        "“不擅长练习”",
+        "『不擅长练习』",
+        "\"不擅长练习\""
+      ],
+      "preferred": "Practice Poor",
+      "accepted": [
+        "Practice Poor"
+      ],
+      "forbidden": [
+        "Không giỏi luyện tập",
+        "Poor Practice"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named negative Condition. Use current Global name Practice Poor, not the older community ordering Poor Practice. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.fast_learner.reference",
+      "ja": [],
+      "zh_cn": [
+        "「能人」",
+        "“能人”",
+        "『能人』",
+        "\"能人\""
+      ],
+      "preferred": "Fast Learner",
+      "accepted": [
+        "Fast Learner"
+      ],
+      "forbidden": [
+        "Người tài"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named positive Condition; established Global name Fast Learner. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.charming_circle.reference",
+      "ja": [],
+      "zh_cn": [
+        "「惹人怜爱○」",
+        "“惹人怜爱○”",
+        "『惹人怜爱○』",
+        "\"惹人怜爱○\""
+      ],
+      "preferred": "Charming ○",
+      "accepted": [
+        "Charming ○"
+      ],
+      "forbidden": [
+        "Đáng yêu○",
+        "Đáng yêu ○"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named positive Condition; established Global name Charming ○. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.hot_topic.reference",
+      "ja": [],
+      "zh_cn": [
+        "「潜力股」",
+        "“潜力股”",
+        "『潜力股』",
+        "\"潜力股\""
+      ],
+      "preferred": "Hot Topic",
+      "accepted": [
+        "Hot Topic"
+      ],
+      "forbidden": [
+        "Ngôi sao tiềm năng"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named positive Condition; established Global name Hot Topic. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.practice_perfect_circle.reference",
+      "ja": [],
+      "zh_cn": [
+        "「擅长练习○」",
+        "“擅长练习○”",
+        "『擅长练习○』",
+        "\"擅长练习○\""
+      ],
+      "preferred": "Practice Perfect ○",
+      "accepted": [
+        "Practice Perfect ○"
+      ],
+      "forbidden": [
+        "Thành thạo luyện tập○",
+        "Thành thạo luyện tập ○"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named positive Condition; established Global name Practice Perfect ○. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.practice_perfect_double_circle.reference",
+      "ja": [],
+      "zh_cn": [
+        "「擅长练习◎」",
+        "“擅长练习◎”",
+        "『擅长练习◎』",
+        "\"擅长练习◎\""
+      ],
+      "preferred": "Practice Perfect ◎",
+      "accepted": [
+        "Practice Perfect ◎"
+      ],
+      "forbidden": [
+        "Thành thạo luyện tập◎",
+        "Thành thạo luyện tập ◎"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Named positive Condition; established Global name Practice Perfect ◎. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.under_the_weather.reference",
+      "ja": [],
+      "zh_cn": [
+        "「微小的破绽」",
+        "“微小的破绽”",
+        "『微小的破绽』",
+        "\"微小的破绽\""
+      ],
+      "preferred": "Under the Weather",
+      "accepted": [
+        "Under the Weather"
+      ],
+      "forbidden": [
+        "Kẽ hở nhỏ",
+        "Cracking"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Super Creek named negative Condition. Current Global/community name is Under the Weather; supersedes older community label Cracking. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.shining_brightly.reference",
+      "ja": [],
+      "zh_cn": [
+        "「夺目的光辉」",
+        "“夺目的光辉”",
+        "『夺目的光辉』",
+        "\"夺目的光辉\""
+      ],
+      "preferred": "Shining Brightly",
+      "accepted": [
+        "Shining Brightly"
+      ],
+      "forbidden": [
+        "Ánh hào quang chói lọi"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Super Creek named positive Condition; established Global name Shining Brightly. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.not_ready.reference",
+      "ja": [],
+      "zh_cn": [
+        "「仍在准备中」",
+        "“仍在准备中”",
+        "『仍在准备中』",
+        "\"仍在准备中\""
+      ],
+      "preferred": "Not Ready",
+      "accepted": [
+        "Not Ready"
+      ],
+      "forbidden": [
+        "Vẫn đang chuẩn bị"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Meisho Doto named negative Condition; current established Global/community name Not Ready. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.legs_of_glass.reference",
+      "ja": [],
+      "zh_cn": [
+        "「玻璃般的双脚」",
+        "“玻璃般的双脚”",
+        "『玻璃般的双脚』",
+        "\"玻璃般的双脚\""
+      ],
+      "preferred": "Legs of Glass",
+      "accepted": [
+        "Legs of Glass"
+      ],
+      "forbidden": [
+        "Đôi chân mong manh như thủy tinh"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Mejiro Ardan named Condition; established international/community name Legs of Glass. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "condition.fan_promise.reference",
+      "ja": [],
+      "zh_cn": [
+        "「与粉丝的约定・北海道」",
+        "“与粉丝的约定・北海道”",
+        "『与粉丝的约定・北海道』",
+        "\"与粉丝的约定・北海道\"",
+        "「与粉丝的约定・东北」",
+        "“与粉丝的约定・东北”",
+        "『与粉丝的约定・东北』",
+        "\"与粉丝的约定・东北\"",
+        "「与粉丝的约定・中山」",
+        "“与粉丝的约定・中山”",
+        "『与粉丝的约定・中山』",
+        "\"与粉丝的约定・中山\"",
+        "「与粉丝的约定・关西」",
+        "“与粉丝的约定・关西”",
+        "『与粉丝的约定・关西』",
+        "\"与粉丝的约定・关西\"",
+        "「与粉丝的约定・小仓」",
+        "“与粉丝的约定・小仓”",
+        "『与粉丝的约定・小仓』",
+        "\"与粉丝的约定・小仓\"",
+        "「与粉丝的约定・川崎」",
+        "“与粉丝的约定・川崎”",
+        "『与粉丝的约定・川崎』",
+        "\"与粉丝的约定・川崎\""
+      ],
+      "preferred": "Fan Promise",
+      "accepted": [
+        "Fan Promise"
+      ],
+      "forbidden": [
+        "Lời hứa với fan"
+      ],
+      "require_accepted": true,
+      "match_mode": "contains",
+      "note": "Smart Falcon Condition family. Require the established Fan Promise concept while preserving the region; punctuation/region spelling may be resolved by the reviewer from the exact label. Explicitly quoted source aliases are safe named-Condition references outside category 142; unquoted prose remains outside this rule."
+    },
+    {
+      "id": "race.bridge.capella_stakes",
+      "category": "race_name",
+      "ja": [
+        "カペラステークス"
+      ],
+      "zh_cn": [
+        "五车二锦标"
+      ],
+      "preferred": "Capella Stakes",
+      "accepted": [
+        "Capella Stakes"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "111"
+        ],
+        [
+          "147"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item",
+      "note": "Verified semantic zh-CN proper-race bridge; preserve the canonical international/Japanese race name rather than translating the Chinese meaning."
+    },
+    {
+      "id": "race.bridge.stayers_stakes",
+      "category": "race_name",
+      "ja": [
+        "ステイヤーズステークス"
+      ],
+      "zh_cn": [
+        "长途锦标"
+      ],
+      "preferred": "Stayers Stakes",
+      "accepted": [
+        "Stayers Stakes"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "111"
+        ],
+        [
+          "147"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item",
+      "note": "Verified semantic zh-CN proper-race bridge; preserve the canonical international/Japanese race name rather than translating the Chinese meaning."
+    },
+    {
+      "id": "race.bridge.diolite_kinen",
+      "category": "race_name",
+      "ja": [
+        "ダイオライト記念"
+      ],
+      "zh_cn": [
+        "闪长岩纪念"
+      ],
+      "preferred": "Diolite Kinen",
+      "accepted": [
+        "Diolite Kinen"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "111"
+        ],
+        [
+          "147"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item",
+      "note": "Verified semantic zh-CN proper-race bridge; preserve the canonical international/Japanese race name rather than translating the Chinese meaning."
+    },
+    {
+      "id": "race.bridge.cluster_cup",
+      "category": "race_name",
+      "ja": [
+        "クラスターカップ"
+      ],
+      "zh_cn": [
+        "星团杯"
+      ],
+      "preferred": "Cluster Cup",
+      "accepted": [
+        "Cluster Cup"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "111"
+        ],
+        [
+          "147"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item",
+      "note": "Verified semantic zh-CN proper-race bridge; preserve the canonical international/Japanese race name rather than translating the Chinese meaning."
+    },
+    {
+      "id": "race.bridge.sparking_lady_cup",
+      "category": "race_name",
+      "ja": [
+        "スパーキングレディーカップ"
+      ],
+      "zh_cn": [
+        "星火雌马杯"
+      ],
+      "preferred": "Sparking Lady Cup",
+      "accepted": [
+        "Sparking Lady Cup"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "111"
+        ],
+        [
+          "147"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item",
+      "note": "Verified semantic zh-CN proper-race bridge; preserve the canonical international/Japanese race name rather than translating the Chinese meaning."
+    },
+    {
+      "id": "currency.jewel.paid",
+      "ja": [
+        "有償ジュエル"
+      ],
+      "zh_cn": [
+        "付费宝石",
+        "有偿宝石"
+      ],
+      "preferred": "paid Jewels",
+      "accepted": [
+        "paid Jewel",
+        "paid Jewels",
+        "Jewel trả phí"
+      ],
+      "forbidden": [
+        "Jewel miễn phí",
+        "free Jewel",
+        "free Jewels"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "match_mode": "contains",
+      "note": "Paid-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured."
+    },
+    {
+      "id": "currency.jewel.free",
+      "ja": [
+        "無償ジュエル"
+      ],
+      "zh_cn": [
+        "免费宝石",
+        "无偿宝石"
+      ],
+      "preferred": "free Jewels",
+      "accepted": [
+        "free Jewel",
+        "free Jewels",
+        "Jewel miễn phí"
+      ],
+      "forbidden": [
+        "Jewel trả phí",
+        "paid Jewel",
+        "paid Jewels"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "match_mode": "contains",
+      "note": "Free-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured."
+    },
+    {
+      "id": "gacha.exchange_points",
+      "ja": [
+        "交換Pt",
+        "交換ポイント"
+      ],
+      "zh_cn": [
+        "兑换点数",
+        "兑换Pt",
+        "交換點數",
+        "交換Pt"
+      ],
+      "preferred": "Exchange Points",
+      "accepted": [
+        "Exchange Point",
+        "Exchange Points"
+      ],
+      "forbidden": [
+        "Điểm đổi",
+        "Điểm cần để đổi",
+        "Pt đổi",
+        "điểm đổi",
+        "điểm cần để đổi"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_prefixes": [
+        "Gacha"
+      ],
+      "match_mode": "contains",
+      "note": "兑换点数/兑换Pt in Gacha UI is the banner pity currency shown as Exchange Points in Global usage. Restrict to Gacha localize keys so generic shop exchanges or story language do not become a pity-currency match."
+    },
+    {
+      "id": "resource.clover",
+      "ja": [
+        "クローバー"
+      ],
+      "zh_cn": [
+        "四叶草",
+        "四葉草"
+      ],
+      "preferred": "Clovers",
+      "accepted": [
+        "Clover",
+        "Clovers"
+      ],
+      "forbidden": [
+        "Cỏ bốn lá",
+        "cỏ bốn lá"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_prefixes": [
+        "Gacha",
+        "Shop"
+      ],
+      "match_mode": "contains",
+      "note": "Four-leaf-clover wording in Gacha/Shop localize UI denotes the persistent Clovers resource, including conversion of expired Exchange Points. Keep ordinary narrative four-leaf clovers outside these resource/UI keys as prose."
+    },
+    {
+      "id": "resource.goddess_statue",
+      "ja": [
+        "女神像"
+      ],
+      "zh_cn": [
+        "女神像"
+      ],
+      "preferred": "Goddess Statues",
+      "accepted": [
+        "Goddess Statue",
+        "Goddess Statues"
+      ],
+      "forbidden": [
+        "Tượng Nữ thần",
+        "Tượng nữ thần",
+        "tượng nữ thần"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_prefixes": [
+        "Gacha",
+        "Shop"
+      ],
+      "match_mode": "contains",
+      "note": "女神像 in Gacha/Shop UI is the persistent Goddess Statues resource awarded for duplicate trainees. Restrict enforcement to resource-facing localize keys so a literal goddess statue in narrative prose remains ordinary language."
+    },
+    {
+      "id": "currency.club_points",
+      "ja": [
+        "サークルPt",
+        "サークルポイント"
+      ],
+      "zh_cn": [
+        "社团点数",
+        "社團點數"
+      ],
+      "preferred": "Club Points",
+      "accepted": [
+        "Club Point",
+        "Club Points"
+      ],
+      "forbidden": [
+        "điểm câu lạc bộ",
+        "Điểm câu lạc bộ"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "StoryEvent4080030"
+      ],
+      "match_mode": "contains",
+      "note": "The observed StoryEvent4080030 UI label is explicitly a Club Points exchange. Keep this first lock exact-key scoped until additional corpus keys prove safe broader contexts for the same currency."
+    },
+    {
+      "id": "currency.friend_points",
+      "ja": [
+        "フレンドPt",
+        "フレンドポイント"
+      ],
+      "zh_cn": [
+        "友情点数",
+        "友情點數"
+      ],
+      "preferred": "Friend Points",
+      "accepted": [
+        "Friend Point",
+        "Friend Points"
+      ],
+      "forbidden": [
+        "Điểm bạn bè",
+        "điểm bạn bè"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_prefixes": [
+        "TeamStadium"
+      ],
+      "match_mode": "contains",
+      "note": "TeamStadium0090 proves 友情点数 as the persistent Friend Points currency in player-facing Team Trials UI. Scope to TeamStadium localize keys so generic friendship wording elsewhere is never treated as currency."
+    },
+    {
+      "id": "gacha.scout_ticket",
+      "ja": [
+        "ガチャチケット"
+      ],
+      "zh_cn": [
+        "抽奖券",
+        "抽獎券"
+      ],
+      "preferred": "Scout Ticket",
+      "accepted": [
+        "Scout Ticket",
+        "Scout Tickets"
+      ],
+      "forbidden": [
+        "Vé Gacha",
+        "vé Gacha",
+        "vé gacha"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_prefixes": [
+        "Gacha"
+      ],
+      "match_mode": "contains",
+      "note": "Gacha0065/0066 prove 抽奖券 as the generic Scout Ticket token, including the 10-pull ticket label. Scope to Gacha localize keys; named or event-specific ticket identities remain outside this generic lock."
+    },
+    {
+      "id": "resource.crystal_shard",
+      "ja": [
+        "結晶片"
+      ],
+      "zh_cn": [
+        "结晶片",
+        "結晶片"
+      ],
+      "preferred": "Crystal Shards",
+      "accepted": [
+        "Crystal Shard",
+        "Crystal Shards"
+      ],
+      "forbidden": [
+        "Mảnh kết tinh",
+        "mảnh kết tinh"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Shop420161"
+      ],
+      "match_mode": "contains",
+      "note": "Shop420161 is the Crystal Shard Exchange heading; exact-key scope avoids literal crystal-fragment prose."
+    },
+    {
+      "id": "resource.crystal_shard.rainbow",
+      "ja": [
+        "虹の結晶片"
+      ],
+      "zh_cn": [
+        "彩虹结晶片",
+        "彩虹結晶片"
+      ],
+      "preferred": "Rainbow Crystal Shards",
+      "accepted": [
+        "Rainbow Crystal Shard",
+        "Rainbow Crystal Shards"
+      ],
+      "forbidden": [
+        "Mảnh kết tinh Cầu vồng",
+        "mảnh kết tinh cầu vồng"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Shop420162"
+      ],
+      "match_mode": "contains",
+      "note": "Shop420162 is the stable Rainbow Crystal Shard resource label."
+    },
+    {
+      "id": "resource.crystal_shard.gold",
+      "ja": [
+        "金の結晶片"
+      ],
+      "zh_cn": [
+        "金色结晶片",
+        "金色結晶片"
+      ],
+      "preferred": "Gold Crystal Shards",
+      "accepted": [
+        "Gold Crystal Shard",
+        "Gold Crystal Shards"
+      ],
+      "forbidden": [
+        "Mảnh kết tinh Vàng",
+        "mảnh kết tinh vàng"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Shop420163"
+      ],
+      "match_mode": "contains",
+      "note": "Shop420163 is the stable Gold Crystal Shard resource label."
+    },
+    {
+      "id": "source_bridge.tanino_gimlet.v_row_profile",
+      "category": "source_bridge",
+      "zh_cn": [
+        "神话、哲学、Vu行的发音、业余木工"
+      ],
+      "preferred": "Thần thoại, triết học, phát âm các âm V, làm đồ gỗ DIY",
+      "compact": [],
+      "accepted": [
+        "Thần thoại, triết học, phát âm các âm V, làm đồ gỗ DIY"
+      ],
+      "forbidden": [
+        "Thần thoại, triết học, phát âm hàng Vu, nghề mộc nghiệp dư"
+      ],
+      "require_accepted": true,
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "164",
+          "1084"
+        ]
+      ],
+      "match_mode": "exact",
+      "basis": "Tanino Gimlet's JP profile lists 神話、哲学、ヴ行の発音、日曜大工. The zh-CN bridge corrupted ヴ行 into mixed-script Vu行. Here ヴ行 means the Japanese V-series sounds, not a literal 'Vu row'; 日曜大工 is hobbyist DIY woodworking. Keep this correction scoped to the exact profile item."
+    }
+  ],
+  "untrusted_sources": [
+    {
+      "id": "bridge.skill.dekoboko_nail",
+      "zh_cn_exact": [
+        "凹凸马蹄"
+      ],
+      "ja": [
+        "凸凹ネイル"
+      ],
+      "mode": "defer_until_canonical",
+      "note": "The zh-CN title changes the JP image ネイル (nail) into a horseshoe image; do not translate the zh-CN wording literally."
+    },
+    {
+      "id": "bridge.skill.frontline_target",
+      "zh_cn_exact": [
+        "前行"
+      ],
+      "ja": [
+        "前列狙い"
+      ],
+      "mode": "defer_until_canonical",
+      "note": "The zh-CN title is lossy: JP means targeting/aiming for the front positions rather than merely 'moving forward'."
+    }
+  ]
+}

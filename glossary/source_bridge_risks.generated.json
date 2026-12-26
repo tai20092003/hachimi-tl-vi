@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "classification_version": 2,
+  "generated_from": "work/curation/results/term-*/*.json",
+  "policy": {
+    "scope": "Strong zh-CN bridge-risk evidence only; script-only conversions are excluded.",
+    "promotion_rule": "Promote deferred curation decisions only when notes identify semantic/image/voice loss, non-equivalent/interpretive bridge wording, Chinese-derived proper-name/wordplay risk, or an explicit need for JP evidence. Equivalent script conversion alone is not promoted.",
+    "canonical_exclusion": "Sources already covered by a locked term_registry target or exact skill_name_style canonical example are excluded because their canonical Vietnamese rendering is already enforceable elsewhere."
+  },
+  "summary": {
+    "scanned_decisions": 9902,
+    "deferred_decisions": 6153,
+    "strong_evidence_decisions": 31,
+    "skipped_already_canonical": 11,
+    "untrusted_source_count": 19
+  },
+  "untrusted_sources": [
+    {
+      "id": "curation.bridge.8f7d5210e093ba51",
+      "zh_cn_exact": [
+        "一念胜负"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0008/sol-5d124e33-bf06-4eb5-b777-d79c479652fb.json",
+          "batch_id": "term-0008",
+          "claim_id": "sol-5d124e33-bf06-4eb5-b777-d79c479652fb",
+          "note": "Pinned skill 203741 is Japanese 刹那の勝機. The zh-CN title is not a literal title match and several natural Vietnamese renderings are plausible; defer."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.81360ceb173c5498",
+      "zh_cn_exact": [
+        "一抹春风荡头纱"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0008/sol-5d124e33-bf06-4eb5-b777-d79c479652fb.json",
+          "batch_id": "term-0008",
+          "claim_id": "sol-5d124e33-bf06-4eb5-b777-d79c479652fb",
+          "note": "Pinned skill 105102211 is Japanese ヴェール揺らす春疾風. The title is poetic and the zh-CN wording is interpretive; defer instead of fixing one Vietnamese poetic rendering."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.e84ed83a29a97186",
+      "zh_cn_exact": [
+        "一流的存在"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0008/sol-5d124e33-bf06-4eb5-b777-d79c479652fb.json",
+          "batch_id": "term-0008",
+          "claim_id": "sol-5d124e33-bf06-4eb5-b777-d79c479652fb",
+          "note": "Pinned skill 106103221 is Japanese 一流の在り方. The source shifts the nuance from 'way/state of being first-rate' to 'first-rate existence'; defer the canonical Vietnamese title."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.868290f84ed5e5a3",
+      "zh_cn_exact": [
+        "一等星的华丽曲"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0008/sol-5d124e33-bf06-4eb5-b777-d79c479652fb.json",
+          "batch_id": "term-0008",
+          "claim_id": "sol-5d124e33-bf06-4eb5-b777-d79c479652fb",
+          "note": "Pinned skill 107001211 is Japanese 一等星のアラベスク. The source replaces the specific 'arabesque' image with a generic ornate tune; defer the Vietnamese literary title."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.b23d2a6de94f8593",
+      "zh_cn_exact": [
+        "伏龙觉醒"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0014/claim-fb03cfe69b6848b7b60ec688a52ddf34.json",
+          "batch_id": "term-0014",
+          "claim_id": "claim-fb03cfe69b6848b7b60ec688a52ddf34",
+          "note": "Pinned skill 110402111 is Japanese 伏竜は目覚めて. The Chinese bridge compresses a literary phrase into 'awakening'; defer the canonical Vietnamese title rather than flatten the nuance."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.a67a00669b2b640d",
+      "zh_cn_exact": [
+        "大地奏鸣"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0028/claim-gpt56sol-6a5169f3e484.json",
+          "batch_id": "term-0028",
+          "claim_id": "claim-gpt56sol-6a5169f3e484",
+          "note": "JP skill 105701211 is 弾む大地; the Chinese bridge is interpretive and the image-rich phrase has multiple natural Vietnamese title options."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.5c8a1cd99fbb32a1",
+      "zh_cn_exact": [
+        "大航海任我逍遥"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0029/claim-gpt56sol-802b5fa913c4.json",
+          "batch_id": "term-0029",
+          "claim_id": "claim-gpt56sol-802b5fa913c4",
+          "note": "JP skill 110702211 is 大航海、飄々と; 飄々と is tone-rich and the Chinese bridge is interpretive, so defer."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.591bec747a7afc87",
+      "zh_cn_exact": [
+        "岿然之星"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0034/claim-f2c94d85.json",
+          "batch_id": "term-0034",
+          "claim_id": "claim-f2c94d85",
+          "note": "Locator 107001111 verifies JP 揺るがぬアスター; アスター may invoke the Aster flower/name while the Chinese source shifts toward 'star', so a canonical Vietnamese title should not choose one interpretation prematurely."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.194d468aaef15a63",
+      "zh_cn_exact": [
+        "情不自禁的绯色百合"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0041/cur-20260826T114929Z-ecf7e0b1.json",
+          "batch_id": "term-0041",
+          "claim_id": "cur-20260826T114929Z-ecf7e0b1",
+          "note": "JP title スカーレットリリィの高揚 is verified, but the zh-CN wording reshapes the image; 'Scarlet Lily' and 高揚 have multiple defensible Vietnamese treatments, so defer."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.1cbb159b220883c0",
+      "zh_cn_exact": [
+        "斗魂切蛋糕！"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0046/1f6a8c32-5b47-4de9-90a1-c27e6d534bf8.json",
+          "batch_id": "term-0046",
+          "claim_id": "1f6a8c32-5b47-4de9-90a1-c27e6d534bf8",
+          "note": "Wordplay-like title is highly sensitive to original wording; do not canonize a Chinese-derived joke."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.fc00f6e21ecad8ee",
+      "zh_cn_exact": [
+        "最强最劲公主"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0050/claim-6f2c9b4e31a74d8f.json",
+          "batch_id": "term-0050",
+          "claim_id": "claim-6f2c9b4e31a74d8f",
+          "note": "Skill ID 103902121 is verified as JP 最っっっ高のプリンセス. The Chinese source flattens the emphatic stylization, and a stable Vietnamese rendering of that stretched emphasis is not established."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.dbf669ba97acb5e2",
+      "zh_cn_exact": [
+        "梦想的再生"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0052/claim-gpt56sol-20260827T021035Z-448286fc.json",
+          "batch_id": "term-0052",
+          "claim_id": "claim-gpt56sol-20260827T021035Z-448286fc",
+          "note": "Current Japanese references verify 夢の再生方法; the Chinese source omits 方法, so defer rather than lock a title from the shortened bridge wording."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.e40f82ab5c624748",
+      "zh_cn_exact": [
+        "此身为剑所天成、拔剑！"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0053/claim-b7e251d92cb844d9.json",
+          "batch_id": "term-0053",
+          "claim_id": "claim-b7e251d92cb844d9",
+          "note": "Skill ID 100471 is a punctuation variant of a stylized line-like title. Without a verified Japanese source title and alias relationship, do not canonize a Chinese-derived Vietnamese phrasing."
+        },
+        {
+          "path": "work/curation/results/term-0053/claim-gpt56sol-20260827T021309Z-d99fa374.json",
+          "batch_id": "term-0053",
+          "claim_id": "claim-gpt56sol-20260827T021309Z-d99fa374",
+          "note": "Punctuation variant of a stylized title; without a verified Japanese source form and alias relationship, do not canonize a Chinese-derived Vietnamese phrasing."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.6e6cc031c87d83c1",
+      "zh_cn_exact": [
+        "英里神 降☆临"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0077/claim-20260826T100313Z-d1478dfaf5.json",
+          "batch_id": "term-0077",
+          "claim_id": "claim-20260826T100313Z-d1478dfaf5",
+          "note": "Pinned skill 106502211 is a stylized Mile-themed evolved skill. Public JP references use character-flavored punctuation/wordplay, while the Chinese bridge is interpretive; defer instead of reconstructing that style from Chinese."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.38d85881e630d897",
+      "zh_cn_exact": [
+        "英雄之路的指明灯"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0077/claim-20260826T100313Z-d1478dfaf5.json",
+          "batch_id": "term-0077",
+          "claim_id": "claim-20260826T100313Z-d1478dfaf5",
+          "note": "Pinned skill 104701111 is a character-specific skill title, but the exact Japanese wording was not verified strongly enough to distinguish the source title from an interpretive Chinese rendering."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.b281a95f126b3de8",
+      "zh_cn_exact": [
+        "茉莉安的矛戟"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0077/claim-20260826T100313Z-d1478dfaf5.json",
+          "batch_id": "term-0077",
+          "claim_id": "claim-20260826T100313Z-d1478dfaf5",
+          "note": "Pinned skill 102202211 contains a proper-name element in the Chinese bridge. Without a verified Japanese title and Roman-letter treatment for that name, do not canonize a Chinese-derived spelling or translation."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.708ef9d79e525721",
+      "zh_cn_exact": [
+        "荣华之路、谁人能挡"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0077/claim-20260826T100313Z-d1478dfaf5.json",
+          "batch_id": "term-0077",
+          "claim_id": "claim-20260826T100313Z-d1478dfaf5",
+          "note": "Pinned skill 111002111 is a literary, emphatic title. The Chinese bridge may reshape the original rhetoric, and the exact Japanese wording was not verified strongly enough; defer."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.91f92b29f209149a",
+      "zh_cn_exact": [
+        "观光大使名声大噪"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0078/claim-20260826T100925Z-cf7807f56c.json",
+          "batch_id": "term-0078",
+          "claim_id": "claim-20260826T100925Z-cf7807f56c",
+          "note": "Pinned skill 109901211 is a character-flavored title with promotional/tourism wording. The Chinese bridge may reshape the original joke/register, so defer until the Japanese title is verified."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    },
+    {
+      "id": "curation.bridge.4b3cc8cf9c5df895",
+      "zh_cn_exact": [
+        "跨越沧海的遁走曲"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0083/term-0083.gpt56sol-20260826a.685203.json",
+          "batch_id": "term-0083",
+          "claim_id": "term-0083.gpt56sol-20260826a.685203",
+          "note": "Pinned skill 100202121 is a character-specific literary title. The zh-CN wording is interpretive and the exact JP title was not verified strongly enough here; defer rather than invent a Vietnamese poetic title."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer."
+    }
+  ]
+}

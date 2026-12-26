@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-5866633e0b1c-b5c0bcb3bd-babd4f1703",
+  "batch_id": "tr-p3-67f8551f7780-5866633e0b1c-b5c0bcb3bd-babd4f1703-b0178",
+  "claim_id": "trc-gpt56sol-20260831T104345Z-b0178",
+  "worker_id": "gpt-5.6-sol-20260831T104345Z",
+  "reviewed_at": "2026-08-31T10:47:52Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:1f7f772bb9134e558c9a5060",
+      "current_fingerprint": "92e78eeb137ebe758de6a82ba2819baf3c932eccd42f1ecb104abf698745d315",
+      "action": "revise",
+      "proposed_text": "Chưa đáp ứng điều kiện tham gia, không thể đặt lịch cuộc đua",
+      "reason": "未满足 carries an explicit not-yet/unmet state; using Chưa restores that aspect while preserving the race-booking restriction.",
+      "terminology_basis": "Embedded locked term race.generic requires 比赛 -> Cuộc đua, which is preserved.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:4b38d4af09c0a855823f7338",
+      "current_fingerprint": "a7ffb6035f273384cf6b2732b7fdfa20884d4d2c322df850a2e8690d12e7d625",
+      "action": "revise",
+      "proposed_text": "Support Card đang được thiết lập",
+      "reason": "Current text uses the forbidden literal Vietnamese label for 支援卡; the revision restores the required player-facing Support Card term.",
+      "terminology_basis": "Embedded common.support_card and source-bridge system.support_card require Support Card and forbid Thẻ hỗ trợ.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:18b79a6e7653eedd358a9a3a",
+      "current_fingerprint": "66cf3178a0f085fd45deaf5e16a01a82d5df9b7f60b2d75ca0a8e95c7e5a2acb",
+      "action": "revise",
+      "proposed_text": "Không thể chọn Support Card trùng lặp",
+      "reason": "The current text drops the explicit 支援卡 object and therefore fails the required player-facing Support Card terminology.",
+      "terminology_basis": "Embedded common.support_card and source-bridge system.support_card require Support Card and forbid Thẻ hỗ trợ.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:78b76014b4bbc1e868a81f25",
+      "current_fingerprint": "1ea5af0186e2c98b22ef7e4dfae26a144e93d5482765cc59d2a95af44302b4a3",
+      "action": "keep",
+      "reason": "The translation faithfully preserves winning any debut or maiden/unwon race and is natural in this objective-style UI context.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:7122e486fe1ae405731b317f",
+      "current_fingerprint": "b8183ab72ff8dbca3e4ee7478c52f87446215aa614117576d246004dcf0ccfca",
+      "action": "revise",
+      "proposed_text": "Giành chiến thắng trong bất kỳ cuộc đua Pre-OP nào",
+      "reason": "The source says any Pre-OP race and contains no numeric token; the current text introduces an unsupported digit 1.",
+      "terminology_basis": "Embedded locked term race.generic requires 比赛 -> Cuộc đua, which is preserved.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:973c6744c3a6c431e5a35c91",
+      "current_fingerprint": "2004311f13425f10202b1edf440a7a9a9380a7c898a586a67e6e770a885715ac",
+      "action": "revise",
+      "proposed_text": "Giành chiến thắng trong bất kỳ cuộc đua OP nào",
+      "reason": "The source says any OP race and contains no numeric token; the current text introduces an unsupported digit 1.",
+      "terminology_basis": "Embedded locked term race.generic requires 比赛 -> Cuộc đua, which is preserved.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:499f1b70589591a30e9c9c2c",
+      "current_fingerprint": "538c59cfe32baf520e19a29666e08eb17c5ef309641cd33ee7dd8f389d59d33a",
+      "action": "revise",
+      "proposed_text": "Nhận cúp của các cuộc đua trọng thưởng",
+      "reason": "The current wording omits the explicit 比赛/race concept; the revision preserves both the trophy objective and the required player-facing race label.",
+      "terminology_basis": "Embedded locked term race.generic requires 比赛 -> Cuộc đua; current text does not satisfy it.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:fe703c98dc2dc2448e51668a",
+      "current_fingerprint": "548edade9faf421463d514e30ee725c776e74d155ca3acb18a3e09f170ce1162",
+      "action": "keep",
+      "reason": "Nguồn kế thừa is a direct, concise and natural rendering of 继承源 in this inheritance UI context.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:7190d70bb4bdafb53031c2aa",
+      "current_fingerprint": "07bd058e8630e9ad21afd25c78f0592448ee90eb12ac72d65525edbe66d07193",
+      "action": "revise",
+      "proposed_text": "Hạng 1 cuộc đua Chưa đăng quang",
+      "reason": "The current wording is clipped and unnatural; adding cuộc đua restores a complete Vietnamese race-result label while preserving the source's rank 1 token.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:2d0317e8173eb687bb83bfb5",
+      "current_fingerprint": "4bb659200eb88bdb1a58fffc010788f3327e61322eccbcb7aac7f2861e74df61",
+      "action": "revise",
+      "proposed_text": "Hãy chọn hai Mã Nương kế thừa",
+      "reason": "Generic 赛马娘 must use the project world term Mã Nương; spelling out hai also avoids introducing a digit absent from the source.",
+      "terminology_basis": "Embedded common.world.umamusume requires Mã Nương for generic 赛马娘 and forbids Uma Musume.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:da431746db50ca8af1e4381a",
+      "current_fingerprint": "0e5f50ab316aea470f29377b531f9f4edb2dfda000b04b3c1a29f069a6a18ef9",
+      "action": "keep",
+      "reason": "Điều kiện mở khóa is the natural UI label for 解除条件 and preserves the intended unlock-condition meaning.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:a13684afe14d8d82c4e3b5d9",
+      "current_fingerprint": "c0746d3df7399e894b4135cab66d57ee85071259b3b6ff50ccc23537bd706f28",
+      "action": "revise",
+      "proposed_text": "Cuộc đua Ra mắt・Chưa đăng quang",
+      "reason": "The current text uses Đua and therefore fails the embedded player-facing race label required by the explicit 比赛 token.",
+      "terminology_basis": "Embedded locked term race.generic requires 比赛 -> Cuộc đua; current text does not satisfy it.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d697e27bf763e9d5119f0d5c",
+      "current_fingerprint": "8cf63c1c5f9d1d555b18c53c4b8d01e5b09aa1299533ff27a2c29669f6078cf6",
+      "action": "keep",
+      "reason": "Cuộc đua Pre-OP exactly preserves the concise source label.",
+      "terminology_basis": "Embedded locked term race.generic requires 比赛 -> Cuộc đua, which is present.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:f322fa82d58618e666b8d02d",
+      "current_fingerprint": "de66140c92e105f2c21a0abcaa6e4c5b15fccbaf29eaea1873da48e6000f3cef",
+      "action": "keep",
+      "reason": "Cuộc đua OP exactly preserves the concise source label.",
+      "terminology_basis": "Embedded locked term race.generic requires 比赛 -> Cuộc đua, which is present.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:14f38091fb415f9e2f8e86c0",
+      "current_fingerprint": "b131880e9c5d3dc454936a908446f9c1464b95e614102b60bfe3d348b76bab04",
+      "action": "keep",
+      "reason": "Cuộc đua trọng thưởng trở lên faithfully expresses graded/major-prize races or above in compact UI form.",
+      "terminology_basis": "Embedded locked term race.generic requires 比赛 -> Cuộc đua, which is present.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:813d35475a275192522c3a57",
+      "current_fingerprint": "ab624b18bcd4f7d4d2db505bfa6a925690ee698501adda7cef32171e8bb2229b",
+      "action": "keep",
+      "reason": "The translation accurately states that the lock will be removed after the listed conditions are satisfied.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:185d85d1d613801a062a350d",
+      "current_fingerprint": "642ad724d81f944910c87371f1fd917aaaf6c3f1272ffb4fd93eb50035a95f93",
+      "action": "keep",
+      "reason": "Đã mở khóa is the correct concise state label for 已解除 in this unlock UI context.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:09f8a866bf287c75cbc3e69b",
+      "current_fingerprint": "321a87a1b76918d7a4ca581a37dc217fbb0abe973cc122cf03417b354000ced6",
+      "action": "revise",
+      "proposed_text": "Điều kiện hoàn thành",
+      "reason": "Điều kiện đạt được is unnatural Vietnamese for the UI heading 达成条件; Điều kiện hoàn thành preserves the achievement/completion-condition meaning cleanly.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:fc1671f8b0f82c9fddbba16a",
+      "current_fingerprint": "ac100e690838b9b426ce6ed8d7e5f3d60335ff2136d6e967892905bfbd78a3ec",
+      "action": "keep",
+      "reason": "The deck-empty condition and inability to copy are both preserved, and the canonical Support Card label is already used.",
+      "terminology_basis": "Embedded common.support_card and source-bridge system.support_card require Support Card, which is present.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c1db6f889e4ec6b34374fa4d",
+      "current_fingerprint": "7b6b4ad6b20a0a02119175a1b912245eb6e39911a44741710126ac03adf5fb1d",
+      "action": "keep",
+      "reason": "The translation preserves the other user's fan-count cap, the newline, and the resulting inability to follow.",
+      "terminology_basis": "Embedded locked term progress.fans requires 粉丝数 -> Số fan, which is present.",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-8b9478e80ea1-2b38b54670-fe34436d0c",
+  "batch_id": "tr-p3-67f8551f7780-8b9478e80ea1-2b38b54670-fe34436d0c-b0410",
+  "claim_id": "trc-gpt56sol-chat-20260830T1535Z-b0410",
+  "worker_id": "gpt56sol-chat-20260830T1530Z",
+  "reviewed_at": "2026-08-30T15:39:00Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:5cb0b462dec6ce7483d1984c",
+      "current_fingerprint": "f38ad503f40ea63848ee01c4a043a871d5a5cde5f1a41901d794059150f405e0",
+      "action": "revise",
+      "proposed_text": "Nhắc đến các cuộc đua điều kiện của StarHorse là nhớ tới nhạc fusion.\\nMột ca khúc cho thấy sự phát triển đúng chất của cả series.",
+      "reason": "'Trận điều kiện' và 'tiến hóa chính thống' là calque gượng; sửa thành cách nói tự nhiên hơn trong ngữ cảnh game đua ngựa mà giữ nguyên nghĩa.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:59d5451e20e0ad9ba8c9eab1",
+      "current_fingerprint": "65770617e7c85b41b778c76beeb38026fc01494d201e2e5cf77d833ad103cbb7",
+      "action": "keep",
+      "reason": "Bản dịch giữ đúng ý bài nhạc lúc ra mắt gây chú ý và mục tiêu được nghe nó trong StarHorse4; cấu trúc ổn.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:0b3ef29ce6fdf321ce57e473",
+      "current_fingerprint": "f11c9e9dae1f842841c0dcae65097e13399f5744f63cc613da093dc119fce2df",
+      "action": "keep",
+      "reason": "Ngữ cảnh breeding/production của StarHorse4 được chuyển thành 'giai đoạn phối giống' hợp lý; phả hệ và sắc thái thong thả đủ nghĩa.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:841806db2b66318ec21ab8ef",
+      "current_fingerprint": "a70998789c1b65a69c042a7b31300a273ca7e3fd502df0ac72f7c2500eb3104e",
+      "action": "keep",
+      "reason": "Giữ đúng BGM ở giai đoạn phối giống và cảm giác mãn nguyện khi xem quá trình trưởng thành cùng video.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:4f3111e6b58d38db3678e5dc",
+      "current_fingerprint": "958dcddeac59188b2efc5fd3eece99dec245518d1e04ae3c3ccd06a1a57986aa",
+      "action": "defer",
+      "reason": "Tên game ダービースタリオン マスターズ còn CJK trong target; đã xác minh tên tiếng Anh chính thức là Derby Stallion: Masters nhưng đây là proper name tái sử dụng nên cần canonical hóa trước khi sửa hàng loạt.",
+      "canonical_finding": {
+        "kind": "proper_name",
+        "source_zh_cn": "ダービースタリオン マスターズ",
+        "suggested_target_vi": "Derby Stallion: Masters",
+        "concept": "Official English title of ダービースタリオン マスターズ",
+        "match_mode": "contains",
+        "scope": "source_path",
+        "reason": "Official publisher Drecom announced the English version title as Derby Stallion: Masters; reusable proper name appears inside longer source strings.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:2a20b550318ee5cde16fe76d",
+      "current_fingerprint": "9b6674b7ea20babfee33596c81c010197de9c9bd7e91451bb5cd93b683b065fb",
+      "action": "defer",
+      "reason": "Cùng proper name ダービースタリオン マスターズ với mục trước; chờ canonical hóa tên chính thức Derby Stallion: Masters rồi mới sửa đồng bộ.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:6c684e9076ead3727b6a3faf",
+      "current_fingerprint": "47faed418ffe7454afddc49b196b5fd75f79783a44ada069fb20e711316e4e1a",
+      "action": "defer",
+      "reason": "Cùng proper name tái sử dụng chưa được canonical hóa; không sửa cục bộ khi finding đã được phát hiện trong batch.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ae0b5e7b0ff57c90f0490b59",
+      "current_fingerprint": "fa3b8c01822552b7c542e5abcc32c40124a0c08f5f7fe0a0e65dab8863c9cb8c",
+      "action": "defer",
+      "reason": "Cùng proper name tái sử dụng chưa được canonical hóa; chờ canonical context để thay CJK bằng tên chính thức thống nhất.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:50880d9e7494a9e76faf7c62",
+      "current_fingerprint": "c9e7be060925b57e320d835b4e7020dbd12644752f5f3f0dc44404c104d4a010",
+      "action": "defer",
+      "reason": "Tên game CJK lặp lại trong mô tả BGM; chờ canonical proper-name finding thay vì tự sửa riêng mục này.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b13bad631a8d679c878a6144",
+      "current_fingerprint": "5b3c9ba441e5afddc3ff22debcee6838fad74cf319b1c1af904c22b8a34cc0a4",
+      "action": "keep",
+      "reason": "Nguồn chỉ là 无; 'Không' là tương đương ngắn gọn và giữ nguyên cấu trúc không có token đặc biệt.",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:dfe6ca4753e4fe7f9d67a6f1",
+      "current_fingerprint": "69be67023d549877063ada1fa698204e2a5bfde100225efc4ec32286ddf4fbf7",
+      "action": "defer",
+      "reason": "Embedded open canonical finding cf-f6302c57277dc9bc đang chặn phạm vi áp dụng 赛马娘/Mã Nương; không giải quyết cục bộ dù target hiện có Mã Nương.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c97444e3eebe65833f620db0",
+      "current_fingerprint": "0a226db0872a152f3fc176d08f07a2165fc8d00666ae596c687566da6de45ca7",
+      "action": "defer",
+      "reason": "Open canonical finding cf-f6302c57277dc9bc vẫn là blocking context cho 赛马娘; chờ canonical resolution.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:33e35dbc7406da890b17ce0f",
+      "current_fingerprint": "8b5abf96d2ed7274307becd80c2891620de07c837cbe198d6bc069044b0b75d1",
+      "action": "defer",
+      "reason": "Mục có cùng open canonical finding về 赛马娘/Mã Nương; protocol yêu cầu defer tới khi canonical context giải quyết.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:029287ba95ee3bb707ac351f",
+      "current_fingerprint": "1dae66954b160d801101e8cf887fda899c198e6f8ecd046b53fc5f4601afd7f9",
+      "action": "defer",
+      "reason": "Open canonical finding cf-f6302c57277dc9bc chặn mục này; không tự đóng finding bằng một quyết định local.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:41a500c42b1d64dfd84365ff",
+      "current_fingerprint": "c7c525c7b07808da3c0fde62c012557a33a8b2b22e3d50c760ace05407a9437a",
+      "action": "defer",
+      "reason": "Embedded canonical finding cf-f6302c57277dc9bc còn open, vì vậy mục generic 赛马娘 này vẫn unresolved theo review gate.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1ad17da9cd1d015bab437be8",
+      "current_fingerprint": "ab4d742825ff16cf3957d97f58e2299f49944e9cc3d7bfe0798c4e29b24838ce",
+      "action": "defer",
+      "reason": "Mục voucher này cũng chứa 赛马娘 dưới cùng open canonical finding cf-f6302c57277dc9bc; chờ canonical resolution thay vì sửa local.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:fd44dc7d927cc297585e5140",
+      "current_fingerprint": "ef29c9ce13dbc318f0e10835cfef09c5fbb482b002dfcef68799df187ff40a8f",
+      "action": "defer",
+      "reason": "Open canonical finding cf-f6302c57277dc9bc vẫn chặn cách áp dụng 赛马娘/Mã Nương trong mục này; defer theo protocol.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:6e7c13d5de58f9e54e078e07",
+      "current_fingerprint": "88c1ab7987bfc4eaa8bd208ac65fb7e4b912a37e8715ce324e633ff8a498d8c4",
+      "action": "defer",
+      "reason": "Cùng open canonical finding cf-f6302c57277dc9bc cho 赛马娘; giữ unresolved cho tới khi canonical context được sửa.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:70f5e297be53e5c7eaa122f4",
+      "current_fingerprint": "6bd4b6b27ce0945411cc62bf6d6c1765cd9e71805492263bfc7b88d97e500fb0",
+      "action": "keep",
+      "reason": "Tên banner 5th -WISH- được giữ nguyên, 'Gacha dành riêng cho' truyền đạt đúng 专用奖池 và không có lỗi cấu trúc hay canonical conflict.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:84c11bc63f2a5cd2deff8899",
+      "current_fingerprint": "9404e549563fd244c481b812cb69024a1e376419c7efa7fa27ea1728477be6cf",
+      "action": "keep",
+      "reason": "Tên banner 5th -GAZE- được giữ nguyên, câu đích tự nhiên và đúng nghĩa pool dành riêng; không có token/canonical issue.",
+      "confidence": "high"
+    }
+  ]
+}

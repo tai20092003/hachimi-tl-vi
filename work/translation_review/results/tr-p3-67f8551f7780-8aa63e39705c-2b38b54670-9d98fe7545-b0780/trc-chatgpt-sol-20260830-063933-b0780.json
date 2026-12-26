@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-8aa63e39705c-2b38b54670-9d98fe7545",
+  "batch_id": "tr-p3-67f8551f7780-8aa63e39705c-2b38b54670-9d98fe7545-b0780",
+  "claim_id": "trc-chatgpt-sol-20260830-063933-b0780",
+  "worker_id": "chatgpt-sol-20260830-063933",
+  "reviewed_at": "2026-08-30T06:46:00Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:cee74f387a081efd23f54d19",
+      "current_fingerprint": "0ee7dce473b09be0e0b824c6442e08674644c1733d8189cbb95cc3abb2e89540",
+      "action": "keep",
+      "reason": "Meaning is preserved and the player-facing Support Card term is already used correctly.",
+      "terminology_basis": "Embedded common.support_card and source-bridge system.support_card both require Support Card and forbid the literal Vietnamese card label.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c005ddb6856d27243c0b71fa",
+      "current_fingerprint": "98daae4ac75c64485e8385cccdd4fd85e09b82c3f90eaebd361a271fd7144ff0",
+      "action": "revise",
+      "proposed_text": "Khi Friendship Gauge đạt 80 trở lên,\nPower Bonus & tăng số Skill Hint nhận được",
+      "reason": "The meaning is correct, but the current Vietnamese generic 'Gợi ý' conflicts with the audit policy's established player-facing Skill Hint terminology.",
+      "terminology_basis": "Embedded Power rule is satisfied; TRANSLATION_REVIEW manual-audit policy requires Skill Hint as established gameplay vocabulary.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:baebe17ad26ce20ea76815b2",
+      "current_fingerprint": "08e2de19c1512c87fc7559a19c11c1e082fdb454746d2bdc22e46ad581f2abdd",
+      "action": "keep",
+      "reason": "The threshold condition and both bonus labels are represented correctly with canonical player-facing terminology.",
+      "terminology_basis": "Embedded rules require Speed, Skill/Skill Pt, and Speed Bonus; the current text uses Speed Bonus and Skill Pt Bonus consistently.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:39ec8e8c8a93288d9a010a73",
+      "current_fingerprint": "141cb38dafaaed75e010b8b350891502eb79db1c145db0417b4cabf39c3e9af0",
+      "action": "keep",
+      "reason": "The 80+ Friendship Gauge condition, Training Effectiveness increase, and Guts Bonus are all conveyed without changing direction or structure.",
+      "terminology_basis": "Embedded category-155 rules require Friendship Gauge, Guts, and Guts Bonus; the current wording satisfies them and uses the established Training Effectiveness label.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:f94b84261dd272f5a959e695",
+      "current_fingerprint": "658e985fb00f60c41d30a50c9c845643548499cc2dd68f464db5e23e55387160",
+      "action": "defer",
+      "reason": "This category-155 line clearly describes the same Support Card Friendship Gauge mechanic as adjacent entries, but the source variant 牵绊值 is not covered by the embedded Friendship Gauge canonical rule; fixing only this line would create a one-off standard.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:a3869b9277985875cfe6301f",
+      "current_fingerprint": "308543fc1fb158f07c497b15850fce73b476af3bd33564f688eb8690275cb9a9",
+      "action": "defer",
+      "reason": "The Power Bonus is canonical, but the repeated 牵绊值 threshold label is not yet covered by the Friendship Gauge rule for category 155.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ace445bedbc4154cdc51fa48",
+      "current_fingerprint": "68cd5fe3b8bd3d3bdb6f11a06d7d4838e0f7a476973a6e54867ccb21dbce2d25",
+      "action": "defer",
+      "reason": "Training Effectiveness is already canonical, but the repeated 牵绊值 threshold label lacks the scoped Friendship Gauge alias required for a systemic-safe resolution.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:fc32f5887e769c922fa6a3ee",
+      "current_fingerprint": "e51c08d1281eae70622cfd35c54b6669274493898cbd489e05cf9cefa72e5e7a",
+      "action": "defer",
+      "reason": "Stamina Bonus and Guts Bonus are correct, but resolving the threshold phrase locally would bypass the missing canonical Friendship Gauge alias for 牵绊值.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:006c0368fc554f6ed6b34a1a",
+      "current_fingerprint": "10783c26eea03fcf8895940e267e5ad381d7498eeb666d5d4947f51cf306ff98",
+      "action": "defer",
+      "reason": "The 60 threshold and Stamina/Skill Pt Bonus labels are preserved, but the same uncanonicalized 牵绊值 mechanic label remains the blocking issue.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:41bff8a756d8f96c0d388260",
+      "current_fingerprint": "c28a3147c66115aa1086215a81b6cc17d65c42f275a68930cb512e6339bccf60",
+      "action": "defer",
+      "reason": "Wit Bonus is canonical, but the repeated 牵绊值 threshold phrase still needs one scoped Friendship Gauge canonical alias rather than a one-off local correction.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:99f0be691700860191df8ed1",
+      "current_fingerprint": "3c5e78ec7230126334ef83bbe604035276eeb6e12fc4c2d4939599245461753a",
+      "action": "defer",
+      "reason": "Training Effectiveness and Stamina Bonus are already player-facing, but the repeated 牵绊值 threshold label remains outside the scoped Friendship Gauge canonical rule.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:64c64aed76805a2aba8ce60a",
+      "current_fingerprint": "8919543544da50d3e33e0e31668cf9db11f9b0d2b1a161e351b6cc68dccc10a6",
+      "action": "defer",
+      "reason": "Skill Pt Bonus is canonical, but the same repeated 牵绊值 threshold term must be canonicalized as the category-155 Friendship Gauge mechanic before this item can resolve.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d9d5f269411b571bca5a506e",
+      "current_fingerprint": "5b417960b6f3e6a1aaf1795ac1f345f20628b26bca2e66fd7f1eff3dda9b1492",
+      "action": "defer",
+      "reason": "Wit Bonus and Skill Pt Bonus are canonical, but the repeated 牵绊值 threshold label still lacks the scoped Friendship Gauge alias.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:08747da8e872a66bacdfd859",
+      "current_fingerprint": "996ca180b0c6851db526ffcdefba87b7ebc14615fd2d5559508c93260319f29f",
+      "action": "defer",
+      "reason": "Training Effectiveness and Wit Bonus are correct, but the 牵绊值 mechanic label remains uncanonicalized for this support-effect scope.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:f886ac77e21788b78ee593aa",
+      "current_fingerprint": "d71e20d63439a080456c5a24dce59c9c202b99b321e1e3b33b4ece3b164e7c04",
+      "action": "defer",
+      "reason": "This line has two issues: 牵绊值 lacks the scoped Friendship Gauge alias, and the current bonus labels use noncanonical Vietnamese instead of Training Effectiveness and Power Bonus. Canonicalize the mechanic alias first, then revise the full line under one stable context.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:0600b78dbd71d1287818665c",
+      "current_fingerprint": "2958a1f1bcbcba42247b84e2539280be7ce343616ef52595850ad755c42dce4e",
+      "action": "defer",
+      "reason": "The same 牵绊值 canonical gap blocks this category-155 line; additionally the current text uses noncanonical Thưởng Sức mạnh instead of Power Bonus and generic Gợi ý instead of the established Skill Hint wording.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:4ee30025f24df2d96f83f9e5",
+      "current_fingerprint": "c5fcf2501aac8418c9ca2a6f1dea32bf94354a0a727bad4d7194480c6dd95167",
+      "action": "defer",
+      "reason": "The same 牵绊值 canonical gap blocks this category-155 line; the current Stamina/Guts bonus wording is also noncanonical and must become Stamina Bonus / Guts Bonus when the item reopens.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "牵绊值",
+        "suggested_target_vi": "Friendship Gauge",
+        "concept": "Support Effect Friendship Gauge in text_data category 155",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Repeated category-155 support-effect descriptions use this bond-value variant for the Support Card Friendship Gauge; canonicalize the alias before resolving affected review items.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:49817c774cb9a382006f86bc",
+      "current_fingerprint": "56b16f8072e0eb8fec2ca83d17caa0f49f1faced8472d847f044f319385e27fc",
+      "action": "keep",
+      "reason": "5月2日 is correctly rendered as Ngày 2 tháng 5; the numeric-order risk is only a language-order difference, not a semantic mismatch.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ac85421ad5efba9db6ad534b",
+      "current_fingerprint": "c1cf911a2045b01f8819779b18dc0b25545393492c590ba6d4b86bb1a4bde5a4",
+      "action": "keep",
+      "reason": "5月1日 is correctly rendered as Ngày 1 tháng 5 with the same date meaning and no structural loss.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:3c046c045bcd4854bb6d0e60",
+      "current_fingerprint": "8177bfd1d172066253a817bd7eec2e34eaf28710a4bc29e5c0503d367f5c37d0",
+      "action": "keep",
+      "reason": "4月20日 is correctly rendered as Ngày 20 tháng 4; the reordered numeric presentation is idiomatic Vietnamese and preserves the date exactly.",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+name: Update progress dashboard
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  workflow_run:
+    workflows:
+      - "Aggregate parallel translation results"
+      - "Merge parallel translation results"
+      - "Merge parallel curation results"
+      - "Merge UI review results"
+      - "Merge translation review results"
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_progress_dashboard.py"
+      - "scripts/build_progress_dashboard_v2.py"
+      - "scripts/build_progress_dashboard_v3.py"
+      - ".github/workflows/update-progress-dashboard.yml"
+      - "work/translation_progress.json"
+      - "work/merged/**"
+      - "work/completions/**"
+      - "work/parallel_state.json"
+      - "work/parallel/**"
+      - "work/translation_review/active_plan.json"
+      - "work/translation_review/completions/**"
+      - "work/translation_review/merged/**"
+      - "work/curation/completions/**"
+      - "work/curation/merged/**"
+      - "work/ui_review/completions/**"
+      - "work/ui_review/merged/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: progress-dashboard
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            scripts/build_progress_dashboard.py
+            scripts/build_progress_dashboard_v2.py
+            scripts/build_progress_dashboard_v3.py
+            work/translation_progress.json
+            work/parallel_state.json
+            work/merged/
+            work/claims/
+            work/completions/
+            work/parallel/
+            work/translation_review/
+            work/curation/
+            work/ui_review/
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build artifact-reconciled progress snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m py_compile \
+            scripts/build_progress_dashboard.py \
+            scripts/build_progress_dashboard_v2.py \
+            scripts/build_progress_dashboard_v3.py
+          rm -rf "$RUNNER_TEMP/progress-dashboard"
+          python scripts/build_progress_dashboard_v3.py \
+            --repo-root . \
+            --output-dir "$RUNNER_TEMP/progress-dashboard"
+
+      - name: Publish isolated status branch
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/progress-dashboard"
+          git init
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md progress.json index.html .nojekyll
+          git commit -m "Update translation progress dashboard"
+          git branch -M status
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          auth="$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
+          git -c http.extraheader="AUTHORIZATION: basic $auth" push --force origin HEAD:refs/heads/status

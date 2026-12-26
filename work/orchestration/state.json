@@ -1,0 +1,256 @@
+{
+  "schema_version": 3,
+  "orchestration_version": 3,
+  "entrypoint": "WORKER_START.md",
+  "autopilot_protocol": "AUTOPILOT.md",
+  "canonical_parallel_protocol": "CANONICAL_PARALLEL.md",
+  "short_spawn_prompt": "Run tailolicon/hachimi-tl-vi/WORKER_START.md from main.",
+  "goal": "Finish high-frequency canonical hardening, complete retrospective audits, translate the entire pinned source corpus including deferred waves, run post-completion full-corpus audits, and publish a validated final release.",
+  "phase": "retrospective_translation_review",
+  "blocking_maintenance": false,
+  "terminal": false,
+  "maintenance_claim_path": "work/orchestration/maintenance_claim.json",
+  "canonical_parallelism": {
+    "enabled": true,
+    "domain_work_parallel": true,
+    "integration_serial": true,
+    "primary_claim_path": "work/orchestration/maintenance_claim.json",
+    "domain_claim_dir": "work/orchestration/domain_claims",
+    "max_parallel_domain_workers": 5,
+    "ready_status": "ready_for_integration",
+    "selection_order": "roadmap_order",
+    "rule": "Independent canonical domain work may proceed concurrently on task branches. Only live-main canonical integration, production Sync, and orchestration completion transitions are serialized.",
+    "mass_work_gate_rule": "blocking_maintenance blocks translation/review/UI mass work, not independent canonical-domain workers.",
+    "final_conflict_sweep_rule": "canonical-final-conflict-sweep is dependency-gated and starts only after all earlier initial canonical domains are complete on live main."
+  },
+  "active_task": {
+    "task_id": "translation-review-round1",
+    "title": "Retrospective translation Audit Round 1",
+    "task_file": "work/orchestration/tasks/corpus-completion.md",
+    "status": "active",
+    "stage": "mass_review",
+    "primary_lane": false,
+    "integration_serial": false,
+    "domain_work_parallel": false,
+    "blocks_mass_work": false,
+    "activated_at": "2026-08-29T18:30:00Z",
+    "predecessor_task_id": "canonical-final-conflict-sweep",
+    "activation_summary": "Initial canonical hardening is complete and final production Sync/no-op verification is clean. Route workers through WORKER_CONTINUOUS.md and the live translation-review gate for Audit Round 1."
+  },
+  "roadmap": [
+    {
+      "id": "canonical-race",
+      "title": "Race terminology / classes / grades / racecourse / named-race identity",
+      "status": "complete",
+      "stage": "complete",
+      "kind": "canonical_hardening",
+      "task_file": "work/orchestration/tasks/canonical-race.md",
+      "branch": "canonical-race-hardening-20260828",
+      "parallel_eligible": false,
+      "completed_at": "2026-08-29T11:17:00Z",
+      "finalization_checkpoint": "work/orchestration/checkpoints/canonical-race-finalizer-20260829T1117Z.md"
+    },
+    {
+      "id": "canonical-training-support",
+      "title": "Training / Support / progression terminology",
+      "status": "complete",
+      "stage": "complete",
+      "kind": "canonical_hardening",
+      "task_file": "work/orchestration/tasks/remaining-canonical-domains.md",
+      "suggested_branch": "canonical-training-support-hardening",
+      "branch": "canonical-training-support-hardening",
+      "parallel_eligible": true,
+      "claim_path": "work/orchestration/maintenance_claim.json",
+      "lane": "primary",
+      "activated_at": "2026-08-29T11:17:00Z",
+      "domain_work_checkpoint": "work/orchestration/checkpoints/canonical-training-support-20260829T1418Z.md",
+      "completed_at": "2026-08-29T16:07:00Z",
+      "finalization_checkpoint": "work/orchestration/checkpoints/canonical-training-support-finalizer-w5-20260829T1607Z.md"
+    },
+    {
+      "id": "canonical-character-training-ui",
+      "title": "Character / training-career UI terminology",
+      "status": "complete",
+      "stage": "complete",
+      "kind": "canonical_hardening",
+      "task_file": "work/orchestration/tasks/remaining-canonical-domains.md",
+      "suggested_branch": "canonical-character-training-ui-hardening",
+      "branch": "canonical-character-training-ui-hardening",
+      "parallel_eligible": true,
+      "claim_path": "work/orchestration/domain_claims/canonical-character-training-ui.json",
+      "depends_on": [
+        "canonical-race"
+      ],
+      "domain_work_checkpoint": "work/orchestration/checkpoints/canonical-character-training-ui-codex-20260829T1658Z.md",
+      "last_observed_branch_sha": "3f613bd18ff9fe10a9f9111f68078dc410540316",
+      "activated_at": "2026-08-29T17:40:00Z",
+      "completed_at": "2026-08-29T17:44:00Z",
+      "finalization_checkpoint": "work/orchestration/checkpoints/canonical-character-training-ui-finalizer-chatgpt-20260829T1744Z.md",
+      "integrated_main_sha": "198167ede5c9f197fcea6349cb5526e6d07a4300",
+      "production_sync_sha": "4219b91040b82d5ee01edd8c521d933d0c296b8c"
+    },
+    {
+      "id": "canonical-resources-gacha-shop",
+      "title": "Resources / gacha / shop terminology",
+      "status": "complete",
+      "stage": "complete",
+      "kind": "canonical_hardening",
+      "task_file": "work/orchestration/tasks/remaining-canonical-domains.md",
+      "suggested_branch": "canonical-resources-gacha-shop-hardening",
+      "branch": "canonical-resources-gacha-shop-hardening",
+      "parallel_eligible": true,
+      "claim_path": "work/orchestration/domain_claims/canonical-resources-gacha-shop.json",
+      "depends_on": [
+        "canonical-race"
+      ],
+      "domain_work_checkpoint": "work/orchestration/checkpoints/canonical-resources-gacha-shop-w2-20260829T1609Z.md",
+      "activated_at": "2026-08-29T16:20:34Z",
+      "completed_at": "2026-08-29T16:59:00Z",
+      "finalization_checkpoint": "work/orchestration/checkpoints/canonical-resources-gacha-shop-finalizer-codex-20260829T1658Z.md",
+      "integrated_main_sha": "c481fb8c0c0380ba5ba19e6006e515d12a98bf09",
+      "production_sync_sha": "06402372b6295f0053069f6f55f4cd9f0fecd13b"
+    },
+    {
+      "id": "canonical-missions-events",
+      "title": "Missions / rewards / events terminology",
+      "status": "complete",
+      "stage": "complete",
+      "kind": "canonical_hardening",
+      "task_file": "work/orchestration/tasks/remaining-canonical-domains.md",
+      "suggested_branch": "canonical-missions-events-hardening",
+      "branch": "canonical-missions-events-hardening",
+      "parallel_eligible": true,
+      "claim_path": "work/orchestration/domain_claims/canonical-missions-events.json",
+      "depends_on": [
+        "canonical-race"
+      ],
+      "domain_work_checkpoint": "work/orchestration/checkpoints/canonical-missions-events-codex2-20260829T1703Z.md",
+      "last_observed_branch_sha": "31a9c5f6a4a3ab2e80b7babb9eabc2993b088669",
+      "activated_at": "2026-08-29T17:44:00Z",
+      "completed_at": "2026-08-29T17:57:00Z",
+      "finalization_checkpoint": "work/orchestration/checkpoints/canonical-missions-events-finalizer-chatgpt-20260829T1757Z.md",
+      "integrated_main_sha": "c6dc0cbff5f61d28198c6ab7a3b80e2c71a5dbc8",
+      "production_sync_sha": "1943a56a8eaac6010a910a29babefcc854b37c39"
+    },
+    {
+      "id": "canonical-common-ui-system",
+      "title": "Common system/UI player-facing terminology",
+      "status": "complete",
+      "stage": "complete",
+      "kind": "canonical_hardening",
+      "task_file": "work/orchestration/tasks/remaining-canonical-domains.md",
+      "suggested_branch": "canonical-common-ui-system-hardening",
+      "branch": "canonical-common-ui-system-hardening",
+      "parallel_eligible": true,
+      "claim_path": "work/orchestration/domain_claims/canonical-common-ui-system.json",
+      "depends_on": [
+        "canonical-race"
+      ],
+      "domain_work_checkpoint": "work/orchestration/checkpoints/canonical-common-ui-system-w1-20260829T1617Z.md",
+      "activated_at": "2026-08-29T16:59:00Z",
+      "completed_at": "2026-08-29T17:40:00Z",
+      "finalization_checkpoint": "work/orchestration/checkpoints/canonical-common-ui-system-finalizer-codex-20260829T1703Z.md",
+      "integrated_main_sha": "d31031b31114a0dafed647a3b73904e1105e4c4b",
+      "production_sync_sha": "09064e9cc416683b8ddbc2d60e2df40e66ee062e"
+    },
+    {
+      "id": "canonical-final-conflict-sweep",
+      "title": "Final high-frequency canonical conflict and overmatch sweep",
+      "status": "complete",
+      "stage": "complete",
+      "kind": "canonical_hardening",
+      "task_file": "work/orchestration/tasks/remaining-canonical-domains.md",
+      "suggested_branch": "canonical-final-conflict-sweep",
+      "branch": "canonical-final-conflict-sweep",
+      "parallel_eligible": false,
+      "depends_on": [
+        "canonical-race",
+        "canonical-training-support",
+        "canonical-character-training-ui",
+        "canonical-resources-gacha-shop",
+        "canonical-missions-events",
+        "canonical-common-ui-system"
+      ],
+      "activated_at": "2026-08-29T17:57:00Z",
+      "completed_at": "2026-08-29T18:30:00Z",
+      "finalization_checkpoint": "work/orchestration/checkpoints/canonical-final-conflict-sweep-finalizer-20260829T1830Z.md",
+      "production_sync_sha": "6e28d2d18f7a31cb83b012b8001bd9e8333254c0"
+    },
+    {
+      "id": "translation-review-round1",
+      "title": "Retrospective translation Audit Round 1",
+      "status": "active",
+      "kind": "mass_review",
+      "task_file": "work/orchestration/tasks/corpus-completion.md",
+      "condition": "all initial canonical_hardening roadmap items complete",
+      "stage": "mass_review",
+      "activated_at": "2026-08-29T18:30:00Z"
+    },
+    {
+      "id": "ui-review-round1",
+      "title": "Required retrospective UI review",
+      "status": "blocked",
+      "kind": "mass_review",
+      "task_file": "work/orchestration/tasks/corpus-completion.md",
+      "condition": "translation review gate clear"
+    },
+    {
+      "id": "translate-pinned-corpus",
+      "title": "Translate all claimable waves of the pinned corpus",
+      "status": "blocked",
+      "kind": "mass_translation",
+      "task_file": "work/orchestration/tasks/corpus-completion.md",
+      "condition": "translation/UI audit gates clear"
+    },
+    {
+      "id": "deferred-wave-expansion",
+      "title": "Repeated deterministic promotion of deferred pinned entries into translation waves",
+      "status": "blocked",
+      "kind": "recurring_maintenance",
+      "task_file": "work/orchestration/tasks/corpus-completion.md",
+      "condition": "current queue covered and deferred_entries > 0"
+    },
+    {
+      "id": "post-completion-audit-round2",
+      "title": "Full-corpus post-completion Audit Round 2",
+      "status": "blocked",
+      "kind": "mass_review",
+      "task_file": "work/orchestration/tasks/corpus-completion.md",
+      "condition": "pinned source coverage complete"
+    },
+    {
+      "id": "post-completion-audit-round3",
+      "title": "Full-corpus clean Audit Round 3",
+      "status": "blocked",
+      "kind": "mass_review",
+      "task_file": "work/orchestration/tasks/corpus-completion.md",
+      "condition": "Round 2 complete and systemic corrections settled"
+    },
+    {
+      "id": "final-release-verification",
+      "title": "Final validation, release and terminal-state verification",
+      "status": "blocked",
+      "kind": "maintenance",
+      "task_file": "work/orchestration/tasks/corpus-completion.md",
+      "condition": "required audits clean and full pinned corpus covered"
+    }
+  ],
+  "scope_policy": {
+    "initial_hardening_focus": "High-frequency player-facing gameplay/system terminology only.",
+    "skip_as_blocking_domains": [
+      "songs",
+      "lyrics",
+      "staff_names",
+      "creator_credits"
+    ],
+    "systemic_finding_policy": "Record a canonical finding, verify once, lock/defer/ignore explicitly, and let context invalidation reopen affected prior translations. Never let workers invent competing local standards.",
+    "localized_data_policy": "Canonical hardening never patches localized_data examples directly. Merge pipelines apply reviewed translation changes."
+  },
+  "completion_policy": {
+    "source_coverage_required": true,
+    "deferred_entries_must_be_zero": true,
+    "minimum_post_completion_full_audit_rounds": 2,
+    "ui_review_required": true,
+    "release_verification_required": true
+  }
+}

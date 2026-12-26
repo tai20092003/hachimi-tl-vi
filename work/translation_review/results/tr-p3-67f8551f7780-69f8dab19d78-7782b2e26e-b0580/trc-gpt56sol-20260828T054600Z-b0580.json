@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-69f8dab19d78-7782b2e26e",
+  "batch_id": "tr-p3-67f8551f7780-69f8dab19d78-7782b2e26e-b0580",
+  "claim_id": "trc-gpt56sol-20260828T054600Z-b0580",
+  "worker_id": "gpt56sol-20260828T054600Z",
+  "reviewed_at": "2026-08-28T05:52:30Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:a0b460d5e680edc5eb7bebc1",
+      "current_fingerprint": "ffcece5809c559548e42c7d85a77e49eeaabb59a072a78a8071ccbe1a00fe55d",
+      "action": "keep",
+      "reason": "Meaning, quantity, scenario restriction and newline structure are preserved; the Vietnamese is clear enough for a mission condition.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:eaf7a104bcaf179c607e60c4",
+      "current_fingerprint": "b4657cec600f51cde15e64107575a55ac2a637576b961edac787704bc9216eb1",
+      "action": "revise",
+      "proposed_text": "Chiến thắng Satsuki Sho khi có độ phổ biến cao hơn hạng 2, tham gia Kikuka Sho với độ phổ biến hạng 1, đồng thời chiến thắng Japanese Derby, Takarazuka Kinen (cấp Senior), Tenno Sho (Autumn) (cấp Senior) và Japan Cup (cấp Senior)",
+      "reason": "The current text is semantically equivalent on the first popularity condition but drops source numeric token 2 and uses non-canonical Japan Derby. The revision preserves the source bound explicitly and restores locked Japanese Derby.",
+      "terminology_basis": "Embedded locked race terms require Japanese Derby, Satsuki Sho, Kikuka Sho, Takarazuka Kinen, Tenno Sho (Autumn), and Japan Cup.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c7b861a015c49aa45f9d9c19",
+      "current_fingerprint": "0165baeb1f8e0e776c7e8e813a8901b121e7e23a770d5ca97302f3ffac8fb070",
+      "action": "keep",
+      "reason": "The win condition, four opponents, and at-least-two-times requirement are all preserved naturally.",
+      "terminology_basis": "All embedded locked terms are present: Tenno Sho (Spring), Gold Ship, Gentildonna, Eishin Flash, and Orfevre.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d651b7b235fe91fa9bf12b5c",
+      "current_fingerprint": "4135221b96e4333bdd58cec8bf9eb65dfc64c3598e53c9d2eb2c4089a133c521",
+      "action": "defer",
+      "reason": "A correction from [Ý chí] to community-required [Guts] is clear, but the embedded locked term incorrectly matches the substring 女王杯 inside the full source race 伊丽莎白女王杯 and demands Queen Cup. Repository curation evidence on main maps the full source race to Queen Elizabeth II Cup, matching the current text. Do not work around the conflicting persistent term guard by inserting the wrong race name.",
+      "terminology_basis": "Embedded community term requires Guts and forbids Ý chí; embedded Queen Cup lock conflicts with the full source race identity, while main curation result term-0100 maps 伊丽莎白女王杯 to Queen Elizabeth II Cup.",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:7f3a5ee5d49af42d8f2ee908",
+      "current_fingerprint": "c91572f8ce0d20c3d77943a56b0be5ef26f38b9bf69819cf10c5900be95199ac",
+      "action": "defer",
+      "reason": "The Vietnamese meaning and character names are correct, but the embedded Queen Cup lock is a substring collision on the full source race 伊丽莎白女王杯. Main curation evidence identifies that full race as Queen Elizabeth II Cup, so forcing Queen Cup would introduce an error.",
+      "terminology_basis": "Curren Bouquetd'or, Chrono Genesis, and Lucky Lilac locks are satisfied; the Queen Cup lock conflicts with exact source identity and main curation evidence for Queen Elizabeth II Cup.",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:08d15ec53625ea976c7de3d6",
+      "current_fingerprint": "14bc62da7a924bfd8b5cc74a81edcd70e54e0fd67f633cabfa761b5df90ff04f",
+      "action": "revise",
+      "proposed_text": "Chiến thắng Shuka Sho, Takarazuka Kinen và Arima Kinen; trong đó thắng Takarazuka Kinen với cách biệt ít nhất 6 thân; chỉ số cơ bản [Wit] đạt từ 1200 trở lên",
+      "reason": "Race conditions and numeric thresholds are correct, but [Trí tuệ] is explicitly forbidden by the embedded community terminology rule; use [Wit].",
+      "terminology_basis": "Embedded community term common.stat.wit requires Wit and forbids Trí tuệ; embedded race locks for Shuka Sho, Takarazuka Kinen, and Arima Kinen are already satisfied.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:fb5d12155bf6007ec89d291d",
+      "current_fingerprint": "36dc95c4435abc841b0f2bda51394e885eec2a21ed31304faa883c215de1ec7e",
+      "action": "keep",
+      "reason": "The 12 island-training executions and scenario restriction are preserved with matching newline structure and no embedded terminology conflict.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:759067643af1c92b55180b52",
+      "current_fingerprint": "ffb4b20092982a5472973bd5fd7f7cac583310ea672317245eb9f100c7ddf2e9",
+      "action": "keep",
+      "reason": "The condition that total constructed facility Lv be at least 10 when training is completed is preserved accurately, including the scenario restriction.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ea42e01156b68d653676bb63",
+      "current_fingerprint": "e50773c3d80b95d343613dd18767a4ef1ffd746863679d624a5fd4ce4aaac198",
+      "action": "keep",
+      "reason": "The requirement to receive a very good evaluation at every Tracen Island evaluation meeting is preserved naturally, including the scenario restriction.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:eca6daa4881bb15418a04740",
+      "current_fingerprint": "12a702a0b5ca54b2d1337121b333903772be51a7a31133e2120399455d4161dd",
+      "action": "revise",
+      "proposed_text": "3 lần về hạng 3 trong các cuộc đua GⅠ",
+      "reason": "The current wording is semantically correct but spells one of the two source numeric 3 tokens as a word, triggering structural numeric mismatch. The revision preserves both numeric values explicitly without changing meaning.",
+      "terminology_basis": "Embedded generic race term is satisfied by 'cuộc đua'.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:819c9ec2ff40a2e49ca33fb7",
+      "current_fingerprint": "d38f9171c7f88b50d5c82987241c2efb79888a2b58f371f2fb1ee8e7bd45b9f8",
+      "action": "revise",
+      "proposed_text": "Thực hiện Huấn luyện Hữu nghị trên đảo cùng lúc với ít nhất 5 Uma Musume\n※Chỉ áp dụng cho Chào mừng đến Đảo hoang -DESIGN YOUR ISLAND-",
+      "reason": "The quantity, simultaneity and scenario restriction are correct, but the current 'Huấn luyện tình bạn' does not use the locked system term.",
+      "terminology_basis": "Embedded locks require Uma Musume and Huấn luyện Hữu nghị.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:0a09379f3db58db0fe932e59",
+      "current_fingerprint": "fbc9358dcde8c6f48c8c1a25355bb5610ebb9c02fcdef539efd9bcffc0bf3caa",
+      "action": "revise",
+      "proposed_text": "Nâng cơ sở Speed lên LvMAX và hoàn thành huấn luyện\n※Chỉ áp dụng cho Chào mừng đến Đảo hoang -DESIGN YOUR ISLAND-",
+      "reason": "The upgrade direction and scenario restriction are correct, but the stat facility must use the community-facing Speed label rather than Tốc độ.",
+      "terminology_basis": "Embedded community term common.stat.speed requires Speed and forbids Tốc độ.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9f15e6f76bbba2f920de1a40",
+      "current_fingerprint": "06e6278e17738b34698fb2a77b999954fa472c0e9b6644848828be51ad832af0",
+      "action": "revise",
+      "proposed_text": "Nâng cơ sở Stamina lên LvMAX và hoàn thành huấn luyện\n※Chỉ áp dụng cho Chào mừng đến Đảo hoang -DESIGN YOUR ISLAND-",
+      "reason": "The upgrade direction and scenario restriction are correct, but the stat facility must use Stamina rather than the forbidden Thể lực calque.",
+      "terminology_basis": "Embedded community term common.stat.stamina requires Stamina and forbids Thể lực.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1928f1c9e6921fa48f248b58",
+      "current_fingerprint": "9b778a2630a92a20482f62125b10826f68f6cffc806865566daecb441c42ed72",
+      "action": "revise",
+      "proposed_text": "Nâng cơ sở Power lên LvMAX và hoàn thành huấn luyện\n※Chỉ áp dụng cho Chào mừng đến Đảo hoang -DESIGN YOUR ISLAND-",
+      "reason": "The upgrade direction and scenario restriction are correct, but the stat facility must use Power rather than Sức mạnh.",
+      "terminology_basis": "Embedded community term common.stat.power requires Power and forbids Sức mạnh.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d906928eb7531225535274bc",
+      "current_fingerprint": "6acdf0f4a5ca9a3e704983928ee6bb0da6c2a9a6a5353aecd04d77804b1e2490",
+      "action": "revise",
+      "proposed_text": "Nâng cơ sở Guts lên LvMAX và hoàn thành huấn luyện\n※Chỉ áp dụng cho Chào mừng đến Đảo hoang -DESIGN YOUR ISLAND-",
+      "reason": "The upgrade direction and scenario restriction are correct, but the stat facility must use Guts rather than Ý chí.",
+      "terminology_basis": "Embedded community term common.stat.guts requires Guts and forbids Ý chí.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d5da80a38f46fbe520aec122",
+      "current_fingerprint": "5d7a9d69578cf7c353609946689e25d3aa56feec1b76fefe713c1389ea719191",
+      "action": "revise",
+      "proposed_text": "Nâng cơ sở Wit lên LvMAX và hoàn thành huấn luyện\n※Chỉ áp dụng cho Chào mừng đến Đảo hoang -DESIGN YOUR ISLAND-",
+      "reason": "The upgrade direction and scenario restriction are correct, but the stat facility must use Wit rather than Trí tuệ.",
+      "terminology_basis": "Embedded community term common.stat.wit requires Wit and forbids Trí tuệ.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:27e24ea2381528805a9bb3ca",
+      "current_fingerprint": "3649f29854bc3d2d176544c26b210a02ccba8d6c406b7777ea27fa98d0971fda",
+      "action": "keep",
+      "reason": "The handmade beach-house facility, LvMAX upgrade direction, training completion and scenario restriction are all preserved without an embedded terminology conflict.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:5d635a736b71ba2ee219122b",
+      "current_fingerprint": "9827e988217c5d612ebb6c5d3df0e15a35519b88330439126c67ba9de04e05f7",
+      "action": "defer",
+      "reason": "The current text should normalize 干劲 to the locked term Tinh thần, but the same item also has the known substring collision that incorrectly demands Queen Cup for the full source race 伊丽莎白女王杯. The current Queen Elizabeth II Cup matches exact source identity; do not introduce a wrong race name to satisfy the faulty lock.",
+      "terminology_basis": "Embedded state.motivation requires Tinh thần and Kawakami Princess is satisfied; the embedded Queen Cup lock conflicts with exact source identity and main curation evidence for Queen Elizabeth II Cup.",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:cd81ae06bca7c6603e65b895",
+      "current_fingerprint": "65aee3fd1464a3a41b39560e46e13cda308efac658e3b325457b16a00f1b534c",
+      "action": "defer",
+      "reason": "Changing [Trí tuệ] to [Wit] is clearly required, but the embedded Queen Cup lock is again a substring collision on the full source race 伊丽莎白女王杯. The current Queen Elizabeth II Cup matches exact source identity; forcing Queen Cup would be a regression.",
+      "terminology_basis": "Embedded community term requires Wit and forbids Trí tuệ; Shuka Sho and Takarazuka Kinen locks are satisfied; Queen Cup conflicts with the full source race identity and main curation evidence for Queen Elizabeth II Cup.",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:1cf419657eb0fbee54d66423",
+      "current_fingerprint": "0e82830eea07a0e2d9ad6bdd1542d85f7bb196d94a1aaacd885af0fda0494eee",
+      "action": "revise",
+      "proposed_text": "Giành ít nhất 9 chiến thắng trong các cuộc đua GⅠ, bao gồm Mile Championship Nambu Hai, Champions Cup, February Stakes và Kashiwa Kinen",
+      "reason": "The listed races and 9-win threshold are correct, but the current phrasing omits the locked generic race term. The revision adds 'các cuộc đua' without changing the condition.",
+      "terminology_basis": "Embedded locks require the generic Cuộc đua wording and February Stakes; Mile Championship Nambu Hai contains the embedded Mile Championship/Mile terminology as in the source compound name.",
+      "confidence": "high"
+    }
+  ]
+}

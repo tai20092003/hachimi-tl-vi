@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-8aa63e39705c-2b38b54670-9d98fe7545",
+  "batch_id": "tr-p3-67f8551f7780-8aa63e39705c-2b38b54670-9d98fe7545-b0387",
+  "claim_id": "trc-chatgpt-sol-20260830-1312-v8-b0387",
+  "worker_id": "chatgpt-sol-20260830-1312-v8",
+  "reviewed_at": "2026-08-30T06:36:00Z",
+  "completed_count": 20,
+  "decisions": [
+    {"uid":"zhcn:1452249bf89de7d81d2455f3","current_fingerprint":"8083a171130d0f540c1c84157fda447df645d920b7e7bc62f0dca47cd5cab78f","action":"keep","reason":"'Cho phép Tracking' truyền đạt đúng nhãn Tracking许可 và bảo toàn color tag.","confidence":"high"},
+    {"uid":"zhcn:f814b3419ab2cc296f6dd067","current_fingerprint":"2f27da70414dee08d5d6e6dd9b648c30fe28bf179f02c58c24821916e3dacc54","action":"keep","reason":"'Truyền thông tin ra ngoài' truyền đạt phù hợp 关于信息对外传输 trong mục quyền riêng tư.","confidence":"high"},
+    {"uid":"zhcn:22ec28c3f6ea00a270120e01","current_fingerprint":"bbe0801f82d89d5438f378566bd82130905f0e83065083c5aed9f568a61c0b8d","action":"keep","reason":"Bản hiện tại giữ đúng hướng dẫn xem thông tin về dữ liệu truyền từ thiết bị và cảnh báo mở trình duyệt; newline được bảo toàn.","confidence":"high"},
+    {"uid":"zhcn:d85c170282b20102152c783c","current_fingerprint":"6dfc3aaeeac14fd91c7f4021c8dce3a695ae5fdecc98037797d65e27325a0e5e","action":"keep","reason":"'Xác nhận thoát game' truyền đạt đúng 游戏结束确认 trong ngữ cảnh đóng game.","confidence":"high"},
+    {"uid":"zhcn:4acc001514f3e230e700b146","current_fingerprint":"cb544ef6c9ae6000baae995e3d1a03fd3c7eb1e6b2efda40166533e788b6c14c","action":"keep","reason":"'Bạn có chắc muốn thoát game không?' truyền đạt đúng câu xác nhận kết thúc game.","confidence":"high"},
+    {"uid":"zhcn:1ddae92dc184c954f1ffe29a","current_fingerprint":"3c82f2b7838643e69f855d0dc3830d62e2ada79ec18f679c98c7faea4ddb947a","action":"keep","reason":"'Dọn dẹp dữ liệu' truyền đạt đúng 数据整理 và phù hợp tên chức năng UI.","confidence":"high"},
+    {"uid":"zhcn:cf04be49b4a79df8a9ded840","current_fingerprint":"e629d498251b9558e9becddfc64ac3c9b73f87353eb7bedf481319a49302e7fa","action":"keep","reason":"Bản hiện tại giữ đúng mục đích dọn dữ liệu để giảm dung lượng ứng dụng.","confidence":"high"},
+    {"uid":"zhcn:39ed0aa24df3d6a41403c8b1","current_fingerprint":"c1905f1f3f87529722df8d8b8730d5cc4fb226693b2078bc2697d9a87f5fdfe0","action":"keep","reason":"Bản hiện tại bảo toàn đầy đủ mục đích, dữ liệu dung lượng lớn, cảnh báo thời gian/không đóng ứng dụng và câu xác nhận; newline được giữ.","confidence":"high"},
+    {"uid":"zhcn:a245957795606a16097546c7","current_fingerprint":"6b9d337f388b76c3fbf5b4f98afd064ff1e1acbb4845c902badd6443168c6fde","action":"keep","reason":"'Đã hoàn tất dọn dẹp dữ liệu' truyền đạt đúng 数据整理已完成.","confidence":"high"},
+    {"uid":"zhcn:f5acbf6b91ce7f6700dc486e","current_fingerprint":"cd8e7fb95af7e315773902a688c09dd90d243fe3335f9c503beb29b16246755a","action":"keep","reason":"'Đang dọn dẹp dữ liệu…' truyền đạt đúng 数据整理中… và giữ dấu ellipsis.","confidence":"high"},
+    {"uid":"zhcn:46aabf3880ff7672ea9609e3","current_fingerprint":"185f31d1164cace1e1ec2028311c470cc51a483b1fa7be4e46c9632b73f8e093","action":"revise","proposed_text":"Năng lực Trainer","reason":"训练员 là canonical Trainer; bản hiện tại 'Năng lực' bỏ mất chủ thể Trainer và không thỏa community term.","terminology_basis":"common.trainer yêu cầu Trainer cho 训练员.","confidence":"high"},
+    {"uid":"zhcn:9e394520573e91d40f4d7138","current_fingerprint":"ad762b656cc52c6f4c26a8bc3e651bf978ba7d42b5719f6eeefb21377f97ddbf","action":"keep","reason":"Bản hiện tại giữ đúng 'Năng lực\nTrainer', bảo toàn newline và canonical Trainer.","terminology_basis":"common.trainer đã hiện diện đúng.","confidence":"high"},
+    {"uid":"zhcn:dfc66c0a43b6009aca5f443a","current_fingerprint":"cbdeedef31c80018c0e3ea52f61325f9f9448a8e2214361e7317b6ef1714eecb","action":"keep","reason":"'Không đủ {0} cần để kích hoạt' truyền đạt đúng điều kiện thiếu tài nguyên và bảo toàn placeholder.","confidence":"high"},
+    {"uid":"zhcn:8ffb9f6b5a7d6efd388ab67b","current_fingerprint":"332361209830c970fd14586e2e8ca6a75708de21cef0daf384522307ee0e60ea","action":"keep","reason":"'Chưa chọn Năng lực Trainer' truyền đạt đúng 未选择要发动的训练员能力 và dùng đúng Trainer.","terminology_basis":"common.trainer đã hiện diện đúng.","confidence":"high"},
+    {"uid":"zhcn:fd1cdbeacee41da1cc7f7ae7","current_fingerprint":"7d4d27c6515d9f12aa0b1f064e760ae650d0968095c6975986fdd7489654519f","action":"keep","reason":"'Chi tiết Năng lực Trainer' truyền đạt đúng 训练员能力详情 và dùng đúng Trainer.","terminology_basis":"common.trainer đã hiện diện đúng.","confidence":"high"},
+    {"uid":"zhcn:6f398ea9d64618961af7b310","current_fingerprint":"4ecc19907bb9dff480d3b430ee22991a6b299a79f12bc475f5f4c8b4f0f825a7","action":"keep","reason":"'Chọn Năng lực Trainer' truyền đạt đúng yêu cầu chọn năng lực cần kích hoạt và dùng đúng Trainer.","terminology_basis":"common.trainer đã hiện diện đúng.","confidence":"high"},
+    {"uid":"zhcn:300ee11ce4824f47572c2221","current_fingerprint":"001097dbf0e91ac20cdec6c77afc67e3d21db717b409ac4dc150839d71c008f3","action":"keep","reason":"'Năng lực Trainer đang bật' truyền đạt đúng năng lực Trainer đang được kích hoạt và dùng đúng Trainer.","terminology_basis":"common.trainer đã hiện diện đúng.","confidence":"high"},
+    {"uid":"zhcn:31e528599b0e3e1be5878772","current_fingerprint":"78c0d43afef0c96f4b06eb90fba9bcc393cd39cf21176b7d3b4e481b1fe3cac8","action":"keep","reason":"'Năng lực Trainer chưa bật' truyền đạt đúng 未发动的训练员能力 và dùng đúng Trainer.","terminology_basis":"common.trainer đã hiện diện đúng.","confidence":"high"},
+    {"uid":"zhcn:d67495609635ee6629308098","current_fingerprint":"444d37275316308f335f303efc616e9bb530130ad8f1ab321d559d007f3ee5e0","action":"keep","reason":"'Thời gian hiệu lực' truyền đạt đúng 有效时间 và phù hợp UI.","confidence":"high"},
+    {"uid":"zhcn:07d3982f65d00c5de1ea5ec7","current_fingerprint":"ee1c4ddcd30254c837b9e03568f5fba84519f381b08381efd6038fa78162c2b6","action":"keep","reason":"'Thời gian kết thúc' truyền đạt đúng 结束时间 và phù hợp UI.","confidence":"high"}
+  ]
+}
