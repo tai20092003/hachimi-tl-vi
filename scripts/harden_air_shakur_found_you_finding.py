@@ -12,7 +12,17 @@ SOURCE_ZH = "...抓到你了。"
 SOURCE_JA = "…found you."
 TARGET = "…found you."
 HISTORICAL_TARGET = "...Bắt được bạn rồi."
-PATH_PREFIX = ["172"]
+PATH_PREFIX = ["172", "10360201"]
+PATH_PREFIXES = [["47","110361"],["47","910361"]]+[
+    [c,f"1036020{i}"] for c in ("147","172") for i in range(1,4)
+]
+BASIS = (
+    "Publisher lists both unique and inherited title ...found you. "
+    "https://umamusume.jp/news/detail?id=3413; exact unique/inherited IDs "
+    "https://umamusu.wiki/Game:Skills/110361 and https://umamusu.wiki/Game:Skills/910361. "
+    "Preserve prior approved Unicode ellipsis typography …found you. across exactly two standalone titles, "
+    "three factor titles and three corresponding inheritance descriptions; never arbitrary dialogue."
+)
 
 RULE = {
     "id": "skill.air_shakur_found_you",
@@ -25,14 +35,9 @@ RULE = {
     "require_accepted": True,
     "invalidation_scope": "item",
     "source_paths": ["text_data_dict.json"],
-    "json_path_prefixes": [PATH_PREFIX],
+    "json_path_prefixes": PATH_PREFIXES,
     "match_mode": "contains",
-    "basis": (
-        "Air Shakur trainee 103602 ([Belphegor's Prime]) owns unique Skill 110361 whose Japanese-game "
-        "title is itself the English text '…found you.'. The zh-CN bridge translates that title as "
-        "'...抓到你了。'. Preserve the JP title verbatim instead of retaining the historical Vietnamese "
-        "semantic calque. Scope the alias to inheritance descriptions under text_data_dict category 172."
-    ),
+    "basis": BASIS,
 }
 
 DECISION = {
@@ -45,12 +50,9 @@ DECISION = {
     "ja": [SOURCE_JA],
     "invalidation_scope": "item",
     "source_paths": ["text_data_dict.json"],
-    "json_path_prefixes": [PATH_PREFIX],
+    "json_path_prefixes": PATH_PREFIXES,
     "match_mode": "contains",
-    "note": (
-        "Verified unique Skill 110361 for [Belphegor's Prime] Air Shakur. Its JP title is already "
-        "'…found you.', so preserve that exact title and reject the historical Vietnamese calque."
-    ),
+    "note": BASIS,
 }
 
 
@@ -95,6 +97,23 @@ def harden(repo_root: Path = ROOT) -> bool:
     _upsert(reviews.setdefault("decisions", []), DECISION, "decision_id")
     if before != json.dumps(reviews, ensure_ascii=False, sort_keys=True):
         _write(reviews_path, reviews)
+        changed = True
+
+    # The compiler rejects scope disagreement. Upgrade the existing exact
+    # approved registry record atomically with the review decision, rather
+    # than temporarily restoring category-wide scope in the legacy loop.
+    registry_path = repo_root / "glossary" / "term_registry.json"
+    registry = _load(registry_path, {"schema_version": 1, "terms": []})
+    before = json.dumps(registry, ensure_ascii=False, sort_keys=True)
+    for term in registry.get("terms", []):
+        if isinstance(term, dict) and term.get("id") == "reviewed.skill_name.e8258913f1f0":
+            if not term.get("locked") or term.get("target_vi") != TARGET:
+                raise ValueError("unexpected Air Shakur canonical registry target")
+            term.update(source_paths=["text_data_dict.json"], json_path_prefixes=PATH_PREFIXES,
+                        match_mode="contains", invalidation_scope="item", note=BASIS)
+            break
+    if before != json.dumps(registry, ensure_ascii=False, sort_keys=True):
+        _write(registry_path, registry)
         changed = True
 
     findings_path = repo_root / "glossary" / "canonical_findings.json"

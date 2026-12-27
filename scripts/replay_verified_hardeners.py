@@ -50,6 +50,12 @@ ORDER = (
     "harden_verified_kitasan_vanguard_scope",
     "harden_verified_runner_horsepower",
     "harden_verified_lucky_seven_titles",
+    "harden_verified_sympathy_found_you",
+    "harden_verified_global_costume_titles",
+    "harden_verified_skill_pair_consistency",
+    "harden_verified_tutorial_veteran_manga",
+    "harden_verified_promo_brand_spark_scope",
+    "harden_verified_linked_skill_titles",
 )
 COMPILE_AFTER: frozenset[str] = frozenset({
     "harden_verified_jp_skill_identity",
@@ -58,6 +64,12 @@ COMPILE_AFTER: frozenset[str] = frozenset({
     "harden_verified_kitasan_vanguard_scope",
     "harden_verified_runner_horsepower",
     "harden_verified_lucky_seven_titles",
+    "harden_verified_sympathy_found_you",
+    "harden_verified_global_costume_titles",
+    "harden_verified_skill_pair_consistency",
+    "harden_verified_tutorial_veteran_manga",
+    "harden_verified_promo_brand_spark_scope",
+    "harden_verified_linked_skill_titles",
 })
 REVIEW_PATH = Path("glossary/terminology_reviews.json")
 
