@@ -29,6 +29,10 @@ RUSHED_RACE_STATE_DECISION = {
     "target_vi": "Rushed",
     "kind": "system_label",
     "category": "race_state",
+    "source_paths": ["text_data_dict.json"],
+    "json_path_prefixes": [["131"]],
+    "invalidation_scope": "item",
+    "match_mode": "contains",
     "note": "Use released Global race-state label Rushed for zh-CN 焦躁 when it denotes JP 掛かり in category-131 race objectives; do not apply this lock to unrelated 焦躁 compounds or prose.",
 }
 
@@ -76,6 +80,18 @@ def harden(repo_root: Path = ROOT) -> bool:
         _write(reviews_path, reviews)
         changed = True
 
+    registry_path = repo_root / "glossary" / "term_registry.json"
+    registry = _load(registry_path, {"terms": []})
+    before = json.dumps(registry, ensure_ascii=False, sort_keys=True)
+    for term in registry.get("terms", []):
+        if not isinstance(term, dict):
+            continue
+        for term_id, alias, target in [('reviewed.system_label.841121610784', '焦躁', 'Rushed')]:
+            if term.get("id") == term_id and term.get("zh_cn") == [alias] and term.get("target_vi") == target and term.get("locked"):
+                term.update(source_paths=["text_data_dict.json"], json_path_prefixes=[["131"]], invalidation_scope="item", match_mode="contains")
+    if before != json.dumps(registry, ensure_ascii=False, sort_keys=True):
+        _write(registry_path, registry)
+        changed = True
     return changed
 
 
