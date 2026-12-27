@@ -85,7 +85,7 @@ Pipeline hiện có các lớp chính của Hachimi:
 - parallel worker claims + persisted results + merge workflow
 - compile `localized_data/`
 - tạo `index.json` với BLAKE3 cho updater của Hachimi
-- GitHub Actions validate, source/context/speech sync và tạo nhánh `release`
+- GitHub Actions validate, source/context/speech sync và gộp dữ liệu vào `main`; tạo nhánh `release` chỉ khi chủ dự án xác nhận phát hành.
 
 ## Cài môi trường
 
@@ -206,7 +206,7 @@ GitHub Actions chạy context/speech sync định kỳ nhưng luôn đọc exact
 https://github.com/tai20092003/hachimi-tl-vi/blob/release/index.json
 ```
 
-Repo hiện private; cần quyền GitHub phù hợp để đọc release. Không tự công khai repo hoặc phát hành sang account cũ.
+Repo đang ở chế độ chỉ dịch và kiểm tra, chưa phát hành cho client. Link selector trên là địa chỉ dành cho bản release sau này, không phải cam kết đã xuất bản. Chỉ khi chủ dự án yêu cầu phát hành mới sửa/kiểm tra toàn bộ URL trỏ về repo này và chạy thủ công workflow `Publish Hachimi release branch` với `confirm_publish=true`. Không tự kích hoạt phát hành khi push, aggregate, merge review hoặc sync; không phát hành sang account cũ.
 
 ## Trạng thái kỹ thuật
 
