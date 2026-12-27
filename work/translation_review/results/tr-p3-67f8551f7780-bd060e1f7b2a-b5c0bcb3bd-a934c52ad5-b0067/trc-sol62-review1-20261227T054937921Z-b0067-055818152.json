@@ -5,8 +5,8 @@
   "batch_id": "tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5-b0067",
   "claim_id": "trc-sol62-review1-20261227T054937921Z-b0067-055818152",
   "worker_id": "sol62-review1-20261227T054937921Z",
-  "reviewed_at": "2026-12-27T05:58:36.819Z",
-  "completed_count": 5,
+  "reviewed_at": "2026-12-27T05:58:44.650Z",
+  "completed_count": 10,
   "decisions": [
     {
       "uid": "zhcn:dbffb7be3dd3a66f8ab612f4",
@@ -92,6 +92,55 @@
         "reason": "Legacy skill-title lock conflicts directly with required official race distance/style vocabulary in category 147.",
         "confidence": "high"
       }
+    },
+    {
+      "uid": "zhcn:979d0a19bd289825ff4d72e0",
+      "current_fingerprint": "9269d4f5df85790580450051d3ae37ef27fd7aea2a57f97b6c676be5fd236b9c",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "Tên Skill khóa chứa chính tên Style/cự ly bị community cấm; sửa riêng dòng sẽ bị gate hoãn. Cần thống nhất tên Skill trước.",
+      "canonical_finding": {
+        "source_zh_cn": "中距离弯道○",
+        "kind": "terminology",
+        "suggested_target_vi": "Khúc cua Medium○",
+        "concept": "Skill title distance/style legacy lock conflicts with official labels",
+        "match_mode": "exact",
+        "scope": "category",
+        "reason": "Legacy skill-title lock conflicts directly with required official race distance/style vocabulary in category 147.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:9c8d74204e5f5a8fb992e012",
+      "current_fingerprint": "b897c339a5c53d15a1f4075295cdf1edcbe81957c6abeacd301c5e69489d60b8",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Giữ tên kỹ năng đường thẳng/khúc cua, nhãn Long hoặc Front Runner và dấu vòng tròn.",
+      "terminology_basis": "Nhãn Long/Front Runner theo rule và đúng tên Skill đã khóa."
+    },
+    {
+      "uid": "zhcn:523ca496bc795cb4798c5590",
+      "current_fingerprint": "b897c339a5c53d15a1f4075295cdf1edcbe81957c6abeacd301c5e69489d60b8",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Giữ tên kỹ năng đường thẳng/khúc cua, nhãn Long hoặc Front Runner và dấu vòng tròn.",
+      "terminology_basis": "Nhãn Long/Front Runner theo rule và đúng tên Skill đã khóa."
+    },
+    {
+      "uid": "zhcn:f8a9a334c6181bf39d5d6dd2",
+      "current_fingerprint": "b897c339a5c53d15a1f4075295cdf1edcbe81957c6abeacd301c5e69489d60b8",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Giữ tên kỹ năng đường thẳng/khúc cua, nhãn Long hoặc Front Runner và dấu vòng tròn.",
+      "terminology_basis": "Nhãn Long/Front Runner theo rule và đúng tên Skill đã khóa."
+    },
+    {
+      "uid": "zhcn:24ffd59e364d30c1e6eb1451",
+      "current_fingerprint": "16da05248c7848b00b4fcdb9b9eb33078f0ba71c16bfaea6e5b2cd5359cace6b",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Giữ tên kỹ năng đường thẳng/khúc cua, nhãn Long hoặc Front Runner và dấu vòng tròn.",
+      "terminology_basis": "Nhãn Long/Front Runner theo rule và đúng tên Skill đã khóa."
     }
   ]
 }
