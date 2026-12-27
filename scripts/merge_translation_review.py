@@ -15,6 +15,7 @@ except ModuleNotFoundError:
 
 try:
     from scripts.translation_review_common import (
+        batch_item_contexts_unchanged,
         contains_any,
         context_snapshot_hash,
         item_scoped_policy_hash,
@@ -31,6 +32,7 @@ try:
     )
 except ModuleNotFoundError:
     from translation_review_common import (  # type: ignore[no-redef]
+        batch_item_contexts_unchanged,
         contains_any,
         context_snapshot_hash,
         item_scoped_policy_hash,
@@ -369,6 +371,7 @@ def merge(repo_root: Path) -> dict[str, Any]:
         "merged_batches": [],
         "stale_batches": [],
         "superseded_batches": [],
+        "revalidated_item_policy_batches": [],
         "already_merged": [],
         "counts": {"keep": 0, "revise": 0, "defer": 0},
         "revised_uids": [],
@@ -396,10 +399,11 @@ def merge(repo_root: Path) -> dict[str, Any]:
             continue
 
         plan, batch = _load_batch(repo_root, plan_id, batch_id)
+        item_policy_changed = str(plan.get("item_scoped_policy_sha256", "")) != current_item_policy_hash
         if (
             int(plan.get("policy_version", 0)) != CURRENT_POLICY_VERSION
             or str(plan.get("context_snapshot_sha256", "")) != current_context_hash
-            or str(plan.get("item_scoped_policy_sha256", "")) != current_item_policy_hash
+            or (item_policy_changed and not batch_item_contexts_unchanged(repo_root, batch))
         ):
             if int(plan.get("policy_version", 0)) != CURRENT_POLICY_VERSION:
                 reason = "legacy_policy"
@@ -418,6 +422,8 @@ def merge(repo_root: Path) -> dict[str, Any]:
             })
             report["superseded_batches"].append({"batch_id": batch_id, "reason": reason})
             continue
+        if item_policy_changed:
+            report["revalidated_item_policy_batches"].append(batch_id)
 
         expected_result = Path("work/translation_review/results") / batch_id / f"{claim_id}.json"
         if completion.get("result_path") != expected_result.as_posix():
