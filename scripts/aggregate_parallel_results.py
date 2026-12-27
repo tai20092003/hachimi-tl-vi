@@ -14,9 +14,11 @@ from hachimi_tl_vi.translation_guard import TranslationQualityGuard
 try:
     from scripts.source_queue_recovery import accepted_recovered_queue_refs
     from scripts.parallel_completion_admission import completion_hold_reasons
+    from scripts.reviewed_external_import import IMPORT_ORIGIN, admit_reviewed_external_import, load_import_policy
 except ModuleNotFoundError:
     from source_queue_recovery import accepted_recovered_queue_refs
     from parallel_completion_admission import completion_hold_reasons
+    from reviewed_external_import import IMPORT_ORIGIN, admit_reviewed_external_import, load_import_policy
 
 
 def load_json(path: Path) -> Any:
@@ -244,10 +246,11 @@ def quarantine_invalid_completion(
 
 
 
-def aggregate(repo_root: Path) -> dict[str, Any]:
+def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False) -> dict[str, Any]:
     parallel_root = repo_root / "work" / "parallel"
     localized_root = repo_root / "localized_data"
     quality_guard = TranslationQualityGuard(repo_root / "glossary")
+    import_policy = load_import_policy(repo_root) if allow_reviewed_external_imports else None
     report: dict[str, Any] = {
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -258,9 +261,14 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
         "invalid_tasks": [],
         "requeued_invalid_tasks": [],
         "aggregated_entries": 0,
+        "imported_tasks": [],
+        "imported_entries": 0,
+        "reviewed_external_imports_enabled": bool(import_policy and not import_policy.error),
     }
     docs: dict[Path, Any] = {}
     dirty_docs: set[Path] = set()
+    applied_locators: set[tuple[str, str]] = set()
+    imported_locators: set[tuple[str, str]] = set()
 
     if not parallel_root.exists():
         write_json(repo_root / "work" / "aggregation_report.json", report)
@@ -281,13 +289,21 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
             report["skipped_already_aggregated"].append(filename.removesuffix(".json"))
             continue
 
-        marker = load_json(marker_path)
         result_path = epoch_dir / "results" / group / filename
-        if not result_path.exists():
-            report["invalid_tasks"].append({"task_id": marker.get("task_id"), "errors": ["result file missing"]})
-            continue
-        result = load_json(result_path)
         claim_path = epoch_dir / "claims" / group / filename
+        try:
+            marker = load_json(marker_path)
+            if not isinstance(marker, dict):
+                raise ValueError("completion marker must be an object")
+            if not result_path.exists():
+                raise ValueError("result file missing")
+            result = load_json(result_path)
+            if not isinstance(result, dict):
+                raise ValueError("result must be an object")
+        except (OSError, ValueError) as exc:
+            # Never mutate a malformed or unowned artifact; report and move on.
+            report["invalid_tasks"].append({"task_id": filename.removesuffix(".json"), "errors": [str(exc)]})
+            continue
         try:
             claim = load_json(claim_path) if claim_path.exists() else None
         except (OSError, json.JSONDecodeError):
@@ -297,6 +313,22 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
             epoch=epoch, marker=marker, result=result, claim=claim,
             recovered_source_refs=recovered_refs,
         )
+        import_provenance = None
+        source_batch = None
+        if held and import_policy is not None and held == ["missing owner claim: external import review required"]:
+            admission = admit_reviewed_external_import(
+                repo_root, import_policy, epoch=epoch, marker_path=marker_path,
+                result_path=result_path, claim_path=claim_path, marker=marker,
+                original_result=result, quality_guard=quality_guard,
+                validate_result=validate_result,
+            )
+            if admission.error is None and admission.candidate is not None and admission.provenance is not None:
+                result = admission.candidate
+                source_batch = admission.source_batch
+                import_provenance = admission.provenance
+                held = []
+            else:
+                held = [*held, admission.error or "external import admission incomplete"]
         if held:
             report["held_tasks"].append({"task_id": marker.get("task_id"), "reasons": held})
             # Never quarantine/requeue/delete artifacts merely because ownership
@@ -306,7 +338,8 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
         try:
             batch = int(result["batch"])
             source_batch_path = epoch["source_batch_pattern"].format(batch=batch)
-            source_batch = git_show_json(repo_root, epoch["source_queue_git_commit"], source_batch_path)
+            if source_batch is None:
+                source_batch = git_show_json(repo_root, epoch["source_queue_git_commit"], source_batch_path)
         except Exception as exc:  # noqa: BLE001 - report and leave task untouched
             report["invalid_tasks"].append({"task_id": marker.get("task_id"), "errors": [f"cannot load pinned source batch: {exc}"]})
             continue
@@ -320,10 +353,21 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
             recovered_source_refs=recovered_refs,
         )
         if errors:
+            if import_provenance is not None:
+                report["held_tasks"].append({"task_id": marker.get("task_id"), "reasons": ["reviewed import failed final guard", *errors]})
+                continue
             report["invalid_tasks"].append({"task_id": marker.get("task_id"), "errors": errors})
             if source_batch.get("source_commit") == epoch["source_commit"] and int(source_batch.get("batch", -1)) == batch:
                 if quarantine_invalid_completion(epoch_dir, marker_path, result_path, errors):
                     report["requeued_invalid_tasks"].append(marker.get("task_id"))
+            continue
+
+        locators = {
+            (op["source_path"], json.dumps(op["json_path"], ensure_ascii=False, separators=(",", ":")))
+            for op in operations
+        } if import_policy is not None else set()
+        if (import_provenance is not None and locators & applied_locators) or locators & imported_locators:
+            report["held_tasks"].append({"task_id": marker.get("task_id"), "reasons": ["overlapping target with this run's reviewed external import"]})
             continue
 
         blocked: list[str] = []
@@ -348,18 +392,22 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
             set_json_path(docs[target_path], op["json_path"], op["target_text"])
             dirty_docs.add(target_path)
 
-        write_json(
-            aggregated_path,
-            {
-                "schema_version": 1,
-                "epoch": epoch["epoch"],
-                "task_id": marker["task_id"],
-                "source_commit": epoch["source_commit"],
-                "source_queue_git_commit": epoch["source_queue_git_commit"],
-                "entry_count": len(operations),
-                "aggregated_at": datetime.now(timezone.utc).isoformat(),
-            },
-        )
+        aggregated_marker = {
+            "schema_version": 1,
+            "epoch": epoch["epoch"],
+            "task_id": marker["task_id"],
+            "source_commit": epoch["source_commit"],
+            "source_queue_git_commit": epoch["source_queue_git_commit"],
+            "entry_count": len(operations),
+            "aggregated_at": datetime.now(timezone.utc).isoformat(),
+        }
+        if import_provenance is not None:
+            aggregated_marker.update({"origin": IMPORT_ORIGIN, "import_provenance": import_provenance})
+            imported_locators.update(locators)
+            report["imported_tasks"].append(marker["task_id"])
+            report["imported_entries"] += len(operations)
+        applied_locators.update(locators)
+        write_json(aggregated_path, aggregated_marker)
         report["aggregated_tasks"].append(marker["task_id"])
         report["aggregated_entries"] += len(operations)
 
@@ -374,6 +422,7 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
         "held": len(report["held_tasks"]),
         "invalid": len(report["invalid_tasks"]),
         "requeued_invalid": len(report["requeued_invalid_tasks"]),
+        "reviewed_external_imports": len(report["imported_tasks"]),
     }
     write_json(repo_root / "work" / "aggregation_report.json", report)
     return report
@@ -382,8 +431,10 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate and aggregate completed parallel translation shards.")
     parser.add_argument("--repo-root", type=Path, default=Path("."))
+    parser.add_argument("--allow-reviewed-external-imports", action="store_true",
+                        help="Manual owner-approved import only; normal scheduled aggregation never opts in.")
     args = parser.parse_args()
-    report = aggregate(args.repo_root.resolve())
+    report = aggregate(args.repo_root.resolve(), allow_reviewed_external_imports=args.allow_reviewed_external_imports)
     print(json.dumps(report.get("summary", report), ensure_ascii=False, indent=2))
     return 0
 

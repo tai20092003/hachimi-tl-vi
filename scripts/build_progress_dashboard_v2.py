@@ -11,10 +11,12 @@ try:
     import build_progress_dashboard as legacy
     from source_queue_recovery import accepted_recovered_queue_refs
     from parallel_completion_admission import completion_hold_reasons
+    from reviewed_external_import import IMPORT_ORIGIN, POLICY_PATH
 except ModuleNotFoundError:
     from scripts import build_progress_dashboard as legacy
     from scripts.source_queue_recovery import accepted_recovered_queue_refs
     from scripts.parallel_completion_admission import completion_hold_reasons
+    from scripts.reviewed_external_import import IMPORT_ORIGIN, POLICY_PATH
 
 
 _legacy_markdown = legacy.markdown
@@ -78,7 +80,7 @@ def _legacy_completed(root: Path, source_commit: str) -> set[int]:
     return found
 
 
-def _parallel_markers(root: Path, kind: str, source_commit: str, *, held: dict[tuple[int, int], int] | None = None) -> dict[tuple[int, int], int]:
+def _parallel_markers(root: Path, kind: str, source_commit: str, *, held: dict[tuple[int, int], int] | None = None, imported: dict[tuple[int, int], int] | None = None) -> dict[tuple[int, int], int]:
     found: dict[tuple[int, int], int] = {}
     parallel_root = root / "work/parallel"
     if not parallel_root.exists():
@@ -122,6 +124,10 @@ def _parallel_markers(root: Path, kind: str, source_commit: str, *, held: dict[t
                         held[(batch, shard)] = count
                         continue
             found[(batch, shard)] = count
+            if kind == "aggregated" and imported is not None and marker.get("origin") == IMPORT_ORIGIN:
+                provenance = marker.get("import_provenance")
+                if isinstance(provenance, dict) and provenance.get("reviewed_entries") == count and provenance.get("manifest_sha256") and provenance.get("reviewer_id"):
+                    imported[(batch, shard)] = count
     return found
 
 
@@ -168,7 +174,8 @@ def translation(root: Path, now: datetime):
 
     held_tasks: dict[tuple[int, int], int] = {}
     parallel_completed = _parallel_markers(root, "completed", source_commit, held=held_tasks)
-    parallel_aggregated = _parallel_markers(root, "aggregated", source_commit)
+    imported_tasks: dict[tuple[int, int], int] = {}
+    parallel_aggregated = _parallel_markers(root, "aggregated", source_commit, imported=imported_tasks)
     completed_tasks = {**parallel_completed, **parallel_aggregated}
     # A previously aggregated or validly admitted task beats an older held
     # completion for the same source shard across epochs.
@@ -184,6 +191,10 @@ def translation(root: Path, now: datetime):
         key: count for key, count in parallel_aggregated.items() if key[0] not in merged_batches
     }
 
+    imported_tasks = {key: count for key, count in imported_tasks.items() if key in parallel_aggregated}
+    import_policy = _load(root / POLICY_PATH)
+    approval_records = import_policy.get("approved_manifests") if isinstance(import_policy, dict) and import_policy.get("enabled") is True else []
+    approval_records = len(approval_records) if isinstance(approval_records, list) else 0
     canonical_entries = sum(merged.values()) + sum(parallel_aggregated.values())
     pending_legacy_batches = legacy_worker_batches - merged_batches
     pending_legacy_entries = sum(
@@ -253,6 +264,9 @@ def translation(root: Path, now: datetime):
         "parallel_tasks_held": len(held_tasks),
         "parallel_entries_held": sum(held_tasks.values()),
         "parallel_held_legacy_entries": held_legacy_entries,
+        "parallel_imported_tasks": len(imported_tasks),
+        "parallel_imported_entries": sum(imported_tasks.values()),
+        "external_import_approval_records": approval_records,
         "warnings": warnings,
     }
 
