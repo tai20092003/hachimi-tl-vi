@@ -61,6 +61,11 @@ try:
 except ModuleNotFoundError:
     from source_queue_recovery import resolve_restored_queue_ref
 
+try:
+    from scripts.review_alias_prefilter import ReviewAliasPrefilter
+except ModuleNotFoundError:
+    from review_alias_prefilter import ReviewAliasPrefilter
+
 TRANSLATION_REVIEW_POLICY_VERSION = 3
 PRIORITY_HEAD_SIZE = 64
 INCOMPLETE_GATE_REASON = "Retrospective translation review is incomplete; review continues in parallel with new translation claims."
@@ -325,6 +330,8 @@ def build_plan(repo_root: Path, batch_size: int) -> dict[str, Any]:
     reviewed_entries = reviewed.setdefault("entries", {})
     locked_terms = load_locked_terms(repo_root)
     community_terms = load_community_terms(repo_root)
+    locked_prefilter = ReviewAliasPrefilter(locked_terms, "zh_cn")
+    community_prefilter = ReviewAliasPrefilter(community_terms, "source_aliases")
     canonical_findings = load_canonical_findings(repo_root)
     skill_examples = load_skill_examples(repo_root)
     bridge_config = load_source_bridge_config(repo_root)
@@ -360,11 +367,13 @@ def build_plan(repo_root: Path, batch_size: int) -> dict[str, Any]:
             source_fp = str(entry.get("source_fingerprint", ""))
             current_fp = text_fingerprint(current)
             key = str(json_path[0]) if source_file == "localize_dict.json" and len(json_path) == 1 else None
+            locked_candidates = locked_prefilter.candidates(source)
+            community_candidates = community_prefilter.candidates(source)
             community = community_term_matches(
-                key, source, current, community_terms, source_path=source_file, json_path=json_path
+                key, source, current, community_candidates, source_path=source_file, json_path=json_path
             )
             locked = locked_term_matches(
-                source, current, locked_terms, key=key, source_path=source_file, json_path=json_path
+                source, current, locked_candidates, key=key, source_path=source_file, json_path=json_path
             )
             locked = suppress_overridden_locked_terms(locked, community)
             skill = skill_examples.get(source)
@@ -381,8 +390,8 @@ def build_plan(repo_root: Path, batch_size: int) -> dict[str, Any]:
                 source=source,
                 source_path=source_file,
                 json_path=json_path,
-                locked_terms=locked_terms,
-                community_terms=community_terms,
+                locked_terms=locked_candidates,
+                community_terms=community_candidates,
                 canonical_findings=finding_matches,
             )
 

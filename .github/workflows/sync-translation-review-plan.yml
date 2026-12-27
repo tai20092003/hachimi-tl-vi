@@ -25,6 +25,7 @@ on:
       - "scripts/harden_race_canon.py"
       - "scripts/harden_*_finding.py"
       - "scripts/build_translation_review_plan.py"
+      - "scripts/review_alias_prefilter.py"
       - "scripts/translation_review_common.py"
       - "scripts/repair_translation_review_progress.py"
       - "scripts/canonical_findings.py"
@@ -207,6 +208,7 @@ jobs:
                 scripts/translation_review_common.py \
                 src/hachimi_tl_vi/term_alias_mask.py \
                 scripts/build_translation_review_plan.py \
+                scripts/review_alias_prefilter.py \
                 scripts/refresh_translation_review_batch_findings.py \
                 .github/workflows/sync-translation-review-plan.yml; then
                 echo "Canonical generation inputs changed concurrently; rebuild from fresh main."
