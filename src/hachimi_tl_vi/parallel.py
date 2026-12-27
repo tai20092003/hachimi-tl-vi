@@ -5,6 +5,7 @@ import re
 from typing import Any
 
 from .bridge_credit import normalize_verified_bridge_credit
+from .skill_restriction_tags import verified_skill_restriction_tag
 
 _BRACE_PLACEHOLDER_RE = re.compile(r"\{[^{}\r\n]+\}")
 _PRINTF_PLACEHOLDER_RE = re.compile(r"%(?:\d+\$)?[-+0 #]*\d*(?:\.\d+)?[sdif]")
@@ -33,6 +34,18 @@ def structural_qa(
     )
     source_tokens = runtime_token_counters(source)
     target_tokens = runtime_token_counters(target)
+    restriction = verified_skill_restriction_tag(
+        source, source_path=source_path, json_path=json_path,
+    )
+    if restriction is not None:
+        source_tag, target_tag = restriction
+        if source_tokens["tags"][source_tag] != 1:
+            errors.append("verified_skill_restriction_source_mismatch")
+        else:
+            del source_tokens["tags"][source_tag]
+            source_tokens["tags"][target_tag] += 1
+        if not target.rstrip().endswith(target_tag):
+            errors.append("verified_skill_restriction_position_mismatch")
     for key in source_tokens:
         if source_tokens[key] != target_tokens[key]:
             errors.append(f"{key} differ")
