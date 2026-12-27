@@ -1,20 +1,21 @@
 {
   "schema_version": 2,
   "task_id": "canonical-findings-maintenance",
-  "stage": "finalizing",
-  "status": "active",
+  "stage": "ready_for_finalize",
+  "status": "released",
   "claim_id": "canonical-astra62-serial-corrective-refresh-20261227104403750",
   "worker_id": "astra62-serial-corrective-refresh-20261227",
   "claimed_at": "2026-12-27T10:44:03.750Z",
-  "heartbeat_at": "2026-12-27T10:44:03.750Z",
-  "lease_expires_at": "2026-12-27T10:50:03.750Z",
+  "heartbeat_at": "2026-12-27T10:44:48.336Z",
+  "lease_expires_at": "2026-12-27T10:44:48.336Z",
   "branch": "audit/guarded-refresh-serialization-20261227-1038",
   "handoff_from_claim_id": "canonical-astra62-serial-wave9-20261227100806993",
   "progress_token": "e5076a92f4bcaafed5f2470e3b891179abdb6017",
   "progress_kind": "branch_checkpoint",
   "progress_ref": "audit/guarded-refresh-serialization-20261227-1038@e5076a92f4bcaafed5f2470e3b891179abdb6017",
-  "last_progress_at": "2026-12-27T10:44:03.750Z",
+  "last_progress_at": "2026-12-27T10:44:48.336Z",
   "completed_count": 4,
   "partial_result_path": "scripts/policy_refresh_gate.py",
-  "continuation": "Four-file validated workflow coordination; full 1173 tests, native natural and failed-merger fallback identical 3076 exact current/source items, 211 stale revised rows resolved. Corrective gate-pending only, no data/worker artifact/release change. Actual plan must rebuild after eligible completions."
+  "continuation": "Corrective workflow-only update validated (1173 full, natural/fallback exact source/current and regression history). Gate closed pending actual merger and rebuilt current plan, all old worker claims/results/partials preserved. No canonical data or client release changed.",
+  "released_at": "2026-12-27T10:44:48.336Z"
 }

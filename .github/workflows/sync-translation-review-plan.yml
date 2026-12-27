@@ -25,6 +25,8 @@ on:
       - "scripts/harden_race_canon.py"
       - "scripts/harden_*_finding.py"
       - "scripts/replay_verified_hardeners.py"
+      - "scripts/policy_refresh_gate.py"
+      - "tests/test_policy_refresh_gate.py"
       - "scripts/harden_verified_*.py"
       - "scripts/harden_ikigomi_jubun_skill_title_scope.py"
       - "scripts/harden_resolved_frontline_target_bridge.py"
@@ -65,6 +67,10 @@ on:
       - "tests/test_*_context_guard_resolution.py"
       - ".github/workflows/sync-translation-review-plan.yml"
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Merge translation review results"]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: write
@@ -75,6 +81,11 @@ concurrency:
 
 jobs:
   sync:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.head_branch == 'main' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       contains(fromJSON('["failure","cancelled","timed_out","startup_failure"]'), github.event.workflow_run.conclusion))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -85,6 +96,9 @@ jobs:
           python-version: "3.11"
       - name: Enforce canon and publish retrospective translation review plan
         shell: bash
+        env:
+          REFRESH_EVENT: ${{ github.event_name }}
+          MERGER_CONCLUSION: ${{ github.event.workflow_run.conclusion || '' }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -93,6 +107,15 @@ jobs:
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git checkout -B translation-review-plan origin/main
+            refresh_mode=$(python scripts/policy_refresh_gate.py --repo-root . --event "$REFRESH_EVENT" --merger-conclusion "$MERGER_CONCLUSION")
+            if [[ "$refresh_mode" == "defer_to_merger" ]]; then
+              echo "Guarded policy refresh: leave gate closed for the natural retrospective merger."
+              exit 0
+            fi
+            if [[ "$refresh_mode" == "noop" ]]; then
+              echo "No pending policy refresh requires a failed-merger fallback."
+              exit 0
+            fi
             # Canonical helpers import the installed translator package.
             python -m pip install -e ".[dev]"
 
@@ -115,6 +138,13 @@ jobs:
             done
             python scripts/replay_verified_hardeners.py
             python scripts/build_source_bridge_risk_registry.py
+            # Only a trusted failed merger run may take this explicit fallback.
+            # The same native merger runs first; a hard validation failure
+            # leaves refresh_pending closed, never bypasses an invalid result.
+            if [[ "$refresh_mode" == "fallback_merge" ]]; then
+              python scripts/merge_translation_review.py --repo-root .
+              python scripts/build_translation_regression_memory.py --repo-root .
+            fi
             python scripts/canonical_findings.py --repo-root . --refresh
             # Direct canonical refresh deliberately clears derived resolutions.
             # Restore the same post-refresh resolver surface used by production
@@ -131,7 +161,14 @@ jobs:
             # evidence churn does not rebuild thousands of batches. Refresh only the
             # unresolved active batch snapshots to keep worker-facing evidence live.
             python scripts/refresh_translation_review_batch_findings.py --repo-root .
+            if [[ "$refresh_mode" == "fallback_merge" ]]; then
+              python scripts/build_terminology_review_queue.py
+            fi
             pytest -q
+            if [[ "$refresh_mode" == "fallback_merge" ]]; then
+              tlvi --db /tmp/tlvi-policy-refresh-fallback.db validate
+              tlvi --db /tmp/tlvi-policy-refresh-fallback.db index
+            fi
             python scripts/build_translation_review_plan.py --repo-root . --batch-size 20
 
             # Keep the open translation-review gate's semantic state byte-stable
@@ -188,6 +225,9 @@ jobs:
               src/hachimi_tl_vi/context_categories.py \
               work/translation_review \
               work/parallel_state.json
+            if [[ "$refresh_mode" == "fallback_merge" ]]; then
+              git add localized_data index.json glossary/translation_regressions.generated.json glossary/terminology_review_queue.json
+            fi
             if git diff --cached --quiet; then
               echo "Canonical terminology and translation review plan/gate are already current."
               exit 0
@@ -201,6 +241,10 @@ jobs:
             # stale generated state across the newer rules.
             for push_attempt in 1 2 3 4 5 6 7 8; do
               git fetch origin main
+              if [[ "$refresh_mode" == "fallback_merge" ]] && ! git diff --quiet "$generated_base" origin/main -- work/translation_review/claims work/translation_review/results work/translation_review/completions; then
+                echo "Worker evidence changed during guarded fallback; rebuild from latest main."
+                break
+              fi
               if ! git diff --quiet "$generated_base" origin/main -- \
                 localized_data \
                 work/merged \

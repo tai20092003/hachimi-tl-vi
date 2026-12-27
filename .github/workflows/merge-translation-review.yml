@@ -10,6 +10,9 @@ on:
     branches: [main]
     paths:
       - "TRANSLATION_REVIEW.md"
+      - "work/translation_review/active_plan.json"
+      - "scripts/policy_refresh_gate.py"
+      - "tests/test_policy_refresh_gate.py"
       - "scripts/translation_review_common.py"
       - "scripts/canonical_findings.py"
       - "scripts/resolve_heart_flutter_support_title_finding.py"
@@ -131,6 +134,7 @@ jobs:
             git fetch origin main
             git checkout -B translation-review-merge origin/main
             validated_base=$(git rev-parse HEAD)
+            refresh_mode=$(python scripts/policy_refresh_gate.py --repo-root . --event merge)
 
             merge_with_quarantine
 
@@ -212,7 +216,13 @@ jobs:
             for publish_attempt in $(seq 1 20); do
               git fetch origin main
               remote_main=$(git rev-parse origin/main)
-              unsafe_changes=$(git diff --name-only "$validated_base" "$remote_main" | grep -Ev '^(README\.md$|work/translation_review/(claims|results|completions)/)' || true)
+              if [[ "$refresh_mode" == "pending_merge" ]]; then
+                # During a guarded rebuild, a late completed old lease is
+                # part of the validation input; do not reopen on stale evidence.
+                unsafe_changes=$(git diff --name-only "$validated_base" "$remote_main" | grep -Ev '^README\.md$' || true)
+              else
+                unsafe_changes=$(git diff --name-only "$validated_base" "$remote_main" | grep -Ev '^(README\.md$|work/translation_review/(claims|results|completions)/)' || true)
+              fi
               if [[ -n "$unsafe_changes" ]]; then
                 echo "Main changed in validation-sensitive paths; recomputing from latest main:"
                 printf '%s\n' "$unsafe_changes"
