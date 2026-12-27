@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ROOM_MATCH = {
     "id": "mode.room_match",
     "category": "system_label",
-    "source_aliases": ["房间竞赛"],
+    "source_aliases": ["房间竞赛", "房间赛"],
     "preferred": "Room Match",
     "compact": [],
     "accepted": ["Room Match"],
@@ -17,9 +17,9 @@ ROOM_MATCH = {
     "require_accepted": True,
     "invalidation_scope": "item",
     "source_paths": ["localize_dict.json"],
-    "key_exact": ["RoomMatch0001", "RoomMatch400029"],
+    "key_exact": ["RoomMatch0001", "RoomMatch400029", "RoomMatch600009", "RoomMatch600033", "RoomMatch600034"],
     "match_mode": "contains",
-    "basis": "Established player-facing Room Match mode name. Scope the canonical rule to the audited RoomMatch0001 label and RoomMatch400029 same-conditions replay prompt rather than matching generic room/race prose elsewhere.",
+    "basis": "Established player-facing Room Match mode name. Both aliases designate this mode in the five audited RoomMatch UI records (label, capacity and replay conditions). Do not match generic room/race prose elsewhere.",
 }
 
 

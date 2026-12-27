@@ -50,3 +50,19 @@ def test_room_match_hardening_is_scoped_and_idempotent(tmp_path: Path) -> None:
     assert replay[0]["preferred"] == "Room Match"
     assert replay[0]["forbidden_present"] is True
     assert unrelated == []
+
+def test_short_room_match_alias_is_only_locked_in_audited_slots(tmp_path):
+    _write_terms(tmp_path)
+    harden(tmp_path)
+    rules = load_community_terms(tmp_path)
+    for key, source in [
+        ("RoomMatch600009", "设置此项可以限制可以参加房间赛的训练员人数"),
+        ("RoomMatch600033", "可保持出赛赛马娘和比赛条件，\\n再次举办房间赛。"),
+        ("RoomMatch600034", "要以相同条件举办房间赛吗？"),
+    ]:
+        def hits(k, text):
+            return community_term_matches(k,source,text,rules,source_path="localize_dict.json",json_path=[k])
+        assert hits(key,"Room Match")[0]["accepted_present"]
+        assert hits(key,"Đua Phòng")[0]["forbidden_present"]
+        assert not hits("Unrelated0001","Room Match")
+
