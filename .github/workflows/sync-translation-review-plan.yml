@@ -42,6 +42,7 @@ on:
       - "scripts/aggregate_parallel_results.py"
       - "src/hachimi_tl_vi/translation_guard.py"
       - "src/hachimi_tl_vi/context_categories.py"
+      - "src/hachimi_tl_vi/term_alias_mask.py"
       - "tests/test_translation_review.py"
       - "tests/test_review_progress_stability.py"
       - "tests/test_translation_guard.py"
@@ -82,6 +83,8 @@ jobs:
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git checkout -B translation-review-plan origin/main
+            # Canonical helpers import the installed translator package.
+            python -m pip install -e ".[dev]"
 
             # One-time migration plus permanent idempotent source semantics. This
             # restores valid keep/revise audit results before any plan is rebuilt;
@@ -116,7 +119,6 @@ jobs:
             # evidence churn does not rebuild thousands of batches. Refresh only the
             # unresolved active batch snapshots to keep worker-facing evidence live.
             python scripts/refresh_translation_review_batch_findings.py --repo-root .
-            python -m pip install -e ".[dev]"
             pytest -q
             python scripts/build_translation_review_plan.py --repo-root . --batch-size 20
 
@@ -203,6 +205,7 @@ jobs:
                 scripts/resolve_regenerated_grand_live_performance_stats_findings.py \
                 ':(glob)scripts/harden_*_finding.py' \
                 scripts/translation_review_common.py \
+                src/hachimi_tl_vi/term_alias_mask.py \
                 scripts/build_translation_review_plan.py \
                 scripts/refresh_translation_review_batch_findings.py \
                 .github/workflows/sync-translation-review-plan.yml; then

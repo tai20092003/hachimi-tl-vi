@@ -69,3 +69,14 @@ def test_translation_review_plan_restores_all_post_refresh_context_resolvers() -
     resolver_indexes = [workflow.index(command) for command in resolver_commands]
     assert refresh_index < min(resolver_indexes)
     assert max(resolver_indexes) < batch_refresh_index
+
+
+def test_translation_review_plan_installs_package_before_canonical_scripts() -> None:
+    workflow = (ROOT / ".github" / "workflows" / "sync-translation-review-plan.yml").read_text(encoding="utf-8")
+    checkout = workflow.index("git checkout -B translation-review-plan origin/main")
+    install = workflow.index('python -m pip install -e ".[dev]"')
+    first_script = workflow.index("python scripts/repair_translation_review_progress.py")
+    assert checkout < install < first_script
+    assert workflow.count('python -m pip install -e ".[dev]"') == 1
+    assert '"src/hachimi_tl_vi/term_alias_mask.py"' in workflow
+    assert "src/hachimi_tl_vi/term_alias_mask.py \\" in workflow
