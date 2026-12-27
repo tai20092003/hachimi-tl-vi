@@ -119,7 +119,10 @@ def _validate_result(
                 errors.append(f"{key}: revise requires proposed_text")
             else:
                 candidate_text = proposed
-                qa = structural_qa(str(item["source_text"]), proposed)
+                qa = structural_qa(
+                    str(item["source_text"]), proposed,
+                    source_path=item.get("source_path"), json_path=item.get("json_path"),
+                )
                 if not qa["passed"]:
                     errors.append(f"{key}: structural QA failed: {', '.join(qa['errors'])}")
                 proposed_width = visual_width(proposed)

@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 from collections import Counter
+
+from .bridge_credit import normalize_verified_bridge_credit
 import json
 from pathlib import Path
 import re
@@ -175,6 +177,10 @@ class TranslationQualityGuard:
         errors: list[str] = []
         source = str(source)
         target = str(target)
+        _, bridge_credit_errors = normalize_verified_bridge_credit(
+            source, target, source_path=source_path, json_path=json_path,
+        )
+        errors.extend(bridge_credit_errors)
 
         source_numbers = Counter(_NUMBER_RE.findall(source))
         numeric_view = target
