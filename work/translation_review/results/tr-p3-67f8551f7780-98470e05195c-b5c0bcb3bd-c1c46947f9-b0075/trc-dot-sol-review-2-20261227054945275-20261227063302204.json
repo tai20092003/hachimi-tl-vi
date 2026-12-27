@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "plan_id": "tr-p3-67f8551f7780-98470e05195c-b5c0bcb3bd-c1c46947f9",
   "batch_id": "tr-p3-67f8551f7780-98470e05195c-b5c0bcb3bd-c1c46947f9-b0075",
   "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227063302204",
   "worker_id": "dot-sol-review-2-20261227054945275",
-  "reviewed_at": "2026-12-27T06:33:47.913Z",
-  "completed_count": 15,
+  "reviewed_at": "2026-12-27T06:33:59.464Z",
+  "completed_count": 20,
   "decisions": [
     {
       "uid": "zhcn:f7da656c9f4f9e7e62f285cf",
@@ -137,6 +137,68 @@
       "proposed_text": "Thường phục (Rhein Kraft)",
       "reason": "Chuẩn hóa tên hiệu ứng chỉ số và UI nhất quán với gameplay.",
       "terminology_basis": "character.rhein_kraft: Rhein Kraft",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:0081d335a775543ae1268248",
+      "current_fingerprint": "0615806fb3e1493d7d62686f839cb5470829cd6a551067783ce5e66b1a4e21c2",
+      "action": "keep",
+      "reason": "Bản dịch đúng nghĩa và thuật ngữ.",
+      "terminology_basis": "Nguồn trực tiếp.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:669369eaa9f28ec63b8ab152",
+      "current_fingerprint": "773a6889537a34ecc8fa9ed25d84d9852acc368eb59a92a78d2e5cce04865450",
+      "action": "defer",
+      "reason": "Tên riêng của hiệu ứng Support Card xung đột khóa từ chung/Skill; không tự sửa tên để thỏa đồng thời.",
+      "terminology_basis": "common.world.umamusume: Mã Nương; reviewed.support_unique_effect_name.8976e3f9943d: Đây chính là con đường idol Uma Musume của tôi☆; reviewed.source_bridge.c703df9ef225: thần tượng Mã Nương",
+      "confidence": "high",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "这就是我的赛马娘偶像道☆",
+        "suggested_target_vi": "Đây chính là con đường thần tượng Mã Nương của tôi☆",
+        "concept": "Support unique-effect name versus broad lock",
+        "match_mode": "exact",
+        "scope": "source_path",
+        "reason": "Tên riêng của hiệu ứng Support Card xung đột khóa từ chung/Skill; không tự sửa tên để thỏa đồng thời.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:eca19b6fa146ea5980f009fb",
+      "current_fingerprint": "34ccc42ae1ce26f5e48d2eb7085ec2330d8aa816fbaf1e096e7b51c294db2aa0",
+      "action": "defer",
+      "reason": "Tên riêng của hiệu ứng Support Card xung đột khóa từ chung/Skill; không tự sửa tên để thỏa đồng thời.",
+      "terminology_basis": "reviewed.skill_name.5553bd077c0f: Bổ sung dinh dưỡng; reviewed.support_unique_effect_name.2d3cd2517b79: Mission『Tiếp tế dinh dưỡng cho tâm hồn』",
+      "confidence": "high",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "Mission『心灵的营养补给』",
+        "suggested_target_vi": "Mission『Tiếp tế dinh dưỡng cho tâm hồn』",
+        "concept": "Support unique-effect name versus broad lock",
+        "match_mode": "exact",
+        "scope": "source_path",
+        "reason": "Tên riêng của hiệu ứng Support Card xung đột khóa từ chung/Skill; không tự sửa tên để thỏa đồng thời.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:888c6a5f195d51c1088c9fbe",
+      "current_fingerprint": "1fd9ebd8d8ac4d2a2bb25343601023a6c4c8b9a4a5447facd78bc46c9719fb90",
+      "action": "revise",
+      "proposed_text": "Tăng Power ban đầu",
+      "reason": "Chuẩn hóa tên hiệu ứng chỉ số và UI nhất quán với gameplay.",
+      "terminology_basis": "common.stat.power: Power",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:3449ceb5e9c163d8d4697287",
+      "current_fingerprint": "7bb03cb93712cbdf4faad6d82dd94d9754c15f889c8f4c33bbeb3624c66b83ac",
+      "action": "revise",
+      "proposed_text": "Tăng Wit ban đầu",
+      "reason": "Chuẩn hóa tên hiệu ứng chỉ số và UI nhất quán với gameplay.",
+      "terminology_basis": "common.stat.wit: Wit",
       "confidence": "high"
     }
   ]
