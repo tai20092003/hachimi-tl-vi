@@ -5,8 +5,8 @@
   "batch_id": "tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5-b0113",
   "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227055107854",
   "worker_id": "dot-sol-review-2-20261227054945275",
-  "reviewed_at": "2026-12-27T05:51:49.320Z",
-  "completed_count": 10,
+  "reviewed_at": "2026-12-27T05:52:01.165Z",
+  "completed_count": 15,
   "decisions": [
     {
       "uid": "zhcn:de8fdabc83336bccbd2cda48",
@@ -96,6 +96,66 @@
       "proposed_text": "Spark tăng giới hạn Power và Wit,\\nđồng thời có thể nhận Skill Hint cho 「Tuyên Ngôn Phô Diễn☆Tuyệt Đối Mạnh Nhất!」",
       "reason": "Chuẩn hóa tên Skill và diễn đạt nhất quán công dụng Spark, giữ đúng chỉ số và cấu trúc.",
       "terminology_basis": "common.stat.power: Power; common.stat.wit: Wit; common.skill.generic: Skill; common.skill_hint: Skill Hint; common.spark.inheritance_description: Spark; skill.lois_royce.absolute_strongest_appeal: Tuyên Ngôn Phô Diễn☆Tuyệt Đối Mạnh Nhất!",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:321f5bb351989be6987c53bb",
+      "current_fingerprint": "c483114305bcb9dd82ab8efef4dc286e39a2210b0e0fb50ffe0c95d5a4dc3c23",
+      "action": "defer",
+      "reason": "Tên Skill được required và forbidden chỉ khác hoa thường, nhưng merge guard dùng casefold nên không thể thỏa đồng thời; cần sửa quy tắc canonical.",
+      "terminology_basis": "common.stat.speed.context: Speed; common.stat.power: Power; common.stat.guts: Guts; common.skill.generic: Skill; common.spark.inheritance_description: Spark; skill.katsuragi_ace.akatsuki_no_mihata: Ngự Kỳ Bình Minh 『Katsuragi Ace』!",
+      "confidence": "high",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "拂晓御旗『葛城荣主』！",
+        "suggested_target_vi": "Ngự Kỳ Bình Minh 『Katsuragi Ace』!",
+        "concept": "Case-only canonical Skill-title collision",
+        "match_mode": "contains",
+        "scope": "source_path",
+        "reason": "Tên Skill được required và forbidden chỉ khác hoa thường, nhưng merge guard dùng casefold nên không thể thỏa đồng thời; cần sửa quy tắc canonical.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:5bf3f7d16c08e1ec8d08cc7f",
+      "current_fingerprint": "c483114305bcb9dd82ab8efef4dc286e39a2210b0e0fb50ffe0c95d5a4dc3c23",
+      "action": "defer",
+      "reason": "Tên Skill được required và forbidden chỉ khác hoa thường, nhưng merge guard dùng casefold nên không thể thỏa đồng thời; cần sửa quy tắc canonical.",
+      "terminology_basis": "common.stat.speed.context: Speed; common.stat.power: Power; common.stat.guts: Guts; common.skill.generic: Skill; common.spark.inheritance_description: Spark; skill.katsuragi_ace.akatsuki_no_mihata: Ngự Kỳ Bình Minh 『Katsuragi Ace』!",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:5474d097e5845783fb9539a3",
+      "current_fingerprint": "c483114305bcb9dd82ab8efef4dc286e39a2210b0e0fb50ffe0c95d5a4dc3c23",
+      "action": "defer",
+      "reason": "Tên Skill được required và forbidden chỉ khác hoa thường, nhưng merge guard dùng casefold nên không thể thỏa đồng thời; cần sửa quy tắc canonical.",
+      "terminology_basis": "common.stat.speed.context: Speed; common.stat.power: Power; common.stat.guts: Guts; common.skill.generic: Skill; common.spark.inheritance_description: Spark; skill.katsuragi_ace.akatsuki_no_mihata: Ngự Kỳ Bình Minh 『Katsuragi Ace』!",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1c37b0db6837785e690a5da8",
+      "current_fingerprint": "4c9ca918fef6d3cc629e0d4531daa4930de26e00de7736bdc480a8e50cddd423",
+      "action": "defer",
+      "reason": "Tên Skill được required và forbidden chỉ khác hoa thường, nhưng merge guard dùng casefold nên không thể thỏa đồng thời; cần sửa quy tắc canonical.",
+      "terminology_basis": "common.stat.speed.context: Speed; common.stat.power: Power; common.skill.generic: Skill; common.spark.inheritance_description: Spark; skill.katsuragi_ace.ketsui_ippitsu: Nét Bút Quyết Tâm",
+      "confidence": "high",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "决意一笔",
+        "suggested_target_vi": "Nét Bút Quyết Tâm",
+        "concept": "Case-only canonical Skill-title collision",
+        "match_mode": "contains",
+        "scope": "source_path",
+        "reason": "Tên Skill được required và forbidden chỉ khác hoa thường, nhưng merge guard dùng casefold nên không thể thỏa đồng thời; cần sửa quy tắc canonical.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:494d95a7fbad29a5f5703250",
+      "current_fingerprint": "4c9ca918fef6d3cc629e0d4531daa4930de26e00de7736bdc480a8e50cddd423",
+      "action": "defer",
+      "reason": "Tên Skill được required và forbidden chỉ khác hoa thường, nhưng merge guard dùng casefold nên không thể thỏa đồng thời; cần sửa quy tắc canonical.",
+      "terminology_basis": "common.stat.speed.context: Speed; common.stat.power: Power; common.skill.generic: Skill; common.spark.inheritance_description: Spark; skill.katsuragi_ace.ketsui_ippitsu: Nét Bút Quyết Tâm",
       "confidence": "high"
     }
   ]
