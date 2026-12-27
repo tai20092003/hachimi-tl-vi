@@ -59,3 +59,17 @@ def test_randomized_terms_and_duplicate_order_preserve_exact_context_hash():
     for _ in range(120):
         source = rng.choice([word(), word()+word()+word(), " " + word() + " "])
         _compare(source, "Approved", "text_data_dict.json", [str(rng.choice([140, 141])), "1"], locked, community)
+
+
+def test_dialogue_stat_scope_is_never_pruned_by_raw_alias_prefilter():
+    locked = [
+        _locked("voice-case", ["Wit"], match_mode="exact", character_dialogue_stat_scope="explicit_mechanic_only"),
+        _locked("voice-one", ["智"], character_dialogue_stat_scope="explicit_mechanic_only"),
+    ]
+    community = [_community("voice-community", ["Wit"], match_mode="exact", character_dialogue_stat_scope="explicit_mechanic_only")]
+    path = "character_system_text_dict.json"
+    for source in ("witBuff", "WIT+3", "智Buff", "智+3", "ordinary wit", "普通话"):
+        _compare(source, "Approved", path, ["1001", "1"], locked, community)
+    assert locked_term_matches("witBuff", "Approved", locked, source_path=path, json_path=["1001", "1"])
+    assert locked_term_matches("智Buff", "Approved", locked, source_path=path, json_path=["1001", "1"])
+    assert community_term_matches(None, "witBuff", "Approved", community, source_path=path, json_path=["1001", "1"])

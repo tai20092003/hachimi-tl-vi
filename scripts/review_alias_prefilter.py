@@ -21,9 +21,14 @@ class ReviewAliasPrefilter:
         for index, term in enumerate(self._terms):
             raw = term.get(alias_field, [])
             # Keep any mask-aware or malformed/scalar alias rule for the original
-            # matcher. A mask/metadata semantics change cannot create a false
-            # negative through this optimization.
-            if not isinstance(raw, list) or term.get("exclude_alias_occurrences_within"):
+            # matcher. The opt-in voice matcher also recognizes attached,
+            # case-insensitive mechanic cues and one-character aliases. It
+            # can match beyond the raw substring rules below; never prune it.
+            if (
+                not isinstance(raw, list)
+                or term.get("exclude_alias_occurrences_within")
+                or term.get("character_dialogue_stat_scope")
+            ):
                 self._fallback.add(index)
                 continue
             aliases = [str(value) for value in raw if str(value)]
