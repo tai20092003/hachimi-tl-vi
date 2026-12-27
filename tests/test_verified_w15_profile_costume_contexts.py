@@ -36,7 +36,8 @@ def test_exact_seven_actual_profile_food_and_costume_records():
         assert semantic_guard_flags(s,t,**c)==(["absence_risk"] if r["json_path"]==["163","1007"] else [])
     assert not harden(ROOT)
     assert "harden_verified_global_costume_titles" in COMPILE_AFTER
-    assert checked_order(ROOT)[-1]=="harden_verified_global_costume_titles"
+    order=checked_order(ROOT)
+    assert order.index("harden_verified_sympathy_found_you")<order.index("harden_verified_global_costume_titles")
 
 
 def test_actual_character_identity_and_stat_aliases_fail_closed():
