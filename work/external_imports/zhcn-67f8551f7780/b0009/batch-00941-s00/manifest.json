@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00941-s00",
+  "snapshot": "f7f80afa201d5660b489a5a9f4d294618c00571a",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0009/batch-00941-s00.json",
+    "git_blob": "c4d0520435e012ee882af6fd90939aed5e78ec84"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00941-s00.json",
+    "git_blob": "438c0266c5a61a5ed100f53f44664c67ab5a4c36"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00941.json",
+    "git_blob": "1967b531cf2be79d077d7a21d65aa709f0662ef4"
+  },
+  "policy_snapshot": "1155f351a04a7e25ff522df3e6c9613e187985ee",
+  "glossary_tree": "17dd9dacd990a64b52202df1390b8896b10ae87b",
+  "guard_source_tree": "1fce7c6f33f6b9a087a420222e4bb2ebd3793c61",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "220dc373d2a471ae7504e5613ad1addd10e9da2410d76b9da1432344cbe9b896",
+  "reviewer_id": "sol62-translate2-20261227T055009324Z",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:5bad9ccfdfa82dc70b99e35a",
+      "entry_index": 0,
+      "source_fingerprint": "8f35d353f212030a8b80d05a222bde4cf6cce91405307805332a328bb2669078",
+      "original_target_sha256": "2cc4fd7163b2090774c9f8ad675fd824f2d9f7bb472aca645a7c6ea890b98ddb",
+      "candidate_target_sha256": "47ff7b0a5185b2fc75b637edfa02a52e524b025ff5fabba747416773ea353efa",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Use exact midrace phase chặng giữa, consistent effect text."
+    },
+    {
+      "uid": "zhcn:73cbabb3e7a82de67a39cab8",
+      "entry_index": 1,
+      "source_fingerprint": "5b029453acf21c7f1c62ae1bf9130d2a6868ec2c3f1751d7132d599598355723",
+      "original_target_sha256": "5d51f0fef3b3fa3f8d185ed9831faf6a7c40b9bbefa10672b8ee7084ebde77d9",
+      "candidate_target_sha256": "dcc5fdca8ac9aa41b96db5dae845d99a8516552a30abc2a6e3c3ede013a094c2",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Use exact midrace phase chặng giữa, retaining very slight increase."
+    },
+    {
+      "uid": "zhcn:84e25f717a9c9f945a6a9c7a",
+      "entry_index": 2,
+      "source_fingerprint": "7ebfd73d21149a1249bbd3006dd959123117cbc1845c9ac3f16f27b42e6a482d",
+      "original_target_sha256": "8b1ce6ee3809bfbc629670cd074a37287e5e879cc953a356cca118f1a7b5c3b0",
+      "candidate_target_sha256": "8b1ce6ee3809bfbc629670cd074a37287e5e879cc953a356cca118f1a7b5c3b0",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target."
+    },
+    {
+      "uid": "zhcn:41a853c15da1bf1e7b25fa8f",
+      "entry_index": 3,
+      "source_fingerprint": "0fe5aeb9657b61a924a5e587dab79e725ccadcb9760641205425be11e17fe604",
+      "original_target_sha256": "2fd416b8cfcec1d3b4edb0bb7c71b0a98ad35c399d07a42b09862644b8287967",
+      "candidate_target_sha256": "e479bcfff1179296bba44123dc787fe3bd051c084fbc0fece2f7205af58faba5",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Clarify a corner within midrace, not the middle corner; retain position and duration."
+    },
+    {
+      "uid": "zhcn:b48bc2854b5045e1c9d40629",
+      "entry_index": 4,
+      "source_fingerprint": "c5b406e84a8885be855687d41e0e3bac064650e52fe537e2f8fac71e45b1ef2f",
+      "original_target_sha256": "077ee020237347c3ea0f7c4e637c2e8c33931fe632e9036616f0e34431cdf1fa",
+      "candidate_target_sha256": "e479bcfff1179296bba44123dc787fe3bd051c084fbc0fece2f7205af58faba5",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Clarify the same midrace corner condition and low gain duration."
+    },
+    {
+      "uid": "zhcn:5a681081231b767541a4375f",
+      "entry_index": 5,
+      "source_fingerprint": "4a42f2a51404931679bbfb978774be3d73ccd0721a7e7c186bfe3c2eaf805e2e",
+      "original_target_sha256": "302671de452b81f12c9d370a3e47c3c3306ec9b6d36fe577b4285ed68acdcb5f",
+      "candidate_target_sha256": "0bcc4153e5907f6ab58925f930011c15e05f4797223e2d88e3a4b49d70dba44f",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Source conjunction consumes Stamina and increases Speed, avoid adding explicit causal wording."
+    },
+    {
+      "uid": "zhcn:486ec3d12398b5781d9018fc",
+      "entry_index": 6,
+      "source_fingerprint": "7fc4029a6ba04db0caa35cf74553bb4e6856178d3b27c26d6f735b55dc9bf3ae",
+      "original_target_sha256": "4a5b98a0adfe2c02a4bd57352436fabdf80caddca0998e7ffcef07d251b50a1e",
+      "candidate_target_sha256": "4a5b98a0adfe2c02a4bd57352436fabdf80caddca0998e7ffcef07d251b50a1e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target."
+    },
+    {
+      "uid": "zhcn:9ceafdb4f2d85058b5fe6c52",
+      "entry_index": 7,
+      "source_fingerprint": "b87e1cda39ac238bb4bb2b86a9900f4da17b22934489f21c15946a02e757229e",
+      "original_target_sha256": "b52f8c200ace83fe1cd3ecfa386a6fe2a5dce1fb70691ea810d594c201cf3800",
+      "candidate_target_sha256": "3a8c5f267a0a8e6fa2d98faeb316b9db4b6a94043077f751a08b8e3884dd0e6d",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Plain forward surge (向前突进) without adding vọt intensity."
+    },
+    {
+      "uid": "zhcn:f19a5356ae8eb268f51e2efe",
+      "entry_index": 8,
+      "source_fingerprint": "749ab2b9642926f3840ba6e5f7c67b7374faa49aabe01354f0da21b97ccddef9",
+      "original_target_sha256": "168a82f2ad606610b5f44f6284b12680af7ee51b7340eb55444a5efa7dce37c7",
+      "candidate_target_sha256": "11135586b0a2c32dff14bfe9d1e11f14938faf4893b706cf433a28177e5cc3a9",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve attenuated surge naturally; avoid awkward hơi lao vọt."
+    },
+    {
+      "uid": "zhcn:1ad22c9f8a3331fb90cf6079",
+      "entry_index": 9,
+      "source_fingerprint": "93a1d39425242370901996f3514bef5ef74fde7465ef586087dd210443357146",
+      "original_target_sha256": "81c46e5a524d5d44374755123e55daef8c648e40c45da5f2c8aae37023fcb019",
+      "candidate_target_sha256": "26cc64410fb8c3afbba7422ae2a01fb4ebff01d05d5509e6eb2a6c25d6d409ea",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Precise beginning of midrace timing and slight surge, Stamina restore."
+    },
+    {
+      "uid": "zhcn:b7f56676320da3c65e655394",
+      "entry_index": 10,
+      "source_fingerprint": "2a5b136f75389f72d94496c7a13815cacefea5ecf42082e63732c9cd7e96dec7",
+      "original_target_sha256": "4b7583b78b07501b275eb6adf946108baf5e2786e51c816173c507bc0cb11bdf",
+      "candidate_target_sha256": "7f68954a092c1afea70dcc5d390a1bbb1fc62278663a5e3719da3d1ce0d7bd95",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Distinguish extremely small stamina restore, very slight surge and extremely short duration."
+    },
+    {
+      "uid": "zhcn:0810a24a4d691dbc48524350",
+      "entry_index": 11,
+      "source_fingerprint": "14942f5de668ae08d575ccd7997179dbb185fe93fe57edea0dd50126600a9b78",
+      "original_target_sha256": "deb0a64b323e3682bb0bae2693a0782ed04e0fcb59806c08da06f2535f807d56",
+      "candidate_target_sha256": "df5f34f7c9341214aad87051dcbfa64dce6d19e829393f13a385c8f680894a11",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural poetic flavor retains strongest fighting spirit, flower shadow, spotlight, queen, and small Power decrease."
+    },
+    {
+      "uid": "zhcn:9ae3e081bf76d997972fdd4b",
+      "entry_index": 12,
+      "source_fingerprint": "0d264d14b7eb8426248684524bb9e60dd6d40bc0b3d535f6b8c9a8f65759cfea",
+      "original_target_sha256": "97b104f438a622287df535672931f8bd5abf4ffdf0d7de108ab00160328cb0fc",
+      "candidate_target_sha256": "7289a97ba94bad09d749fea461ef255fc5d2c36f77727de4f168b365667e1682",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact initial midrace phase wording and very slight effect."
+    },
+    {
+      "uid": "zhcn:e096980221f5f97d76bbab94",
+      "entry_index": 13,
+      "source_fingerprint": "37ec5fbf70cb47a9dd79f6d6c49e9e1c734bbc9a1e5549c9af4c3ea9b4091b64",
+      "original_target_sha256": "7420761ad21bb10d8dc608e9efd37ca8790b1255834e95e58629a6bf8348a29c",
+      "candidate_target_sha256": "c0c717fc834f2c61c0997c317666a46c5f011e37804cd0756b018d9534064b42",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve bright red tint in icy radiance and slight Power decrease; smoother natural image."
+    },
+    {
+      "uid": "zhcn:8364ae052f169c2f1b38ee94",
+      "entry_index": 14,
+      "source_fingerprint": "17cdf3cfb4feb4e801bb9e7c169fb508e0a077356f5f405db04a563c6f413b6b",
+      "original_target_sha256": "8ffddd099e830819e3b86076925145dc1d551bc5e5472c9886ca859b83c60e4a",
+      "candidate_target_sha256": "8ffddd099e830819e3b86076925145dc1d551bc5e5472c9886ca859b83c60e4a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target."
+    },
+    {
+      "uid": "zhcn:4a2323b65c6242df23824921",
+      "entry_index": 15,
+      "source_fingerprint": "0e8f38c62abd5adf65be8298ea9f0a1e90467dd6a8b8b850b940411f465a031e",
+      "original_target_sha256": "03b3acabd46059e3483413ed3f39715460f43bf8c4b70a0de6821a9c61fd43f9",
+      "candidate_target_sha256": "03b3acabd46059e3483413ed3f39715460f43bf8c4b70a0de6821a9c61fd43f9",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target."
+    },
+    {
+      "uid": "zhcn:ce2df6f6806a6779c017de94",
+      "entry_index": 16,
+      "source_fingerprint": "c1baa971e596c05989eda01472ed696832e91f205465a8e917d40e20667e2ed4",
+      "original_target_sha256": "9b0271947641657c272eaeba73e8c09732f24cb38e8a2c860165d32a2a864fab",
+      "candidate_target_sha256": "f4dcfec23ff080703777a8911b7839ed711f113cdfe9d6f99560b216f1264fd7",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Midrace phase phrasing, retains 6-length lead threshold and changed magnitude."
+    },
+    {
+      "uid": "zhcn:770472785cd40623271dd5c7",
+      "entry_index": 17,
+      "source_fingerprint": "afa3bc278b82523ab7ffa97c07739c2eb455ea399ec95b55351190bebf4dcacc",
+      "original_target_sha256": "8ac538483c1b0c4b2e3e53136a40361689b3c975d1259f8aea6a0a0df8384c23",
+      "candidate_target_sha256": "ba18d066ff9a139f5e4f6e32a04fd370e25a4c4a9051c6c83a3a73089115863a",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Precise initial midrace, transition from speed decrease to increase on sustained mid/rear position."
+    },
+    {
+      "uid": "zhcn:f92e845fc6c7dfd0d1039a08",
+      "entry_index": 18,
+      "source_fingerprint": "12a81be4ce3d63c886bcedd32345af54c8563119d196a49735fe06abf388264a",
+      "original_target_sha256": "f8273facea9d0a556a379a39f9cf641e960286b236ae5ae0edfd3813e2bcdf2d",
+      "candidate_target_sha256": "c0d3a9fb211c946fa8ccaf884ddbd0ab85fc3b35b30de8ce729e0cebc3088bca",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Use precise beginning of midrace phrasing; preserve repeated slight increase exactly without inventing stronger effect."
+    },
+    {
+      "uid": "zhcn:5fb45a56d354814c81c32e7c",
+      "entry_index": 19,
+      "source_fingerprint": "48819df37b05d80d21805043a217bc58168d532ab59c2507c8b0c32801cc8a63",
+      "original_target_sha256": "0639a2c99b884429191da52d7a675fe8e31398fcdd3f520829d1b33da03a4832",
+      "candidate_target_sha256": "982043e9a16b77e05869e523498b6ae2d8b7841821781d60d3f8aaff59c6fc2b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "即将进入中盘 = about to enter middle phase, not middle of a segment; exact position and Mile restriction."
+    }
+  ],
+  "deterministic_qa": {
+    "operations": 20,
+    "errors": [],
+    "passed": true
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z.",
+  "review_evidence": {
+    "audit_commit": "052509bed35b0a54dd0a1f7f85c655bcf1d0d5d2",
+    "audit_path": "docs/audit/astra-t2-external-cat48-draft-20261227T1136Z.json",
+    "audit_blob": "349ab342ca63547b83ce1c89368a4fac772ff402"
+  }
+}
