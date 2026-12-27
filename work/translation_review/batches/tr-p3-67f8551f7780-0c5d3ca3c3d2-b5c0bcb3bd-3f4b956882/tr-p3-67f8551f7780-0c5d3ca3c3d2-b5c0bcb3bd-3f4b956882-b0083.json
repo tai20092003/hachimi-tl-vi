@@ -1,0 +1,1061 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-0c5d3ca3c3d2-b5c0bcb3bd-3f4b956882",
+  "batch_id": "tr-p3-67f8551f7780-0c5d3ca3c3d2-b5c0bcb3bd-3f4b956882-b0083",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:6261ba82f37017bde2a1fb5e",
+      "source_batch": 144,
+      "entry_index": 4,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "229"
+      ],
+      "key": null,
+      "source_text": "取得经典三冠（皋月赏、日本德比、菊花赏）、\\n第三年天皇赏春秋连霸（春季天皇赏、秋季天皇赏）、\\n第三年宝冢纪念、第三年有马纪念的胜利；基础能力值「智力」达到1200以上",
+      "source_fingerprint": "6f3e6dae7c681f47be157f5b43c2a3455c93a74eea2e1dba9f63cacca565fac2",
+      "current_text": "Giành Tam Quan Cổ Điển (Satsuki Sho, Japan Derby, Kikuka Sho),\\ngiành liên tiếp Tenno Sho xuân-thu năm thứ 3 (Tenno Sho (Spring), Tenno Sho (Autumn)),\\nchiến thắng Takarazuka Kinen và Arima Kinen năm thứ 3; chỉ số cơ bản 「Wit」 đạt từ 1200 trở lên",
+      "current_fingerprint": "6a1dce5760bd342574c8b44a1fb2a6c5d4cbe1cf61c1583f16fd124469b5b538",
+      "risk_flags": [
+        "locked_term_mismatch",
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 15,
+      "locked_terms": [
+        {
+          "id": "reviewed.system_label.296c3252778e",
+          "target_vi": "Classic Triple Crown",
+          "matched_aliases": [
+            "经典三冠"
+          ],
+          "present": false
+        },
+        {
+          "id": "reviewed.system_label.1e2d530a6eb9",
+          "target_vi": "Triple Crown",
+          "matched_aliases": [
+            "三冠"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "80128c45de2e6b9873272fb263c53fff6441f3a61385701833e0e1e9ef705958"
+    },
+    {
+      "uid": "zhcn:489836f26b4676a10e69f2de",
+      "source_batch": 144,
+      "entry_index": 6,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "230"
+      ],
+      "key": null,
+      "source_text": "参加重赏比赛达到23次以上，\\n并取得古马级安田纪念、宝冢纪念、\\n短途马锦标（スプリンターズS）、英里冠军赛（マイルCS）的胜利",
+      "source_fingerprint": "9de30ad238b942c807b7b020e031078741bca1bf4f0d8275dcc6418971287ee1",
+      "current_text": "Tham gia ít nhất 23 Cuộc đua graded,\\nvà chiến thắng Yasuda Kinen, Takarazuka Kinen ở Senior Class,\\nSprinters Stakes và Mile Championship",
+      "current_fingerprint": "1cdf538cfadc05a0d4fdc7a2b1dbd14b449b664f49064b7a20f0bec4ba40327f",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        },
+        {
+          "id": "race.class.senior.race_text",
+          "target_vi": "Senior Class",
+          "matched_aliases": [
+            "古马级"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "マイル",
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        },
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "matched_aliases": [
+            "重赏"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "e6de51fc71f4af3c21cc6a2b906a362b56cdb31ee0c1939e9fd0813d8982437a"
+    },
+    {
+      "uid": "zhcn:aa549a9ce59a606b2cd9b8a7",
+      "source_batch": 144,
+      "entry_index": 7,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "231"
+      ],
+      "key": null,
+      "source_text": "至少赢得11次沙土GⅠ；\\n保持「绝佳」状态完成全部赛事并完成育成",
+      "source_fingerprint": "35c8a7076ab47acd69e3e8cce7cf56ab32e68ccb7903b4399daf6365417ea1af",
+      "current_text": "Giành ít nhất 11 chiến thắng G1 Dirt;\\nhoàn thành toàn bộ Cuộc đua và kết thúc huấn luyện trong trạng thái 「Tuyệt hảo」",
+      "current_fingerprint": "f7ee23a7b80ef33b0ac428c053a601d52920334507f36b8a2ac16cdb9fd11e8f",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "赛事"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.surface.dirt",
+          "preferred": "Dirt",
+          "accepted": [
+            "Dirt"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "沙土"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát."
+        },
+        {
+          "id": "common.race_grade.g1",
+          "preferred": "G1",
+          "accepted": [
+            "G1"
+          ],
+          "forbidden": [
+            "GⅠ"
+          ],
+          "matched_aliases": [
+            "GⅠ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "3b879a3cb83b2174715fdb1fc3d324f250382dcd91b6ee672c045139d2abde3a"
+    },
+    {
+      "uid": "zhcn:de484e3e540943c9b9305144",
+      "source_batch": 144,
+      "entry_index": 8,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "232"
+      ],
+      "key": null,
+      "source_text": "赢得盛岡竞马场重赏比赛的胜利，\\n赢得樱花赏、日本橡树大赛（オークス）、秋华赏的胜利，\\n粉丝数达到320000人以上",
+      "source_fingerprint": "b6b7307e0fc45fca70bd6e97047d80045ecad6ed7da186a52ecfef32568e793e",
+      "current_text": "Chiến thắng một Cuộc đua graded tại Trường đua Morioka,\\nchiến thắng Oka Sho, Oaks và Shuka Sho,\\nSố fan đạt từ 320000 trở lên",
+      "current_fingerprint": "decad3684ef3a2f95cf9cffbbcc8170eae5a5c27e9ddb5439854a3949d7c87ae",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        },
+        {
+          "id": "progress.fans",
+          "target_vi": "Số fan",
+          "matched_aliases": [
+            "粉丝数"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "matched_aliases": [
+            "重赏"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "e0b97ce028ca555b733f6a1b1de889cb49ca2bbbfd573f59f48d06bf3eddf5ab"
+    },
+    {
+      "uid": "zhcn:933bb46903138ab35f7269e7",
+      "source_batch": 144,
+      "entry_index": 15,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "239"
+      ],
+      "key": null,
+      "source_text": "获得合计300点以上声音值完成育成\\n※相连、相辉、相映。属于我们的『Grand Live』限定",
+      "source_fingerprint": "56d26c717ec277d862370517c34a89a166d159d9b110c3d1d8d07cf5a3738d03",
+      "current_text": "Đạt tổng cộng ít nhất 300 điểm Vocal và hoàn thành huấn luyện\\n※Chỉ áp dụng cho kịch bản 『Grand Live』 của chúng ta: kết nối, tỏa sáng và phản chiếu",
+      "current_fingerprint": "d5010fb2f5f772661fb27b650c87e9103de1dbc7b60940bc983cf74ef9a0e87c",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "scenario.grand_live.performance.vocal.text_data",
+          "preferred": "Vocal",
+          "accepted": [
+            "Vocal"
+          ],
+          "forbidden": [
+            "Giọng hát",
+            "điểm Giọng hát"
+          ],
+          "matched_aliases": [
+            "声音值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Grand Live performance stat 声音值 is the named Vocal category; source-path scope matches the active finding while avoiding unrelated files."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "c380bf76d77d58319c942e59830214bd839d181e53cf94d2aade6e6fba613ceb"
+    },
+    {
+      "uid": "zhcn:feb4750a532c02559ec80d7f",
+      "source_batch": 144,
+      "entry_index": 17,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "240"
+      ],
+      "key": null,
+      "source_text": "获得合计300点以上形象值完成育成\\n※相连、相辉、相映。属于我们的『Grand Live』限定",
+      "source_fingerprint": "a3c465f9aac2f03912b115c64561bdf6543780067b1990fed1c784539cb3e6d8",
+      "current_text": "Đạt tổng cộng ít nhất 300 Visual và hoàn thành huấn luyện\\n※Chỉ áp dụng cho kịch bản 『Grand Live』 của chúng ta: kết nối, tỏa sáng và phản chiếu",
+      "current_fingerprint": "fa5a41e5d067b2c5e379345069c1e9b4cfb9ba2e2fb63c672240979c62691d6a",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "scenario.grand_live.performance.visual.text_data",
+          "preferred": "Visual",
+          "accepted": [
+            "Visual"
+          ],
+          "forbidden": [
+            "Hình tượng",
+            "điểm Hình tượng"
+          ],
+          "matched_aliases": [
+            "形象值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Grand Live performance stat 形象值 is the named Visual category; source-path scope matches the active finding while avoiding unrelated files."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "75983ff7d06b1778974ce46705939b78cc20758928b697065d2d4a12690b90f3"
+    },
+    {
+      "uid": "zhcn:25bbe1c5b798e291c7e187e4",
+      "source_batch": 144,
+      "entry_index": 21,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "244"
+      ],
+      "key": null,
+      "source_text": "参加四次及以上夜晚举行的赛事，\\n并获取三次及以上的胜利",
+      "source_fingerprint": "d4dd1c4bbc664cb08623f14a505d0b5e5976a70d12b8745ac5c8797aadd48234",
+      "current_text": "Tham gia ít nhất 4 cuộc đua được tổ chức vào ban đêm,\\nvà giành ít nhất 3 chiến thắng",
+      "current_fingerprint": "bd5ab73116ed2c5c7d927a03f2f40046499e2bfaa008f70762e58a53302568e1",
+      "risk_flags": [
+        "very_long_target",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "赛事"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:9bbf2e21cc0fd9ba8709beef",
+      "source_batch": 144,
+      "entry_index": 22,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "245"
+      ],
+      "key": null,
+      "source_text": "参加四次及以上傍晚举行的赛事，\\n并获取三次及以上的胜利",
+      "source_fingerprint": "6d2507d77745849c70fb318d0981a5d52ff43b22b1abf123256a39f5615d5271",
+      "current_text": "Tham gia ít nhất 4 cuộc đua được tổ chức vào lúc chạng vạng,\\nvà giành ít nhất 3 chiến thắng",
+      "current_fingerprint": "490bd892bf2514ba4cfd83384bfef26d5eab4f949b3ca371bed03d87d995e22a",
+      "risk_flags": [
+        "very_long_target",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "赛事"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:c63fcf3f90ff314539f66057",
+      "source_batch": 144,
+      "entry_index": 23,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "246"
+      ],
+      "key": null,
+      "source_text": "获得闪长岩纪念、皇后杯、\\n星火雌马杯、水星杯的胜利\\n（注：该四场比赛全名均冠有名马之名）",
+      "source_fingerprint": "6418477059dd92f5a49c5628d1705ec027df8b18aa852c9a9832f5e7d1d2f540",
+      "current_text": "Chiến thắng Diolite Kinen, Empress Hai,\\nSparking Lady Cup và Mercury Cup\\n(Lưu ý: tên đầy đủ của cả bốn cuộc đua đều mang tên những danh mã)",
+      "current_fingerprint": "16da7c5b2ccdebdd2acb6f74ec636a7c253eed15e88525473202bc59fa914bf6",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:59bdb8c864fc8bbb6f820cc0",
+      "source_batch": 144,
+      "entry_index": 24,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "247"
+      ],
+      "key": null,
+      "source_text": "习得五个以上仅在沙土赛道上才可发动的技能",
+      "source_fingerprint": "9375920ba2f1ecf2caaae8f659c85b90fa6f5d71c9d8e6f52c65bea5a1ea4e34",
+      "current_text": "Học ít nhất 5 Skill chỉ có thể kích hoạt trên Dirt",
+      "current_fingerprint": "3f49309ffd052a6903735b591e19d9d621fb5f42d55cfdfd933739b38211f455",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.dirt",
+          "preferred": "Dirt",
+          "accepted": [
+            "Dirt"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "沙土"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "bda759a31bc4d8f789a55e80a2b8c4143bfac2c34fda2636818f4ac483a20a9f"
+    },
+    {
+      "uid": "zhcn:a8eb69bc27e7ff10db5e6f84",
+      "source_batch": 144,
+      "entry_index": 26,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "249"
+      ],
+      "key": null,
+      "source_text": "在夜晚举行的比赛中获得五次胜利",
+      "source_fingerprint": "3a6548e8ccd9ba94824e4640da187dd0ec6cdc2118f392f3349fadc1888d81de",
+      "current_text": "Giành 5 chiến thắng trong các cuộc đua được tổ chức vào ban đêm",
+      "current_fingerprint": "47cf319e2cddbeac9e7cf52e9cab77e2ca033f96109f4ed92a319532f987262e",
+      "risk_flags": [
+        "very_long_target",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:8e07c3077c10e12535b4195e",
+      "source_batch": 144,
+      "entry_index": 28,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "250"
+      ],
+      "key": null,
+      "source_text": "在傍晚举行的比赛在获得五次胜利",
+      "source_fingerprint": "936382a7950728334eafea74ded43dd37e4ec4929db53cca2793686bd0091544",
+      "current_text": "Giành 5 chiến thắng trong các cuộc đua được tổ chức vào lúc chạng vạng",
+      "current_fingerprint": "b3d08b55e7ab33844af42119add8bfe48b0e3e790038eaca6aadb2727a120c70",
+      "risk_flags": [
+        "very_long_target",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:58ec05796d4c8d359da62e6b",
+      "source_batch": 144,
+      "entry_index": 29,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "251"
+      ],
+      "key": null,
+      "source_text": "获得15次沙土比赛的胜利",
+      "source_fingerprint": "cb6376e5910d50cf21cb6d8f75f9cc67fe49d0412d8428942a7eb32417e3e507",
+      "current_text": "Giành 15 chiến thắng trong Cuộc đua Dirt",
+      "current_fingerprint": "456e78415615f6e6c8fd015c9950b39545cd0a5487914daff42fdcb7b620fac1",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.surface.dirt",
+          "preferred": "Dirt",
+          "accepted": [
+            "Dirt"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "沙土"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6427f765598ffc8df4f2d14b8cc106d3689a1b0bc79223be0f3fdc9d6663c98d"
+    },
+    {
+      "uid": "zhcn:7db1c3b6886f03945db944b7",
+      "source_batch": 144,
+      "entry_index": 32,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "254"
+      ],
+      "key": null,
+      "source_text": "获得全日本新马优骏、英里冠军赛南部杯、二月锦标的胜利",
+      "source_fingerprint": "71e1fa9623c64670595f2fc9d7bb9c028e2c91846c5328056e4bc93644e6e227",
+      "current_text": "Chiến thắng Zen-Nippon Nisai Yushun, Mile Championship Nambu Hai và February Stakes",
+      "current_fingerprint": "7747b8ea468b796b0f3dfdc2b70cac8ff4de33f8ddd4899860193c6b162c005f",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:83b5320d3483af0b7b6cd54a",
+      "source_batch": 144,
+      "entry_index": 33,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "255"
+      ],
+      "key": null,
+      "source_text": "获得水星杯、关东橡树大赛、星火雌马杯、\\n雌马预赛、JBC雌马经典赛、\\nTCK女王杯、皇后杯的胜利",
+      "source_fingerprint": "ecfaf579d3c25cd192b7b3b324050eb800de5a4b98cc54ce87d6391831c5417d",
+      "current_text": "Chiến thắng Mercury Cup, Kanto Oaks, Sparking Lady Cup,\\nLadies Prelude, JBC Ladies' Classic,\\nTCK Jo-o Hai và Empress Hai",
+      "current_fingerprint": "0d9935813ee5581d8e209cdc43217acbf9f0c442472a92076f3833dab314695f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:81f978c5b1d69909a5d34a51",
+      "source_batch": 144,
+      "entry_index": 34,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "256"
+      ],
+      "key": null,
+      "source_text": "在沙土GⅠ比赛中赢得12次胜利",
+      "source_fingerprint": "30bc42a44009edefaa51888222e007d876a3a0b64e672ca6496109d941c0bbc0",
+      "current_text": "Giành 12 chiến thắng trong các cuộc đua Dirt G1",
+      "current_fingerprint": "8b2cf557654e9bad11cf8a1647189351b33cec8ee5364039d1a400e2a13f50b3",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.surface.dirt",
+          "preferred": "Dirt",
+          "accepted": [
+            "Dirt"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "沙土"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát."
+        },
+        {
+          "id": "common.race_grade.g1",
+          "preferred": "G1",
+          "accepted": [
+            "G1"
+          ],
+          "forbidden": [
+            "GⅠ"
+          ],
+          "matched_aliases": [
+            "GⅠ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "3b879a3cb83b2174715fdb1fc3d324f250382dcd91b6ee672c045139d2abde3a"
+    },
+    {
+      "uid": "zhcn:171fe097c93bf71501227a43",
+      "source_batch": 144,
+      "entry_index": 35,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "257"
+      ],
+      "key": null,
+      "source_text": "在沙土GⅠ比赛中赢得7次胜利",
+      "source_fingerprint": "23f9c268e9309b7e0de6703851e9284e96c6b303d4ac8d5394bcd114a893f51c",
+      "current_text": "Giành 7 chiến thắng trong các cuộc đua Dirt G1",
+      "current_fingerprint": "0be683fac50e8ad316d64cf30ee8d8f531fc3a59f129d9110179d02c56633455",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.surface.dirt",
+          "preferred": "Dirt",
+          "accepted": [
+            "Dirt"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "沙土"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát."
+        },
+        {
+          "id": "common.race_grade.g1",
+          "preferred": "G1",
+          "accepted": [
+            "G1"
+          ],
+          "forbidden": [
+            "GⅠ"
+          ],
+          "matched_aliases": [
+            "GⅠ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "3b879a3cb83b2174715fdb1fc3d324f250382dcd91b6ee672c045139d2abde3a"
+    },
+    {
+      "uid": "zhcn:c4c673fe49fe1c78983b1438",
+      "source_batch": 144,
+      "entry_index": 36,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "258"
+      ],
+      "key": null,
+      "source_text": "获得樱花赏、NHK英里杯、日本橡树大赛、秋华赏、高松宫纪念、\\n短途马锦标（古马级）的胜利",
+      "source_fingerprint": "37cf9e866eee3ebb7bc10c58a498b1bc13959d5477611bde3d618bdfa8540e09",
+      "current_text": "Chiến thắng Oka Sho, NHK Mile Cup, Japanese Oaks, Shuka Sho, Takamatsunomiya Kinen,\\nSprinters Stakes (Senior Class)",
+      "current_fingerprint": "aab1f4494f2e81f8fb7042b8133b9b23fda16bf1b4230fcc6882e1fc9f1b48a8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.class.senior.race_text",
+          "target_vi": "Senior Class",
+          "matched_aliases": [
+            "古马级"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "cdc65c6a0e36d35946ac2e2706252680736cee2d13f7bfadbaa78fa12c11400c"
+    },
+    {
+      "uid": "zhcn:1b98487346405bbbda788da7",
+      "source_batch": 144,
+      "entry_index": 39,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "260"
+      ],
+      "key": null,
+      "source_text": "安田纪念两连霸，并取得短途马锦标（スプリンターズS），\\n天皇赏（秋）（古马级）的胜利\\n且属性[速度]达到1200以上",
+      "source_fingerprint": "1e62c6412ff3c19e8aafd7e8da0974dc65aec18553fafb518c5fc897aa8e7295",
+      "current_text": "Vô địch Yasuda Kinen 2 năm liên tiếp, đồng thời chiến thắng Sprinters Stakes,\\nTenno Sho (Autumn) (Senior Class)\\nvà chỉ số [Speed] đạt từ 1200 trở lên",
+      "current_fingerprint": "990ee9ffa2d06422b067f14b1b964865c5058e89b606f9024d89d2e7b740bcf8",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "race.class.senior.race_text",
+          "target_vi": "Senior Class",
+          "matched_aliases": [
+            "古马级"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "[速度]"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "5a36c32684fe2be4a67368df8fb861c66cdafdbf95daab9679d7c6f6bd6042ca"
+    },
+    {
+      "uid": "zhcn:38bbf735a53671d25055960f",
+      "source_batch": 144,
+      "entry_index": 40,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "261"
+      ],
+      "key": null,
+      "source_text": "取得古马级宝冢纪念、日本杯的胜利\\n且取得失败率30%以上的训练成功\\n在训练中1次失败都没有的情况下完成育成",
+      "source_fingerprint": "59474a41bf9019aa1e5813f46f209b6a7b87ad79d2cb2e8a7aca30b8f2616214",
+      "current_text": "Chiến thắng Takarazuka Kinen và Japan Cup ở Senior Class\\nđồng thời huấn luyện thành công khi tỷ lệ thất bại từ 30% trở lên\\nvà hoàn thành huấn luyện mà không thất bại lần nào",
+      "current_fingerprint": "1f208f52009c277be7cde5d7cf4790396386eee90d3d5cbc2e5cf65a6cb64386",
+      "risk_flags": [
+        "very_long_target",
+        "numeric_token_mismatch",
+        "absence_risk"
+      ],
+      "risk_score": 13,
+      "locked_terms": [
+        {
+          "id": "race.class.senior.race_text",
+          "target_vi": "Senior Class",
+          "matched_aliases": [
+            "古马级"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "e085b04d1675723beebb3d5ae0c9a153a73e6403b6a5da500c9caea8774aade9"
+    }
+  ]
+}
