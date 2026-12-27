@@ -66,7 +66,9 @@ def text_fingerprint(text: str) -> str:
 
 def _global_context_bytes(rel: str, path: Path) -> bytes:
     if rel not in {"glossary/term_registry.json", "glossary/ui_community_terms.json"}:
-        return path.read_bytes()
+        # Text context is committed with LF. Windows working-tree CRLF must
+        # not invalidate otherwise identical repository-owned review policy.
+        return path.read_bytes().replace(b"\r\n", b"\n")
     payload = load_json(path, {}) or {}
     if not isinstance(payload, dict):
         return path.read_bytes()
@@ -375,6 +377,41 @@ def canonical_finding_matches(
         ):
             result.append(finding_semantic_view(finding))
     return result
+
+def batch_item_contexts_unchanged(repo_root: Path, batch: dict[str, Any]) -> bool:
+    """Prove a batch unaffected by a changed item-scoped policy.
+
+    No global-policy mismatch is allowed by the caller. The original source
+    text hash, every recorded per-item context, including scoped active
+    findings, must still match. Missing evidence fails closed. The normal
+    review validator and current-target fingerprint checks are still required.
+    """
+    items = batch.get("items")
+    if not isinstance(items, list) or not items:
+        return False
+    locked = load_locked_terms(repo_root)
+    community = load_community_terms(repo_root)
+    findings = load_canonical_findings(repo_root)
+    for item in items:
+        if not isinstance(item, dict) or "item_context_sha256" not in item:
+            return False
+        source = item.get("source_text")
+        if not isinstance(source, str) or text_fingerprint(source) != item.get("source_fingerprint"):
+            return False
+        key, source_path, json_path = item.get("key"), item.get("source_path"), item.get("json_path")
+        if not isinstance(source_path, str) or not isinstance(json_path, list):
+            return False
+        matching_findings = canonical_finding_matches(
+            key, source, findings, source_path=source_path, json_path=json_path
+        )
+        current_hash = item_scoped_context_hash(
+            key=key, source=source, source_path=source_path, json_path=json_path,
+            locked_terms=locked, community_terms=community, canonical_findings=matching_findings,
+        )
+        if current_hash != item["item_context_sha256"]:
+            return False
+    return True
+
 
 def load_source_bridge_config(repo_root: Path) -> dict[str, Any]:
     manual = load_json(repo_root / SOURCE_BRIDGE_PATH, {"terms": [], "untrusted_sources": []})
