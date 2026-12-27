@@ -80,7 +80,10 @@ def test_hardener_resolves_duplicate_live_scopes_and_is_idempotent(tmp_path: Pat
     rule = next(item for item in community["terms"] if item["id"] == RULE["id"])
     assert rule["preferred"] == TARGET
     assert rule["accepted"] == [TARGET]
-    assert HISTORICAL_TARGET in rule["forbidden"]
+    # The reviewer still prefers TARGET's capitalization, but the persistent
+    # case-insensitive guard must not forbid its own accepted target.
+    assert HISTORICAL_TARGET.casefold() == TARGET.casefold()
+    assert not any(value.casefold() == TARGET.casefold() for value in rule["forbidden"])
     assert rule["match_mode"] == "exact"
     assert rule["source_paths"] == ["text_data_dict.json"]
     assert "json_path_prefixes" not in rule
