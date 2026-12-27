@@ -41,19 +41,29 @@ def test_cjk_adjacent_gameplay_values_never_disappear_or_change():
         assert _mismatch(guard,s,t+" 7")
 
 
-def test_all_31_previously_missed_actual_mismatches_remain_native_negatives():
+def test_all_31_previously_missed_actual_mismatches_are_strict_or_exact_lucky_titles():
     guard = TranslationQualityGuard(ROOT / "glossary")
     manifest = json.loads((ROOT / "tests/fixtures/verified_numeric_missed_mismatches.json").read_bytes())
     rows = manifest["rows"]
     assert manifest["source_pin"]=="e7776e4e30a54a2cbc8cd85cf8a59684d70523ee"
     assert len(rows)==len({r["uid"] for r in rows})==31
     old = re.compile(r"(?<![\w{])\d+(?:\.\d+)?%?")
+    newly_verified=0
     for r in rows:
         s,t=r["source_text"],r["current_text"]
         assert hashlib.sha256(s.encode()).hexdigest()==r["source_fingerprint"]
         assert hashlib.sha256(t.encode()).hexdigest()==r["current_fingerprint"]
         assert Counter(old.findall(s))==Counter(old.findall(t))
-        assert _mismatch(guard,s,t,source_path=r["source_path"],json_path=r["json_path"])
+        ctx=dict(source_path=r["source_path"],json_path=r["json_path"])
+        if (r["source_path"]=="text_data_dict.json"
+            and r["json_path"] in [["147","2015601"],["147","2015602"],["147","2015603"]]
+            and s=="幸运7号" and t=="Lucky Seven"):
+            newly_verified+=1
+            assert not _mismatch(guard,s,t,**ctx)
+            assert _mismatch(guard,s,t,source_path="text_data_dict.json",json_path=["147","999"])
+        else:
+            assert _mismatch(guard,s,t,**ctx)
+    assert newly_verified==3
 
 
 def test_existing_unit_scopes_and_three_lucky_seven_sparks_are_preserved():
@@ -75,4 +85,4 @@ def test_existing_unit_scopes_and_three_lucky_seven_sparks_are_preserved():
         assert _mismatch(guard,s,t+" 7",**ctx)
         assert _mismatch(guard,s,t.replace("Seven","Saver"),**ctx)
     assert _mismatch(guard,s,t,source_path="text_data_dict.json",json_path=["172","2015611"])
-    assert _mismatch(guard,"幸运7号","Lucky Seven",source_path="text_data_dict.json",json_path=["47","201562"])
+    assert _mismatch(guard,"幸运7号","Lucky Seven",source_path="text_data_dict.json",json_path=["47","999"])

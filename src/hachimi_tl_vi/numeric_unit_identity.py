@@ -112,6 +112,8 @@ def _mission_target_matches_value(target: str, expected: int) -> bool:
 # intentionally localize Japanese number words / unit magnitude into digits.
 # Never accept this equivalence for another source, key or a different target.
 _VERIFIED_NUMERIC_SKILL_TITLES = {
+    "201561": ("豪运7号", "Super Lucky Seven"),
+    "201562": ("幸运7号", "Lucky Seven"),
     "201411": ("百万马力", "1.000.000 mã lực"),
     "201412": ("十万马力", "100.000 mã lực"),
     "103502111": ("千万马力！！！", "10.000.000 mã lực!!!"),
@@ -123,6 +125,8 @@ _VERIFIED_NUMERIC_SKILL_TITLES = {
 # Exact white 201412 Spark/factor title family only; the gold 201411
 # and unrelated category65 source with 百万马力 must not share this scope.
 _HORSEPOWER_FACTOR_KEYS = {"2014101", "2014102", "2014103"}
+
+_LUCKY_SEVEN_FACTOR_KEYS = {"2015601", "2015602", "2015603"}
 
 
 def _verified_horsepower_spark_scope(source: str, source_path: str | None, json_path: list[Any] | None) -> bool:
@@ -148,6 +152,8 @@ def _verified_skill_title_target(source: str, source_path: str | None, json_path
         return None
     if path[0] == "147" and path[1] in _HORSEPOWER_FACTOR_KEYS and source == "十万马力":
         return "100.000 mã lực"
+    if path[0] == "147" and path[1] in _LUCKY_SEVEN_FACTOR_KEYS and source == "幸运7号":
+        return "Lucky Seven"
     if path[0] != "47":
         return None
     row = _VERIFIED_NUMERIC_SKILL_TITLES.get(path[1])
