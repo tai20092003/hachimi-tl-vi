@@ -26,7 +26,9 @@ def test_aggregate_remains_automatic_but_only_validates_and_pushes_main():
     assert 'schedule:' in text and 'workflow_dispatch:' in text
     assert 'python scripts/aggregate_parallel_results.py --repo-root .' in text
     assert 'tlvi --db /tmp/tlvi-aggregate.db validate' in text and 'tlvi --db /tmp/tlvi-aggregate.db index' in text
-    assert 'git rebase origin/main && git push origin HEAD:main' in text
+    assert text.index("--validated-base") < text.index('git rebase "$remote_main"') < text.index("git push origin HEAD:main")
+    assert "git push --force" not in text
+    assert "git merge-base --is-ancestor" in text
     assert 'HEAD:release' not in text and '_parallel_release_build' not in text
     assert 'includes_android' not in text and 'includes_win' not in text
     writers=[p.name for p in (ROOT/'.github/workflows').glob('*.yml') if 'HEAD:release' in p.read_text(encoding='utf8')]

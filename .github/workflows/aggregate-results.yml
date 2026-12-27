@@ -22,67 +22,90 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Reset to latest main and fetch pinned source queue
-        shell: bash
-        run: |
-          set -euo pipefail
-          git fetch origin main
-          git checkout -B aggregate-work origin/main
-          source_ref="$(python - <<'PY'
-          import json
-          from pathlib import Path
-          state = json.loads(Path('work/parallel_state.json').read_text())
-          epoch = json.loads(Path(state['current_epoch_metadata']).read_text())
-          print(epoch['source_queue_git_commit'])
-          PY
-          )"
-          git fetch origin "$source_ref"
-      - name: Install translator tooling
-        run: python -m pip install -e "."
-      - name: Validate and aggregate completed shards
-        run: python scripts/aggregate_parallel_results.py --repo-root .
-      - name: Apply reviewed compact UI overrides
-        run: python scripts/apply_ui_overrides.py --repo-root .
-      - name: Validate Hachimi output and regenerate index
-        shell: bash
-        run: |
-          set -euo pipefail
-          tlvi --db /tmp/tlvi-aggregate.db validate
-          tlvi --db /tmp/tlvi-aggregate.db index
-      - name: Commit aggregated output
+      - name: Validate, aggregate and safely publish completed shards
         id: commit
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # aggregation_report.json is an ephemeral diagnostic generated on every
-          # run; do not let its timestamp-only churn fail the clean-tree guard.
-          rm -f work/aggregation_report.json
-          git add localized_data index.json work/parallel
-          if git diff --cached --quiet; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          git commit -m "Aggregate completed translation shards"
-          if [[ -n "$(git status --porcelain)" ]]; then
-            echo "Unexpected working tree changes before rebase:" >&2
-            git status --short >&2
-            exit 1
-          fi
-          # Review workers can commit to main every few seconds. Publication is a
-          # safe fast-forward/CAS loop: rebase onto every newly observed main and
-          # retry without force-pushing or dropping concurrent worker commits.
-          for attempt in $(seq 1 60); do
+
+          # Recompute when any validation-sensitive input moved. A fresh
+          # pass loads the exact latest source pin, policy and task evidence.
+          for validation_attempt in 1 2 3 4 5; do
             git fetch origin main
-            if git rebase origin/main && git push origin HEAD:main; then
-              echo "changed=true" >> "$GITHUB_OUTPUT"
+            git checkout -B aggregate-work origin/main
+            validated_base=$(git rev-parse HEAD)
+            set +e
+            python scripts/aggregate_publish_guard.py --repo-root . --check-serial
+            serial_rc=$?
+            set -e
+            if [[ "$serial_rc" == 3 ]]; then
+              echo "changed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            elif [[ "$serial_rc" != 0 ]]; then
+              exit "$serial_rc"
+            fi
+
+            source_ref="$(python - <<'PY'
+          import json
+          from pathlib import Path
+          state = json.loads(Path('work/parallel_state.json').read_text())
+          epoch = json.loads(Path(state['current_epoch_metadata']).read_text())
+          print(epoch['source_queue_git_commit'])
+          PY
+            )"
+            git fetch origin "$source_ref"
+            python -m pip install -e "."
+            python scripts/aggregate_parallel_results.py --repo-root .
+            python scripts/apply_ui_overrides.py --repo-root .
+            tlvi --db /tmp/tlvi-aggregate.db validate
+            tlvi --db /tmp/tlvi-aggregate.db index
+
+            # aggregation_report.json is an ephemeral diagnostic generated on
+            # every run; timestamp-only churn is not canonical inventory.
+            rm -f work/aggregation_report.json
+            git add localized_data index.json work/parallel
+            if git diff --cached --quiet; then
+              echo "changed=false" >> "$GITHUB_OUTPUT"
               exit 0
             fi
-            git rebase --abort >/dev/null 2>&1 || true
-            sleep 0.2
+            git commit -m "Aggregate completed translation shards"
+            validated_commit=$(git rev-parse HEAD)
+            if [[ -n "$(git status --porcelain)" ]]; then
+              echo "Unexpected working tree changes before rebase:" >&2
+              git status --short >&2
+              exit 1
+            fi
+
+            # Only unrelated worker evidence and README churn can be
+            # rebased across the already-validated single-parent commit.
+            for attempt in $(seq 1 60); do
+              git fetch origin main
+              remote_main=$(git rev-parse origin/main)
+              if ! python scripts/aggregate_publish_guard.py --repo-root . \
+                --validated-base "$validated_base" \
+                --validated-commit "$validated_commit" --remote-main "$remote_main"; then
+                echo "Main changed in validation-sensitive inputs; recomputing aggregate."
+                break
+              fi
+              if ! git rebase "$remote_main"; then
+                git rebase --abort >/dev/null 2>&1 || true
+                echo "Safe-path rebase conflicted; recomputing aggregate."
+                break
+              fi
+              if git push origin HEAD:main; then
+                published=$(git rev-parse HEAD)
+                git fetch origin main
+                git merge-base --is-ancestor "$published" origin/main
+                echo "changed=true" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+              sleep 0.2
+            done
+            sleep "$validation_attempt"
           done
-          echo "Failed to push aggregated output after sustained main-branch churn" >&2
+          echo "Failed to publish validated aggregate after bounded retries" >&2
           exit 1
       # Aggregation only commits validated data to main. Client publication
       # is a separate owner-approved manual release.yml action.
