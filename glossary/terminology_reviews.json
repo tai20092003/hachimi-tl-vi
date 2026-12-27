@@ -81709,6 +81709,60 @@
       ],
       "match_mode": "contains",
       "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.system.veteran_umamusume.tutorial_variant",
+      "source_zh_cn": "殿堂级赛马娘",
+      "ja": [
+        "殿堂入りウマ娘"
+      ],
+      "action": "lock",
+      "target_vi": "Veteran Umamusume",
+      "kind": "system_label",
+      "category": "system_label",
+      "note": "Official Cygames Global https://umamusume.com/news/1214/, https://umamusume.com/news/1233/ and official Japanese race-event guide https://umamusume.jp/contents/game/raceevent/?t=3 confirm trained Veteran Umamusume. Pinned e7776e4 contains exactly two alternate wording 殿堂级赛马娘, both Practice tutorial records. In 63/357 the separate generic Mã Nương mentions remain strict.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "63",
+          "357"
+        ],
+        [
+          "63",
+          "359"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.product.starting_gate_manga_title",
+      "source_zh_cn": "STARTING GATE! ―ウマ娘プリティ\\nーダービー―",
+      "ja": [
+        "STARTING GATE! ―ウマ娘プリティーダービー―"
+      ],
+      "action": "lock",
+      "target_vi": "STARTING GATE! ―Umamusume: Pretty\\nDerby―",
+      "kind": "product_title",
+      "category": "product_title",
+      "note": "Cygames Cycomi official manga series https://cycomi.com/title/51, publisher volume 5 https://e-comi.shogakukan.co.jp/books/09D087010004d0000000 and volume 6 https://e-comi.shogakukan.co.jp/books/09D087010005d0000000. Exact pinned purchase-bonus text for these two manga volumes; preserve STARTING GATE! and established official game brand Umamusume: Pretty Derby, with corresponding display line break. This is book title metadata, not a song or recording.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "64",
+          "10010"
+        ],
+        [
+          "64",
+          "10013"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
     }
   ]
 }

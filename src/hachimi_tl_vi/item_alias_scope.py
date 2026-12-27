@@ -55,6 +55,10 @@ _VERIFIED_ITEM_ALIAS_SPANS = {
     ('484', '2'): ('fc2be97313de296eaa5985168ada22f1f8537992e99d4fd740ee271400b3e446', '充满力量', ('stat.power', 'common.stat.power')),
     ('4', '105602'): ('991f25df15b800b137d278e9074713fb28b005cecb94975222133fe066c4f66b', '吉兆', ('character.symboli_kris_s', 'character.identity.1083')),
     ('5', '105602'): ('dbc094f6f2588535cbce95813d818a2cbdd914163fe3a756db4732cd4d32d98c', '吉兆', ('character.symboli_kris_s', 'character.identity.1083')),
+    ('63', '357'): ('ceacc0af68a2ea016dec56a348f870d676437adc6e47876e696a928f1600163e', '殿堂级赛马娘', ('world.umamusume', 'common.world.umamusume')),
+    ('63', '359'): ('7285ac8da19ff85684d988e821e43b3a5c4a73e67eec071b8c52e249c8cbee24', '殿堂级赛马娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10010'): ('6c364f855f5be78a98b70b577b2bba193d5490fd3f96a7177822afdf4618f78e', 'ウマ娘プリティ\\nーダービー', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10013'): ('e3ef84330b23e798370982c489537fd03d8aa3766f9baf20532ad5ea757457d1', 'ウマ娘プリティ\\nーダービー', ('world.umamusume', 'common.world.umamusume')),
 }
 
 
