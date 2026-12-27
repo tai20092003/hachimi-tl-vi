@@ -1,20 +1,21 @@
 {
   "schema_version": 2,
   "task_id": "canonical-findings-maintenance",
-  "stage": "domain_work",
-  "status": "active",
+  "stage": "ready_for_integration",
+  "status": "released",
   "claim_id": "canonical-astra62-maint-20261227-wave4-20261227062419427",
   "worker_id": "astra62-maint-wave4-20261227",
   "claimed_at": "2026-12-27T06:24:19.427Z",
-  "heartbeat_at": "2026-12-27T06:29:05.130Z",
-  "lease_expires_at": "2026-12-27T06:35:05.130Z",
+  "heartbeat_at": "2026-12-27T06:34:13.488Z",
+  "lease_expires_at": "2026-12-27T06:34:13.488Z",
   "branch": "audit/canonical-findings-wave4-20261227-062419",
   "handoff_from_claim_id": "canonical-astra62-serial-wave3-20261227060256373",
   "progress_token": "95a9095c63a2c0de8d3a4063acd80e5992817c9d",
   "progress_kind": "branch_checkpoint",
   "progress_ref": "audit/canonical-findings-wave4-20261227-062419@95a9095c63a2c0de8d3a4063acd80e5992817c9d",
-  "last_progress_at": "2026-12-27T06:29:05.130Z",
-  "completed_count": 233,
+  "last_progress_at": "2026-12-27T06:34:13.488Z",
+  "completed_count": 235,
   "partial_result_path": "glossary/canonical_findings.json",
-  "continuation": "Fresh live branch regenerated six canonical files and tested 24 targeted cases; full suite and source-corpus validation in progress. Checkpoint is durable; serial integration only after audit."
+  "continuation": "Wave4 validated branch 95a9095c63a2c0de8d3a4063acd80e5992817c9d. Full suite 960/960, targeted 24/24, 28,557 pinned character-system records audited; only explicit Wit mechanic still required. Active findings 71->69 (no reopen). Rebase/reconstruct against live main and serially validate before integration. No localized changes.",
+  "released_at": "2026-12-27T06:34:13.488Z"
 }
