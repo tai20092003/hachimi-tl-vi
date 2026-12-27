@@ -65,3 +65,49 @@ def test_released_claim_owner_marker_still_authoritative(tmp_path,monkeypatch):
     paths,target,source=fixture(tmp_path,claim_status="released")
     monkeypatch.setattr(worker,"git_show_json",lambda *_:source)
     assert worker.aggregate(tmp_path)["aggregated_entries"]==1
+
+
+def test_project_identity_tail_holds_both_shards_even_if_templates_exist(tmp_path, monkeypatch):
+    # 1645-like pinned batch: first shard all assets; second contains project
+    # identity. Completing either must never count coverage or rewrite info.
+    import copy
+    paths, target, source = fixture(tmp_path, batch=1645)
+    first = source["entries"][0]
+    asset_path = "assets/example.json"
+    entries = [{**first, "uid": f"zhcn:asset{i}", "source_path": asset_path,
+                "json_path": [str(i)]} for i in range(38)]
+    entries += [{**first, "uid": "zhcn:info-description", "source_path": "info.json",
+                 "json_path": ["description"]},
+                {**first, "uid": "zhcn:info-name", "source_path": "info.json",
+                 "json_path": ["name"]}]
+    source["entries"] = entries
+    epoch_dir = tmp_path / "work/parallel/zhcn-test"
+    prior_result = json.loads(paths["results"].read_text(encoding="utf-8"))
+    prior_marker = json.loads(paths["completed"].read_text(encoding="utf-8"))
+    prior_claim = json.loads(paths["claims"].read_text(encoding="utf-8"))
+    all_paths = []
+    for shard in (0, 1):
+        taskid = f"batch-01645-s{shard:02d}"
+        result, marker, claim = map(copy.deepcopy, (prior_result, prior_marker, prior_claim))
+        result.update(task_id=taskid, shard=shard, shard_start=20*shard,
+                      shard_end_exclusive=20*(shard+1), translated_count=20,
+                      entries=[{**e, "entry_index": i, "target_text": "Kiểm tra", "reviewed": True}
+                               for i, e in enumerate(entries[20*shard:20*(shard+1)], 20*shard)])
+        marker.update(task_id=taskid, shard=shard, entry_count=20)
+        claim.update(task_id=taskid, shard=shard)
+        for kind, obj in (("results", result), ("completed", marker), ("claims", claim)):
+            path = epoch_dir / kind / "b0016" / (taskid + ".json")
+            worker.write_json(path, obj)
+            all_paths.append(path)
+    info = tmp_path / "localized_data/info.json"
+    asset = tmp_path / "localized_data" / asset_path
+    worker.write_json(info, {"name": "Tiếng Việt (AI)", "description": "Project identity"})
+    worker.write_json(asset, {str(i): "source" for i in range(38)})
+    before = {p: p.read_bytes() for p in [*all_paths, target, info, asset]}
+    monkeypatch.setattr(worker, "git_show_json", lambda *_: source)
+    report = worker.aggregate(tmp_path)
+    assert report["aggregated_entries"] == 0
+    assert len(report["pending_tasks"]) == 2
+    assert all("project identity metadata" in item["reasons"][0] for item in report["pending_tasks"])
+    assert not list((epoch_dir / "aggregated").rglob("*.json"))
+    assert all(p.read_bytes() == raw for p, raw in before.items())

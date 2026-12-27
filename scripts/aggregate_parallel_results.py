@@ -344,6 +344,23 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
             report["invalid_tasks"].append({"task_id": marker.get("task_id"), "errors": [f"cannot load pinned source batch: {exc}"]})
             continue
 
+        # Source queue tails can contain upstream pack identity metadata.
+        # Never turn the translation target into the upstream pack's name or
+        # description. Hold every shard of that exact batch until identity
+        # entries are split by a separately reviewed source/asset migration.
+        pinned_entries = source_batch.get("entries")
+        if isinstance(pinned_entries, list) and any(
+            isinstance(entry, dict)
+            and entry.get("source_path") == "info.json"
+            and entry.get("json_path") in (["name"], ["description"])
+            for entry in pinned_entries
+        ):
+            report["pending_tasks"].append({
+                "task_id": marker.get("task_id"),
+                "reasons": ["pinned batch contains project identity metadata; explicit source/asset split required"],
+            })
+            continue
+
         operations, errors = validate_result(
             epoch=epoch,
             marker=marker,
