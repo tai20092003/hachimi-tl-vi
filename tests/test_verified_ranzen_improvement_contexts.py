@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def test_ranzen_and_improvement_all_15_exact_title_factor_records():
     g=TranslationQualityGuard(ROOT/'glossary');n=0
-    for scope,alias,target in ((RANZEN,'灿然阔步','爛然闊歩'),(IMPROVE,'精益求精','Vươn tới tầm cao mới')):
+    for scope,alias,target in ((RANZEN,'灿然阔步','Sải Bước Huy Hoàng'),(IMPROVE,'精益求精','Vươn tới tầm cao mới')):
         for path in scope['json_path_prefixes']:
             s=alias if path[0]!='172' else ('速度上限和力量上限提升 ,\\n能获得「{}」技能折扣的因子' if scope is RANZEN else '能获得「{}」技能折扣的因子').format(alias)
             t=target if path[0]!='172' else ('Tăng giới hạn Speed và Power,\\nSpark giúp giảm giá Skill 「{}」' if scope is RANZEN else 'Spark giúp giảm giá Skill 「{}」').format(target)

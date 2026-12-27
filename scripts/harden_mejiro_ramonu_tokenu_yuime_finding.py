@@ -6,17 +6,23 @@ import json
 from pathlib import Path
 from typing import Any
 
+try:
+    from scripts.owner_jp_skill_titles import apply_owner_policy, localized_title
+except ModuleNotFoundError:
+    from owner_jp_skill_titles import apply_owner_policy, localized_title
+
 ROOT = Path(__file__).resolve().parents[1]
 FINDING_ID = "cf-03735d8f77de39a1"
 SOURCE_ZH = "至死不渝的爱"
-TARGET = "解けぬ結い目"
+SOURCE_JA = "解けぬ結い目"
+TARGET = localized_title(SOURCE_ZH)
 RULE_ID = "proper_name.mejiro_ramonu_tokenu_yuime.skill110861"
 DECISION_ID = "audit.finding.mejiro-ramonu-tokenu-yuime"
 
 RULE = {
     "id": RULE_ID,
     "category": "proper_name",
-    "source_aliases": [SOURCE_ZH, TARGET],
+    "source_aliases": [SOURCE_ZH, SOURCE_JA],
     "preferred": TARGET,
     "compact": [],
     "accepted": [TARGET],
@@ -47,6 +53,8 @@ DECISION = {
     "note": "Verified Skill 110861 identity: Mejiro Ramonu [Untouchable Eden] unique Skill 解けぬ結い目.",
 }
 
+
+RULE, DECISION = apply_owner_policy(SOURCE_ZH, RULE, DECISION)
 
 def _load(path: Path, default: dict[str, Any] | None = None) -> dict[str, Any]:
     if not path.exists():

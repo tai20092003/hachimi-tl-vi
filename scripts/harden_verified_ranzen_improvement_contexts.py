@@ -13,15 +13,15 @@ IMPROVE=scope([['47','203122']]+[[c,'203120'+str(i)] for c in ('147','172') for 
 def harden(root:Path=ROOT):
     names=('canonical_findings','term_registry','ui_community_terms','terminology_reviews','characters');paths={n:root/'glossary'/(n+'.json') for n in names};data={n:json.loads(p.read_bytes()) for n,p in paths.items()};before=json.dumps(data,ensure_ascii=False,sort_keys=True)
     for name,key,idkey,pairs in (
-      ('term_registry','terms','id',( ('reviewed.skill_name.df479751559c','爛然闊歩',RANZEN),('reviewed.skill_name.63dcf4c5b075','Vươn tới tầm cao mới',IMPROVE) )),
-      ('terminology_reviews','decisions','decision_id',( ('audit.finding.skill-ranzen-kappo','爛然闊歩',RANZEN),('parallel.ctx-67f8551f77807292-v1.term-0071.13','Vươn tới tầm cao mới',IMPROVE) )),
+      ('term_registry','terms','id',( ('reviewed.skill_name.df479751559c','Sải Bước Huy Hoàng',RANZEN),('reviewed.skill_name.63dcf4c5b075','Vươn tới tầm cao mới',IMPROVE) )),
+      ('terminology_reviews','decisions','decision_id',( ('audit.finding.skill-ranzen-kappo','Sải Bước Huy Hoàng',RANZEN),('parallel.ctx-67f8551f77807292-v1.term-0071.13','Vươn tới tầm cao mới',IMPROVE) )),
     ):
         for ident,target,rule_scope in pairs:
             row=next(r for r in data[name][key] if r.get(idkey)==ident)
             if row['target_vi']!=target:raise ValueError('unexpected prior Skill target')
             row.update(rule_scope)
     r=next(r for r in data['ui_community_terms']['terms'] if r.get('id')=='skill.ranzen_kappo.preserve_japanese_title')
-    if r['preferred']!='爛然闊歩':raise ValueError('unexpected prior title')
+    if r['preferred']!='Sải Bước Huy Hoàng':raise ValueError('unexpected prior title')
     r.update(RANZEN)
     row=next(r for r in data['canonical_findings']['findings'] if r.get('finding_id')=='cf-84bac56a7f559d24')
     ev=row.get('evidence') or []

@@ -8,7 +8,7 @@ from scripts.harden_yume_no_saki_e_todoke_finding import DECISION, FINDING_ID, H
 
 
 def _finding(*, source_path: str = "text_data_dict.json") -> dict:
-    return {"finding_id": FINDING_ID, "status": "open", "source_zh_cn": SOURCE_ZH, "match_mode": "contains", "source_paths": [source_path], "key_exact": [], "json_path_prefixes": [["172"]], "suggested_targets_vi": [], "canonical_resolution": None, "review_resolution": None}
+    return {"finding_id": FINDING_ID, "status": "open", "source_zh_cn": SOURCE_ZH, "match_mode": "contains", "source_paths": [source_path], "key_exact": [], "json_path_prefixes": [["172", "10350201"]], "suggested_targets_vi": [], "canonical_resolution": None, "review_resolution": None}
 
 
 def _seed(tmp_path: Path) -> None:

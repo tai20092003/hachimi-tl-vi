@@ -25,7 +25,7 @@ def _finding(*, source_path: str = "text_data_dict.json", source: str = SOURCE_Z
         "match_mode": "contains",
         "source_paths": [source_path],
         "key_exact": [],
-        "json_path_prefixes": [],
+        "json_path_prefixes": [["172", "10570201"]],
         "suggested_targets_vi": [],
         "canonical_resolution": None,
         "review_resolution": None,
@@ -60,10 +60,11 @@ def test_hardener_resolves_ranzen_kappo_and_is_idempotent(tmp_path: Path) -> Non
     rule = next(item for item in community["terms"] if item["id"] == TERM_ID)
     assert rule["preferred"] == TARGET
     assert rule["accepted"] == [TARGET]
-    assert rule["forbidden"] == HISTORICAL_TARGETS
+    assert rule["forbidden"] == [*HISTORICAL_TARGETS, SOURCE_JA]
     assert rule["source_paths"] == ["text_data_dict.json"]
-    assert "json_path_prefixes" not in rule
-    assert rule["match_mode"] == "exact"
+    assert rule["json_path_prefixes"] == TERM["json_path_prefixes"]
+    assert len(rule["json_path_prefixes"]) == 8
+    assert rule["match_mode"] == "contains"
 
     reviews = json.loads((tmp_path / "glossary" / "terminology_reviews.json").read_text(encoding="utf-8"))
     decision = next(item for item in reviews["decisions"] if item["decision_id"] == DECISION["decision_id"])
@@ -87,14 +88,15 @@ def test_hardener_resolves_ranzen_kappo_and_is_idempotent(tmp_path: Path) -> Non
     assert active_findings(resolved_ledger) == []
 
 
-def test_rule_is_exact_and_does_not_escape_source_path(tmp_path: Path) -> None:
+def test_rule_is_item_scoped_and_does_not_escape_source_path(tmp_path: Path) -> None:
     _seed(tmp_path)
     assert harden(tmp_path) is True
 
-    # The category-172 inheritance text contains the title but is not itself
-    # the Skill title. Exact matching must leave such a broader finding open.
+    # Only the exact linked Spark keys may match a quoted title. An unrelated
+    # category-172 finding with the same phrase must remain open.
     inherited_prose = _finding(source=f"速度上限提升，能获得「{SOURCE_ZH}」技能折扣")
     inherited_prose["suggested_targets_vi"] = [TARGET]
+    inherited_prose["json_path_prefixes"] = [["172", "999999"]]
     resolved = refresh_canonical_resolutions(
         tmp_path, {"schema_version": 1, "findings": [inherited_prose]}
     )["findings"][0]

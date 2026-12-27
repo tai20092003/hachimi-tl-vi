@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from scripts.canonical_findings import refresh_canonical_resolutions
-from scripts.harden_mejiro_ramonu_tokenu_yuime_finding import DECISION, RULE, harden
+from scripts.harden_mejiro_ramonu_tokenu_yuime_finding import DECISION, RULE, TARGET, SOURCE_JA, harden
 
 
 def _seed(tmp_path: Path) -> None:
@@ -21,7 +21,7 @@ def _seed(tmp_path: Path) -> None:
         "match_mode": "contains",
         "source_paths": ["text_data_dict.json"],
         "key_exact": [],
-        "json_path_prefixes": [["172"]],
+        "json_path_prefixes": [["172", "10860201"]],
         "suggested_targets_vi": [],
         "canonical_resolution": None,
         "review_resolution": None,
@@ -36,27 +36,29 @@ def test_hardener_restores_verified_skill_identity_and_is_idempotent(tmp_path: P
 
     community = json.loads((tmp_path / "glossary" / "ui_community_terms.json").read_text(encoding="utf-8"))
     rule = next(item for item in community["terms"] if item["id"] == RULE["id"])
-    assert rule["preferred"] == "解けぬ結い目"
-    assert rule["json_path_prefixes"] == [["172"]]
+    assert rule["preferred"] == TARGET
+    assert SOURCE_JA in rule["forbidden"]
+    assert rule["json_path_prefixes"] == RULE["json_path_prefixes"]
+    assert len(rule["json_path_prefixes"])==8
     assert rule["match_mode"] == "contains"
 
     reviews = json.loads((tmp_path / "glossary" / "terminology_reviews.json").read_text(encoding="utf-8"))
     decision = next(item for item in reviews["decisions"] if item["decision_id"] == DECISION["decision_id"])
-    assert decision["target_vi"] == "解けぬ結い目"
+    assert decision["target_vi"] == TARGET
 
     findings = json.loads((tmp_path / "glossary" / "canonical_findings.json").read_text(encoding="utf-8"))
     refreshed = refresh_canonical_resolutions(tmp_path, findings)["findings"][0]
     assert refreshed["canonical_resolution"] == {
         "layer": "community",
         "term_id": RULE["id"],
-        "target_vi": "解けぬ結い目",
+        "target_vi": TARGET,
     }
 
 
-def test_rule_does_not_resolve_same_alias_outside_inheritance_category(tmp_path: Path) -> None:
+def test_rule_does_not_resolve_same_alias_outside_linked_skill_keys(tmp_path: Path) -> None:
     _seed(tmp_path)
     assert harden(tmp_path) is True
     findings = json.loads((tmp_path / "glossary" / "canonical_findings.json").read_text(encoding="utf-8"))
-    findings["findings"][0]["json_path_prefixes"] = [["147"]]
+    findings["findings"][0]["json_path_prefixes"] = [["147", "999999"]]
     refreshed = refresh_canonical_resolutions(tmp_path, findings)["findings"][0]
     assert refreshed["canonical_resolution"] is None
