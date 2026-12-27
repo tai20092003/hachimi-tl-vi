@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-from collections import Counter
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -10,7 +9,12 @@ from typing import Any
 
 from hachimi_tl_vi.term_alias_mask import mask_alias_occurrences
 from hachimi_tl_vi.dialogue_stat_scope import explicit_dialogue_stat_aliases, item_term_policy_view
-from hachimi_tl_vi.numeric_unit_identity import is_verified_unit_scope, verified_unit_equivalence
+from hachimi_tl_vi.numeric_unit_identity import (
+    existing_lucky_seven_spark_numeric_view,
+    is_verified_unit_scope,
+    numeric_token_counts,
+    verified_unit_equivalence,
+)
 
 try:
     from scripts.canonical_findings import active_findings, finding_matches_item, finding_semantic_view
@@ -19,7 +23,6 @@ except ModuleNotFoundError:
 
 # Letters/ideographs only; do not classify JP punctuation such as U+30FB middle dot as leakage.
 _CJK_RE = re.compile(r"[\u3041-\u3096\u30a1-\u30fa\u3400-\u4dbf\u4e00-\u9fff]")
-_NUMBER_RE = re.compile(r"(?<![\w{])\d+(?:\.\d+)?%?")
 
 # Only files that deterministically define the normal review policy belong in the
 # global plan snapshot. Character/speech evidence is intentionally lazy and
@@ -569,8 +572,11 @@ def semantic_guard_flags(
 ) -> list[str]:
     """Conservative semantic tripwires that only prioritize review; they never auto-rewrite text."""
     flags: list[str] = []
-    source_numbers = Counter(_NUMBER_RE.findall(source))
-    target_numbers = Counter(_NUMBER_RE.findall(target))
+    source_numbers = numeric_token_counts(source)
+    numeric_view = existing_lucky_seven_spark_numeric_view(
+        source, target, source_path=source_path, json_path=json_path,
+    )
+    target_numbers = numeric_token_counts(numeric_view)
     unit_scope = is_verified_unit_scope(
         source, source_path=source_path, json_path=json_path,
     )

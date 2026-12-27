@@ -1,22 +1,21 @@
 from __future__ import annotations
 
-from collections import Counter
-
 from .bridge_credit import normalize_verified_bridge_credit
 from .term_alias_mask import mask_alias_occurrences
 from .dialogue_stat_scope import explicit_dialogue_stat_aliases
-from .numeric_unit_identity import is_verified_unit_scope, verified_unit_equivalence
+from .numeric_unit_identity import (
+    existing_lucky_seven_spark_numeric_view,
+    is_existing_lucky_seven_spark_scope,
+    is_verified_unit_scope,
+    numeric_token_counts,
+    verified_unit_equivalence,
+)
 import json
 from pathlib import Path
 import re
 from typing import Any
 
 
-# Do not use \w here: in Python it includes CJK letters, which made a value in
-# strings such as 最多60个 disappear from the source-side comparison. We only
-# suppress numbers embedded in ASCII identifiers/placeholders while allowing
-# normal CJK-adjacent gameplay values.
-_NUMBER_RE = re.compile(r"(?<![A-Za-z0-9_{])\d+(?:\.\d+)?%?")
 _IGNORABLE_NAME_SEPARATORS = {"\u200b", "\u200c", "\u200d", "\ufeff"}
 
 
@@ -192,17 +191,13 @@ class TranslationQualityGuard:
         )
         errors.extend(bridge_credit_errors)
 
-        source_numbers = Counter(_NUMBER_RE.findall(source))
+        source_numbers = numeric_token_counts(source)
         numeric_view = target
         # These three Spark records refer to a named skill, not a quantity of
         # seven. Account for the digit already preserved by its reviewed title;
         # numbers elsewhere in the target (including an extra "7") still count.
         if (
-            source == "能获得「幸运7号」技能折扣的因子"
-            and source_path == "text_data_dict.json"
-            and tuple(map(str, json_path or [])) in {
-                ("172", "2015601"), ("172", "2015602"), ("172", "2015603")
-            }
+            is_existing_lucky_seven_spark_scope(source, source_path=source_path, json_path=json_path)
             and "「Lucky Seven」" in target
             and any(
                 term.get("id") == "reviewed.skill_name.050f95956fcc"
@@ -212,8 +207,10 @@ class TranslationQualityGuard:
                 for term in self.term_registry.get("terms", [])
             )
         ):
-            numeric_view = target.replace("「Lucky Seven」", "「7」", 1)
-        target_numbers = Counter(_NUMBER_RE.findall(numeric_view))
+            numeric_view = existing_lucky_seven_spark_numeric_view(
+                source, target, source_path=source_path, json_path=json_path,
+            )
+        target_numbers = numeric_token_counts(numeric_view)
         unit_scope = is_verified_unit_scope(
             source, source_path=source_path, json_path=json_path,
         )

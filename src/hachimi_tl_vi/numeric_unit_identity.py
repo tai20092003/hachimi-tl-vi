@@ -3,10 +3,41 @@ from __future__ import annotations
 
 import re
 import hashlib
+from collections import Counter
 from decimal import Decimal
 from typing import Any
 
 from .verified_mission67_values import CATEGORY67_SINGLE_AMOUNT
+
+# Share the original native extractor verbatim. Unicode \w incorrectly
+# hides numbers adjacent to Han characters, e.g. 最多60个.
+_NATIVE_NUMBER_RE = re.compile(r"(?<![A-Za-z0-9_{])\d+(?:\.\d+)?%?")
+
+
+def numeric_token_counts(text: str) -> Counter[str]:
+    return Counter(_NATIVE_NUMBER_RE.findall(text))
+
+
+def is_existing_lucky_seven_spark_scope(
+    source: str, *, source_path: str | None = None, json_path: list[Any] | None = None,
+) -> bool:
+    return (
+        source == "能获得「幸运7号」技能折扣的因子"
+        and source_path == "text_data_dict.json"
+        and tuple(map(str, json_path or [])) in {
+            ("172", "2015601"), ("172", "2015602"), ("172", "2015603")
+        }
+    )
+
+
+def existing_lucky_seven_spark_numeric_view(
+    source: str, target: str, *,
+    source_path: str | None = None, json_path: list[Any] | None = None,
+) -> str:
+    # Preserve exactly the three pre-existing native exceptions, not new titles.
+    if is_existing_lucky_seven_spark_scope(source, source_path=source_path, json_path=json_path):
+        return target.replace("「Lucky Seven」", "「7」", 1)
+    return target
 
 
 _TITLE = "从约15亿年前说你好"
