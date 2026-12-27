@@ -37,9 +37,9 @@ def test_all_88_exact_title_and_factor_identities_preserve_mechanics():
     ledger=json.loads((ROOT/'glossary/canonical_findings.json').read_bytes());active={r['finding_id'] for r in active_findings(ledger)}
     assert not active.intersection(fid for fids,*_ in SKILLS for fid in fids)
 
-def test_existing_approved_arrow_line_and_japanese_wedding_title_not_relocalized():
+def test_existing_approved_arrow_line_unchanged_and_owner_wedding_title_localized():
     guard=TranslationQualityGuard(ROOT/'glossary')
-    for source,path,target in (('璀璨华丽的箭线',['47','110821'],'Arrow Line rực rỡ'),('熠熠华丽的箭线',['147','10820201'],'Arrow Line rực rỡ'),('至死不渝的爱',['47','110861'],'解けぬ結い目'),('至死不渝的爱',['147','10860201'],'解けぬ結い目')):
+    for source,path,target in (('璀璨华丽的箭线',['47','110821'],'Arrow Line rực rỡ'),('熠熠华丽的箭线',['147','10820201'],'Arrow Line rực rỡ'),('至死不渝的爱',['47','110861'],'Mối Duyên Chẳng Thể Gỡ'),('至死不渝的爱',['147','10860201'],'Mối Duyên Chẳng Thể Gỡ')):
         ctx=dict(source_path='text_data_dict.json',json_path=path)
         assert not guard.validate(source,target,**ctx)
         assert guard.validate(source,'Tên khác',**ctx)

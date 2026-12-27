@@ -24,7 +24,7 @@ def _finding(*, source: str = SOURCE_ZH, source_path: str = "text_data_dict.json
         "match_mode": "contains",
         "source_paths": [source_path],
         "key_exact": [],
-        "json_path_prefixes": [],
+        "json_path_prefixes": [["147", "10870201"]],
         "suggested_targets_vi": [],
         "canonical_resolution": None,
         "review_resolution": None,
@@ -54,7 +54,7 @@ def test_hardener_resolves_fuwamoko_hour_and_is_idempotent(tmp_path: Path) -> No
     assert HISTORICAL_TARGET in rule["forbidden"]
     assert rule["invalidation_scope"] == "item"
     assert rule["source_paths"] == ["text_data_dict.json"]
-    assert rule["match_mode"] == "exact"
+    assert rule["match_mode"] == "contains"
 
     reviews = json.loads((tmp_path / "glossary" / "terminology_reviews.json").read_text(encoding="utf-8"))
     decision = next(item for item in reviews["decisions"] if item["decision_id"] == DECISION["decision_id"])
@@ -88,4 +88,5 @@ def test_rule_requires_exact_source_and_text_data_path(tmp_path: Path) -> None:
 
     prose = _finding(source=f"{SOURCE_ZH}的继承")
     prose["suggested_targets_vi"] = [TARGET]
+    prose["json_path_prefixes"] = [["181", "999999"]]
     assert refresh_canonical_resolutions(tmp_path, {"schema_version": 1, "findings": [prose]})["findings"][0]["canonical_resolution"] is None

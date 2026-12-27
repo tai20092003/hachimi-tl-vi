@@ -122,6 +122,14 @@ _VERIFIED_NUMERIC_SKILL_TITLES = {
 }
 
 
+# Publisher's Global brand LOVE☆4EVER uses 4 as "for", not a quantity.
+# Exact pinned full-name/title pair only; no new digit in other strings.
+_VERIFIED_NUMERIC_COSTUME_TITLES = {
+    ("4", "104601"): ("[绝对☆LOVE]醒目飞鹰", "[LOVE☆4EVER] Smart Falcon"),
+    ("5", "104601"): ("[绝对☆LOVE]", "[LOVE☆4EVER]"),
+}
+
+
 # Exact white 201412 Spark/factor title family only; the gold 201411
 # and unrelated category65 source with 百万马力 must not share this scope.
 _HORSEPOWER_FACTOR_KEYS = {"2014101", "2014102", "2014103"}
@@ -154,6 +162,9 @@ def _verified_skill_title_target(source: str, source_path: str | None, json_path
         return "100.000 mã lực"
     if path[0] == "147" and path[1] in _LUCKY_SEVEN_FACTOR_KEYS and source == "幸运7号":
         return "Lucky Seven"
+    costume = _VERIFIED_NUMERIC_COSTUME_TITLES.get(path)
+    if costume is not None and source == costume[0]:
+        return costume[1]
     if path[0] != "47":
         return None
     row = _VERIFIED_NUMERIC_SKILL_TITLES.get(path[1])

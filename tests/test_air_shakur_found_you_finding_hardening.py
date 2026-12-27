@@ -8,6 +8,7 @@ from scripts.harden_air_shakur_found_you_finding import (
     FINDING_ID,
     HISTORICAL_TARGET,
     PATH_PREFIX,
+    PATH_PREFIXES,
     RULE,
     SOURCE_JA,
     SOURCE_ZH,
@@ -53,7 +54,8 @@ def test_hardener_locks_original_jp_english_title_and_is_idempotent(tmp_path: Pa
     assert rule["accepted"] == [TARGET]
     assert HISTORICAL_TARGET in rule["forbidden"]
     assert rule["source_paths"] == ["text_data_dict.json"]
-    assert rule["json_path_prefixes"] == [PATH_PREFIX]
+    assert rule["json_path_prefixes"] == PATH_PREFIXES
+    assert len(PATH_PREFIXES) == 8
     assert rule["match_mode"] == "contains"
 
     reviews = json.loads((tmp_path / "glossary" / "terminology_reviews.json").read_text(encoding="utf-8"))
@@ -79,7 +81,7 @@ def test_hardener_locks_original_jp_english_title_and_is_idempotent(tmp_path: Pa
     assert active_findings(resolved_ledger) == []
 
 
-def test_rule_is_narrow_to_inheritance_category_and_rejects_old_calque(tmp_path: Path) -> None:
+def test_rule_is_narrow_to_eight_exact_title_keys_and_rejects_old_calque(tmp_path: Path) -> None:
     _seed(tmp_path)
     assert harden(tmp_path) is True
     assert TARGET != HISTORICAL_TARGET
@@ -88,6 +90,10 @@ def test_rule_is_narrow_to_inheritance_category_and_rejects_old_calque(tmp_path:
     wrong_path["suggested_targets_vi"] = [TARGET]
     assert refresh_canonical_resolutions(tmp_path, {"schema_version": 1, "findings": [wrong_path]})["findings"][0]["canonical_resolution"] is None
 
+    unknown_factor = _finding(prefix=["172", "999"])
+    unknown_factor["suggested_targets_vi"] = [TARGET]
+    assert refresh_canonical_resolutions(tmp_path, {"schema_version": 1, "findings": [unknown_factor]})["findings"][0]["canonical_resolution"] is None
+
     wrong_prefix = _finding(prefix=["6"])
     wrong_prefix["suggested_targets_vi"] = [TARGET]
     assert refresh_canonical_resolutions(tmp_path, {"schema_version": 1, "findings": [wrong_prefix]})["findings"][0]["canonical_resolution"] is None
@@ -95,3 +101,18 @@ def test_rule_is_narrow_to_inheritance_category_and_rejects_old_calque(tmp_path:
     prose = _finding(source="Skill khác ...抓到你了。 nhưng ngoài phạm vi", prefix=["6"])
     prose["suggested_targets_vi"] = [TARGET]
     assert refresh_canonical_resolutions(tmp_path, {"schema_version": 1, "findings": [prose]})["findings"][0]["canonical_resolution"] is None
+
+
+def test_legacy_replay_upgrades_previous_registry_and_review_scope_together(tmp_path: Path) -> None:
+    _seed(tmp_path)
+    registry=tmp_path/"glossary/term_registry.json"
+    registry.write_text(json.dumps({"terms":[{
+        "id":"reviewed.skill_name.e8258913f1f0","locked":True,"target_vi":TARGET,
+        "zh_cn":[SOURCE_ZH],"source_paths":["text_data_dict.json"],"json_path_prefixes":[["172"]],
+        "match_mode":"contains",
+    }]}),encoding="utf8")
+    assert harden(tmp_path)
+    term=json.loads(registry.read_text())["terms"][0]
+    decision=json.loads((tmp_path/"glossary/terminology_reviews.json").read_text())["decisions"][0]
+    assert term["json_path_prefixes"]==decision["json_path_prefixes"]==PATH_PREFIXES
+    assert not harden(tmp_path)

@@ -6,11 +6,16 @@ import json
 from pathlib import Path
 from typing import Any
 
+try:
+    from scripts.owner_jp_skill_titles import apply_owner_policy, localized_title
+except ModuleNotFoundError:
+    from owner_jp_skill_titles import apply_owner_policy, localized_title
+
 ROOT = Path(__file__).resolve().parents[1]
 FINDING_ID = "cf-59246d563b15dad8"
 SOURCE_ZH = "世代变革者"
 SOURCE_JA = "時代を変える者"
-TARGET = SOURCE_JA
+TARGET = localized_title(SOURCE_ZH)
 HISTORICAL_TARGETS = ["Người cải cách thế hệ", "Người thay đổi thế hệ"]
 TERM_ID = "skill.jidai_wo_kaeru_mono.preserve_japanese_title"
 
@@ -53,6 +58,8 @@ DECISION = {
     ),
 }
 
+
+TERM, DECISION = apply_owner_policy(SOURCE_ZH, TERM, DECISION)
 
 def _load(path: Path, default: dict[str, Any] | None = None) -> dict[str, Any]:
     if not path.exists():

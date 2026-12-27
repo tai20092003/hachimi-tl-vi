@@ -24,7 +24,7 @@ def _finding(*, source: str = SOURCE_ZH, source_path: str = "text_data_dict.json
         "match_mode": "contains",
         "source_paths": [source_path],
         "key_exact": [],
-        "json_path_prefixes": [],
+        "json_path_prefixes": [["172", "10690201"]],
         "suggested_targets_vi": [],
         "canonical_resolution": None,
         "review_resolution": None,

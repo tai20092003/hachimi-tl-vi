@@ -25,7 +25,7 @@ def _finding(*, source_path: str = "text_data_dict.json", prefix: list[list[str]
         "match_mode": "exact",
         "source_paths": [source_path],
         "key_exact": [],
-        "json_path_prefixes": prefix if prefix is not None else [["147"]],
+        "json_path_prefixes": prefix if prefix is not None else [["147", "2103501"]],
         "suggested_targets_vi": [],
         "canonical_resolution": None,
         "review_resolution": None,
@@ -55,10 +55,11 @@ def test_hardener_resolves_jidai_wo_kaeru_mono_and_is_idempotent(tmp_path: Path)
     rule = next(item for item in community["terms"] if item["id"] == TERM_ID)
     assert rule["preferred"] == TARGET
     assert rule["accepted"] == [TARGET]
-    assert rule["forbidden"] == HISTORICAL_TARGETS
+    assert rule["forbidden"] == [*HISTORICAL_TARGETS, SOURCE_JA]
     assert rule["source_paths"] == ["text_data_dict.json"]
-    assert rule["json_path_prefixes"] == [["147"]]
-    assert rule["match_mode"] == "exact"
+    assert rule["json_path_prefixes"] == TERM["json_path_prefixes"]
+    assert len(rule["json_path_prefixes"]) == 7
+    assert rule["match_mode"] == "contains"
 
     reviews = json.loads((tmp_path / "glossary" / "terminology_reviews.json").read_text(encoding="utf-8"))
     decision = next(item for item in reviews["decisions"] if item["decision_id"] == DECISION["decision_id"])
@@ -82,11 +83,11 @@ def test_hardener_resolves_jidai_wo_kaeru_mono_and_is_idempotent(tmp_path: Path)
     assert active_findings(resolved_ledger) == []
 
 
-def test_rule_does_not_escape_skill_title_category_or_source_file(tmp_path: Path) -> None:
+def test_rule_does_not_escape_linked_skill_keys_or_source_file(tmp_path: Path) -> None:
     _seed(tmp_path)
     assert harden(tmp_path) is True
 
-    wrong_category = _finding(prefix=[["172"]])
+    wrong_category = _finding(prefix=[["172", "999999"]])
     wrong_category["suggested_targets_vi"] = [TARGET]
     resolved = refresh_canonical_resolutions(tmp_path, {"schema_version": 1, "findings": [wrong_category]})["findings"][0]
     assert resolved["canonical_resolution"] is None

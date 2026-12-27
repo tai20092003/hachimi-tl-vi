@@ -1,16 +1,21 @@
 from __future__ import annotations
 
-"""Canonicalize pinned Skill 101311: JP ひらめき☆ランディング / zh-CN 闪光☆着陆."""
+"""Canonicalize pinned Skill 100241/900241: JP ひらめき☆ランディング / zh-CN 闪光☆着陆."""
 
 import json
 from pathlib import Path
 from typing import Any
 
+try:
+    from scripts.owner_jp_skill_titles import apply_owner_policy, localized_title
+except ModuleNotFoundError:
+    from owner_jp_skill_titles import apply_owner_policy, localized_title
+
 ROOT = Path(__file__).resolve().parents[1]
 FINDING_ID = "cf-ad9a0e684ca4b05b"
 SOURCE_ZH = "闪光☆着陆"
 SOURCE_JA = "ひらめき☆ランディング"
-TARGET = SOURCE_JA
+TARGET = localized_title(SOURCE_ZH)
 HISTORICAL_TARGET = "Tia sáng☆Hạ cánh"
 
 RULE = {
@@ -26,7 +31,7 @@ RULE = {
     "source_paths": ["text_data_dict.json"],
     "match_mode": "exact",
     "basis": (
-        "Pinned curation verifies locator 101311 as Japanese ひらめき☆ランディング. "
+        "Pinned curation verifies locator 100241/900241 as Japanese ひらめき☆ランディング. "
         "The current Vietnamese text is a semantic back-translation of the zh-CN bridge and does not "
         "preserve the verified named-Skill identity. Keep the exact Japanese display title, including ☆, "
         "consistent with the repository's preservation treatment for stylized unique Skill names."
@@ -45,11 +50,13 @@ DECISION = {
     "source_paths": ["text_data_dict.json"],
     "match_mode": "exact",
     "note": (
-        "Pinned locator 101311 verifies the Japanese unique Skill title ひらめき☆ランディング. "
+        "Pinned locator 100241/900241 verifies the Japanese unique Skill title ひらめき☆ランディング. "
         "Lock the exact JP title rather than the historical zh-CN-derived calque."
     ),
 }
 
+
+RULE, DECISION = apply_owner_policy(SOURCE_ZH, RULE, DECISION)
 
 def _load(path: Path, default: dict[str, Any]) -> dict[str, Any]:
     if not path.exists():

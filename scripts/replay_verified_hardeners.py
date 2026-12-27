@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 ORDER = (
+    "harden_verified_owner_jp_skill_titles",
     "harden_verified_title_metadata",
     "harden_verified_individual_skill_titles",
     "harden_verified_narrative_and_achievement_context",
@@ -50,6 +51,13 @@ ORDER = (
     "harden_verified_kitasan_vanguard_scope",
     "harden_verified_runner_horsepower",
     "harden_verified_lucky_seven_titles",
+    "harden_verified_sympathy_found_you",
+    "harden_verified_global_costume_titles",
+    "harden_verified_skill_pair_consistency",
+    "harden_verified_tutorial_veteran_manga",
+    "harden_verified_promo_brand_spark_scope",
+    "harden_verified_linked_skill_titles",
+    "harden_verified_race_mechanics",
 )
 COMPILE_AFTER: frozenset[str] = frozenset({
     "harden_verified_jp_skill_identity",
@@ -58,6 +66,13 @@ COMPILE_AFTER: frozenset[str] = frozenset({
     "harden_verified_kitasan_vanguard_scope",
     "harden_verified_runner_horsepower",
     "harden_verified_lucky_seven_titles",
+    "harden_verified_sympathy_found_you",
+    "harden_verified_global_costume_titles",
+    "harden_verified_skill_pair_consistency",
+    "harden_verified_tutorial_veteran_manga",
+    "harden_verified_promo_brand_spark_scope",
+    "harden_verified_linked_skill_titles",
+    "harden_verified_race_mechanics",
 })
 REVIEW_PATH = Path("glossary/terminology_reviews.json")
 
