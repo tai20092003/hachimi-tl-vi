@@ -177,7 +177,27 @@ class TranslationQualityGuard:
         target = str(target)
 
         source_numbers = Counter(_NUMBER_RE.findall(source))
-        target_numbers = Counter(_NUMBER_RE.findall(target))
+        numeric_view = target
+        # These three Spark records refer to a named skill, not a quantity of
+        # seven. Account for the digit already preserved by its reviewed title;
+        # numbers elsewhere in the target (including an extra "7") still count.
+        if (
+            source == "能获得「幸运7号」技能折扣的因子"
+            and source_path == "text_data_dict.json"
+            and tuple(map(str, json_path or [])) in {
+                ("172", "2015601"), ("172", "2015602"), ("172", "2015603")
+            }
+            and "「Lucky Seven」" in target
+            and any(
+                term.get("id") == "reviewed.skill_name.050f95956fcc"
+                and term.get("locked")
+                and term.get("target_vi") == "Lucky Seven"
+                and "幸运7号" in _strings(term.get("zh_cn"))
+                for term in self.term_registry.get("terms", [])
+            )
+        ):
+            numeric_view = target.replace("「Lucky Seven」", "「7」", 1)
+        target_numbers = Counter(_NUMBER_RE.findall(numeric_view))
         if source_numbers != target_numbers:
             errors.append("numeric_token_mismatch")
 
