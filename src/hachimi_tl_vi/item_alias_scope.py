@@ -9,6 +9,8 @@ from __future__ import annotations
 import hashlib
 from typing import Any
 
+from .verified_mecha_alias_scope import verified_mecha_alias_spans
+
 _VERIFIED_ITEM_ALIAS_SPANS = {
     ('48', '10071'): ('c4f47551096c00a4eab46568f70391d450f2cdec61f285379fe4021cd894bb7b', '长距离冲刺', ('distance.long', 'common.distance.long')),
     ('48', '10091'): ('5159bc7c73dc7243415e3f78030362cfd7827c05ebc38e8b7781df2f7736d226', '成为第一的力量', ('stat.power', 'common.stat.power')),
@@ -99,6 +101,9 @@ def verified_item_alias_spans(
     source: str, term_id: str, *,
     source_path: str | None = None, json_path: list[Any] | None = None,
 ) -> tuple[str, ...]:
+    mecha_spans = verified_mecha_alias_spans(source, term_id, source_path=source_path, json_path=json_path)
+    if mecha_spans:
+        return mecha_spans
     path = tuple(map(str, json_path or []))
     if source_path != "text_data_dict.json" or len(path) != 2:
         return ()

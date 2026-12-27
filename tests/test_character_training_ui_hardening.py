@@ -203,12 +203,14 @@ def test_track_is_scoped_to_proven_room_match_ui(tmp_path: Path) -> None:
 def test_generic_world_umamusume_uses_ma_nuong_but_brand_is_excluded() -> None:
     community = load_community_terms(REPO_ROOT)
     generic = community_term_matches(
-        "SingleModeScenarioMecha194045",
-        "机械赛马娘详情",
-        "Chi tiết Mã Nương Mecha",
+        # Real generic opponent UI context from the pinned source. The former
+        # Mecha detail sample is now a primary-evidence named robot exception.
+        "ChallengeMatch408015",
+        "对手赛马娘信息",
+        "Thông tin Mã Nương đối thủ",
         community,
         source_path="localize_dict.json",
-        json_path=["SingleModeScenarioMecha194045"],
+        json_path=["ChallengeMatch408015"],
     )
     record = _by_id(generic, "common.world.umamusume")
     assert record["accepted_present"] is True
@@ -223,6 +225,13 @@ def test_generic_world_umamusume_uses_ma_nuong_but_brand_is_excluded() -> None:
         json_path=["Title"],
     )
     assert "common.world.umamusume" not in _ids(brand)
+
+    mecha = community_term_matches(
+        "SingleModeScenarioMecha194045", "机械赛马娘详情", "Chi tiết Mecha Umamusume",
+        community, source_path="localize_dict.json", json_path=["SingleModeScenarioMecha194045"],
+    )
+    assert "common.world.umamusume" not in _ids(mecha)
+    assert _by_id(mecha, "scenario.mecha.named_identity")["accepted_present"] is True
 
 
 def test_scoped_career_labels_do_not_match_prose_or_wrong_keys(tmp_path: Path) -> None:

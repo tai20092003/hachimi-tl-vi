@@ -116,12 +116,14 @@ def test_generic_umamusume_still_uses_world_term_after_trainee_exclusion(tmp_pat
     root = _seed_with_world_term(tmp_path)
     community = load_community_terms(root)
     matches = community_term_matches(
-        "SingleModeScenarioMecha194045",
-        "机械赛马娘详情",
-        "Chi tiết Mã Nương Mecha",
+        # Real generic opponent UI context from the pinned source. The former
+        # Mecha detail sample is now a primary-evidence named robot exception.
+        "ChallengeMatch408015",
+        "对手赛马娘信息",
+        "Thông tin Mã Nương đối thủ",
         community,
         source_path="localize_dict.json",
-        json_path=["SingleModeScenarioMecha194045"],
+        json_path=["ChallengeMatch408015"],
     )
     assert "common.world.umamusume" in _ids(matches)
 
