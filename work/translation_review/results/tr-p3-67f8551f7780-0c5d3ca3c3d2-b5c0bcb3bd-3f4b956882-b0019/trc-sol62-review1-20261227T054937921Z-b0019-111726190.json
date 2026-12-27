@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "plan_id": "tr-p3-67f8551f7780-0c5d3ca3c3d2-b5c0bcb3bd-3f4b956882",
   "batch_id": "tr-p3-67f8551f7780-0c5d3ca3c3d2-b5c0bcb3bd-3f4b956882-b0019",
   "claim_id": "trc-sol62-review1-20261227T054937921Z-b0019-111726190",
   "worker_id": "sol62-review1-20261227T054937921Z",
-  "reviewed_at": "2026-12-27T11:18:14.861Z",
-  "completed_count": 15,
+  "reviewed_at": "2026-12-27T11:18:33.507Z",
+  "completed_count": 20,
   "decisions": [
     {
       "uid": "zhcn:a43ff0016dc1bd79168c78c3",
@@ -161,6 +161,59 @@
       "item_context_sha256": "4a46f58513e575ce268d90c1f05779dca1304867f3c97fa5b0e96e00d2cdede0",
       "action": "keep",
       "reason": "Nội dung và thuật ngữ đúng nguồn, độ dài phù hợp UI. Giữ bản dịch đang có.",
+      "terminology_basis": "Nguồn CN, ngữ cảnh UI và khóa/term cộng đồng hiện tại; bảo toàn tag, placeholder và newline.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ccfe8c61fc15e4e1e0666cf8",
+      "source_fingerprint": "522e2b400d7deacf36e850ce86dd31ad8e80bb58d3e38d43dd8cf458c84664f8",
+      "current_fingerprint": "c6b0c6674fb73bf55e1424a4065e43749d68e4a9ef13d3261b9d6c5e06d98d69",
+      "item_context_sha256": "4a46f58513e575ce268d90c1f05779dca1304867f3c97fa5b0e96e00d2cdede0",
+      "action": "keep",
+      "reason": "Nội dung và thuật ngữ đúng nguồn, độ dài phù hợp UI. Giữ bản dịch đang có.",
+      "terminology_basis": "Nguồn CN, ngữ cảnh UI và khóa/term cộng đồng hiện tại; bảo toàn tag, placeholder và newline.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1071361ea6e86c85eb31d842",
+      "source_fingerprint": "f9ced3915863f11d9a682db76de90e52ec07c908f16f1459737ba825a2ba31f2",
+      "current_fingerprint": "6db295e97d9a64da3a8d428b91e2ed10fbb4ba97136292a4927f73d2047ea01f",
+      "item_context_sha256": "ecd6bbd70d630f92e83b1f61845aee5faf40a4669bcaf358b194c4cbc31933f1",
+      "action": "keep",
+      "reason": "Nội dung và thuật ngữ đúng nguồn, độ dài phù hợp UI. Giữ bản dịch đang có.",
+      "terminology_basis": "Nguồn CN, ngữ cảnh UI và khóa/term cộng đồng hiện tại; bảo toàn tag, placeholder và newline.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:57e7ffd6c9620f3f7226d07b",
+      "source_fingerprint": "a46918cac50e1463cd37591d4e35cc7f375b58d0950649e4a29a6684cbe167dc",
+      "current_fingerprint": "fb18edaf58b8ea41f4102f47a9911b43d6fcc6624eacb1c7f489b29076927e5d",
+      "item_context_sha256": "ab19200fb5596a10bc47a2ec4dbc15305f0e432fd81e05cf468122c8026d139e",
+      "action": "revise",
+      "proposed_text": "Thêm Veteran Umamusume đã chọn vào mục yêu thích\nBạn có chắc không?",
+      "reason": "Áp dụng thuật ngữ bắt buộc đúng ngữ cảnh, giữ cấu trúc nguồn.",
+      "terminology_basis": "Nguồn CN, ngữ cảnh UI và khóa/term cộng đồng hiện tại; bảo toàn tag, placeholder và newline.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d4cde4a871b2a834cdd9d305",
+      "source_fingerprint": "8e389f773472fb24a641dbccbc209dbafe99fd9c6c31df69580efbdf3d38bbe3",
+      "current_fingerprint": "60dcd96e710460c0b9ad8e54da12a09c46ea77d4189b5d1926dc066dea58b38d",
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3",
+      "action": "revise",
+      "proposed_text": "Chọn Mã Nương muốn đánh dấu yêu thích",
+      "reason": "Chỉnh câu tự nhiên, súc tích hơn, giữ đúng hành vi/ý nguồn và cấu trúc UI.",
+      "terminology_basis": "Nguồn CN, ngữ cảnh UI và khóa/term cộng đồng hiện tại; bảo toàn tag, placeholder và newline.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:24f3c87ecc54f1a601aca005",
+      "source_fingerprint": "f9c09dff2a434147d6f1150a3d21b3104a81755a650e7af23690ad7caad8b2bb",
+      "current_fingerprint": "82064e46f6e02737d482276dd15317f3d55ee9cc9cc4458e4c8efe359869ee13",
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3",
+      "action": "revise",
+      "proposed_text": "Chọn Mã Nương muốn thêm vào mục yêu thích",
+      "reason": "Chỉnh câu tự nhiên, súc tích hơn, giữ đúng hành vi/ý nguồn và cấu trúc UI.",
       "terminology_basis": "Nguồn CN, ngữ cảnh UI và khóa/term cộng đồng hiện tại; bảo toàn tag, placeholder và newline.",
       "confidence": "high"
     }
