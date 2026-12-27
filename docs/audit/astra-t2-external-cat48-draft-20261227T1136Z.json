@@ -1,0 +1,3115 @@
+{
+  "schema_version": 1,
+  "status": "independent_review_draft_not_imported",
+  "import_allowed": false,
+  "purpose": "Auditor-only evidence for nonlegacy external raw Claude tasks. No authority to aggregate or import this branch. Re-read exact current source/result/completion and current guard before any later authorized import.",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "total_shards": 8,
+  "total_rows": 160,
+  "items": [
+    {
+      "filename": "external-review-batch-00927-s02.json",
+      "local_file_sha256": "60960bda5cc671ef72b51a4eb32d0aad092c2e9652d7f8f818849de88f9c071f",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00927-s02",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "ae9c886aa19649bae57a6f7f8f20b023c83ebc92",
+        "external_result_blob_sha": "8ea4b76dfa03dd7b94b7b87ea994d16cac3b0c67",
+        "external_completion_blob_sha": "3a022a95a739ae2032ba8ecebbd6876d4d02a086",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00927-s02",
+          "batch": 927,
+          "shard": 2,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00927-s02.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:16:58.978421Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:23:15.855Z",
+        "raw_qa": {
+          "chunk_id": "e781bb",
+          "wall_time_seconds": 0.554851162,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00927-s02: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "6d6a28",
+          "wall_time_seconds": 0.454137717,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00927-s02: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 40,
+            "uid": "zhcn:a61886417734991e967c1a6d",
+            "json_path": [
+              "48",
+              "109401221"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "cd8fa4e31cb03eb2db2f7426f6ce4d258de377afe7d6311a2f3c6d58a2ba7f8b",
+            "source_text": "比赛终盘初段大幅向前突进\\n＜中距离＞",
+            "decision": "revise",
+            "original_target": "Đầu chặng cuối Cuộc đua lao mạnh về phía trước\\n＜Medium＞",
+            "candidate_target": "Lao mạnh về phía trước ở đầu chặng cuối cuộc đua\\n＜Medium＞",
+            "reason": "Improve natural action-first phrasing; preserve early final-phase timing and large forward surge.",
+            "original_target_sha256": "975b0c7539a320c09d01c3ac3c9ae8226ebb12737311f3505907f876ed2853c7",
+            "candidate_target_sha256": "7888d684475bca1dfe103939aba7dbfcdb6bf74c76e5a6f287bed507771b7fe8"
+          },
+          {
+            "entry_index": 41,
+            "uid": "zhcn:356934613e32efc709056616",
+            "json_path": [
+              "48",
+              "109402111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "764737074a63f31101d640c015f631be97aa1f6275d95daab5160e919ce08dee",
+            "source_text": "比赛中盘向前突进，此外\n若发动技能时处于中间集团，则包含自身在内\n的一名队友速度提升\n＜居中・中距离＞",
+            "decision": "revise",
+            "original_target": "Giữa Cuộc đua lao về phía trước, ngoài ra\nnếu khi phát động Skill đang ở nhóm giữa, thì Speed của một đồng đội\nkể cả bản thân sẽ tăng\n＜Late Surger・Medium＞",
+            "candidate_target": "Lao về phía trước ở chặng giữa cuộc đua; ngoài ra,\nnếu ở nhóm giữa khi kích hoạt Skill, Speed của một\nđồng đội (có thể là bản thân) tăng\n＜Late Surger・Medium＞",
+            "reason": "Clarify self is included in the eligible teammate pool, not an extra teammate; avoid calque `phát động`.",
+            "original_target_sha256": "7bf1a8a19fc3f25fd5298d3ea49095e956fcaa28d240588b3936503488f2f1a8",
+            "candidate_target_sha256": "77d0243be326cdd5dc18c8c01b2164732eec5a63cc87424b8427b84900b75294"
+          },
+          {
+            "entry_index": 42,
+            "uid": "zhcn:58dc84b8e26c07da77adcb9f",
+            "json_path": [
+              "48",
+              "109402211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e5ea98f522f4233ed6784f9e456b9963ef5e99e9710106877eee891eb98d7451",
+            "source_text": "最终直线上位于第2名以后且距离领头\n4马身以内时极大幅度向前突进\n若比赛中盘曾发生切磋\n则超极大幅度向前突进＜居中・中距离＞",
+            "decision": "revise",
+            "original_target": "Trên đường thẳng cuối, khi ở hạng 2 trở xuống và cách người dẫn đầu\ntrong 4 thân thì lao cực mạnh về phía trước\nnếu giữa Cuộc đua từng so kè\nthì lao về phía trước mạnh vượt bậc＜Late Surger・Medium＞",
+            "candidate_target": "Nếu từ hạng 2 trở xuống và cách vị trí dẫn đầu không quá\n4 thân trên đoạn thẳng cuối, lao rất mạnh về phía trước;\nnếu từng tranh vị trí ở chặng giữa cuộc đua,\nlao cực mạnh về phía trước＜Late Surger・Medium＞",
+            "reason": "Clarify 4-length bound and distinguish two surge tiers; keep rank and midrace challenge condition.",
+            "original_target_sha256": "befa8518a7e01840fcbdfffbf51d94a655e5519e74731953d96fa864d88874df",
+            "candidate_target_sha256": "cc8c9b658bfb3b798cee7e4442585f248577e97dc4ec8c531adc6745dbdc0a15"
+          },
+          {
+            "entry_index": 43,
+            "uid": "zhcn:7b8d3c045781838e7ef9f7fa",
+            "json_path": [
+              "48",
+              "109501111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "195445c2991f3e40fb37ce28f6308af1ab77b5d3b3b4a980077adcc6e7ada6b3",
+            "source_text": "在比赛中盘的一段时间内速度会提升\\n＜作战·先行＞",
+            "decision": "revise",
+            "original_target": "Trong một khoảng thời gian giữa Cuộc đua, Speed sẽ tăng\\n＜Pace Chaser＞",
+            "candidate_target": "Speed tăng trong một khoảng thời gian ở chặng giữa cuộc đua\\n＜Style·Pace Chaser＞",
+            "reason": "Restore explicit source 作战 style label with original middle dot; raw omits category label.",
+            "original_target_sha256": "6b167c8893f6169b8ff4813c31d6f5b5a227b3c5326896162c7daaaad34c46ea",
+            "candidate_target_sha256": "37fc1cc3d502917fb1215bf59461c528f52babe44c00a57d9237f1929139c54f"
+          },
+          {
+            "entry_index": 44,
+            "uid": "zhcn:d5f03c1813a173bf23a6213a",
+            "json_path": [
+              "48",
+              "109501211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6d188bc4e2b24e9752607111436da52a9b3f602d8b4c0f993640a6fb99625940",
+            "source_text": "在比赛中盘的一段时间内速度会提升\\n＜先行·短距离＞",
+            "decision": "revise",
+            "original_target": "Trong một khoảng thời gian giữa Cuộc đua, Speed sẽ tăng\\n＜Pace Chaser・Sprint＞",
+            "candidate_target": "Speed tăng trong một khoảng thời gian ở chặng giữa cuộc đua\\n＜Pace Chaser·Sprint＞",
+            "reason": "Preserve source literal middle dot · between typed Pace Chaser/Sprint restrictions; natural phrasing.",
+            "original_target_sha256": "91d36feb701e7e2cf59466a416bd041a1d5a9bebd65a020c33a56f70ba8784fe",
+            "candidate_target_sha256": "44ddd4f4a3c32fda099c2cb485eb52f54c18697e6f9e6c210e96b017ae124427"
+          },
+          {
+            "entry_index": 45,
+            "uid": "zhcn:a908b70fe85b5133add11fd4",
+            "json_path": [
+              "48",
+              "109601111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c10a50d09206b2d5221244ace42de693c81aa66640803d07e5c1e0bf38a7ea93",
+            "source_text": "比赛中盘,在中间集团竞争时\\n少量恢复体力\\n并大幅提升速度＜中距离＞",
+            "decision": "revise",
+            "original_target": "Giữa Cuộc đua, khi tranh đua trong nhóm giữa\\nhồi phục nhẹ Stamina\\nvà Speed tăng mạnh＜Medium＞",
+            "candidate_target": "Khi tranh vị trí trong nhóm giữa vào chặng giữa cuộc đua,\\nhồi một ít Stamina\\nvà Speed tăng mạnh＜Medium＞",
+            "reason": "Clarify competition in middle group during midrace; retain small Stamina recovery and strong Speed gain.",
+            "original_target_sha256": "ae63c6c45b35ae8046f66c9abd8caed6f2d5e5b79ce30ca6e51a683b5219b4c4",
+            "candidate_target_sha256": "1d282c80ad9264d6882745ee1c0936ae7e356a904409c656a9b381ce238592b0"
+          },
+          {
+            "entry_index": 46,
+            "uid": "zhcn:2e20a4588334a524b747a366",
+            "json_path": [
+              "48",
+              "109601211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "647231218f504ba630b4a9cd974e778fdd5c0884fd333fb8b3b2d051c83523d4",
+            "source_text": "比赛后半段大幅向前突进＜作战・居中＞",
+            "decision": "revise",
+            "original_target": "Nửa sau Cuộc đua lao mạnh về phía trước＜Late Surger＞",
+            "candidate_target": "Lao mạnh về phía trước ở nửa sau cuộc đua＜Style・Late Surger＞",
+            "reason": "Restore explicit 作战 Style label and exact delimiter before Late Surger; raw omits label.",
+            "original_target_sha256": "e4906abc8392b8c897816ad7c74358487e5bee107f09396fd4f0f9ac9e3d7ee8",
+            "candidate_target_sha256": "d0c276d3f4d52cd072ee9ebae3b0b617e9d2c5a69eb07202dbeb91f59efad35e"
+          },
+          {
+            "entry_index": 47,
+            "uid": "zhcn:43928044c83c19ae9c0ce427",
+            "json_path": [
+              "48",
+              "109701111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "bb2f72176c821e16caea9d5bcc8a622f24b2bdc0dbf8a62a9f59833f31993796",
+            "source_text": "发动「冲动」技能的情况下\\n在最终弯道之前的第3弯道\\n极大幅向前突进＜英里/中距离＞",
+            "decision": "revise",
+            "original_target": "Trong trường hợp đã phát động Skill 「Bốc đồng」\\ntại khúc cua thứ 3 trước khúc cua cuối\\nlao cực mạnh về phía trước＜Mile/Medium＞",
+            "candidate_target": "Nếu đã kích hoạt Skill 「Tâm Tình Sục Sôi」,\\nở khúc cua thứ 3 trước khúc cua cuối,\\nlao rất mạnh về phía trước＜Mile/Medium＞",
+            "reason": "Correct quoted prerequisite to exact skill ID202962 `Tâm Tình Sục Sôi` (not ID203781 Bốc Đồng); prior lane title actual marker aa557394, consistent.",
+            "original_target_sha256": "fff62541550814b8be6071a451a3bc5fec8ab6712937f743cc11c488f9f0dee2",
+            "candidate_target_sha256": "2ab10c8520778fe9fde352a1ee4528b3c18b00e57dae09051f0a386fd3965dd4"
+          },
+          {
+            "entry_index": 48,
+            "uid": "zhcn:952fe7e689820a08f46870be",
+            "json_path": [
+              "48",
+              "109701211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f9e5a9a12d979da8854296b9171ba420464d5a0623574ac1566ec9bf22ae84c9",
+            "source_text": "进入中盘的上坡时大幅向前突进\\n发动「冲动」技能的情况下,之后进入\\n临近终盘的下坡时,小幅向前突进\\n并稍微提升加速度＜中距离＞",
+            "decision": "revise",
+            "original_target": "Khi vào dốc lên ở giữa Cuộc đua, lao mạnh về phía trước\\nnếu đã phát động Skill 「Bốc đồng」, sau đó khi vào\\ndốc xuống gần chặng cuối, lao nhẹ về phía trước\\nvà gia tốc tăng nhẹ＜Medium＞",
+            "candidate_target": "Lao mạnh về phía trước khi lên dốc lúc vào chặng giữa;\\nnếu đã kích hoạt Skill 「Tâm Tình Sục Sôi」, sau đó khi\\nxuống dốc lúc chặng cuối sắp tới, lao nhẹ về phía trước\\nvà gia tốc tăng nhẹ＜Medium＞",
+            "reason": "Correct exact ID202962 prerequisite title and preserve uphill/downhill timing; raw names wrong distinct skill.",
+            "original_target_sha256": "da8424a504948f70f8ff00aec99b5e43c6469df47976ef2f8efbd38037995c70",
+            "candidate_target_sha256": "001a65ee5c49dc97128e4d0fc5b60669892a24037659657295754dbabd363a31"
+          },
+          {
+            "entry_index": 49,
+            "uid": "zhcn:7a552542aa67fa3ea6465ec3",
+            "json_path": [
+              "48",
+              "109701221"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e350d030caea7822480a00b14d9dcc1846fa68d59b945d27786ec3370623599d",
+            "source_text": "比赛中盘速度少量提升\\n发动「冲动」技能的情况下,之后\\n在终盘初期更早时间内向前突进\\n并略微提升加速度＜英里/中距离＞",
+            "decision": "revise",
+            "original_target": "Giữa Cuộc đua Speed tăng nhẹ\\nnếu đã phát động Skill 「Bốc đồng」, sau đó\\nvào thời điểm sớm hơn đầu chặng cuối lao về phía trước\\nvà gia tốc tăng nhẹ＜Mile/Medium＞",
+            "candidate_target": "Speed tăng nhẹ vào chặng giữa cuộc đua;\\nnếu đã kích hoạt Skill 「Tâm Tình Sục Sôi」, sau đó\\nlao về phía trước sớm hơn ở đầu chặng cuối\\nvà gia tốc tăng rất nhẹ＜Mile/Medium＞",
+            "reason": "Correct exact ID202962 prerequisite and preserve earlier final-phase surge plus very slight acceleration.",
+            "original_target_sha256": "64fc1c5ff5f6baae309ff017b31e6c77208fe4e60d11d64883b690ec40d897e7",
+            "candidate_target_sha256": "23c24099fa9067dbe632fe19f8afbe25479623a19c888e56699017c1f2e7a6c3"
+          },
+          {
+            "entry_index": 50,
+            "uid": "zhcn:5c3f8d8308119f33d75161f9",
+            "json_path": [
+              "48",
+              "109801111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "90cd8c947433040f73640edfcf2014847dd7196cb9e1d8c792b702a13bac439e",
+            "source_text": "临近比赛终盘时若身处前方\\n则速度大幅提升＜沙土＞",
+            "decision": "revise",
+            "original_target": "Khi sắp vào chặng cuối Cuộc đua mà đang ở phía trước\\nSpeed tăng mạnh＜Dirt＞",
+            "candidate_target": "Nếu ở phía trước khi cuộc đua sắp vào chặng cuối,\\nSpeed tăng mạnh＜Dirt＞",
+            "reason": "Natural conditional order, not capitalized generic race; preserve front position approaching final phase.",
+            "original_target_sha256": "2f6a81fc094a39f56f62b3992611c817a44fd970ee6c358929292bd89f399837",
+            "candidate_target_sha256": "d42578572f17f48fb82ed50c3615ca2899bcc4748f93ad674934ab81a139ee1a"
+          },
+          {
+            "entry_index": 51,
+            "uid": "zhcn:b077f8552aa4671c56676581",
+            "json_path": [
+              "48",
+              "109801211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9afbae9c4f4b65c402c989182cff46555a92903c5e94117ff0110d79fa49d9bc",
+            "source_text": "力量十分强劲时,速度大幅提升；\\n若是力量十二分强劲\\n速度则超大幅提升＜沙土＞",
+            "decision": "revise",
+            "original_target": "Khi Power rất mạnh, Speed tăng mạnh；\\nnếu Power vô cùng mạnh\\nthì Speed tăng cực đại＜Dirt＞",
+            "candidate_target": "Khi Power rất cao, Speed tăng mạnh;\\nnếu Power cực kỳ cao,\\nSpeed tăng cực mạnh＜Dirt＞",
+            "reason": "Power stat threshold is high rather than 'strong'; retain two different gain tiers.",
+            "original_target_sha256": "7b390c8727f5c55c916ba66e7d152c988e04e4a027cf978c88c8f0377fa87b94",
+            "candidate_target_sha256": "5afced2ef53efbaba398147a04e8194d9e76539ff584fdf5600d8712752b1166"
+          },
+          {
+            "entry_index": 52,
+            "uid": "zhcn:922b9ab1f130d9c34dcd6480",
+            "json_path": [
+              "48",
+              "109802111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c20cdd458d0bd8ca97e418e5d1cb15b8250590fbdb9fc7c291f9642e65643c79",
+            "source_text": "最终冲刺的关键时刻\\n速度大幅提升＜沙土＞",
+            "decision": "keep",
+            "original_target": "Ở thời điểm then chốt của nước rút cuối\\nSpeed tăng mạnh＜Dirt＞",
+            "candidate_target": "Ở thời điểm then chốt của nước rút cuối\\nSpeed tăng mạnh＜Dirt＞",
+            "reason": "Semantically accurate and natural enough; preserve existing target without needless rewrite.",
+            "original_target_sha256": "279effe46ca34c5a01dad6b26ac30a80da7892c840d96a267505f062d5049e1f",
+            "candidate_target_sha256": "279effe46ca34c5a01dad6b26ac30a80da7892c840d96a267505f062d5049e1f"
+          },
+          {
+            "entry_index": 53,
+            "uid": "zhcn:4f78098223e2001d687bfeef",
+            "json_path": [
+              "48",
+              "109802211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0938c1a119052fbd431eb538fac48291e9876050dcd4deecf099decec28ee082",
+            "source_text": "速度和力量提升\\n若是交流重赏则变为大幅提升＜沙土＞",
+            "decision": "keep",
+            "original_target": "Speed và Power tăng\\nnếu là Cuộc đua graded liên hệ thống thì đổi thành tăng mạnh＜Dirt＞",
+            "candidate_target": "Speed và Power tăng\\nnếu là Cuộc đua graded liên hệ thống thì đổi thành tăng mạnh＜Dirt＞",
+            "reason": "Semantically accurate and natural enough; preserve existing target without needless rewrite.",
+            "original_target_sha256": "58f524d0725e46d2fcaeff086ec603b39fb8bbfc78ce02c1b3dbd6102f3ef9bd",
+            "candidate_target_sha256": "58f524d0725e46d2fcaeff086ec603b39fb8bbfc78ce02c1b3dbd6102f3ef9bd"
+          },
+          {
+            "entry_index": 54,
+            "uid": "zhcn:182c1fbd2fe5abbab20d5f3c",
+            "json_path": [
+              "48",
+              "109802221"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ec80d54fd9653f8a65c57bde49a238c337752a43cb279d6f3431e261139d4fe5",
+            "source_text": "速度与力量提升\\n若状态为绝佳,则所有基础能力提升\\n＜沙土＞",
+            "decision": "revise",
+            "original_target": "Speed và Power tăng\\nnếu thể trạng ở mức tuyệt vời thì mọi chỉ số cơ bản tăng\\n＜Dirt＞",
+            "candidate_target": "Speed và Power tăng;\\nnếu Mood Great, tất cả chỉ số cơ bản tăng\\n＜Dirt＞",
+            "reason": "绝佳 in this mechanic is Mood Great, not generic health/physical condition; preserve all stat gains.",
+            "original_target_sha256": "a2fe9d4bc61ac7a4075b6da8cc4bc4bd85b8d36547798878269f072d2a08ff56",
+            "candidate_target_sha256": "7c10889c741aa24231ce53310ea0653502a5b35ac8f27c98f95eb40f5776924e"
+          },
+          {
+            "entry_index": 55,
+            "uid": "zhcn:1fce3d627fc2728e8252eba3",
+            "json_path": [
+              "48",
+              "109901111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b4459c1c1aff511ec15a5215e0fa5473a761f7b52b5e80aafa29b410981d9878",
+            "source_text": "临近比赛中盘时若身处前方\\n则回复持久力,并稍微提升速度\\n＜作战・先行＞",
+            "decision": "revise",
+            "original_target": "Khi sắp vào giữa Cuộc đua mà đang ở phía trước\\nhồi phục Stamina và Speed tăng nhẹ\\n＜Pace Chaser＞",
+            "candidate_target": "Nếu ở phía trước khi cuộc đua sắp vào chặng giữa,\\nhồi Stamina và Speed tăng nhẹ\\n＜Style・Pace Chaser＞",
+            "reason": "Restore explicit source 作战 Style label and original delimiter; raw omits label.",
+            "original_target_sha256": "3ffa36f9e98ff6eef5228acf4c1a333c73951de6709fb82c874f14e128797a3c",
+            "candidate_target_sha256": "d32816e1a4975cc1fdc8d4e7dfe3fc60374e7f1921862f22513f3be41d38d100"
+          },
+          {
+            "entry_index": 56,
+            "uid": "zhcn:d7c4bb0635a7fb86433983bd",
+            "json_path": [
+              "48",
+              "109901211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ec67017c69c04a06e8a5c435fd217ba417ae74194131cc276691b0e574f002e7",
+            "source_text": "比赛中盘进行名次争夺时\\n速度大幅提升＜沙土＞",
+            "decision": "revise",
+            "original_target": "Khi tranh thứ hạng giữa Cuộc đua\\nSpeed tăng mạnh＜Dirt＞",
+            "candidate_target": "Khi tranh vị trí ở chặng giữa cuộc đua,\\nSpeed tăng mạnh＜Dirt＞",
+            "reason": "Natural midrace placement competition phrasing and lower-case generic race.",
+            "original_target_sha256": "1ba1c41a81a1bff96a8bbf15e980d923e181f53f997f6dc7c66ccf9796a227e6",
+            "candidate_target_sha256": "5a812e644e12ae76e05f9641e788898854168e2bda2905456b16c90bb4033d16"
+          },
+          {
+            "entry_index": 57,
+            "uid": "zhcn:41779e551595a576e69fe494",
+            "json_path": [
+              "48",
+              "109901221"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "634d30d7760fbc192ae98aeae3dff6db88a8d784eeb2e98cd50af2b0fe6dcf90",
+            "source_text": "比赛中盘竞争时速度提升\\n之后最终冲刺时若余力充足\\n则稍微提升加速度＜沙土＞",
+            "decision": "revise",
+            "original_target": "Khi tranh đua giữa Cuộc đua, Speed tăng\\nsau đó trong nước rút cuối, nếu còn dư sức\\nthì gia tốc tăng nhẹ＜Dirt＞",
+            "candidate_target": "Speed tăng khi tranh vị trí ở chặng giữa cuộc đua;\\nsau đó khi nước rút cuối, nếu còn đủ sức lực,\\ngia tốc tăng nhẹ＜Dirt＞",
+            "reason": "Natural two-stage condition; sufficient remaining stamina/strength for final acceleration retained.",
+            "original_target_sha256": "372d567d33b412d428faf5cca140102dfba0be499b23a731faa05ee365a31517",
+            "candidate_target_sha256": "e1c0825257e60191525835247697467e6540265970c4d0de218013d88e3b0b34"
+          },
+          {
+            "entry_index": 58,
+            "uid": "zhcn:b720dce09ac08fb93db0e5bc",
+            "json_path": [
+              "48",
+              "109902111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "606d88a3446ac8f30b674c166e7a8c932fd189cfe12618561e529715e5ce809c",
+            "source_text": "比赛中盘发动技能时\\n速度大幅提升,之后在比赛终盘\\n发动技能时,加速度稍微提升\\n＜先行・沙土＞",
+            "decision": "revise",
+            "original_target": "Khi phát động Skill giữa Cuộc đua\\nSpeed tăng mạnh, sau đó khi phát động Skill\\nở chặng cuối Cuộc đua, gia tốc tăng nhẹ\\n＜Pace Chaser・Dirt＞",
+            "candidate_target": "Khi kích hoạt Skill ở chặng giữa cuộc đua,\\nSpeed tăng mạnh; sau đó khi kích hoạt Skill\\nở chặng cuối cuộc đua, gia tốc tăng nhẹ\\n＜Pace Chaser・Dirt＞",
+            "reason": "Use standard Skill activation terminology and exact mid/final phase triggers; raw calque.",
+            "original_target_sha256": "5b030f7e7ae59b7500f32fa9d55a1c7fcc94bb77f66ca21743ac373d83a6510c",
+            "candidate_target_sha256": "8d6e6b42bea009b8fa2fc790f98cf6ae690f4ae3953718e0be3789d5d1f1e609"
+          },
+          {
+            "entry_index": 59,
+            "uid": "zhcn:96081cfc8fcec69cf424dff4",
+            "json_path": [
+              "48",
+              "109902211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1e7d61fef11b5ce533b263ef9ad7621922c0254731ff755f02f6f28d977a4b67",
+            "source_text": "比赛终盘初段位于前方时\\n加速度提升,若是1800m以上的\\n比赛,则在初段更早时间内\\n提升加速度＜先行・沙土＞",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước đầu chặng cuối Cuộc đua\\ngia tốc tăng, nếu là Cuộc đua\\ntừ 1800m trở lên thì ở thời điểm sớm hơn của đoạn đầu\\ngia tốc tăng＜Pace Chaser・Dirt＞",
+            "candidate_target": "Nếu ở phía trước vào đầu chặng cuối cuộc đua,\\ngia tốc tăng; nếu là cuộc đua từ 1800m\\ntrở lên, gia tốc tăng ở thời điểm sớm hơn\\ntrong đầu chặng cuối＜Pace Chaser・Dirt＞",
+            "reason": "Clarify earlier timing within beginning final phase for races ≥1800m, not a vague repeated segment.",
+            "original_target_sha256": "d025311a009330396eb8b4e30710b6441a057f1dff0bffe4aab0adbc8ea48c24",
+            "candidate_target_sha256": "e97effc6c8ead650ca86d08741bd0d36b9dbee01b76c441b1da66d9c7a527c7c"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00931-s00.json",
+      "local_file_sha256": "00ab8afb80bc93f28f177707db4e0858788fa31eaedbe0eafd52925584cd67fe",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00931-s00",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "ae9c886aa19649bae57a6f7f8f20b023c83ebc92",
+        "external_result_blob_sha": "6f2e19fe7564714be9823f853b4c91adc9d299ee",
+        "external_completion_blob_sha": "fa9277ba9031405cb37e47ece8643365563b8ebf",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00931-s00",
+          "batch": 931,
+          "shard": 0,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00931-s00.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:15:40.988201Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:25:33.535Z",
+        "raw_qa": {
+          "chunk_id": "9a39c6",
+          "wall_time_seconds": 0.332719363,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00931-s00: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "1623c3",
+          "wall_time_seconds": 0.42117654,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00931-s00: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 0,
+            "uid": "zhcn:0261b369e15314d6e5598880",
+            "json_path": [
+              "48",
+              "200023"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "74823e963cff3ae43bb650a2d3d018338b080bebee2f8eacdf239bdbfa5dd28b",
+            "source_text": "稍微不擅长逆时针赛道",
+            "decision": "keep",
+            "original_target": "Hơi kém trên đường đua ngược chiều kim đồng hồ",
+            "candidate_target": "Hơi kém trên đường đua ngược chiều kim đồng hồ",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "71a636013d981f0832cd513c76a50e7b1287078e4946ba84d337d51a70f5f8c1",
+            "candidate_target_sha256": "71a636013d981f0832cd513c76a50e7b1287078e4946ba84d337d51a70f5f8c1"
+          },
+          {
+            "entry_index": 1,
+            "uid": "zhcn:c24baca69c1831924c34e31c",
+            "json_path": [
+              "48",
+              "200024"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c7fe0fbe069b7df11748d1bf206b9dd2fd65323c644fe0f8f788ed80bab9103b",
+            "source_text": "变得擅长逆时针比赛\\n提升速度和力量",
+            "decision": "keep",
+            "original_target": "Trở nên giỏi các cuộc đua ngược chiều kim đồng hồ\\nSpeed và Power tăng",
+            "candidate_target": "Trở nên giỏi các cuộc đua ngược chiều kim đồng hồ\\nSpeed và Power tăng",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "918001b21c8b83751d36b542d11a873b1f3286628ca207cab67f9f992c8f1d16",
+            "candidate_target_sha256": "918001b21c8b83751d36b542d11a873b1f3286628ca207cab67f9f992c8f1d16"
+          },
+          {
+            "entry_index": 2,
+            "uid": "zhcn:1232f8a2b6ca5ee2a5879a2c",
+            "json_path": [
+              "48",
+              "200031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "de5ca301811bd557b80cef86270738fac669783855eacb164c92f8864fa97a70",
+            "source_text": "擅长东京竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Tokyo",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Tokyo",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "90b731804705aadc1d5c252220bc7d3ba7a2ef47d7eb7ad820e1d25bd59f5c65",
+            "candidate_target_sha256": "90b731804705aadc1d5c252220bc7d3ba7a2ef47d7eb7ad820e1d25bd59f5c65"
+          },
+          {
+            "entry_index": 3,
+            "uid": "zhcn:43c77af2fe450dd0f215beb5",
+            "json_path": [
+              "48",
+              "200032"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "08f2b99736d4492ebd57043f1c0931ef04d63c04699da21b67366ddb9f8beaaa",
+            "source_text": "稍微擅长东京竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Tokyo",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Tokyo",
+            "reason": "Natural Vietnamese rendering of 稍微擅长, retains weaker positive tier distinct from full 擅长; avoids awkward 'Hơi giỏi'.",
+            "original_target_sha256": "342cb8f0f8365fe28dd768950e730fb2746593d405443722ed603eee1be8ee24",
+            "candidate_target_sha256": "c1c3e2492627efbbf0ef18289f9f07deb932b742483127147cdb407a339f50e2"
+          },
+          {
+            "entry_index": 4,
+            "uid": "zhcn:7146d7dcb18ff98a9404a5d9",
+            "json_path": [
+              "48",
+              "200033"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9e5180a0db2dd73a21e8b1fad350bd753a0f563ac4de28199a3a731e1011eb90",
+            "source_text": "稍微不擅长东京竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Tokyo",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Tokyo",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "2093859dd80a458ec4f1b4e15700c651136d416d0daf9731373bfd3e0a73f2de",
+            "candidate_target_sha256": "2093859dd80a458ec4f1b4e15700c651136d416d0daf9731373bfd3e0a73f2de"
+          },
+          {
+            "entry_index": 5,
+            "uid": "zhcn:6deb5e75c58e0804477aa919",
+            "json_path": [
+              "48",
+              "200034"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3877cb8216e8744875692ca9a360e5c8208f247dfd4e035556e9c878e6a8fc69",
+            "source_text": "擅长东京竞马场的比赛\\n耐力、智力、速度提升",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Tokyo\\nStamina, Wit và Speed tăng",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Tokyo\\nStamina, Wit và Speed tăng",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "1a87b6a757d26be448452fdef96174207ac785c15b3c152bd73c5e4d721c1a3d",
+            "candidate_target_sha256": "1a87b6a757d26be448452fdef96174207ac785c15b3c152bd73c5e4d721c1a3d"
+          },
+          {
+            "entry_index": 6,
+            "uid": "zhcn:16689200e7058d3cccbe5cf7",
+            "json_path": [
+              "48",
+              "200041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3e313b1598fd494945590c768dd7296d55171a4bc7846cda7b9ec0313db665f1",
+            "source_text": "擅长中山竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Nakayama",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Nakayama",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "aa46ce19f9798a7537e3043295d09113ddf288b3a0fd04e522c78431086420ae",
+            "candidate_target_sha256": "aa46ce19f9798a7537e3043295d09113ddf288b3a0fd04e522c78431086420ae"
+          },
+          {
+            "entry_index": 7,
+            "uid": "zhcn:82a7ac90b3aa8f2aed841996",
+            "json_path": [
+              "48",
+              "200042"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4f2ea4bd845b83063e8a7acfb54c03ff3d43ab097da061189dee6ca227c7ca60",
+            "source_text": "稍微擅长中山竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Nakayama",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Nakayama",
+            "reason": "Natural Vietnamese rendering of 稍微擅长, retains weaker positive tier distinct from full 擅长; avoids awkward 'Hơi giỏi'.",
+            "original_target_sha256": "9550dd85cc9ace1597c108af9443ab1d2eedd84feaab9da47f2b384cf5f4beab",
+            "candidate_target_sha256": "8ed772ddfc69e627be8aab60bc58612d57e68f66c505ffeb5f88e3205ef9cb82"
+          },
+          {
+            "entry_index": 8,
+            "uid": "zhcn:c9a3a45d82e5271efc18d5dd",
+            "json_path": [
+              "48",
+              "200043"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ede7f6332b14072fb99d2057b916f6701c561c1cd0892e6e5b4b3e2829cd7d43",
+            "source_text": "稍微不擅长中山竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Nakayama",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Nakayama",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "4606c701809d86e0bbd3c46ff0feec632fffcaff746bd42a4d7d3a933520b4fd",
+            "candidate_target_sha256": "4606c701809d86e0bbd3c46ff0feec632fffcaff746bd42a4d7d3a933520b4fd"
+          },
+          {
+            "entry_index": 9,
+            "uid": "zhcn:859917f16755c5109871f52f",
+            "json_path": [
+              "48",
+              "200051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e127b018bbd8ab4a7de05df1889645b2795b5e349312ad06a920c535395ed0b9",
+            "source_text": "擅长阪神竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Hanshin",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Hanshin",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "785d8d8e620a9635622514954e1c6d858433a54aa1d60953c91b2e2d02aebdda",
+            "candidate_target_sha256": "785d8d8e620a9635622514954e1c6d858433a54aa1d60953c91b2e2d02aebdda"
+          },
+          {
+            "entry_index": 10,
+            "uid": "zhcn:06a06fe5bed0cb6587ae5887",
+            "json_path": [
+              "48",
+              "200052"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "bdd639346e48bc2368e5bdd87e74716a905a9248009bc921ea28e12039b08342",
+            "source_text": "稍微擅长阪神竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Hanshin",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Hanshin",
+            "reason": "Natural Vietnamese rendering of 稍微擅长, retains weaker positive tier distinct from full 擅长; avoids awkward 'Hơi giỏi'.",
+            "original_target_sha256": "6ef95eff296acce7a258f4946a34efbeee5e4dedfce8874ed346391b09fe052d",
+            "candidate_target_sha256": "e9970dfeb03011c6a7054c5b9192b684e2173c19de201bdc45fbe93bd41d5191"
+          },
+          {
+            "entry_index": 11,
+            "uid": "zhcn:969376be0c987a54653168b6",
+            "json_path": [
+              "48",
+              "200053"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6fff30ef57e0ad5b6a7dc0504dc97228cc7dc8b44237346722cab1a9c2125bf8",
+            "source_text": "稍微不擅长阪神竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Hanshin",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Hanshin",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "7c0bae38b1bf7df20663af2fb2c2c9a30f567b3fea10ec056174f932a3290d4c",
+            "candidate_target_sha256": "7c0bae38b1bf7df20663af2fb2c2c9a30f567b3fea10ec056174f932a3290d4c"
+          },
+          {
+            "entry_index": 12,
+            "uid": "zhcn:20fa4e74aca9e4d5f3b05733",
+            "json_path": [
+              "48",
+              "200061"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e58749cffb24538811b17d51212965e7f9eacb157dbad08d14f601129326d0ee",
+            "source_text": "擅长京都竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Kyoto",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Kyoto",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "92581ea79c7e33a2c0706d9b85f91f97f8c4d483d714b6b17c70186b6d79017b",
+            "candidate_target_sha256": "92581ea79c7e33a2c0706d9b85f91f97f8c4d483d714b6b17c70186b6d79017b"
+          },
+          {
+            "entry_index": 13,
+            "uid": "zhcn:a75f5fe87ac67526739dcc3a",
+            "json_path": [
+              "48",
+              "200062"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6a5862ce00b7b277c091e48beb66b18b984847adbe851814300a633e9ed3751e",
+            "source_text": "稍微擅长京都竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Kyoto",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Kyoto",
+            "reason": "Natural Vietnamese rendering of 稍微擅长, retains weaker positive tier distinct from full 擅长; avoids awkward 'Hơi giỏi'.",
+            "original_target_sha256": "334665c7a7389b58f99af6287cf5602becdb18943d6c5584fb3dbdbae6bef002",
+            "candidate_target_sha256": "b8c817d552fe394484110826435d1226876ecb8c3b705ae86b2cc42a57863233"
+          },
+          {
+            "entry_index": 14,
+            "uid": "zhcn:d0e65d2e32b7e1860f5415dc",
+            "json_path": [
+              "48",
+              "200063"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "884742bcdf48c63a800b6710c78e4a396ee65ab1c37544896e29e9bf8e26b1a4",
+            "source_text": "稍微不擅长京都竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Kyoto",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Kyoto",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "01a6d0b146ef1fcff7f181e120284ea2fb906865167010dfb781b55709ef66e2",
+            "candidate_target_sha256": "01a6d0b146ef1fcff7f181e120284ea2fb906865167010dfb781b55709ef66e2"
+          },
+          {
+            "entry_index": 15,
+            "uid": "zhcn:9fed75b8457dee087a463247",
+            "json_path": [
+              "48",
+              "200064"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e5295c5786dddc7f095d6e3cfcb4ab49636372b8380c2cfc95215b8395e5bf11",
+            "source_text": "擅长京都竞马场的比赛\\n耐力、智力和速度上升",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Kyoto\\nStamina, Wit và Speed tăng",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Kyoto\\nStamina, Wit và Speed tăng",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "fe8416926ee79566b7bbc2b0ae4cc28fb77d5ec54bf326f40c79f5506700f9a5",
+            "candidate_target_sha256": "fe8416926ee79566b7bbc2b0ae4cc28fb77d5ec54bf326f40c79f5506700f9a5"
+          },
+          {
+            "entry_index": 16,
+            "uid": "zhcn:13d9aa4ce5a24aebdd60e682",
+            "json_path": [
+              "48",
+              "200071"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "12c641f2b0f6b2cfae5c24084ec7fa695b206b93ae0cf7d134879f9d1ded7cca",
+            "source_text": "擅长中京竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Chukyo",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Chukyo",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "edfc159949606a2406a5b30b6758b569c8d229be2825b5e7f162bb19c465fdb8",
+            "candidate_target_sha256": "edfc159949606a2406a5b30b6758b569c8d229be2825b5e7f162bb19c465fdb8"
+          },
+          {
+            "entry_index": 17,
+            "uid": "zhcn:ca9ea82ae821a28d9f0b76b2",
+            "json_path": [
+              "48",
+              "200072"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b977a7efd3927f8e9f23d6d8f020d48dcda37e56113853c616fb7b107caaa758",
+            "source_text": "稍微擅长中京竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Chukyo",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Chukyo",
+            "reason": "Natural Vietnamese rendering of 稍微擅长, retains weaker positive tier distinct from full 擅长; avoids awkward 'Hơi giỏi'.",
+            "original_target_sha256": "6fcee359d09a4b163a7ae6b1acc0abce3dbc669eea6f3d8d4bb99078557fd524",
+            "candidate_target_sha256": "206057e1af28faff4a9489fd098088c710db1ae8d2145becf1cb81c886876233"
+          },
+          {
+            "entry_index": 18,
+            "uid": "zhcn:bbc14030a7d157c17f1bfb0b",
+            "json_path": [
+              "48",
+              "200073"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6936e46bebc3ccd608d44ea985fdc4ed29a37531732598d5b3eaf90c1300af1a",
+            "source_text": "稍微不擅长中京竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Chukyo",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Chukyo",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "dc8ba20c8bbebd39e8e3a46328edc539bd42ce595fbf7becbe120208284d7ace",
+            "candidate_target_sha256": "dc8ba20c8bbebd39e8e3a46328edc539bd42ce595fbf7becbe120208284d7ace"
+          },
+          {
+            "entry_index": 19,
+            "uid": "zhcn:bce97067d8ecb9dd5a222303",
+            "json_path": [
+              "48",
+              "200081"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c10d07dd04770265744efd54133e7861cd04e422c1ea2817b8f4133d654575e9",
+            "source_text": "擅长札幌竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Sapporo",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Sapporo",
+            "reason": "Exact named track, direction/positive-negative aptitude or stat increase preserved; target is semantically acceptable without cosmetic rewrite.",
+            "original_target_sha256": "78e4a14daee7a1ca0c9af71d032b51ee04a4592d784a96e65245fefefafd0fb2",
+            "candidate_target_sha256": "78e4a14daee7a1ca0c9af71d032b51ee04a4592d784a96e65245fefefafd0fb2"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00931-s01.json",
+      "local_file_sha256": "70dba24753bcb93938601daf8871ca8c82cb936e0cc9cf7a776bfd475bd135b7",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00931-s01",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "ae9c886aa19649bae57a6f7f8f20b023c83ebc92",
+        "external_result_blob_sha": "b31ca820c914baf4fc1ef67a5267b73661c35ab9",
+        "external_completion_blob_sha": "05f334ff23d346e7347502d036e1fdd2a4136e55",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00931-s01",
+          "batch": 931,
+          "shard": 1,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00931-s01.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:15:41.097700Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:26:10.941Z",
+        "raw_qa": {
+          "chunk_id": "5cc805",
+          "wall_time_seconds": 0.353030919,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00931-s01: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "39eeff",
+          "wall_time_seconds": 0.370898203,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00931-s01: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 20,
+            "uid": "zhcn:b22e31bd82fa7ff559531e65",
+            "json_path": [
+              "48",
+              "200082"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f6c394f957bff7862c7c625fb838cb2915e095fd4858d289fca6965a03e058d7",
+            "source_text": "稍微擅长札幌竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Sapporo",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Sapporo",
+            "reason": "Natural scoped weak positive aptitude tier (稍微擅长), distinct from full positive and negative; all track/distance/numeric info retained.",
+            "original_target_sha256": "97c82d9ecda925ce3e09b86aa1517a61bbea8f8a6478a824e310e8848e6e1ba7",
+            "candidate_target_sha256": "284e76e04bcc78063d7be2039accd24c531b1aa6cd3c2ea2a54f1fb6fd3ae1c1"
+          },
+          {
+            "entry_index": 21,
+            "uid": "zhcn:55d38f7c263da801af2ce62b",
+            "json_path": [
+              "48",
+              "200083"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1fe67ded00e6409befc60f068e51ab26fab4ff9e252e77e1dfc801b9be1483ad",
+            "source_text": "稍微不擅长札幌竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Sapporo",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Sapporo",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "188a6cec13a97ff5dbd9e0b2bd40ed706671834804ee984608c1fbe8faef09a6",
+            "candidate_target_sha256": "188a6cec13a97ff5dbd9e0b2bd40ed706671834804ee984608c1fbe8faef09a6"
+          },
+          {
+            "entry_index": 22,
+            "uid": "zhcn:b35da04886e8fc3653876ef2",
+            "json_path": [
+              "48",
+              "200091"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c3a98e1e40be163df570b46eae133b9a7628c8ce93e5e02dafec2631fbe41d6a",
+            "source_text": "擅长函馆竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Hakodate",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Hakodate",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "bd9e0fc4a99e9e3258e4d41a5501f7286cc8d83bbd82f05cc9285afc9d283260",
+            "candidate_target_sha256": "bd9e0fc4a99e9e3258e4d41a5501f7286cc8d83bbd82f05cc9285afc9d283260"
+          },
+          {
+            "entry_index": 23,
+            "uid": "zhcn:d2b668f0f20a833a27556a28",
+            "json_path": [
+              "48",
+              "200092"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6fff574139ee3c0689ce72612fc50c5cebeb0c0a5d0f3f0c91fcb17cc002f39d",
+            "source_text": "稍微擅长函馆竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Hakodate",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Hakodate",
+            "reason": "Natural scoped weak positive aptitude tier (稍微擅长), distinct from full positive and negative; all track/distance/numeric info retained.",
+            "original_target_sha256": "2eb7555fbbd1b90784373bf1d4edc2d47a1bfa69cdd9758c50e54d8a6a2bc9fc",
+            "candidate_target_sha256": "694765445c21d3d905918e1b25e584e886c8be615e7141b8abfacacd3db6ac9a"
+          },
+          {
+            "entry_index": 24,
+            "uid": "zhcn:bcd4a5febea5a0da4aec4136",
+            "json_path": [
+              "48",
+              "200093"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "977c851528c5f6f516c9301471cbd1392f8ce1fd98a3d327b8d016d51ec3c4ca",
+            "source_text": "稍微不擅长函馆竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Hakodate",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Hakodate",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "73ced8925c3a666994db29bc1f2e124f23396610f98d555d9e3a2dfd7af51499",
+            "candidate_target_sha256": "73ced8925c3a666994db29bc1f2e124f23396610f98d555d9e3a2dfd7af51499"
+          },
+          {
+            "entry_index": 25,
+            "uid": "zhcn:8de5799540102aa1dd8357f5",
+            "json_path": [
+              "48",
+              "200101"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "01adac0df98114dbf3ab396b4f82da3687e090e73b9611eb62d989dfdd95cef9",
+            "source_text": "擅长福岛竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Fukushima",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Fukushima",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "85b26595d3cba567a180e1bb9636ebde86ded5476c45dd208236fdb5400c4eba",
+            "candidate_target_sha256": "85b26595d3cba567a180e1bb9636ebde86ded5476c45dd208236fdb5400c4eba"
+          },
+          {
+            "entry_index": 26,
+            "uid": "zhcn:e64ab2896071db4f44389b0c",
+            "json_path": [
+              "48",
+              "200102"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9a6e2dfaf478e3f7b99688f419a7640fc3742a53237343f102ce1350776afe73",
+            "source_text": "稍微擅长福岛竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Fukushima",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Fukushima",
+            "reason": "Natural scoped weak positive aptitude tier (稍微擅长), distinct from full positive and negative; all track/distance/numeric info retained.",
+            "original_target_sha256": "c9a478769102ef6c884f0cd28accd56cbfb15644077b63e7dfa20b06b6f5f920",
+            "candidate_target_sha256": "23a5c838e95c814a12c58ebad124a9ec02500f22a2c1df5cae2e98eb5bebbcb3"
+          },
+          {
+            "entry_index": 27,
+            "uid": "zhcn:6d9b75a32aa00c6b6c108d27",
+            "json_path": [
+              "48",
+              "200103"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b2600591d4415af047eb456a6acfabc19918d4dd2a39c2819be984e04efda9c7",
+            "source_text": "稍微不擅长福岛竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Fukushima",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Fukushima",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "ff79f7af7357a1c77098389b284c71d3b81c52e5aaaf80f99b8e5341d9886fa2",
+            "candidate_target_sha256": "ff79f7af7357a1c77098389b284c71d3b81c52e5aaaf80f99b8e5341d9886fa2"
+          },
+          {
+            "entry_index": 28,
+            "uid": "zhcn:07fe4cb89b653b931089f7cc",
+            "json_path": [
+              "48",
+              "200111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "726ff35e8eb0543a484a34eb31ffffa6ed5096a630314226c712df5306ad0ce2",
+            "source_text": "擅长新潟竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Niigata",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Niigata",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "e4f15ac7a17a10870919cd23ef2994f113a695aec5697b85b16c96622cd8c09d",
+            "candidate_target_sha256": "e4f15ac7a17a10870919cd23ef2994f113a695aec5697b85b16c96622cd8c09d"
+          },
+          {
+            "entry_index": 29,
+            "uid": "zhcn:fe3e7bcbbce331ffc514f7b4",
+            "json_path": [
+              "48",
+              "200112"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "01ee6d7081cd9e60a7d60f5946bbfd9a9d2dfae56e7b2cf2d4784e033195a550",
+            "source_text": "稍微擅长新潟竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Niigata",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Niigata",
+            "reason": "Natural scoped weak positive aptitude tier (稍微擅长), distinct from full positive and negative; all track/distance/numeric info retained.",
+            "original_target_sha256": "981dc8e6cdbabc2efcbee77fed522089a453a35a8b20920866dc9884ec052ce9",
+            "candidate_target_sha256": "8087c77d385f6f726f57e87325b2bf89649b3d37aef2561563f0a5471ce8c0d1"
+          },
+          {
+            "entry_index": 30,
+            "uid": "zhcn:918a22cd67501b98031229ee",
+            "json_path": [
+              "48",
+              "200113"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "34ea4b580f8826773bcc82b2d1acdc719fed86d57ef4c983e08a3f5349ff6757",
+            "source_text": "稍微不擅长新潟竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Niigata",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Niigata",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "2f7eb25cea30dcec5634b33bf47a92392fe3bb8edd708c271811c01467a248ee",
+            "candidate_target_sha256": "2f7eb25cea30dcec5634b33bf47a92392fe3bb8edd708c271811c01467a248ee"
+          },
+          {
+            "entry_index": 31,
+            "uid": "zhcn:2971aef12c5a59f65ccb72c9",
+            "json_path": [
+              "48",
+              "200121"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "643d65d94d0bad8d00c43162cd440bcfb7940acda23fc93b161bcd7189580816",
+            "source_text": "擅长小仓竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua tại Trường đua Kokura",
+            "candidate_target": "Giỏi trong các cuộc đua tại Trường đua Kokura",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "44956de02c76ddc0014de4bc63bd696ac802e6e55d8c698d5fba66e6541ed59e",
+            "candidate_target_sha256": "44956de02c76ddc0014de4bc63bd696ac802e6e55d8c698d5fba66e6541ed59e"
+          },
+          {
+            "entry_index": 32,
+            "uid": "zhcn:99549d54138e4f08a85ef717",
+            "json_path": [
+              "48",
+              "200122"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7f3092c8c2837938dc223aa292f393c659d799f7fea0238cffe8ff4d0acfeba3",
+            "source_text": "稍微擅长小仓竞马场的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua tại Trường đua Kokura",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua tại trường đua Kokura",
+            "reason": "Natural scoped weak positive aptitude tier (稍微擅长), distinct from full positive and negative; all track/distance/numeric info retained.",
+            "original_target_sha256": "a696eb7ff3ac8fb8ecf04ff92070207c411a6f10cd130c60fef1e1543f778eaf",
+            "candidate_target_sha256": "3b2ce54fefe18a0eedb300a481cd43c175b9f06e082bc766d41ab8c7be3650c3"
+          },
+          {
+            "entry_index": 33,
+            "uid": "zhcn:dde6a0052d46446958993aa8",
+            "json_path": [
+              "48",
+              "200123"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "febbb6d0acd6c43a1861907ada689d3537cf91cf99b60b670eea19be49f565d0",
+            "source_text": "稍微不擅长小仓竞马场的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua tại Trường đua Kokura",
+            "candidate_target": "Hơi kém trong các cuộc đua tại Trường đua Kokura",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "c459f50e02de614c2defd60dac08431374bc6345a65f8f666280c327d0c64e5e",
+            "candidate_target_sha256": "c459f50e02de614c2defd60dac08431374bc6345a65f8f666280c327d0c64e5e"
+          },
+          {
+            "entry_index": 34,
+            "uid": "zhcn:cf48e17b0c340c9443ef5318",
+            "json_path": [
+              "48",
+              "200131"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5afaef7e8efa1216c45db53251209c48d13f0d64031a878fe3585853b23cfab2",
+            "source_text": "擅长根干距离（400m的倍数）的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua cự ly tiêu chuẩn (bội số của 400m)",
+            "candidate_target": "Giỏi trong các cuộc đua cự ly tiêu chuẩn (bội số của 400m)",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "c277ee3f80d37de5a4b40d4b46cf91e7cc0f51182a1d040b5aed88b87e1cfffc",
+            "candidate_target_sha256": "c277ee3f80d37de5a4b40d4b46cf91e7cc0f51182a1d040b5aed88b87e1cfffc"
+          },
+          {
+            "entry_index": 35,
+            "uid": "zhcn:8d723a4aff0b40b9c5d9faa1",
+            "json_path": [
+              "48",
+              "200132"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0593e7d1942437110c21955937f1b663eacf3d66471ad78d5f2d4e706d65a761",
+            "source_text": "稍微擅长根干距离（400m的倍数）的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua cự ly tiêu chuẩn (bội số của 400m)",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua cự ly tiêu chuẩn (bội số của 400m)",
+            "reason": "Natural scoped weak positive aptitude tier (稍微擅长), distinct from full positive and negative; all track/distance/numeric info retained.",
+            "original_target_sha256": "7d6ca1587fe3bd17ab9fcf29a14cd7bc331eface01e1b7d2473a1d7966705cfd",
+            "candidate_target_sha256": "dd3d6dfd80b7207904594a6d38be4d4b83d2821879290c09f93bf5d989699380"
+          },
+          {
+            "entry_index": 36,
+            "uid": "zhcn:40a7562b872d1169840a4591",
+            "json_path": [
+              "48",
+              "200133"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0f89a8fda5bb97328eb41015f945b4e9f884e823615198f7065fb5f5e544ee3d",
+            "source_text": "稍微不擅长根干距离（400m的倍数）的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua cự ly tiêu chuẩn (bội số của 400m)",
+            "candidate_target": "Hơi kém trong các cuộc đua cự ly tiêu chuẩn (bội số của 400m)",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "ef99c70f20a028dc437b4cdd28cb63b0c747a2f3c979df2580d821dc24594fcc",
+            "candidate_target_sha256": "ef99c70f20a028dc437b4cdd28cb63b0c747a2f3c979df2580d821dc24594fcc"
+          },
+          {
+            "entry_index": 37,
+            "uid": "zhcn:7318b6a7300a533af6a4e8fe",
+            "json_path": [
+              "48",
+              "200141"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9612365945452c776b1c050aaf8e47cec74db74fd5abd5ffe7c7380f781061be",
+            "source_text": "擅长非根干距离（400m的倍数以外）的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua cự ly không tiêu chuẩn (không phải bội số của 400m)",
+            "candidate_target": "Giỏi trong các cuộc đua cự ly không tiêu chuẩn (không phải bội số của 400m)",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "37b5d04cc0e1973d7ebe4e5a331003670832cadc59682f872f1432989169277f",
+            "candidate_target_sha256": "37b5d04cc0e1973d7ebe4e5a331003670832cadc59682f872f1432989169277f"
+          },
+          {
+            "entry_index": 38,
+            "uid": "zhcn:4e05c1feb3233e46733da83a",
+            "json_path": [
+              "48",
+              "200142"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9700f52d4b3106c4f870f033183ad788b4f4eb99bf3ecbc1fa973646354d869d",
+            "source_text": "稍微擅长非根干距离（400m的倍数以外）的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua cự ly không tiêu chuẩn (không phải bội số của 400m)",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua cự ly không tiêu chuẩn (không phải bội số của 400m)",
+            "reason": "Natural scoped weak positive aptitude tier (稍微擅长), distinct from full positive and negative; all track/distance/numeric info retained.",
+            "original_target_sha256": "d2d2c3bb719f6cbd357c69bb20ab7503317f00160c40d82f9f92e4fde95b10d5",
+            "candidate_target_sha256": "f29c36c6a8c0c65deb09a5e049bda28afce671011333e6cb7a522da3a4ccb343"
+          },
+          {
+            "entry_index": 39,
+            "uid": "zhcn:77cf96194c639b1b5d667f2c",
+            "json_path": [
+              "48",
+              "200143"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "bc0922f6e5a88750a128e6f36362debad9b3bb1d6f9b1f4b0a57cfd319364ed9",
+            "source_text": "稍微不擅长非根干距离（400m的倍数以外）的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua cự ly không tiêu chuẩn (không phải bội số của 400m)",
+            "candidate_target": "Hơi kém trong các cuộc đua cự ly không tiêu chuẩn (không phải bội số của 400m)",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "fb1ecc352821158011259a77484014d3e0c98da43d0c17eb0d671e9ecbb39f0d",
+            "candidate_target_sha256": "fb1ecc352821158011259a77484014d3e0c98da43d0c17eb0d671e9ecbb39f0d"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00931-s02.json",
+      "local_file_sha256": "ec4ff361f8c00c0fe5205ac185fbdf884e2e3d189cb3f55a77bfeb1b47c30503",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00931-s02",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "3ca9318cf73676369d420fdd437ae223ce72fc05",
+        "external_result_blob_sha": "f355e04a4cd96a2b955558d5f7aa1e74cb23613f",
+        "external_completion_blob_sha": "9868da2f7491c28cc896ad074893490e3e4c7b58",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00931-s02",
+          "batch": 931,
+          "shard": 2,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00931-s02.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:15:41.205932Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:27:31.829Z",
+        "raw_qa": {
+          "chunk_id": "680a37",
+          "wall_time_seconds": 0.60926361,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00931-s02: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "da2101",
+          "wall_time_seconds": 0.494061856,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00931-s02: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 40,
+            "uid": "zhcn:79b69c2abdf075c62875911e",
+            "json_path": [
+              "48",
+              "200151"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "74380e3faa46e27033ca57fc5634b5f26b306ee1c539f2cb328f67b0e691f7c6",
+            "source_text": "擅长「良」的马场状态",
+            "decision": "revise",
+            "original_target": "Giỏi chạy trên mặt sân 「Firm」",
+            "candidate_target": "Giỏi khi Track Condition là 「Firm」",
+            "reason": "Use established Track Condition mechanic, not ambiguous surface type; exact Firm/Good/Soft/Heavy set and Speed/Power effects preserved.",
+            "original_target_sha256": "049d08244d0b25d8bf70c49bac557b359ce101420340d58dd54f1b4029b4ca70",
+            "candidate_target_sha256": "76b514d68df2d52d0de0b2343ef0398edf0773e6d11a37dc261a2ea4ab33412f"
+          },
+          {
+            "entry_index": 41,
+            "uid": "zhcn:cde050121275025edc18b722",
+            "json_path": [
+              "48",
+              "200152"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9b2457ce2d83aac29f1b0f45c0489df2ea34801fc85a0da3bb0cf6dca4ffd199",
+            "source_text": "稍微擅长「良」的马场状态",
+            "decision": "revise",
+            "original_target": "Hơi giỏi chạy trên mặt sân 「Firm」",
+            "candidate_target": "Có chút lợi thế khi Track Condition là 「Firm」",
+            "reason": "Use established Track Condition mechanic, not ambiguous surface type; exact Firm/Good/Soft/Heavy set and Speed/Power effects preserved.",
+            "original_target_sha256": "5a16207e26bc813189d9321e812685c07818692c00614afcd0ec26e391b59bb8",
+            "candidate_target_sha256": "5821752e6e1cdfab559a98bb482855e94460eb572a958c1fdf4479b73a13a13f"
+          },
+          {
+            "entry_index": 42,
+            "uid": "zhcn:65f2768cab7c5160002ba521",
+            "json_path": [
+              "48",
+              "200153"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0a935afbd3d3bb70708095c38f5fd5a9af0ba7859dac5078b8b14b780370ab74",
+            "source_text": "稍微不擅长「良」的马场状态",
+            "decision": "revise",
+            "original_target": "Hơi kém khi chạy trên mặt sân 「Firm」",
+            "candidate_target": "Hơi kém khi Track Condition là 「Firm」",
+            "reason": "Use established Track Condition mechanic, not ambiguous surface type; exact Firm/Good/Soft/Heavy set and Speed/Power effects preserved.",
+            "original_target_sha256": "3e664b48688ec9c093cf6bb470a59f1896094196688a7f640c6eca4f47a0eb6b",
+            "candidate_target_sha256": "85dea878037c02173ee433f3580ab67a60771059319272141fc2ee0a45bf78c8"
+          },
+          {
+            "entry_index": 43,
+            "uid": "zhcn:3abdd3ba19fcfab9fe228199",
+            "json_path": [
+              "48",
+              "200154"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3d1558c25a6e728419c1579d682ddf4257d249e189fe4a8183cf579f878a4e03",
+            "source_text": "变得擅长「良」马场状态\\n力量和速度上升",
+            "decision": "revise",
+            "original_target": "Trở nên giỏi chạy trên mặt sân 「Firm」\\nPower và Speed tăng",
+            "candidate_target": "Trở nên giỏi khi Track Condition là 「Firm」,\\nPower và Speed tăng",
+            "reason": "Use established Track Condition mechanic, not ambiguous surface type; exact Firm/Good/Soft/Heavy set and Speed/Power effects preserved.",
+            "original_target_sha256": "00090610ce0d968423c0faac16cf4434048ad8b2dfd5e80385fad2f37b1b3d7b",
+            "candidate_target_sha256": "d57c0e09baebf22953aadec9f334e76d03b3f4aee4828a7486e8e5e273e2336d"
+          },
+          {
+            "entry_index": 44,
+            "uid": "zhcn:7df649ff46a6d0fb2cfe9f9d",
+            "json_path": [
+              "48",
+              "200161"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1eb986c6f64c16a305d6df4fae84ee714e7323683f3d34ea429620b9f98e656a",
+            "source_text": "擅长「稍重」「重」「不良」的马场状态",
+            "decision": "revise",
+            "original_target": "Giỏi chạy trên mặt sân 「Good」「Soft」「Heavy」",
+            "candidate_target": "Giỏi khi Track Condition là 「Good」「Soft」「Heavy」",
+            "reason": "Use established Track Condition mechanic, not ambiguous surface type; exact Firm/Good/Soft/Heavy set and Speed/Power effects preserved.",
+            "original_target_sha256": "1f4bdbbeb584e81c3beda63dc8bd5d37dce0931f6cce70bd8437126a62ab91aa",
+            "candidate_target_sha256": "d8ff60629bcd9a1a97cee2e705d007a6dc9ec49f5a92536d3d53dff8ab13e746"
+          },
+          {
+            "entry_index": 45,
+            "uid": "zhcn:0fff7b771d9c071e5e22af09",
+            "json_path": [
+              "48",
+              "200162"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4514bcaf5c26ae528ad740b78cdb193a91540443c058fbe3b358a8d99e614eeb",
+            "source_text": "稍微擅长「稍重」「重」「不良」的马场状态",
+            "decision": "revise",
+            "original_target": "Hơi giỏi chạy trên mặt sân 「Good」「Soft」「Heavy」",
+            "candidate_target": "Có chút lợi thế khi Track Condition là 「Good」「Soft」「Heavy」",
+            "reason": "Use established Track Condition mechanic, not ambiguous surface type; exact Firm/Good/Soft/Heavy set and Speed/Power effects preserved.",
+            "original_target_sha256": "7c7e78dd0e4e0751f4c5878216ad3e066453b351fc0dccaad5ecc680ba3b7e47",
+            "candidate_target_sha256": "60b12b84b123159bc64f8e1976c0d270dc683957699c48ad79ece22b1bc14588"
+          },
+          {
+            "entry_index": 46,
+            "uid": "zhcn:a1ad05f8e0db2d010a9a1dbb",
+            "json_path": [
+              "48",
+              "200163"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ef658ca5c8f419fb19e602dd9e990639df35531293e75b74370a4317023c878e",
+            "source_text": "稍微不擅长「稍重」「重」「不良」的马场状态",
+            "decision": "revise",
+            "original_target": "Hơi kém khi chạy trên mặt sân 「Good」「Soft」「Heavy」",
+            "candidate_target": "Hơi kém khi Track Condition là 「Good」「Soft」「Heavy」",
+            "reason": "Use established Track Condition mechanic, not ambiguous surface type; exact Firm/Good/Soft/Heavy set and Speed/Power effects preserved.",
+            "original_target_sha256": "01ed824f4cc2e98eb6fc5f1934088fee02b2b63dbb131b594b1bc970317c12ae",
+            "candidate_target_sha256": "c5f29b76157ac57b6ab3957ff2b5f8cd959615765dd29d7f1d1aad44a615033f"
+          },
+          {
+            "entry_index": 47,
+            "uid": "zhcn:e265636979906a6ec6578c47",
+            "json_path": [
+              "48",
+              "200164"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3edc5903287af291619ea81d7c7300fe4e12ba41168e8e2c36c6b4452d363673",
+            "source_text": "擅长「稍重」「重」「不良」的马场状态\\n速度与力量上升",
+            "decision": "revise",
+            "original_target": "Giỏi chạy trên mặt sân 「Good」「Soft」「Heavy」\\nSpeed và Power tăng",
+            "candidate_target": "Giỏi khi Track Condition là 「Good」「Soft」「Heavy」,\\nSpeed và Power tăng",
+            "reason": "Use established Track Condition mechanic, not ambiguous surface type; exact Firm/Good/Soft/Heavy set and Speed/Power effects preserved.",
+            "original_target_sha256": "7e995229eb2189a5d867660586e507243dce988295b60c011494d37cff41454d",
+            "candidate_target_sha256": "e4a8d9f86262eb13df61521d626eb4d67155e6a83d224a9cb461bb044d261bb4"
+          },
+          {
+            "entry_index": 48,
+            "uid": "zhcn:e7db2122658a84497273f29d",
+            "json_path": [
+              "48",
+              "200171"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "35cac7aad385bde6893bb88068ad528abf0748fb99dd775ec3ef221fce077d60",
+            "source_text": "擅长春季的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào mùa Xuân",
+            "candidate_target": "Giỏi trong các cuộc đua vào mùa Xuân",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "5e3d028158fb29c26c958047047c00fae7f61eb96268d8e05d52663261966776",
+            "candidate_target_sha256": "5e3d028158fb29c26c958047047c00fae7f61eb96268d8e05d52663261966776"
+          },
+          {
+            "entry_index": 49,
+            "uid": "zhcn:ade2d56e2359a0bd7d524278",
+            "json_path": [
+              "48",
+              "200172"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5874d100ef73af2fcf119973f9181522a83c8405183adf874b6c59062b8b0ed4",
+            "source_text": "稍微擅长春季的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua vào mùa Xuân",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua vào mùa xuân",
+            "reason": "Weak positive aptitude tier (稍微擅长) expressed naturally, exact season/race preserved.",
+            "original_target_sha256": "74bdb8023dc9320bcdfa00eeef3636bc1311b755f423e94cc5f620705799453f",
+            "candidate_target_sha256": "c0cf9820cac5afc68cf136c94a7b79e948e795de6aaf7e850414d7c308fc5517"
+          },
+          {
+            "entry_index": 50,
+            "uid": "zhcn:324a539428bda046ddd85e7c",
+            "json_path": [
+              "48",
+              "200173"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0fe50a48fa2d11102f98383431f1df266b08d462026a022ec385e7b0745de0ff",
+            "source_text": "稍微不擅长春季的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua vào mùa Xuân",
+            "candidate_target": "Hơi kém trong các cuộc đua vào mùa Xuân",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "3ebcc52a652b9d8182071f680b6ce6c5b5dd2c58f68b51652263ff1dff69bff6",
+            "candidate_target_sha256": "3ebcc52a652b9d8182071f680b6ce6c5b5dd2c58f68b51652263ff1dff69bff6"
+          },
+          {
+            "entry_index": 51,
+            "uid": "zhcn:11f83d205f1c874d9f041c96",
+            "json_path": [
+              "48",
+              "200174"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "75a4153004a23b4a1f07a60bac2ecc05b401aff69f88444076d869260f3331ee",
+            "source_text": "擅长春季的比赛\\n速度和力量上升",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào mùa Xuân\\nSpeed và Power tăng",
+            "candidate_target": "Giỏi trong các cuộc đua vào mùa Xuân\\nSpeed và Power tăng",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "b75cc5037cff38e2585866c8fa3066d9e0d381140db5f9d7c1d4d31a6d8a3a28",
+            "candidate_target_sha256": "b75cc5037cff38e2585866c8fa3066d9e0d381140db5f9d7c1d4d31a6d8a3a28"
+          },
+          {
+            "entry_index": 52,
+            "uid": "zhcn:9eee927f48dd780063a8ade1",
+            "json_path": [
+              "48",
+              "200181"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "86bd2885e0cf4465b78a7ada770c7c608e894efe7d7ebbb5760d296df2bdd646",
+            "source_text": "擅长夏季的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào mùa Hè",
+            "candidate_target": "Giỏi trong các cuộc đua vào mùa Hè",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "f1f1f43df013f0952f906448af947cb8fcfa3578802cca68d2b9de0ff8b8bca6",
+            "candidate_target_sha256": "f1f1f43df013f0952f906448af947cb8fcfa3578802cca68d2b9de0ff8b8bca6"
+          },
+          {
+            "entry_index": 53,
+            "uid": "zhcn:cc910d2a1ee4ae5444478052",
+            "json_path": [
+              "48",
+              "200182"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c1a21d35df8fcd4e9dc11873804d5275887668749930accc04252e52c9f1198b",
+            "source_text": "稍微擅长夏季的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua vào mùa Hè",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua vào mùa hè",
+            "reason": "Weak positive aptitude tier (稍微擅长) expressed naturally, exact season/race preserved.",
+            "original_target_sha256": "7808426b0ff54bd8c88cfee2c205eee84f49236f6013e45cc58fe60a44db8bc3",
+            "candidate_target_sha256": "081a4034303f71de22b56154731e4a49397c8481fbf5d85268be6eecb8d7bd41"
+          },
+          {
+            "entry_index": 54,
+            "uid": "zhcn:8f1573db200fc1212aa7e61a",
+            "json_path": [
+              "48",
+              "200183"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2251f04c959c2c9562f782c4c9bfa4bf4ef84d2c811af835856e1d211aebc71d",
+            "source_text": "稍微不擅长夏季的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua vào mùa Hè",
+            "candidate_target": "Hơi kém trong các cuộc đua vào mùa Hè",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "77ab008ffd9405258a891014c28c8a4e5a12d964ce3c7f041b455c9aefe8973d",
+            "candidate_target_sha256": "77ab008ffd9405258a891014c28c8a4e5a12d964ce3c7f041b455c9aefe8973d"
+          },
+          {
+            "entry_index": 55,
+            "uid": "zhcn:4570ffe635877806fb84d426",
+            "json_path": [
+              "48",
+              "200184"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a9850fda160ceaf6b9d5c108940ec33da1b3b14bd7ff320f51c7f4bcbc82dd93",
+            "source_text": "擅长夏季的比赛\\n速度和力量上升",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào mùa Hè\\nSpeed và Power tăng",
+            "candidate_target": "Giỏi trong các cuộc đua vào mùa Hè\\nSpeed và Power tăng",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "742b0a4f1b2e5c76c16a16556735aa530333d02854109639aacc8aab719dc30f",
+            "candidate_target_sha256": "742b0a4f1b2e5c76c16a16556735aa530333d02854109639aacc8aab719dc30f"
+          },
+          {
+            "entry_index": 56,
+            "uid": "zhcn:7c12bbc6bbddb91e7d9b1115",
+            "json_path": [
+              "48",
+              "200191"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "89f0337a60b8a74bac7eb85c1888e274cfd679c375dc6ca5beb72e8924487a93",
+            "source_text": "擅长秋季的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào mùa Thu",
+            "candidate_target": "Giỏi trong các cuộc đua vào mùa Thu",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a15c40d34874c80d8e3604e798317aa4b0e0e2704b093f11f02948cc56bc9d1c",
+            "candidate_target_sha256": "a15c40d34874c80d8e3604e798317aa4b0e0e2704b093f11f02948cc56bc9d1c"
+          },
+          {
+            "entry_index": 57,
+            "uid": "zhcn:2878ceaca34726d6f9152131",
+            "json_path": [
+              "48",
+              "200192"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8556461858b76624b8d06f707648a4140708b7bc857c462dc8ccf1169b5a4c2c",
+            "source_text": "稍微擅长秋季的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua vào mùa Thu",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua vào mùa thu",
+            "reason": "Weak positive aptitude tier (稍微擅长) expressed naturally, exact season/race preserved.",
+            "original_target_sha256": "3e102089ac0dfc3042baee74a05aba6d9a2cd671b6d4b0b68e08d9d2a59ec942",
+            "candidate_target_sha256": "b327720990d950828ca876b0ea6800381471325b92abc7cd9a5550f9a0031439"
+          },
+          {
+            "entry_index": 58,
+            "uid": "zhcn:861e23814d1c604cde97e53c",
+            "json_path": [
+              "48",
+              "200193"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "574218e211925304dde0bc8fd58cc3e3fdfdaec693489dbed1ce967a696371eb",
+            "source_text": "稍微不擅长秋季的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua vào mùa Thu",
+            "candidate_target": "Hơi kém trong các cuộc đua vào mùa Thu",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "8ecb6baded5b9d6be029f74d9d74b17403e148ff0d4b39b2f124dbf08cc04dcb",
+            "candidate_target_sha256": "8ecb6baded5b9d6be029f74d9d74b17403e148ff0d4b39b2f124dbf08cc04dcb"
+          },
+          {
+            "entry_index": 59,
+            "uid": "zhcn:aa6a0db138200f336f37f8d5",
+            "json_path": [
+              "48",
+              "200194"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4f0b8d0ea281ed53454ed7f1209b949a67fbacf94f0b1c40c5b9c8e5b26db36e",
+            "source_text": "擅长秋季的比赛\\n速度和力量上升",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào mùa Thu\\nSpeed và Power tăng",
+            "candidate_target": "Giỏi trong các cuộc đua vào mùa Thu\\nSpeed và Power tăng",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "6efa44f5021dcebc4a1c107fdee3b9d646881f38c84612b5cff69b0f5b670033",
+            "candidate_target_sha256": "6efa44f5021dcebc4a1c107fdee3b9d646881f38c84612b5cff69b0f5b670033"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00931-s03.json",
+      "local_file_sha256": "306c9e398d885248e8cb75d0318fcedda2906cf3d2064cd4e79d06dc04e07858",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00931-s03",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "3ca9318cf73676369d420fdd437ae223ce72fc05",
+        "external_result_blob_sha": "e4e316d70f112129175ee2a3416057956579a62c",
+        "external_completion_blob_sha": "2ca5c928cff670de9221a2a394f524dff0425d9e",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00931-s03",
+          "batch": 931,
+          "shard": 3,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00931-s03.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:15:41.313647Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:31:13.709Z",
+        "raw_qa": {
+          "chunk_id": "287fc0",
+          "wall_time_seconds": 0.468786276,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00931-s03: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "f245e2",
+          "wall_time_seconds": 0.533127762,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00931-s03: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 60,
+            "uid": "zhcn:f424ada8ea5644563939c283",
+            "json_path": [
+              "48",
+              "200201"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1d7950c2657d9a1e9816413d605315ac5ce23f5ba7d85eba5c50d3ad09fc18d6",
+            "source_text": "擅长冬季的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào mùa Đông",
+            "candidate_target": "Giỏi trong các cuộc đua vào mùa Đông",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "7f34de44a4201fe4c53e0351e4aa08a704e65949217a711b9d6b4f7137a026d6",
+            "candidate_target_sha256": "7f34de44a4201fe4c53e0351e4aa08a704e65949217a711b9d6b4f7137a026d6"
+          },
+          {
+            "entry_index": 61,
+            "uid": "zhcn:b1ce71c9740ef8a33ea6511b",
+            "json_path": [
+              "48",
+              "200202"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c25aa7328ae4c8bbdc0ac76d87a15320064b464192bb4f0ff9ab482587259d27",
+            "source_text": "稍微擅长冬季的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua vào mùa Đông",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua vào mùa đông",
+            "reason": "Precisely retain weak positive aptitude tier (not stronger full proficiency), natural weather/gate wording and exact numeric range.",
+            "original_target_sha256": "3e5e3609805fb2866eaf46b78382aab7d2a0a0d57d0b8ec2cf358c0838c0e4e2",
+            "candidate_target_sha256": "cda711303d11e3eea26c6167cd4816f24301b755309ba4b262974ceeed81756b"
+          },
+          {
+            "entry_index": 62,
+            "uid": "zhcn:9c5107c86aad123763646d6a",
+            "json_path": [
+              "48",
+              "200203"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2cc775224a4f7942a344235351601087c6690eca58a6f308497184926a487248",
+            "source_text": "稍微不擅长冬季的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua vào mùa Đông",
+            "candidate_target": "Hơi kém trong các cuộc đua vào mùa Đông",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "f9ab0b7cd28842f799d1b4ef733891d626434be866142c931399280ae9931216",
+            "candidate_target_sha256": "f9ab0b7cd28842f799d1b4ef733891d626434be866142c931399280ae9931216"
+          },
+          {
+            "entry_index": 63,
+            "uid": "zhcn:6ea14656c9ab36b4984ff56d",
+            "json_path": [
+              "48",
+              "200204"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "008f1e245ad9721b3f63d899f0dafe814abb17a4998bdd98a667d9b86a21c3a8",
+            "source_text": "擅长冬季的比赛\\n速度和力量上升",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào mùa Đông\\nSpeed và Power tăng",
+            "candidate_target": "Giỏi trong các cuộc đua vào mùa Đông\\nSpeed và Power tăng",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "431f2a55be3aa116a6ba1b51b6fddbbc293a3c96e451f7e3f656466dffe67f9c",
+            "candidate_target_sha256": "431f2a55be3aa116a6ba1b51b6fddbbc293a3c96e451f7e3f656466dffe67f9c"
+          },
+          {
+            "entry_index": 64,
+            "uid": "zhcn:fb563b04c2623ecb5f9da91b",
+            "json_path": [
+              "48",
+              "200211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d072b3a7340cf3d8e5cdf8f158e19e08bb4e1031b7f443b4247df0c2909ada2b",
+            "source_text": "擅长晴天的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào ngày nắng",
+            "candidate_target": "Giỏi trong các cuộc đua vào ngày nắng",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "15016d2c9c780d19c69e215f3337b453c8581ac479fcd4112e56cd2b206b3c6f",
+            "candidate_target_sha256": "15016d2c9c780d19c69e215f3337b453c8581ac479fcd4112e56cd2b206b3c6f"
+          },
+          {
+            "entry_index": 65,
+            "uid": "zhcn:ba9e7ffee8d00609becacf4d",
+            "json_path": [
+              "48",
+              "200212"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e91c6374f07898dc82a4fbfeb90c26839ee68067df619c543ca1435934ddcdab",
+            "source_text": "稍微擅长晴天的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua vào ngày nắng",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua khi trời nắng",
+            "reason": "Precisely retain weak positive aptitude tier (not stronger full proficiency), natural weather/gate wording and exact numeric range.",
+            "original_target_sha256": "6ac839b73cf97d1100e91202465a35709f96cfbf62a4c7fc9993188dd0eb567c",
+            "candidate_target_sha256": "a56d3c3660a30e74250a99791cc4f3218990ef796fd9489c2f2a41690188d261"
+          },
+          {
+            "entry_index": 66,
+            "uid": "zhcn:197c82108b92deb4f7b65172",
+            "json_path": [
+              "48",
+              "200221"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "937df828ee8fa3b90287c1a05a4acd30500d60cbb95b4a63005d6eed5d4045b9",
+            "source_text": "擅长阴天的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào ngày nhiều mây",
+            "candidate_target": "Giỏi trong các cuộc đua vào ngày nhiều mây",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "c74b3e8c2599c5b4100da7a74d5e1a6cf0b0f4a325cb7d32657300cae724b757",
+            "candidate_target_sha256": "c74b3e8c2599c5b4100da7a74d5e1a6cf0b0f4a325cb7d32657300cae724b757"
+          },
+          {
+            "entry_index": 67,
+            "uid": "zhcn:435ecbf9cefe74ac8d9ab67a",
+            "json_path": [
+              "48",
+              "200222"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9353144fe7cfa52183e8fc7253e26ee334e4e5c810902e508b07c5cf5d84b3ea",
+            "source_text": "稍微擅长阴天的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua vào ngày nhiều mây",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua khi trời âm u",
+            "reason": "Precisely retain weak positive aptitude tier (not stronger full proficiency), natural weather/gate wording and exact numeric range.",
+            "original_target_sha256": "e124ec71b704bf79572ccb887d256931086fe9e251ba64583a234bc7cc0c2a05",
+            "candidate_target_sha256": "cdfae2f934ca9633ebbe55f24e33890b7c5075cfe41b10007095b9e6a9d25be5"
+          },
+          {
+            "entry_index": 68,
+            "uid": "zhcn:59e9ca98815e0ffef9e0aea4",
+            "json_path": [
+              "48",
+              "200231"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "61cc6923fb4ae955b083d0abe44b01cf01d4d2c8aba1116e7f4cf5804178342a",
+            "source_text": "擅长雨天的比赛",
+            "decision": "keep",
+            "original_target": "Giỏi trong các cuộc đua vào ngày mưa",
+            "candidate_target": "Giỏi trong các cuộc đua vào ngày mưa",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "c91259a857bf1b2ee528bc6e6df89fe4300afbaf1c53b019fd65c5732603124b",
+            "candidate_target_sha256": "c91259a857bf1b2ee528bc6e6df89fe4300afbaf1c53b019fd65c5732603124b"
+          },
+          {
+            "entry_index": 69,
+            "uid": "zhcn:0b91f8bb66ce8e22acc7e833",
+            "json_path": [
+              "48",
+              "200232"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d3cdfb009c580a776b2fda5256283453ae1554bf35aad4521efb144084223baf",
+            "source_text": "稍微擅长雨天的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua vào ngày mưa",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua khi trời mưa",
+            "reason": "Precisely retain weak positive aptitude tier (not stronger full proficiency), natural weather/gate wording and exact numeric range.",
+            "original_target_sha256": "bc20fc104e044b2dbe84e682e1a2b905e37e9a04d0c97d9e6c2394e8d7141335",
+            "candidate_target_sha256": "3caa2ef0185af48be63e23c308ac767fedd3deadbff833503beab03a40e5d436"
+          },
+          {
+            "entry_index": 70,
+            "uid": "zhcn:a20ecddf6b284c9236f7ba63",
+            "json_path": [
+              "48",
+              "200233"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "45e25edc6b762a85d03ca62cfebe1d55732b731e0db0b243383feb1ed9a4828a",
+            "source_text": "稍微不擅长雨天的比赛",
+            "decision": "keep",
+            "original_target": "Hơi kém trong các cuộc đua vào ngày mưa",
+            "candidate_target": "Hơi kém trong các cuộc đua vào ngày mưa",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "113667cd1f7d3d095947f74d5a917e20f98c065d6b0fbd708e508365d0baf3c4",
+            "candidate_target_sha256": "113667cd1f7d3d095947f74d5a917e20f98c065d6b0fbd708e508365d0baf3c4"
+          },
+          {
+            "entry_index": 71,
+            "uid": "zhcn:872b80e27231df7932cf42d9",
+            "json_path": [
+              "48",
+              "200241"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "650b653348507c067057757e9a7123bc2309f747c837d3aabd73e324bcd51869",
+            "source_text": "擅长雪天的比赛",
+            "decision": "revise",
+            "original_target": "Giỏi trong các cuộc đua vào ngày tuyết",
+            "candidate_target": "Giỏi các cuộc đua khi trời có tuyết",
+            "reason": "Natural Vietnamese weather description; avoids literal awkward 'ngày tuyết'.",
+            "original_target_sha256": "089c57e5d431431999e3c1389e90db707e52d5622240bdf2e8b5d102fa38ad6c",
+            "candidate_target_sha256": "c1a16b1602450a5e7accc48ea71a8db759b107877b5194e774e63eea34e7a982"
+          },
+          {
+            "entry_index": 72,
+            "uid": "zhcn:9d23ab0ea528eef14108b7c1",
+            "json_path": [
+              "48",
+              "200242"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "babd94881d37ab323829aa76995db53f6328519a9d05cb09ff89c18d9f3739f4",
+            "source_text": "稍微擅长雪天的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua vào ngày tuyết",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua khi trời có tuyết",
+            "reason": "Precisely retain weak positive aptitude tier (not stronger full proficiency), natural weather/gate wording and exact numeric range.",
+            "original_target_sha256": "1e3c170df5be471ee0afa117c6e17fcd53b9913de348650dfcbe92c75de78c62",
+            "candidate_target_sha256": "685b3e8089641de8617670a37822aedfd806ae53b32072a280cdc9d8519b5182"
+          },
+          {
+            "entry_index": 73,
+            "uid": "zhcn:b2caa732d3ce8ca9c3ada1b9",
+            "json_path": [
+              "48",
+              "200251"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "06886ed1f2dcfcef1d85cc62a64bbf5d149ada7c03046d9c4cf2fe48abf3e67f",
+            "source_text": "擅长1~3号枠号的比赛",
+            "decision": "revise",
+            "original_target": "Giỏi trong các cuộc đua khi ở cổng số 1~3",
+            "candidate_target": "Giỏi các cuộc đua khi ở ô xuất phát 1~3",
+            "reason": "Use ô xuất phát for race draw position rather than generic gate; preserve exact 1~3/6~8 and positive/negative aptitude.",
+            "original_target_sha256": "ff2d26647e1a4f43eddfcd5db5534cb2129a1bb9f265dae77df35c0fb53aabe2",
+            "candidate_target_sha256": "898a41b33a674e9736ab0ab3173d31eb64dba2f3dab97c75ce76f34c13c99c62"
+          },
+          {
+            "entry_index": 74,
+            "uid": "zhcn:2434a4a232d7513eee67c5ba",
+            "json_path": [
+              "48",
+              "200252"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d68fc70f0749552c2233d94f17811d4db60911353facab2f1c02599337980ea3",
+            "source_text": "稍微擅长1~3号枠号的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua khi ở cổng số 1~3",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua khi ở ô xuất phát 1~3",
+            "reason": "Precisely retain weak positive aptitude tier (not stronger full proficiency), natural weather/gate wording and exact numeric range.",
+            "original_target_sha256": "b3d5f09c7a25ccd9b5c572cb410e57979feee9951239b08f5aac20f1f598d274",
+            "candidate_target_sha256": "8776a045ad846c90e36589b3b46ac5b7c30344338c6dd7fbf4825905d0c4d9fc"
+          },
+          {
+            "entry_index": 75,
+            "uid": "zhcn:2ee350d3e8e1f2896d85b59f",
+            "json_path": [
+              "48",
+              "200253"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "adc96ed05d52ca4f90af578575e48328c7a1e51325c79f50635af439091fc66b",
+            "source_text": "稍微不擅长1~3号枠号的比赛",
+            "decision": "revise",
+            "original_target": "Hơi kém trong các cuộc đua khi ở cổng số 1~3",
+            "candidate_target": "Hơi kém các cuộc đua khi ở ô xuất phát 1~3",
+            "reason": "Use ô xuất phát for race draw position rather than generic gate; preserve exact 1~3/6~8 and positive/negative aptitude.",
+            "original_target_sha256": "22a5f74a6b95403f315ede76d2ed3ff3cd0b1f180fad5e4c1361ed64a38ae43f",
+            "candidate_target_sha256": "db920a2850bbc163140c518ade57fef52277ff58d1f51710609efd83e54f43ef"
+          },
+          {
+            "entry_index": 76,
+            "uid": "zhcn:5ec493d9a03d47e035d01509",
+            "json_path": [
+              "48",
+              "200261"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "66c6a7edd9a56701c2b2bb15d96ff8b8f2e89bdc118ada980a375a3bfba58be0",
+            "source_text": "擅长6~8号枠号的比赛",
+            "decision": "revise",
+            "original_target": "Giỏi trong các cuộc đua khi ở cổng số 6~8",
+            "candidate_target": "Giỏi các cuộc đua khi ở ô xuất phát 6~8",
+            "reason": "Use ô xuất phát for race draw position rather than generic gate; preserve exact 1~3/6~8 and positive/negative aptitude.",
+            "original_target_sha256": "1aaa3a3218a6d16287290689c70cb2f538e4a8409c8ad36ff82aa24bba72695b",
+            "candidate_target_sha256": "ef93f5609e41dcde28549816aeee5debdaaed47c474f0faa004ddc3d9572d7de"
+          },
+          {
+            "entry_index": 77,
+            "uid": "zhcn:1bf1260d2f45368f5289f28e",
+            "json_path": [
+              "48",
+              "200262"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d5addf6a09d0985f0ded31f6fafbd1315bfdfd6bd64126a956b2d5df366e2ec2",
+            "source_text": "稍微擅长6~8号枠号的比赛",
+            "decision": "revise",
+            "original_target": "Hơi giỏi trong các cuộc đua khi ở cổng số 6~8",
+            "candidate_target": "Có chút lợi thế trong các cuộc đua khi ở ô xuất phát 6~8",
+            "reason": "Precisely retain weak positive aptitude tier (not stronger full proficiency), natural weather/gate wording and exact numeric range.",
+            "original_target_sha256": "ab68933b866b4e48fd31e82b5b436fa0878c22aaead46ab155d1e02c501b0e65",
+            "candidate_target_sha256": "eb312eead6496d260ebcb2e0632d5f9e4ac9806d780ee960ccb890c8cf542f09"
+          },
+          {
+            "entry_index": 78,
+            "uid": "zhcn:fb1dcb0871a6e8d94657ffde",
+            "json_path": [
+              "48",
+              "200263"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9b61f54d683bd53f222b9d34305c7a4cd050750be100e18f8b3fb8c541b96b37",
+            "source_text": "稍微不擅长6~8号枠号的比赛",
+            "decision": "revise",
+            "original_target": "Hơi kém trong các cuộc đua khi ở cổng số 6~8",
+            "candidate_target": "Hơi kém các cuộc đua khi ở ô xuất phát 6~8",
+            "reason": "Use ô xuất phát for race draw position rather than generic gate; preserve exact 1~3/6~8 and positive/negative aptitude.",
+            "original_target_sha256": "bb940611d48692a238ff9de546dcf4bfa30eecf009626cc08ebef633b3c2a101",
+            "candidate_target_sha256": "3cbb99cf2a61985b0f337b9253f7f464a3022cfbde07f12d32cf4840d73b8eaa"
+          },
+          {
+            "entry_index": 79,
+            "uid": "zhcn:b10be305e8952a7b82ba42a7",
+            "json_path": [
+              "48",
+              "200271"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "66ee12fcaac7f437c1789574fbca7aea7d9a887bc6ecc25607f7a79853e49807",
+            "source_text": "没有其他马娘选择与自己相同的战术时\\n能力更容易发挥",
+            "decision": "keep",
+            "original_target": "Khi không có Mã Nương nào khác chọn cùng Style với mình\\nthì dễ phát huy năng lực hơn",
+            "candidate_target": "Khi không có Mã Nương nào khác chọn cùng Style với mình\\nthì dễ phát huy năng lực hơn",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "f38b584b733fe34075daaac98885b32d24f24f489a6b52ccab43b9d5888bf7db",
+            "candidate_target_sha256": "f38b584b733fe34075daaac98885b32d24f24f489a6b52ccab43b9d5888bf7db"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00941-s00.json",
+      "local_file_sha256": "d481feaea45692694c8af2e13653f45166b700c4e0ff0da380e0743e49a02ad0",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00941-s00",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "3ca9318cf73676369d420fdd437ae223ce72fc05",
+        "external_result_blob_sha": "438c0266c5a61a5ed100f53f44664c67ab5a4c36",
+        "external_completion_blob_sha": "c4d0520435e012ee882af6fd90939aed5e78ec84",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00941-s00",
+          "batch": 941,
+          "shard": 0,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00941-s00.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:16:59.928179Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:32:22.099Z",
+        "raw_qa": {
+          "chunk_id": "85a106",
+          "wall_time_seconds": 0.55349963,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00941-s00: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "4acd22",
+          "wall_time_seconds": 0.332263182,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00941-s00: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 0,
+            "uid": "zhcn:5bad9ccfdfa82dc70b99e35a",
+            "json_path": [
+              "48",
+              "204331"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8f35d353f212030a8b80d05a222bde4cf6cce91405307805332a328bb2669078",
+            "source_text": "比赛中盘速度提升\\n＜作战・先行＞",
+            "decision": "revise",
+            "original_target": "Speed tăng ở giữa Cuộc đua\\n＜Style・Pace Chaser＞",
+            "candidate_target": "Speed tăng ở chặng giữa cuộc đua\\n＜Style・Pace Chaser＞",
+            "reason": "Use exact midrace phase chặng giữa, consistent effect text.",
+            "original_target_sha256": "2cc4fd7163b2090774c9f8ad675fd824f2d9f7bb472aca645a7c6ea890b98ddb",
+            "candidate_target_sha256": "47ff7b0a5185b2fc75b637edfa02a52e524b025ff5fabba747416773ea353efa"
+          },
+          {
+            "entry_index": 1,
+            "uid": "zhcn:73cbabb3e7a82de67a39cab8",
+            "json_path": [
+              "48",
+              "204332"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5b029453acf21c7f1c62ae1bf9130d2a6868ec2c3f1751d7132d599598355723",
+            "source_text": "比赛中盘速度微幅提升\\n＜作战・先行＞",
+            "decision": "revise",
+            "original_target": "Speed tăng rất nhẹ ở giữa Cuộc đua\\n＜Style・Pace Chaser＞",
+            "candidate_target": "Speed tăng rất nhẹ ở chặng giữa cuộc đua\\n＜Style・Pace Chaser＞",
+            "reason": "Use exact midrace phase chặng giữa, retaining very slight increase.",
+            "original_target_sha256": "5d51f0fef3b3fa3f8d185ed9831faf6a7c40b9bbefa10672b8ee7084ebde77d9",
+            "candidate_target_sha256": "dcc5fdca8ac9aa41b96db5dae845d99a8516552a30abc2a6e3c3ede013a094c2"
+          },
+          {
+            "entry_index": 2,
+            "uid": "zhcn:84e25f717a9c9f945a6a9c7a",
+            "json_path": [
+              "48",
+              "204342"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7ebfd73d21149a1249bbd3006dd959123117cbc1845c9ac3f16f27b42e6a482d",
+            "source_text": "临近比赛终盘时\n若位于前方则速度稍微提升\n＜作战・领放＞",
+            "decision": "keep",
+            "original_target": "Khi sắp vào chặng cuối Cuộc đua\nnếu ở phía trước thì Speed tăng nhẹ\n＜Style・Front Runner＞",
+            "candidate_target": "Khi sắp vào chặng cuối Cuộc đua\nnếu ở phía trước thì Speed tăng nhẹ\n＜Style・Front Runner＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "8b1ce6ee3809bfbc629670cd074a37287e5e879cc953a356cca118f1a7b5c3b0",
+            "candidate_target_sha256": "8b1ce6ee3809bfbc629670cd074a37287e5e879cc953a356cca118f1a7b5c3b0"
+          },
+          {
+            "entry_index": 3,
+            "uid": "zhcn:41a853c15da1bf1e7b25fa8f",
+            "json_path": [
+              "48",
+              "204351"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0fe5aeb9657b61a924a5e587dab79e725ccadcb9760641205425be11e17fe604",
+            "source_text": "比赛中盘的弯道上处于中间集团及以后时\n一段时间内速度稍微提升\n＜作战・居中＞",
+            "decision": "revise",
+            "original_target": "Khi ở nhóm giữa trở về sau tại khúc cua giữa Cuộc đua\nSpeed tăng nhẹ trong một khoảng thời gian\n＜Style・Late Surger＞",
+            "candidate_target": "Nếu ở nhóm giữa trở về sau trên khúc cua ở chặng giữa cuộc đua,\nSpeed tăng nhẹ trong một khoảng thời gian\n＜Style・Late Surger＞",
+            "reason": "Clarify a corner within midrace, not the middle corner; retain position and duration.",
+            "original_target_sha256": "2fd416b8cfcec1d3b4edb0bb7c71b0a98ad35c399d07a42b09862644b8287967",
+            "candidate_target_sha256": "e479bcfff1179296bba44123dc787fe3bd051c084fbc0fece2f7205af58faba5"
+          },
+          {
+            "entry_index": 4,
+            "uid": "zhcn:b48bc2854b5045e1c9d40629",
+            "json_path": [
+              "48",
+              "204352"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c5b406e84a8885be855687d41e0e3bac064650e52fe537e2f8fac71e45b1ef2f",
+            "source_text": "比赛中盘的弯道上处于中间集团及以后时\n一段时间内速度小幅提升\n＜作战・居中＞",
+            "decision": "revise",
+            "original_target": "Khi ở nhóm giữa trở về sau tại khúc cua giữa Cuộc đua\nSpeed tăng một chút trong một khoảng thời gian\n＜Style・Late Surger＞",
+            "candidate_target": "Nếu ở nhóm giữa trở về sau trên khúc cua ở chặng giữa cuộc đua,\nSpeed tăng nhẹ trong một khoảng thời gian\n＜Style・Late Surger＞",
+            "reason": "Clarify the same midrace corner condition and low gain duration.",
+            "original_target_sha256": "077ee020237347c3ea0f7c4e637c2e8c33931fe632e9036616f0e34431cdf1fa",
+            "candidate_target_sha256": "e479bcfff1179296bba44123dc787fe3bd051c084fbc0fece2f7205af58faba5"
+          },
+          {
+            "entry_index": 5,
+            "uid": "zhcn:5a681081231b767541a4375f",
+            "json_path": [
+              "48",
+              "204362"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4a42f2a51404931679bbfb978774be3d73ccd0721a7e7c186bfe3c2eaf805e2e",
+            "source_text": "比赛中盘消耗少量体力\n并稍微提升速度\n＜先行/居中＞",
+            "decision": "revise",
+            "original_target": "Giữa Cuộc đua, tốn một ít Stamina\nđể Speed tăng nhẹ\n＜Pace Chaser/Late Surger＞",
+            "candidate_target": "Tiêu hao một ít Stamina ở chặng giữa cuộc đua\nvà Speed tăng nhẹ\n＜Pace Chaser/Late Surger＞",
+            "reason": "Source conjunction consumes Stamina and increases Speed, avoid adding explicit causal wording.",
+            "original_target_sha256": "302671de452b81f12c9d370a3e47c3c3306ec9b6d36fe577b4285ed68acdcb5f",
+            "candidate_target_sha256": "0bcc4153e5907f6ab58925f930011c15e05f4797223e2d88e3a4b49d70dba44f"
+          },
+          {
+            "entry_index": 6,
+            "uid": "zhcn:486ec3d12398b5781d9018fc",
+            "json_path": [
+              "48",
+              "204372"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7fc4029a6ba04db0caa35cf74553bb4e6856178d3b27c26d6f735b55dc9bf3ae",
+            "source_text": "临近比赛终盘时\n速度稍微提升\n＜先行/居中＞",
+            "decision": "keep",
+            "original_target": "Khi sắp vào chặng cuối Cuộc đua\nSpeed tăng nhẹ\n＜Pace Chaser/Late Surger＞",
+            "candidate_target": "Khi sắp vào chặng cuối Cuộc đua\nSpeed tăng nhẹ\n＜Pace Chaser/Late Surger＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "4a5b98a0adfe2c02a4bd57352436fabdf80caddca0998e7ffcef07d251b50a1e",
+            "candidate_target_sha256": "4a5b98a0adfe2c02a4bd57352436fabdf80caddca0998e7ffcef07d251b50a1e"
+          },
+          {
+            "entry_index": 7,
+            "uid": "zhcn:9ceafdb4f2d85058b5fe6c52",
+            "json_path": [
+              "48",
+              "204381"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b87e1cda39ac238bb4bb2b86a9900f4da17b22934489f21c15946a02e757229e",
+            "source_text": "比赛后半段向前突进＜长距离＞",
+            "decision": "revise",
+            "original_target": "Lao vọt lên ở nửa sau Cuộc đua＜Long＞",
+            "candidate_target": "Lao về phía trước ở nửa sau cuộc đua＜Long＞",
+            "reason": "Plain forward surge (向前突进) without adding vọt intensity.",
+            "original_target_sha256": "b52f8c200ace83fe1cd3ecfa386a6fe2a5dce1fb70691ea810d594c201cf3800",
+            "candidate_target_sha256": "3a8c5f267a0a8e6fa2d98faeb316b9db4b6a94043077f751a08b8e3884dd0e6d"
+          },
+          {
+            "entry_index": 8,
+            "uid": "zhcn:f19a5356ae8eb268f51e2efe",
+            "json_path": [
+              "48",
+              "204382"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "749ab2b9642926f3840ba6e5f7c67b7374faa49aabe01354f0da21b97ccddef9",
+            "source_text": "比赛后半段稍微向前突进\\n＜长距离＞",
+            "decision": "revise",
+            "original_target": "Hơi lao vọt lên ở nửa sau Cuộc đua\\n＜Long＞",
+            "candidate_target": "Lao nhẹ về phía trước ở nửa sau cuộc đua\\n＜Long＞",
+            "reason": "Preserve attenuated surge naturally; avoid awkward hơi lao vọt.",
+            "original_target_sha256": "168a82f2ad606610b5f44f6284b12680af7ee51b7340eb55444a5efa7dce37c7",
+            "candidate_target_sha256": "11135586b0a2c32dff14bfe9d1e11f14938faf4893b706cf433a28177e5cc3a9"
+          },
+          {
+            "entry_index": 9,
+            "uid": "zhcn:1ad22c9f8a3331fb90cf6079",
+            "json_path": [
+              "48",
+              "204391"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "93a1d39425242370901996f3514bef5ef74fde7465ef586087dd210443357146",
+            "source_text": "在比赛中盘开始时回复耐力\\n并稍微向前突进＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Khi bắt đầu đoạn giữa Cuộc đua, hồi Stamina\\nvà hơi lao vọt lên＜Medium/Long＞",
+            "candidate_target": "Hồi Stamina khi chặng giữa cuộc đua bắt đầu\\nvà lao nhẹ về phía trước＜Medium/Long＞",
+            "reason": "Precise beginning of midrace timing and slight surge, Stamina restore.",
+            "original_target_sha256": "81c46e5a524d5d44374755123e55daef8c648e40c45da5f2c8aae37023fcb019",
+            "candidate_target_sha256": "26cc64410fb8c3afbba7422ae2a01fb4ebff01d05d5509e6eb2a6c25d6d409ea"
+          },
+          {
+            "entry_index": 10,
+            "uid": "zhcn:b7f56676320da3c65e655394",
+            "json_path": [
+              "48",
+              "204392"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2a5b136f75389f72d94496c7a13815cacefea5ecf42082e63732c9cd7e96dec7",
+            "source_text": "在比赛中盘开始时极小幅回复耐力\\n并在极短时间内略微向前突进\\n＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Khi bắt đầu đoạn giữa Cuộc đua, hồi rất ít Stamina\\nvà hơi lao lên trong thời gian cực ngắn\\n＜Medium/Long＞",
+            "candidate_target": "Hồi cực ít Stamina khi chặng giữa cuộc đua bắt đầu\\nvà lao rất nhẹ về phía trước trong thời gian cực ngắn\\n＜Medium/Long＞",
+            "reason": "Distinguish extremely small stamina restore, very slight surge and extremely short duration.",
+            "original_target_sha256": "4b7583b78b07501b275eb6adf946108baf5e2786e51c816173c507bc0cb11bdf",
+            "candidate_target_sha256": "7f68954a092c1afea70dcc5d390a1bbb1fc62278663a5e3719da3d1ce0d7bd95"
+          },
+          {
+            "entry_index": 11,
+            "uid": "zhcn:0810a24a4d691dbc48524350",
+            "json_path": [
+              "48",
+              "204401"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "14942f5de668ae08d575ccd7997179dbb185fe93fe57edea0dd50126600a9b78",
+            "source_text": "最强的斗志今日也隐藏在花影之中\\n将聚光灯让给女王，力量稍微下降",
+            "decision": "revise",
+            "original_target": "Ý chí chiến đấu mạnh nhất hôm nay vẫn ẩn trong bóng hoa\\nNhường ánh đèn cho Nữ hoàng, Power giảm nhẹ",
+            "candidate_target": "Hôm nay, ý chí chiến đấu mạnh nhất vẫn ẩn dưới bóng hoa,\\nnhường ánh đèn sân khấu cho nữ hoàng, Power giảm nhẹ",
+            "reason": "Natural poetic flavor retains strongest fighting spirit, flower shadow, spotlight, queen, and small Power decrease.",
+            "original_target_sha256": "deb0a64b323e3682bb0bae2693a0782ed04e0fcb59806c08da06f2535f807d56",
+            "candidate_target_sha256": "df5f34f7c9341214aad87051dcbfa64dce6d19e829393f13a385c8f680894a11"
+          },
+          {
+            "entry_index": 12,
+            "uid": "zhcn:9ae3e081bf76d997972fdd4b",
+            "json_path": [
+              "48",
+              "204412"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0d264d14b7eb8426248684524bb9e60dd6d40bc0b3d535f6b8c9a8f65759cfea",
+            "source_text": "比赛中盘初期处于前方时\\n速度微幅提升＜作战・先行＞",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước vào đầu đoạn giữa Cuộc đua\\nSpeed tăng rất nhẹ＜Style・Pace Chaser＞",
+            "candidate_target": "Nếu ở phía trước vào đầu chặng giữa cuộc đua,\\nSpeed tăng rất nhẹ＜Style・Pace Chaser＞",
+            "reason": "Exact initial midrace phase wording and very slight effect.",
+            "original_target_sha256": "97b104f438a622287df535672931f8bd5abf4ffdf0d7de108ab00160328cb0fc",
+            "candidate_target_sha256": "7289a97ba94bad09d749fea461ef255fc5d2c36f77727de4f168b365667e1682"
+          },
+          {
+            "entry_index": 13,
+            "uid": "zhcn:e096980221f5f97d76bbab94",
+            "json_path": [
+              "48",
+              "204421"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "37ec5fbf70cb47a9dd79f6d6c49e9e1c734bbc9a1e5549c9af4c3ea9b4091b64",
+            "source_text": "寒冰绽放的光辉中摇曳着一抹鲜红\\n将獠牙隐匿于暗影之中，力量略微下降",
+            "decision": "revise",
+            "original_target": "Một sắc đỏ lay động trong ánh băng nở rộ\\nGiấu nanh vuốt trong bóng tối, Power giảm nhẹ",
+            "candidate_target": "Một ánh đỏ tươi lay động giữa hào quang băng giá,\\ngiấu nanh vuốt trong bóng tối, Power giảm rất nhẹ",
+            "reason": "Preserve bright red tint in icy radiance and slight Power decrease; smoother natural image.",
+            "original_target_sha256": "7420761ad21bb10d8dc608e9efd37ca8790b1255834e95e58629a6bf8348a29c",
+            "candidate_target_sha256": "c0c717fc834f2c61c0997c317666a46c5f011e37804cd0756b018d9534064b42"
+          },
+          {
+            "entry_index": 14,
+            "uid": "zhcn:8364ae052f169c2f1b38ee94",
+            "json_path": [
+              "48",
+              "204431"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "17cdf3cfb4feb4e801bb9e7c169fb508e0a077356f5f405db04a563c6f413b6b",
+            "source_text": "若处于最后冲刺中\\n则在直线上提升加速度＜作战・居中＞",
+            "decision": "keep",
+            "original_target": "Nếu đang trong nước rút cuối\\nthì gia tốc tăng trên đường thẳng＜Style・Late Surger＞",
+            "candidate_target": "Nếu đang trong nước rút cuối\\nthì gia tốc tăng trên đường thẳng＜Style・Late Surger＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "8ffddd099e830819e3b86076925145dc1d551bc5e5472c9886ca859b83c60e4a",
+            "candidate_target_sha256": "8ffddd099e830819e3b86076925145dc1d551bc5e5472c9886ca859b83c60e4a"
+          },
+          {
+            "entry_index": 15,
+            "uid": "zhcn:4a2323b65c6242df23824921",
+            "json_path": [
+              "48",
+              "204432"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0e8f38c62abd5adf65be8298ea9f0a1e90467dd6a8b8b850b940411f465a031e",
+            "source_text": "若处于最后冲刺中\\n则在直线上稍微提升加速度＜作战・居中＞",
+            "decision": "keep",
+            "original_target": "Nếu đang trong nước rút cuối\\nthì gia tốc tăng nhẹ trên đường thẳng＜Style・Late Surger＞",
+            "candidate_target": "Nếu đang trong nước rút cuối\\nthì gia tốc tăng nhẹ trên đường thẳng＜Style・Late Surger＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "03b3acabd46059e3483413ed3f39715460f43bf8c4b70a0de6821a9c61fd43f9",
+            "candidate_target_sha256": "03b3acabd46059e3483413ed3f39715460f43bf8c4b70a0de6821a9c61fd43f9"
+          },
+          {
+            "entry_index": 16,
+            "uid": "zhcn:ce2df6f6806a6779c017de94",
+            "json_path": [
+              "48",
+              "204442"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c1baa971e596c05989eda01472ed696832e91f205465a8e917d40e20667e2ed4",
+            "source_text": "比赛中盘速度稍微提升\\n若距离第一名6马身以上\\n则速度提升＜作战・居中＞",
+            "decision": "revise",
+            "original_target": "Speed tăng nhẹ ở giữa Cuộc đua\\nNếu cách hạng nhất từ 6 thân trở lên\\nthì Speed tăng＜Style・Late Surger＞",
+            "candidate_target": "Speed tăng nhẹ ở chặng giữa cuộc đua;\\nnếu cách hạng nhất từ 6 thân trở lên,\\nSpeed tăng＜Style・Late Surger＞",
+            "reason": "Midrace phase phrasing, retains 6-length lead threshold and changed magnitude.",
+            "original_target_sha256": "9b0271947641657c272eaeba73e8c09732f24cb38e8a2c860165d32a2a864fab",
+            "candidate_target_sha256": "f4dcfec23ff080703777a8911b7839ed711f113cdfe9d6f99560b216f1264fd7"
+          },
+          {
+            "entry_index": 17,
+            "uid": "zhcn:770472785cd40623271dd5c7",
+            "json_path": [
+              "48",
+              "204452"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "afa3bc278b82523ab7ffa97c07739c2eb455ea399ec95b55351190bebf4dcacc",
+            "source_text": "在比赛中盘开始时稍微降低速度\\n若一直保持在中团及以后位置\\n则不降低速度转而提升速度\\n＜居中・中距离＞",
+            "decision": "revise",
+            "original_target": "Speed giảm nhẹ khi bắt đầu đoạn giữa Cuộc đua\\nNếu vẫn luôn ở nhóm giữa trở về sau\\nthì không giảm mà Speed lại tăng\\n＜Late Surger・Medium＞",
+            "candidate_target": "Speed giảm nhẹ khi chặng giữa cuộc đua bắt đầu;\\nnếu luôn ở nhóm giữa trở về sau,\\nSpeed không giảm mà tăng\\n＜Late Surger・Medium＞",
+            "reason": "Precise initial midrace, transition from speed decrease to increase on sustained mid/rear position.",
+            "original_target_sha256": "8ac538483c1b0c4b2e3e53136a40361689b3c975d1259f8aea6a0a0df8384c23",
+            "candidate_target_sha256": "ba18d066ff9a139f5e4f6e32a04fd370e25a4c4a9051c6c83a3a73089115863a"
+          },
+          {
+            "entry_index": 18,
+            "uid": "zhcn:f92e845fc6c7dfd0d1039a08",
+            "json_path": [
+              "48",
+              "204453"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "12a81be4ce3d63c886bcedd32345af54c8563119d196a49735fe06abf388264a",
+            "source_text": "在比赛中盘开始时\\n速度稍微提升\\n若一直保持在中团及以后位置\\n则速度稍微提升",
+            "decision": "revise",
+            "original_target": "Khi bắt đầu đoạn giữa Cuộc đua\\nSpeed tăng nhẹ\\nNếu vẫn luôn ở nhóm giữa trở về sau\\nthì Speed tăng nhẹ",
+            "candidate_target": "Khi chặng giữa cuộc đua bắt đầu,\\nSpeed tăng nhẹ;\\nnếu luôn ở nhóm giữa trở về sau,\\nSpeed tăng nhẹ",
+            "reason": "Use precise beginning of midrace phrasing; preserve repeated slight increase exactly without inventing stronger effect.",
+            "original_target_sha256": "f8273facea9d0a556a379a39f9cf641e960286b236ae5ae0edfd3813e2bcdf2d",
+            "candidate_target_sha256": "c0d3a9fb211c946fa8ccaf884ddbd0ab85fc3b35b30de8ce729e0cebc3088bca"
+          },
+          {
+            "entry_index": 19,
+            "uid": "zhcn:5fb45a56d354814c81c32e7c",
+            "json_path": [
+              "48",
+              "204462"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "48819df37b05d80d21805043a217bc58168d532ab59c2507c8b0c32801cc8a63",
+            "source_text": "即将进入中盘时\\n若位于中团及以后则速度稍微提升\\n＜英里＞",
+            "decision": "revise",
+            "original_target": "Khi sắp vào giữa chặng\\nnếu ở nhóm giữa trở về sau thì Speed tăng nhẹ\\n＜Mile＞",
+            "candidate_target": "Khi sắp vào chặng giữa,\\nnếu ở nhóm giữa trở về sau thì Speed tăng nhẹ\\n＜Mile＞",
+            "reason": "即将进入中盘 = about to enter middle phase, not middle of a segment; exact position and Mile restriction.",
+            "original_target_sha256": "0639a2c99b884429191da52d7a675fe8e31398fcdd3f520829d1b33da03a4832",
+            "candidate_target_sha256": "982043e9a16b77e05869e523498b6ae2d8b7841821781d60d3f8aaff59c6fc2b"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00941-s01.json",
+      "local_file_sha256": "b87cf07a0dc4f09037e9ac569faf931f4835be2405ce65dc053b916d9945a8fb",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00941-s01",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "3ca9318cf73676369d420fdd437ae223ce72fc05",
+        "external_result_blob_sha": "6a1c780828a4516707c43c8cf537fc8b92d93d62",
+        "external_completion_blob_sha": "bb410b7f0a14523769bacf146e817e9792cfc118",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00941-s01",
+          "batch": 941,
+          "shard": 1,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00941-s01.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:17:00.038666Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:33:18.823Z",
+        "raw_qa": {
+          "chunk_id": "180f73",
+          "wall_time_seconds": 0.429630671,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00941-s01: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "30440f",
+          "wall_time_seconds": 0.439156937,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00941-s01: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 20,
+            "uid": "zhcn:3b58d837ba564db358c42939",
+            "json_path": [
+              "48",
+              "204472"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3e966bed9c07494a11e08aee789cdd4a68d539af4f050a10b2d991d860648b19",
+            "source_text": "在最终弯道前的第3弯道若位于前方\\n则稍微向前突进\\n＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Nếu ở phía trước tại khúc cua thứ 3 trước khúc cua cuối\\nthì hơi lao vọt lên\\n＜Medium/Long＞",
+            "candidate_target": "Nếu ở phía trước tại khúc cua thứ 3 trước khúc cua cuối,\\nlao nhẹ về phía trước\\n＜Medium/Long＞",
+            "reason": "Natural attenuated forward surge, not awkward hơi lao vọt.",
+            "original_target_sha256": "8ac869b8c05e12c4ee4bada6aef9731aaf6d6f44f89df9facd525a27011706d7",
+            "candidate_target_sha256": "7817f6cd2a28edb7b378262ac42bea0b51b7ba93fcc22f7252aa11e29d754e6c"
+          },
+          {
+            "entry_index": 21,
+            "uid": "zhcn:17350c96f295525927703494",
+            "json_path": [
+              "48",
+              "204481"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d132fa6a9ba5ed7c7a56ef98359f74e94a00eb05fa4a56a1bd8238df979d7fe5",
+            "source_text": "比赛中盘位于前方时\\n速度提升＜领放・长距离＞",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước vào giữa Cuộc đua\\nSpeed tăng＜Front Runner・Long＞",
+            "candidate_target": "Nếu ở phía trước vào chặng giữa cuộc đua,\\nSpeed tăng＜Front Runner・Long＞",
+            "reason": "Exact midrace phase terminology and conditional position.",
+            "original_target_sha256": "2126af5bffa3094e4a7bc9f643a61071a94ca4712d08db8d5145d6fb0ee1d27c",
+            "candidate_target_sha256": "00aa5ccab72be7a4d22d3395bc3abdbc6a8a58b9af1bff0baabcfec68c6c8d74"
+          },
+          {
+            "entry_index": 22,
+            "uid": "zhcn:3a67b3e06b0df930c8afa1ca",
+            "json_path": [
+              "48",
+              "204482"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4ce0f8d8641f8d0ce270dc48f043fb9d590a89500e6e9f3ea34afb3c9d589a1f",
+            "source_text": "比赛中盘位于前方时\\n速度稍微提升＜领放・长距离＞",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước vào giữa Cuộc đua\\nSpeed tăng nhẹ＜Front Runner・Long＞",
+            "candidate_target": "Nếu ở phía trước vào chặng giữa cuộc đua,\\nSpeed tăng nhẹ＜Front Runner・Long＞",
+            "reason": "Exact midrace phase and small Speed gain.",
+            "original_target_sha256": "02887b63c35162e00c9cd3570f1a1235d2894b968fb4064840db2bd1ea598a81",
+            "candidate_target_sha256": "6b91b7a06cdf02263d201ba942f0ae9a89a841e66ee8f8424455f9eddeecb72f"
+          },
+          {
+            "entry_index": 23,
+            "uid": "zhcn:e4daae3a9c9d04c38c8d8284",
+            "json_path": [
+              "48",
+              "204492"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "281cda1f9c5a6984baf2ddd380010b4e2161c2fe1f26350294dfd3814b34b474",
+            "source_text": "在上坡时速度稍微提升\\n＜作战・领放＞",
+            "decision": "keep",
+            "original_target": "Speed tăng nhẹ khi lên dốc\\n＜Style・Front Runner＞",
+            "candidate_target": "Speed tăng nhẹ khi lên dốc\\n＜Style・Front Runner＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "44300bb86c5d805a217b19c496f1cf5ba89c6689583820141911817fb240aeb8",
+            "candidate_target_sha256": "44300bb86c5d805a217b19c496f1cf5ba89c6689583820141911817fb240aeb8"
+          },
+          {
+            "entry_index": 24,
+            "uid": "zhcn:a0c4ff52b1f36e59064014f1",
+            "json_path": [
+              "48",
+              "204501"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2802a91057d1200b5eb423bff4fc029ae6833aa1e1876cd83c40914466f2eebf",
+            "source_text": "比赛中盘初段\\n速度少量提升\\n并稍微向前突进＜中距离＞",
+            "decision": "revise",
+            "original_target": "Đầu đoạn giữa Cuộc đua\\nSpeed tăng một ít\\nvà hơi lao vọt lên＜Medium＞",
+            "candidate_target": "Vào đầu chặng giữa cuộc đua,\\nSpeed tăng nhẹ\\nvà lao nhẹ về phía trước＜Medium＞",
+            "reason": "Initial midrace phase and slight Speed/forward surge, avoid stronger vọt.",
+            "original_target_sha256": "1d1318869a72f1639bd14c3a951ea7458695c3ed7ea05eb306889c89198a52e8",
+            "candidate_target_sha256": "afaa0377d134e4f230968d7a324264c250646bc20413f06f6fd22579a9453dbe"
+          },
+          {
+            "entry_index": 25,
+            "uid": "zhcn:88a3c148658871c82bf43bd7",
+            "json_path": [
+              "48",
+              "204502"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c0f0fee82e9ee32c76031c7c52c918bdeef1bf5fcb8146baa2fc01cadf1362c9",
+            "source_text": "比赛中盘初段\\n速度略微提升\\n并极小幅向前突进＜中距离＞",
+            "decision": "revise",
+            "original_target": "Đầu đoạn giữa Cuộc đua\\nSpeed tăng nhẹ\\nvà lao lên một quãng rất ngắn＜Medium＞",
+            "candidate_target": "Vào đầu chặng giữa cuộc đua,\\nSpeed tăng rất nhẹ\\nvà lao cực nhẹ về phía trước＜Medium＞",
+            "reason": "极小幅 describes magnitude, not distance traveled; distinguish very slight Speed and extremely small forward effect.",
+            "original_target_sha256": "262ea51badbf55d1d79bf266d2636cdf7d16c3a604c4708969ff5217b90e6102",
+            "candidate_target_sha256": "0873d28356222a19e5c8a5aacead70cd03165eb07266a26bbe44813e303c1085"
+          },
+          {
+            "entry_index": 26,
+            "uid": "zhcn:9fd8619a61999f016f828877",
+            "json_path": [
+              "48",
+              "204511"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "95afe3591e1223e8b00f26bc096b7b50d5f3540488fdbb46696ac3e102bf8369",
+            "source_text": "在比赛中盘初段的随机位置位于前方时\\n提升速度并略微回复体力\\n＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Ở vị trí ngẫu nhiên đầu đoạn giữa Cuộc đua, nếu ở phía trước\\nSpeed tăng và hồi nhẹ Stamina\\n＜Medium/Long＞",
+            "candidate_target": "Nếu ở phía trước tại một vị trí ngẫu nhiên đầu chặng giữa cuộc đua,\\nSpeed tăng và hồi rất ít Stamina\\n＜Medium/Long＞",
+            "reason": "Clarify randomly located early midrace condition and very slight Stamina restoration.",
+            "original_target_sha256": "0a34d07ff76f6592478406b92ecf71e8a95149fb2a7395fa1f6681fd86e1a9f9",
+            "candidate_target_sha256": "9bb9f83a5990a0f752d443d72749b658328308743d171825078335d2604bc752"
+          },
+          {
+            "entry_index": 27,
+            "uid": "zhcn:2929250ca24c9daba4538c3c",
+            "json_path": [
+              "48",
+              "204512"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "da1f8e0a0a2fde6f8033f5687713f022f814c3dff7917452ffd9c40ef345dd76",
+            "source_text": "在比赛中盘初段的随机位置位于前方时\\n速度略微提升,并\\n微量回复体力\\n＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Ở vị trí ngẫu nhiên đầu đoạn giữa Cuộc đua, nếu ở phía trước\\nSpeed tăng nhẹ, đồng thời\\nhồi rất ít Stamina\\n＜Medium/Long＞",
+            "candidate_target": "Nếu ở phía trước tại một vị trí ngẫu nhiên đầu chặng giữa cuộc đua,\\nSpeed tăng rất nhẹ và\\nhồi cực ít Stamina\\n＜Medium/Long＞",
+            "reason": "Preserve very slight Speed gain and minute Stamina recovery, exact early random condition.",
+            "original_target_sha256": "01a7b76e5db6d19f920f73fd045841e3b976d07ce2892f7ad3b74bb791137690",
+            "candidate_target_sha256": "786f6b373a83f55da5870bf50359212e5a15dacc88d78bc09a56951b97519b65"
+          },
+          {
+            "entry_index": 28,
+            "uid": "zhcn:46c7682eb96597868657bc0e",
+            "json_path": [
+              "48",
+              "204521"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f5a7936c69d9ba33a2bf5d04ff75f3f1f1a30f195085c9d5599279372ed6313b",
+            "source_text": "在比赛中盘的随机位置位于中后方时\\n提升速度＜作战・追赶＞",
+            "decision": "revise",
+            "original_target": "Ở vị trí ngẫu nhiên giữa Cuộc đua, khi ở nhóm giữa-sau\\nSpeed tăng＜Style・End Closer＞",
+            "candidate_target": "Nếu ở nhóm giữa trở về sau tại một vị trí ngẫu nhiên ở chặng giữa cuộc đua,\\nSpeed tăng＜Style・End Closer＞",
+            "reason": "Clarify rear-half position and random point within midrace; exact End Closer restriction.",
+            "original_target_sha256": "c44fe59ca7b3d2b98bb01726f654fb2cd22f55cdf33fa6cf0697e8dcf4c07cdf",
+            "candidate_target_sha256": "41d74e898deb5ecf82b243fabf30d9b13fababb426fafb0b2b5f4bd2273b42fa"
+          },
+          {
+            "entry_index": 29,
+            "uid": "zhcn:3858f3441429398df4297720",
+            "json_path": [
+              "48",
+              "204522"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ac0f9ed5707df3b505aad0acbb9c6a9065606e0366c7d0a536dc569e56d0faa7",
+            "source_text": "在比赛中盘的随机位置位于中后方时\\n稍微提升速度\\n＜作战・追赶＞",
+            "decision": "revise",
+            "original_target": "Ở vị trí ngẫu nhiên giữa Cuộc đua, khi ở nhóm giữa-sau\\nSpeed tăng nhẹ\\n＜Style・End Closer＞",
+            "candidate_target": "Nếu ở nhóm giữa trở về sau tại một vị trí ngẫu nhiên ở chặng giữa cuộc đua,\\nSpeed tăng nhẹ\\n＜Style・End Closer＞",
+            "reason": "Same conditions with small Speed gain, natural phase terminology.",
+            "original_target_sha256": "ed392c7def555ca4ebe52dbc247d9718817ca02a1243a3fcb435e0db094dfb2f",
+            "candidate_target_sha256": "8da86c8849331d7d44b982c953de4d1e6235073da2c19c4dd81e25d36dead53b"
+          },
+          {
+            "entry_index": 30,
+            "uid": "zhcn:841e4fc0175bc6a29645825d",
+            "json_path": [
+              "48",
+              "204531"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "65bc810460154c8520a930b056c311e53fd2e818766360f2a8cd0181c8cb2b91",
+            "source_text": "在比赛中盘的随机位置向前突进\\n＜中距离＞",
+            "decision": "revise",
+            "original_target": "Lao vọt lên ở vị trí ngẫu nhiên giữa Cuộc đua\\n＜Medium＞",
+            "candidate_target": "Lao về phía trước tại một vị trí ngẫu nhiên ở chặng giữa cuộc đua\\n＜Medium＞",
+            "reason": "Forward surge not strengthened by word vọt; exact random midrace point.",
+            "original_target_sha256": "b9e0df695d4705203898f726f6b22b080dc8923bf64714d101872d240e8d62f1",
+            "candidate_target_sha256": "aaa051b9ab981d2a1207c04f0e60f7ec51e60c493f9bbab2251cdc239a60d09c"
+          },
+          {
+            "entry_index": 31,
+            "uid": "zhcn:ee796fe9d74225190383d093",
+            "json_path": [
+              "48",
+              "204532"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a20b677b2e784bd5244a2bbb5e741c8857adaa0368cdace48727100cfae2576b",
+            "source_text": "在比赛中盘的随机位置略微向前突进\\n＜中距离＞",
+            "decision": "revise",
+            "original_target": "Hơi lao vọt lên ở vị trí ngẫu nhiên giữa Cuộc đua\\n＜Medium＞",
+            "candidate_target": "Lao rất nhẹ về phía trước tại một vị trí ngẫu nhiên ở chặng giữa cuộc đua\\n＜Medium＞",
+            "reason": "Preserve attenuated magnitude and random midrace point naturally.",
+            "original_target_sha256": "b1faacc8927fd97d607eefa4b3e8d48ea46df067d0138bc8d4033f40f1e48a8c",
+            "candidate_target_sha256": "de78b60eae64f933b06e222b468526c9027b37be1ea6313ed5480698c4728c3c"
+          },
+          {
+            "entry_index": 32,
+            "uid": "zhcn:a3c8aa51c73b2f10008966f1",
+            "json_path": [
+              "48",
+              "204541"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a952eba39e2758e7989178f19ac8a6cef67904e29d0814ddae338a90dc71d7bc",
+            "source_text": "比赛中盘位于前方时\\n速度提升＜领放・中距离＞",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước vào giữa Cuộc đua\\nSpeed tăng＜Front Runner・Medium＞",
+            "candidate_target": "Nếu ở phía trước vào chặng giữa cuộc đua,\\nSpeed tăng＜Front Runner・Medium＞",
+            "reason": "Exact midrace phase wording and front position.",
+            "original_target_sha256": "a912f8426f05121c68a7de3924c75cc8b7678a8a682e3bb5f41036fa073f048b",
+            "candidate_target_sha256": "4e96f920f2ad94dfd9966d58e1e3193755dc61cfc4da26472fa563133cbc1cdb"
+          },
+          {
+            "entry_index": 33,
+            "uid": "zhcn:5f1a75e9807f8fb4e42bba0c",
+            "json_path": [
+              "48",
+              "204542"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6df1c3972a415dce07257b024ae6e2d7ea42f1ceee019c4383b88a5daae936cd",
+            "source_text": "比赛中盘位于前方时\\n速度稍微提升＜领放・中距离＞",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước vào giữa Cuộc đua\\nSpeed tăng nhẹ＜Front Runner・Medium＞",
+            "candidate_target": "Nếu ở phía trước vào chặng giữa cuộc đua,\\nSpeed tăng nhẹ＜Front Runner・Medium＞",
+            "reason": "Exact midrace phase wording, preserve slight Speed gain.",
+            "original_target_sha256": "46c51adce4702d60137a0f309bfe92cea5688a97c87433d1d389c36d98881470",
+            "candidate_target_sha256": "901386b667e9cf64067e55d9cc830344b6f334200a580e14e0efc7c6f0ac9082"
+          },
+          {
+            "entry_index": 34,
+            "uid": "zhcn:28c576649958363e86ad6799",
+            "json_path": [
+              "48",
+              "204552"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2e264a88b324c5a46e5e4067203ba5a7ebbcd4f00122a3abc7e15f431d9fb0e1",
+            "source_text": "在比赛最终盘初段\\n若处于最后冲刺阶段\\n速度稍微提升＜作战・领放＞",
+            "decision": "keep",
+            "original_target": "Ở đầu chặng cuối cùng của Cuộc đua\\nnếu đang trong nước rút cuối\\nSpeed tăng nhẹ＜Style・Front Runner＞",
+            "candidate_target": "Ở đầu chặng cuối cùng của Cuộc đua\\nnếu đang trong nước rút cuối\\nSpeed tăng nhẹ＜Style・Front Runner＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a3b54034d2a227a788fac480d8d31b09c874d9b1b0a5f29c8a53564a1f6acfa9",
+            "candidate_target_sha256": "a3b54034d2a227a788fac480d8d31b09c874d9b1b0a5f29c8a53564a1f6acfa9"
+          },
+          {
+            "entry_index": 35,
+            "uid": "zhcn:8cca163afb04554ad40bb8f7",
+            "json_path": [
+              "48",
+              "204562"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7e56bdd8bbf895fec3e48152433cf91e3f708c342fcef1c97cdf85289ccc9a4c",
+            "source_text": "若速度属性极高,则速度\\n稍微提升,若智力属性也极高\\n则少量提升＜领放・中距离＞",
+            "decision": "keep",
+            "original_target": "Nếu chỉ số Speed cực cao thì Speed\\ntăng nhẹ, nếu chỉ số Wit cũng cực cao\\nthì tăng thêm một ít＜Front Runner・Medium＞",
+            "candidate_target": "Nếu chỉ số Speed cực cao thì Speed\\ntăng nhẹ, nếu chỉ số Wit cũng cực cao\\nthì tăng thêm một ít＜Front Runner・Medium＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "0b9a6799d27f225a4c35794d1ee06559e82ba2fb2b3b8361642c3a606813b73a",
+            "candidate_target_sha256": "0b9a6799d27f225a4c35794d1ee06559e82ba2fb2b3b8361642c3a606813b73a"
+          },
+          {
+            "entry_index": 36,
+            "uid": "zhcn:155ed84f63d1d709fd6b7447",
+            "json_path": [
+              "48",
+              "204571"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1b871685a624fa2678300d38fba431b6e1b400e9b3749a4489761ff4fc1a35b9",
+            "source_text": "在比赛后半的随机位置向前突进\\n＜作战・先行＞",
+            "decision": "revise",
+            "original_target": "Lao vọt lên ở vị trí ngẫu nhiên nửa sau Cuộc đua\\n＜Style・Pace Chaser＞",
+            "candidate_target": "Lao về phía trước tại một vị trí ngẫu nhiên ở nửa sau cuộc đua\\n＜Style・Pace Chaser＞",
+            "reason": "Forward surge not stronger 'vọt'; retain random second-half activation.",
+            "original_target_sha256": "795a23832cd8ffc73e8596fe90ba46f5b5dbad0e47f2c7dadc88e5717949b900",
+            "candidate_target_sha256": "325b22362f96f7a9b97b99bd49fd13e0339f5d6b33f50b223989d41e8969e0f8"
+          },
+          {
+            "entry_index": 37,
+            "uid": "zhcn:0dcedfc98cad7580b1c1b279",
+            "json_path": [
+              "48",
+              "204572"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0fb4cb3d8005cb6c9a7b9211584b62051eab9f4507c1d5cf6d710491374e8465",
+            "source_text": "在比赛后半的随机位置略微向前突进\\n＜作战・先行＞",
+            "decision": "revise",
+            "original_target": "Hơi lao vọt lên ở vị trí ngẫu nhiên nửa sau Cuộc đua\\n＜Style・Pace Chaser＞",
+            "candidate_target": "Lao rất nhẹ về phía trước tại một vị trí ngẫu nhiên ở nửa sau cuộc đua\\n＜Style・Pace Chaser＞",
+            "reason": "Preserve very slight forward intensity, random second-half activation.",
+            "original_target_sha256": "7f910f75e30e3ded9720932b97b44fc24f6bf440c918307459ea0b6101d65fac",
+            "candidate_target_sha256": "1a1d68cfaab8ca1b54e71f38817a1862c02f71a533063b897d93f5f8ce3a5d2b"
+          },
+          {
+            "entry_index": 38,
+            "uid": "zhcn:714d0aec71d6b902ac9ab6cd",
+            "json_path": [
+              "48",
+              "204581"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "586240eb3700628509a9f8c5cb281bd2c81d38b023e6ce8e4cde97dbc3defd23",
+            "source_text": "最糟最糟最糟！必败事件发生！\\n变得略微难以发挥能力\\n晚出闸的时间变长",
+            "decision": "revise",
+            "original_target": "Tệ nhất, tệ nhất, tệ nhất! Sự kiện chắc chắn thua!\\nTrở nên hơi khó phát huy năng lực\\nThời gian xuất phát chậm kéo dài hơn",
+            "candidate_target": "Tệ quá, tệ quá, tệ quá! Chuyện chắc chắn thua đã xảy ra!\\nTrở nên khó phát huy năng lực hơn một chút,\\nthời gian xuất phát muộn kéo dài",
+            "reason": "Natural humorous negative skill flavor, explicit late-start delay length preserved.",
+            "original_target_sha256": "bd63d2e967bcfe6411360b58e45b2872977a4f4397e8eaf0ab65f58d60aadd24",
+            "candidate_target_sha256": "9745177624ca6a324a5ed8af5f3b41522c7a72e8e5afb999eb47cc39251538df"
+          },
+          {
+            "entry_index": 39,
+            "uid": "zhcn:482526f9236de611e6e59687",
+            "json_path": [
+              "48",
+              "204591"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0c21215de34abe417b6403498be5c4c3ac994e2991cdf1fa22b17f4d7f8574e2",
+            "source_text": "急切的心情无法抑制！！\\n由于过度焦急,稍微变得容易焦躁",
+            "decision": "revise",
+            "original_target": "Không thể kìm nén nỗi nôn nóng!!\\nVì quá sốt ruột nên hơi dễ bị mất bình tĩnh",
+            "candidate_target": "Không kìm nổi nỗi nóng lòng!!\\nVì quá nôn nóng, hơi dễ rơi vào Rushed hơn",
+            "reason": "焦躁 refers named Rushed game state, not ordinary emotional loss of calm. Preserve effect probability and flavorful first line.",
+            "original_target_sha256": "95b9b5f21ddc89cac4ee2be3742014429e1fcd536c0f51e68705757fddde3a2f",
+            "candidate_target_sha256": "9933cf915be43f2339a618e519180d8c0c218b7f566f00e7117a4ce65e54f258"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00941-s03.json",
+      "local_file_sha256": "78bfc0e0854c6f2aebd9328935edd219adba061b1f10358c2989ce63137baf00",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00941-s03",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "3ca9318cf73676369d420fdd437ae223ce72fc05",
+        "external_result_blob_sha": "b20f839851d81c6ca39e52914b6eef8354c7146f",
+        "external_completion_blob_sha": "fa4ae11927e4be64e8646192465a4a437e8b23c8",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00941-s03",
+          "batch": 941,
+          "shard": 3,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00941-s03.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:17:00.260164Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:35:34.801Z",
+        "raw_qa": {
+          "chunk_id": "adef8f",
+          "wall_time_seconds": 0.536821898,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00941-s03: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "683516",
+          "wall_time_seconds": 0.355554036,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00941-s03: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 60,
+            "uid": "zhcn:19f19202cf7d7a86895ce5f7",
+            "json_path": [
+              "48",
+              "210072"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ec4b46213e22aba9a11c2f75b58d2c65c5797e01f5c9c3ed4a07aafd75c65a3e",
+            "source_text": "赛程后半若位于前方则速度稍微提高\\n加速度略微提高\\n粉丝越多,效果越好",
+            "decision": "revise",
+            "original_target": "Nửa sau chặng đua, nếu ở phía trước thì Speed tăng nhẹ\\ngia tốc tăng nhẹ\\nFan càng nhiều, hiệu quả càng cao",
+            "candidate_target": "Nếu ở phía trước trong nửa sau chặng đua, Speed tăng nhẹ\\nvà gia tốc tăng rất nhẹ;\\ncàng nhiều fan, hiệu quả càng tốt",
+            "reason": "Distinguish very slight acceleration from slight Speed increase; effect scaling with fan count.",
+            "original_target_sha256": "6eadcd95690e3986d4ec9a8fc4c5c64fd2f10c6a25b65a4d2e67400f490e9135",
+            "candidate_target_sha256": "4b9646b92051a13d451f0b3a7d9bb24d036d0837f0a6b52a0702b37360aaff15"
+          },
+          {
+            "entry_index": 61,
+            "uid": "zhcn:550b41eb303a0759f5ed0d23",
+            "json_path": [
+              "48",
+              "210081"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d6d79ed1897b3ad4c793f5f353ba7737d84185eee25605d8123b05cfe235581c",
+            "source_text": "最后冲刺时速度提升\\n并根据最高基础能力值提升效果",
+            "decision": "keep",
+            "original_target": "Speed tăng khi nước rút cuối\\nHiệu quả tăng theo chỉ số cơ bản cao nhất",
+            "candidate_target": "Speed tăng khi nước rút cuối\\nHiệu quả tăng theo chỉ số cơ bản cao nhất",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "8bc91e55c85f50d6b8362cc119cf498b0406ff0018f3daba9d4202dd05994bbf",
+            "candidate_target_sha256": "8bc91e55c85f50d6b8362cc119cf498b0406ff0018f3daba9d4202dd05994bbf"
+          },
+          {
+            "entry_index": 62,
+            "uid": "zhcn:d5c977c8ca5d3222a874df3f",
+            "json_path": [
+              "48",
+              "210082"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "baf92ef851fde4c0994fed2ec8bd2a73ea51441b750806232052ad16ae53802d",
+            "source_text": "最后冲刺时速度稍微提升\\n并根据最高基础能力值提升效果",
+            "decision": "keep",
+            "original_target": "Speed tăng nhẹ khi nước rút cuối\\nHiệu quả tăng theo chỉ số cơ bản cao nhất",
+            "candidate_target": "Speed tăng nhẹ khi nước rút cuối\\nHiệu quả tăng theo chỉ số cơ bản cao nhất",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "36be059191bd75b86a7494c4fd9507d070a047b9c22d5297f09f2ee87e0495aa",
+            "candidate_target_sha256": "36be059191bd75b86a7494c4fd9507d070a047b9c22d5297f09f2ee87e0495aa"
+          },
+          {
+            "entry_index": 63,
+            "uid": "zhcn:6282afc895ef457f5cea32bb",
+            "json_path": [
+              "48",
+              "210091"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8446bf20485d75d67fc0b8b103901c48a71dc2f0f2d8424d72602447fd5b6a7d",
+            "source_text": "临近比赛终盘时\\n少量提升速度",
+            "decision": "keep",
+            "original_target": "Khi sắp vào chặng cuối Cuộc đua\\nSpeed tăng một ít",
+            "candidate_target": "Khi sắp vào chặng cuối Cuộc đua\\nSpeed tăng một ít",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "98cbb06c7d2b928f548398c479afdf21e2dd61368d24d66b83f092fa2ccf13b0",
+            "candidate_target_sha256": "98cbb06c7d2b928f548398c479afdf21e2dd61368d24d66b83f092fa2ccf13b0"
+          },
+          {
+            "entry_index": 64,
+            "uid": "zhcn:722f7b6d7085de501fc2e745",
+            "json_path": [
+              "48",
+              "210101"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9a50b0d5ef953a1cefa4d7555a40205c0878e1a0e1ca3992266b9cf29fd366a1",
+            "source_text": "最后冲刺时消耗少量体力\\n提升少量速度",
+            "decision": "keep",
+            "original_target": "Khi nước rút cuối, tốn một ít Stamina\\nSpeed tăng một ít",
+            "candidate_target": "Khi nước rút cuối, tốn một ít Stamina\\nSpeed tăng một ít",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a3d6aa2c591a4948193ac589aea28354ff39ef7b373d210cc59099f74b63dcd4",
+            "candidate_target_sha256": "a3d6aa2c591a4948193ac589aea28354ff39ef7b373d210cc59099f74b63dcd4"
+          },
+          {
+            "entry_index": 65,
+            "uid": "zhcn:c8aad02ace4a53c06ebfab10",
+            "json_path": [
+              "48",
+              "210111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a6f93a20d4b85139fb4b6056e90291d3464be15baafb7e346e9e71a08465cf12",
+            "source_text": "最后冲刺要超越对手时\\n短时间内提升少量速度",
+            "decision": "keep",
+            "original_target": "Khi sắp vượt đối thủ trong nước rút cuối\\nSpeed tăng một ít trong thời gian ngắn",
+            "candidate_target": "Khi sắp vượt đối thủ trong nước rút cuối\\nSpeed tăng một ít trong thời gian ngắn",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "f8a7f7dc75a269ee0955d64a12d45b41b626f172c48bfdca0a134e85cf4bcd4e",
+            "candidate_target_sha256": "f8a7f7dc75a269ee0955d64a12d45b41b626f172c48bfdca0a134e85cf4bcd4e"
+          },
+          {
+            "entry_index": 66,
+            "uid": "zhcn:3a00878689626da3c497e313",
+            "json_path": [
+              "48",
+              "210121"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "33e2c73c2fd63a186c2a1cbe75f890a76f21bd2ca6f5847580e41c9ddadb7e63",
+            "source_text": "冲刺比拼状态时\\n稍微提升加速度",
+            "decision": "revise",
+            "original_target": "Khi đang đua nước rút tay đôi\\ngia tốc tăng nhẹ",
+            "candidate_target": "Khi ở trạng thái Dueling,\\ngia tốc tăng nhẹ",
+            "reason": "冲刺比拼状态 is exact game Dueling (JP 追い比べ), not necessarily two participants; exact skill 210121 https://www.mihonostudios.com/es/database/skills/210121 confirms named mechanism, see https://gametora.com/umamusume/race-mechanics and Cygames JP https://umamusume.jp/news/detail?id=155. No skill effect change.",
+            "original_target_sha256": "88e0aca09a15feb69c5553922a891e70eb2ebdd2b32920d319845b3099d3c060",
+            "candidate_target_sha256": "b0c2eeaed6b0945b5ef1b46f76b8e22e64881526d05d2a7aa4c4601fc0ce5790"
+          },
+          {
+            "entry_index": 67,
+            "uid": "zhcn:ca37c2d158a81612dd30aa0d",
+            "json_path": [
+              "48",
+              "210131"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fc4733952745ed34ff1fe1d4a962b05d840d939cf79a6ef5e407568e1f565a63",
+            "source_text": "比赛后半段发动两次技能时\\n少量提升速度",
+            "decision": "keep",
+            "original_target": "Khi kích hoạt Skill hai lần ở nửa sau Cuộc đua\\nSpeed tăng một ít",
+            "candidate_target": "Khi kích hoạt Skill hai lần ở nửa sau Cuộc đua\\nSpeed tăng một ít",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "3a7e65efcbaab31d7c3e68081db80d924105c8077caae53b68b66f4755e635e2",
+            "candidate_target_sha256": "3a7e65efcbaab31d7c3e68081db80d924105c8077caae53b68b66f4755e635e2"
+          },
+          {
+            "entry_index": 68,
+            "uid": "zhcn:4286268ee4a7b4ad41902e61",
+            "json_path": [
+              "48",
+              "210141"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2a96e513d8474cd9932f864b294698d8e16d86ed304f9d107347311ed4b6dbda",
+            "source_text": "干劲是好调或绝好调时\\n少量提升耐力、根性、智力",
+            "decision": "keep",
+            "original_target": "Khi Mood là Good hoặc Great\\nStamina, Guts, Wit tăng một ít",
+            "candidate_target": "Khi Mood là Good hoặc Great\\nStamina, Guts, Wit tăng một ít",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "f1cd3fb13df677be6427130fdad2861e75aad5df92945a6fae4c85a09982cc9a",
+            "candidate_target_sha256": "f1cd3fb13df677be6427130fdad2861e75aad5df92945a6fae4c85a09982cc9a"
+          },
+          {
+            "entry_index": 69,
+            "uid": "zhcn:29ca651b0fd0bf86f3dbe19c",
+            "json_path": [
+              "48",
+              "210261"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "47d9283f0611e5ba36c387942c807016010d3e16267ecdfca85e2216ce99e930",
+            "source_text": "在比赛中盘进行名次争夺时,速度提升\\n习得的技能越多则效果越强",
+            "decision": "revise",
+            "original_target": "Khi tranh thứ hạng ở giữa Cuộc đua, Speed tăng\\nSkill đã học càng nhiều, hiệu quả càng mạnh",
+            "candidate_target": "Khi tranh vị trí ở chặng giữa cuộc đua, Speed tăng;\\ncàng học nhiều Skill, hiệu quả càng mạnh",
+            "reason": "Use precise midrace phase and rank contest, natural phrasing of learned Skill scaling.",
+            "original_target_sha256": "5d02252900e2639ad1477896fc7fa14ab4e820f6476cd3cb8fa7ec22b30c5687",
+            "candidate_target_sha256": "e056a44793747951e7409205beccbe36b9b0863ba57ccdc232d8c3598e8d6eb2"
+          },
+          {
+            "entry_index": 70,
+            "uid": "zhcn:5276cb738f167645d2d7592d",
+            "json_path": [
+              "48",
+              "210262"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f959c60d819e49906496339d43a8a9fc35659dfcac392b04ae1e7f9daecc8de6",
+            "source_text": "在比赛中盘进行名次争夺时\\n速度稍微提升\\n习得的技能越多则效果越强",
+            "decision": "revise",
+            "original_target": "Khi tranh thứ hạng ở giữa Cuộc đua\\nSpeed tăng nhẹ\\nSkill đã học càng nhiều, hiệu quả càng mạnh",
+            "candidate_target": "Khi tranh vị trí ở chặng giữa cuộc đua,\\nSpeed tăng nhẹ;\\ncàng học nhiều Skill, hiệu quả càng mạnh",
+            "reason": "Use exact midrace phase; preserve small effect and learned Skill scaling.",
+            "original_target_sha256": "e384dd16d6c1ad0f2345ce3c713faadf5435e2dc32c8ed32b8467a1ba0b3db8a",
+            "candidate_target_sha256": "aa19d094a0061d7016497406c17e6b1e7f34c59591f4b08c641e85f9b901a9c0"
+          },
+          {
+            "entry_index": 71,
+            "uid": "zhcn:92b240b3f6ee0971f85f7235",
+            "json_path": [
+              "48",
+              "210271"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7154690e1cda1e87bdc1ce4565abd5ab009ce83de924b46c984704ef0f9e72ff",
+            "source_text": "在比赛序盘开始时,加速度提升\\n习得的技能越多则效果越强",
+            "decision": "revise",
+            "original_target": "Khi bắt đầu đoạn đầu Cuộc đua, gia tốc tăng\\nSkill đã học càng nhiều, hiệu quả càng mạnh",
+            "candidate_target": "Gia tốc tăng khi chặng đầu cuộc đua bắt đầu;\\ncàng học nhiều Skill, hiệu quả càng mạnh",
+            "reason": "Exact beginning of opening phase and learned Skill scaling; avoid 'bắt đầu đoạn đầu' calque.",
+            "original_target_sha256": "41a45719cccadfc545a048c83eed5288977202aba8d05e9e05c3416972e6572f",
+            "candidate_target_sha256": "912f4a427b981662516ffd025f873413f8df7df04b2dea1914d903cb27410c6e"
+          },
+          {
+            "entry_index": 72,
+            "uid": "zhcn:c0d5c21ddc8d51cae4d63d74",
+            "json_path": [
+              "48",
+              "210272"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7720bc8371d54589b515f4b9b514abebeb54f8ca730721e3e1287c2c7c9596b8",
+            "source_text": "在比赛序盘开始时\\n加速度稍微提升\\n习得的技能越多则效果越强",
+            "decision": "revise",
+            "original_target": "Khi bắt đầu đoạn đầu Cuộc đua\\ngia tốc tăng nhẹ\\nSkill đã học càng nhiều, hiệu quả càng mạnh",
+            "candidate_target": "Khi chặng đầu cuộc đua bắt đầu,\\ngia tốc tăng nhẹ;\\ncàng học nhiều Skill, hiệu quả càng mạnh",
+            "reason": "Exact opening-phase start and small acceleration.",
+            "original_target_sha256": "8a5492a04eb9f0134267250608fce76b739659107368e28b9a8fbb72e999e764",
+            "candidate_target_sha256": "6bf4bc91fa13e284cae809894153190e2be2fd9aebad28fcea92acf3ba1cb3e1"
+          },
+          {
+            "entry_index": 73,
+            "uid": "zhcn:5258a1ec2c2e98efbfc45615",
+            "json_path": [
+              "48",
+              "210281"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "54e758377b6a90d01e40c99afddd9c61a8e9b4034ca0c305c23f129e1b0cf32d",
+            "source_text": "在比赛终盘中段时,速度提升\\n习得的技能越多则效果越强",
+            "decision": "keep",
+            "original_target": "Ở giữa chặng cuối Cuộc đua, Speed tăng\\nSkill đã học càng nhiều, hiệu quả càng mạnh",
+            "candidate_target": "Ở giữa chặng cuối Cuộc đua, Speed tăng\\nSkill đã học càng nhiều, hiệu quả càng mạnh",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "6725a31c423b8d7409d5f61dc0ea721c7c932e600bf24d1754c01e8a36dd66d6",
+            "candidate_target_sha256": "6725a31c423b8d7409d5f61dc0ea721c7c932e600bf24d1754c01e8a36dd66d6"
+          },
+          {
+            "entry_index": 74,
+            "uid": "zhcn:6685da357d4fd6b520801801",
+            "json_path": [
+              "48",
+              "210282"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4b63877af93ed52be74cb787c19a020af76b9e76040c10182d0f17d300289c9e",
+            "source_text": "在比赛终盘中段时\\n速度稍微提升\\n习得的技能越多则效果越强",
+            "decision": "keep",
+            "original_target": "Ở giữa chặng cuối Cuộc đua\\nSpeed tăng nhẹ\\nSkill đã học càng nhiều, hiệu quả càng mạnh",
+            "candidate_target": "Ở giữa chặng cuối Cuộc đua\\nSpeed tăng nhẹ\\nSkill đã học càng nhiều, hiệu quả càng mạnh",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "be3521d9016a1173b90d94855c69159093401a3c04fde9453942dc1db575c3ac",
+            "candidate_target_sha256": "be3521d9016a1173b90d94855c69159093401a3c04fde9453942dc1db575c3ac"
+          },
+          {
+            "entry_index": 75,
+            "uid": "zhcn:934e3c9566210c367be98ae2",
+            "json_path": [
+              "48",
+              "210291"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fcfca47970de2360ccbf894defaaf5349fe34c5960cab33a74d03f2495ab966d",
+            "source_text": "在最终直线处提升速度\\n合计获得的海外适性Lv越高\\n效果越好",
+            "decision": "revise",
+            "original_target": "Speed tăng trên đường thẳng cuối\\nTổng Lv Aptitude hải ngoại đạt được càng cao\\nhiệu quả càng tốt",
+            "candidate_target": "Speed tăng ở đoạn thẳng cuối;\\ntổng Lv Aptitude ở nước ngoài đã nhận càng cao,\\nhiệu quả càng tốt",
+            "reason": "Natural wording of total overseas Aptitude Lv scaling, final straight.",
+            "original_target_sha256": "978aab93a5b6a3e89cf4ddfbd5e64a6919e1dd8ba74ac1c5fe17791dceb871a7",
+            "candidate_target_sha256": "f303f33f7237ff260286bf75729da45fff46e7d9bee34137586f0c2bae96f82d"
+          },
+          {
+            "entry_index": 76,
+            "uid": "zhcn:7263ad6ddea03693540c021a",
+            "json_path": [
+              "48",
+              "210292"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b628d40a02c0d92377954a3ede75b3639cd7136e743ad793bc009ab5227557b3",
+            "source_text": "最终直线处稍微提升速度",
+            "decision": "revise",
+            "original_target": "Speed tăng nhẹ trên đường thẳng cuối",
+            "candidate_target": "Speed tăng nhẹ trên đoạn thẳng cuối",
+            "reason": "Final straight is đoạn thẳng cuối, not a road; concise.",
+            "original_target_sha256": "b99b9ad678c57475b235fb1c8e5db4c6e07317ab57d3a5bbb3c7eb0a540bb744",
+            "candidate_target_sha256": "28c92e2382398969ea972f70c13ce28bb7bb84c426dd222688667b8dde832ee1"
+          },
+          {
+            "entry_index": 77,
+            "uid": "zhcn:3faf42104ddda371715fdc61",
+            "json_path": [
+              "48",
+              "210301"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7da7ad119c70f888e5c34e56cbaf204cdb359a92eb6c0d20c8b26e527cdb8d80",
+            "source_text": "在比赛中盘速度提升\\n并根据U.A.F.决胜大赛的优胜数提高效果\\n＜英里/中距离＞",
+            "decision": "revise",
+            "original_target": "Speed tăng ở giữa Cuộc đua\\nHiệu quả tăng theo số lần vô địch chung kết U.A.F.\\n＜Mile/Medium＞",
+            "candidate_target": "Speed tăng ở chặng giữa cuộc đua;\\nhiệu quả tăng theo số lần vô địch giải chung kết U.A.F.\\n＜Mile/Medium＞",
+            "reason": "Exact middle phase timing and U.A.F. final tournament wins scaling.",
+            "original_target_sha256": "58d107bc295b40293d260c7bf9c10ae028a1b702481b9f8e60ae3401a0bf5311",
+            "candidate_target_sha256": "e10739925eb777810dcd7cc77153b21b6470f736659f7c5489e6a1710f6597e1"
+          },
+          {
+            "entry_index": 78,
+            "uid": "zhcn:5bbb698c674c48e76bb35fe9",
+            "json_path": [
+              "48",
+              "210302"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3d316fb4a6a2445ccfc46fb0e4e1442a788f16b12281a7061707f99abc6dc7d6",
+            "source_text": "在比赛中盘速度稍微提升\\n＜英里/中距离＞",
+            "decision": "revise",
+            "original_target": "Speed tăng nhẹ ở giữa Cuộc đua\\n＜Mile/Medium＞",
+            "candidate_target": "Speed tăng nhẹ ở chặng giữa cuộc đua\\n＜Mile/Medium＞",
+            "reason": "Exact midrace phase and typed Mile/Medium restriction.",
+            "original_target_sha256": "6e95e51bafcdd47a2e9c188896e566257b81ebdc2beee032960d3afd0c3a00dc",
+            "candidate_target_sha256": "f331ab3a26625a9b5dcc3861e9c83cf85e837c06d595cf73a9986176c256ccfa"
+          },
+          {
+            "entry_index": 79,
+            "uid": "zhcn:a48b0b719a8da6b5d1b92636",
+            "json_path": [
+              "48",
+              "210311"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d59ce62af3055ffdfe0749af70e8b7b72d7d373e1968cb2ee1c65d5bb8be7e05",
+            "source_text": "在比赛后半段稍微向前突进\\n若有十二分的毅力则变为小幅向前突进\\n＜英里/中距离＞",
+            "decision": "revise",
+            "original_target": "Hơi lao vọt lên ở nửa sau Cuộc đua\\nNếu Guts thật dồi dào thì lao lên một chút\\n＜Mile/Medium＞",
+            "candidate_target": "Lao nhẹ về phía trước trong nửa sau cuộc đua;\\nnếu Guts cực cao, mức lao về phía trước tăng nhẹ\\n＜Mile/Medium＞",
+            "reason": "Raw 'hơi lao vọt' and 'lao lên một chút' blur magnitude change and stat threshold; use named Guts extremely high and increased forward surge.",
+            "original_target_sha256": "00c3caa28253defb299bdac85ec9c99197ebe4929305a263c40a612f8d5c1a8e",
+            "candidate_target_sha256": "be539445797367b70a042097e43f97e43bd03369b023fc4f79292d2d09717fa5"
+          }
+        ]
+      }
+    }
+  ]
+}
