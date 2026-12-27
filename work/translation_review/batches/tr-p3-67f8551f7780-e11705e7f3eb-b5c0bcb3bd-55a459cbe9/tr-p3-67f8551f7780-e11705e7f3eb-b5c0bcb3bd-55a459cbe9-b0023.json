@@ -1,0 +1,1042 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+  "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0023",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:6fdc1c11d53bc8ac375fc66f",
+      "source_batch": 70,
+      "entry_index": 77,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode194040"
+      ],
+      "key": "SingleMode194040",
+      "source_text": "无法选择与团体支援卡存在相同角色的赛马娘",
+      "source_fingerprint": "45e3877e017393623e19fb67c27c75def48d4f87d83f19ef1b4cd3a2fb9cab36",
+      "current_text": "Không thể chọn Mã Nương có nhân vật trùng với Group Support Card",
+      "current_fingerprint": "2a4102340903f2566760aabfa233b1c4e48df9450b1714c574c1a177e04217e4",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term",
+        "absence_risk"
+      ],
+      "risk_score": 13,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "3758855f15b1727fa004526c8b576c64cf59b3616015f676a0e8e2717e4d3a04"
+    },
+    {
+      "uid": "zhcn:f427f1d2796bf54283bd8e63",
+      "source_batch": 70,
+      "entry_index": 78,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode194041"
+      ],
+      "key": "SingleMode194041",
+      "source_text": "所选剧本无法编入此支援卡",
+      "source_fingerprint": "1ad53d896cdf82dfa237b778056a8afd068b8d967c7a2d33abe3f63d96605b1f",
+      "current_text": "Không thể dùng Support Card này trong kịch bản đã chọn",
+      "current_fingerprint": "d177a3563ae2ea12f029b2fb7b2c037a6845da1c226d07bb37f5c562383eaeee",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term",
+        "absence_risk"
+      ],
+      "risk_score": 13,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:8fd68200d7c0c5144acc4eda",
+      "source_batch": 70,
+      "entry_index": 79,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode194042"
+      ],
+      "key": "SingleMode194042",
+      "source_text": "含有此剧本中无法使用的支援卡",
+      "source_fingerprint": "5d0fbc8044323327d663f0c8d6a3d8d3ef59f60701aa67cc63c1e27dbc9b64c1",
+      "current_text": "Có Support Card không thể sử dụng trong kịch bản này",
+      "current_fingerprint": "d3177f9eb27634a4ff5affc8ef4287212e72bc4118f5710d4d25f9ddbe8316bf",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term",
+        "absence_risk"
+      ],
+      "risk_score": 13,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:a12617383580645374e72bc7",
+      "source_batch": 71,
+      "entry_index": 4,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode194047"
+      ],
+      "key": "SingleMode194047",
+      "source_text": "<color=#ff911c>【{0}】</color>中，\n无法编入以下支援卡",
+      "source_fingerprint": "ddf9390ce9ab6bf33580e3c5467dff509ebf35bc78f0461e6f289d7e6a83574c",
+      "current_text": "Trong <color=#ff911c>【{0}】</color>,\nkhông thể đưa các Support Card sau vào đội hình",
+      "current_fingerprint": "5dfd2577a2b5b06df4ae24ece5a5823b275e14e5244e0032b856a6cf5c599a3c",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "absence_risk",
+        "upper_bound_risk"
+      ],
+      "risk_score": 15,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:0da664947f1612650c7b5403",
+      "source_batch": 71,
+      "entry_index": 6,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode194049"
+      ],
+      "key": "SingleMode194049",
+      "source_text": "<color=#2E85E6>不能参加</color>比赛了",
+      "source_fingerprint": "8088c394d7fae8f311f5bd726ae0d0bb2414004a4e3138d809c041a2c57f5ede",
+      "current_text": "<color=#2E85E6>Không thể tham gia</color> Cuộc đua nữa",
+      "current_fingerprint": "35359fb3c902984f42f6ede80d4fef30934ed41037df04cd82a636179e5f2843",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:309d8f1686f48f5663631637",
+      "source_batch": 71,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode194050"
+      ],
+      "key": "SingleMode194050",
+      "source_text": "无法参加比赛",
+      "source_fingerprint": "217148345230b5e13ca92446f099ad8d4adc7d4454221ab16b3c872ae83fef45",
+      "current_text": "Không thể tham gia Cuộc đua",
+      "current_fingerprint": "704bf9156a8b2aff260830505e078bf659c43c00e4e0edc3b07bdf4493089ce5",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:49cb8952f7578df76e99e0f1",
+      "source_batch": 71,
+      "entry_index": 10,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode194053"
+      ],
+      "key": "SingleMode194053",
+      "source_text": "目标比赛已变更！\n朝着下个目标努力吧！",
+      "source_fingerprint": "f5b01eba659ee3f24c87c17b0b6954b0b0fd7953f33e1e8543f7f03db3d9e195",
+      "current_text": "Cuộc đua mục tiêu đã thay đổi!\nHãy cố gắng hướng tới mục tiêu tiếp theo!",
+      "current_fingerprint": "f7125a5fa6def989b9ab3d9bed3778ce3851ee84a59cc66263385565249627ca",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:83a29b07260f04eefe048c7f",
+      "source_batch": 71,
+      "entry_index": 46,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode194089"
+      ],
+      "key": "SingleMode194089",
+      "source_text": "此比赛无法预约",
+      "source_fingerprint": "819e97ae697b3c6771f86e461961cc5e8ae38d8849b5ba4e552c27f398459b14",
+      "current_text": "Không thể đặt lịch Cuộc đua này",
+      "current_fingerprint": "8cf76710e3ca2b346baee9860eb445c1fd11aee7ef0d691d53be8d3e72e70547",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:72a25a05b6aef801cf8ec7b5",
+      "source_batch": 71,
+      "entry_index": 58,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode194102"
+      ],
+      "key": "SingleMode194102",
+      "source_text": "{0}无法参加比赛<color=#2E85E6>了</color>",
+      "source_fingerprint": "b98e383804a7833e6bdddd5a02bbfa6cb5111bef76a99fe772bfdbd9f9b491e6",
+      "current_text": "{0} không thể tham gia Cuộc đua <color=#2E85E6>nữa</color>",
+      "current_fingerprint": "07978b188d5592a4a9469f65088dd5fa16f6057a342b5f177533afb2c2b42be3",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:976213f1ed6c2758e7d2422f",
+      "source_batch": 72,
+      "entry_index": 16,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode400111"
+      ],
+      "key": "SingleMode400111",
+      "source_text": "此育成剧本中，\n无法编入以下支援卡",
+      "source_fingerprint": "45df3c1e27b89d7d695f181ff10c6b819ca63d056e24985059f552aee991775f",
+      "current_text": "Trong kịch bản Career này,\nkhông thể xếp các Support Card sau vào đội hình",
+      "current_fingerprint": "ef5c75be4944f926ae934a888072b95978043a877b29ac0e209b107d13535d0a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term",
+        "absence_risk",
+        "upper_bound_risk"
+      ],
+      "risk_score": 18,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:bcf803dfa6dc4a4b4913b755",
+      "source_batch": 72,
+      "entry_index": 17,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode400112"
+      ],
+      "key": "SingleMode400112",
+      "source_text": "此育成剧本中，\n所有支援卡都可被编入",
+      "source_fingerprint": "ba1a005c2f5d2c7eda1ce1721343a450378e46be43e771fff5aededf378ab573",
+      "current_text": "Trong kịch bản Career này,\ncó thể đưa tất cả Support Card vào đội hình",
+      "current_fingerprint": "abd714d7be73d3f8fd5bfccf7adf98d3ec05b8d7c2c280e174d5f05aaf7873e3",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:2a8b5f362ee0113bbd535d6e",
+      "source_batch": 72,
+      "entry_index": 28,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode400201"
+      ],
+      "key": "SingleMode400201",
+      "source_text": "<color=#ff4400>举办竞马场・比赛将随机确定</color>",
+      "source_fingerprint": "8cb6c9c434277ee03225b0a8156eb836bbb247befaac443ed3c9c03d460b5e19",
+      "current_text": "<color=#ff4400>Trường đua・Cuộc đua tổ chức sẽ được xác định ngẫu nhiên</color>",
+      "current_fingerprint": "81e0df49bbb78f4b38c8f460fbd63a346cf94039d5c175e0f0eaec30daf73307",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:07dce440c82542b093752943",
+      "source_batch": 72,
+      "entry_index": 37,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode408103"
+      ],
+      "key": "SingleMode408103",
+      "source_text": "仅可租借1张支援卡",
+      "source_fingerprint": "011595c40f97469f628da596c423c121aa4906e2274cb9bcec59651610d2acab",
+      "current_text": "Chỉ có thể thuê 1 Support Card",
+      "current_fingerprint": "71a8580a2fdbf7b42481dfa1db924f64c09228f8cd82e5eb63b7aff53c5435de",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:f5a7be03def93ee177779b6c",
+      "source_batch": 72,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode408106"
+      ],
+      "key": "SingleMode408106",
+      "source_text": "支援卡租借时间外",
+      "source_fingerprint": "b1f7cf6d83c1e88999e3f7f87b70eff5677333c0054aaf086341f1634d882d53",
+      "current_text": "Ngoài thời gian thuê Support Card",
+      "current_fingerprint": "0a0c95b3188a9258253c8bdfb7e420c90808c49bb8f8fe864f96fa4985e3a18c",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:0dfe4892f028af7a06fe573b",
+      "source_batch": 72,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode408107"
+      ],
+      "key": "SingleMode408107",
+      "source_text": "因支援卡租借时间已结束，\n不能使用租借的支援卡\n返回标题",
+      "source_fingerprint": "79d8b7f1b4a38ba09d027a432031320c4c4927f2a709a457cd13f69c0534e978",
+      "current_text": "Do thời hạn thuê Support Card đã hết,\nkhông thể sử dụng Support Card đã thuê\nTrở về màn hình tiêu đề",
+      "current_fingerprint": "2d5b61232d37659cf5924cef7b452b82c68d7ca275c2e2fee39dbf80852a0683",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:a28c617e98b3cb77b23947ce",
+      "source_batch": 72,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode418006"
+      ],
+      "key": "SingleMode418006",
+      "source_text": "比赛安排",
+      "source_fingerprint": "b10db9d5b77234810aae4c151e265e99b1b1b97796bd20c8fea9d37d7df0ef5e",
+      "current_text": "Lịch Cuộc đua",
+      "current_fingerprint": "b8804930fb0af4dffd261e7b749fae1b74185490fcb28fbec6e667b2d6aa5b8f",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:32c9ec81c0ccfe246f8428eb",
+      "source_batch": 72,
+      "entry_index": 49,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode418008"
+      ],
+      "key": "SingleMode418008",
+      "source_text": "没有已预约的比赛",
+      "source_fingerprint": "0624b34845c5478023bcc9caaf69add2df2d1d5a67147b95195018bbb7577bee",
+      "current_text": "Không có Cuộc đua đã đặt lịch",
+      "current_fingerprint": "cdf098a5f6f9f022f9c66e10aeeb4f876952ace849333841675188b7cf560671",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:c76f1fa91c0ee2eb7068399f",
+      "source_batch": 72,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode418010"
+      ],
+      "key": "SingleMode418010",
+      "source_text": "一键取消比赛预约",
+      "source_fingerprint": "cc4bd2bcafd515383ac914d442ad718a1c2441ec237f27d4c38721ea2e7df757",
+      "current_text": "Hủy đặt lịch Cuộc đua một chạm",
+      "current_fingerprint": "d2e26265f3061bd45973b80ae9f19f7ffdcf7b101daf2fb1a5c99bd1f02f30b0",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:b223b8b1f98d716fa527b8a5",
+      "source_batch": 72,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode418011"
+      ],
+      "key": "SingleMode418011",
+      "source_text": "要一键取消以上比赛的预约吗？",
+      "source_fingerprint": "7c5b1067571b70d90d57bd27207cf4207acf8be9f221bb57be2fe3508c7ecf1e",
+      "current_text": "Bạn có muốn hủy một chạm lịch của các Cuộc đua ở trên không?",
+      "current_fingerprint": "80ccbc38768a8dd6a0e710b1342007e4084e858120a6cdbd49ed6d6247e411d7",
+      "risk_flags": [
+        "very_long_target",
+        "lower_bound_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:3d6ce19baf68774314485d21",
+      "source_batch": 72,
+      "entry_index": 55,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode418014"
+      ],
+      "key": "SingleMode418014",
+      "source_text": "请选择要一键取消预约的比赛",
+      "source_fingerprint": "6e118ac6633f4e2bad2cf75aab7930d1b4e7fd185127711a8c2569f83621a24e",
+      "current_text": "Hãy chọn các Cuộc đua muốn hủy đặt lịch một chạm",
+      "current_fingerprint": "a9dab9c067b279223ac463cd159ff79d30edda8ab81a701106473a8752f67460",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    }
+  ]
+}

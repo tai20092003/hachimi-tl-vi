@@ -1,0 +1,2473 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+  "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0085",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:b9f8c11e9a88a5adc5d7f6d9",
+      "source_batch": 245,
+      "entry_index": 62,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10760103"
+      ],
+      "key": null,
+      "source_text": "耐力上限和力量上限提升 ,\\n能获得「花开世界」技能折扣的因子",
+      "source_fingerprint": "85a0a169996d846762f774b80d8f7e8e161680aff781a6468c7c7d08fc708d13",
+      "current_text": "Tăng giới hạn Stamina và Power,\\nSpark giúp nhận giảm giá Skill 「Thế giới hoa nở」",
+      "current_fingerprint": "08dbf6c6d7484ad30ea1bdea5875d8996e49add8fbcaf58cf404ceb0d543022e",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.sakura_laurel.hana_hiraki_sekai.owner_vi",
+          "preferred": "Thế Giới Nở Hoa",
+          "accepted": [
+            "Thế Giới Nở Hoa"
+          ],
+          "forbidden": [
+            "花開き、世界"
+          ],
+          "matched_aliases": [
+            "花开世界"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified Japanese Skill 花開き、世界, exact IDs 100761, 900761: https://umamusu.wiki/Game:Skills/100761 https://umamusu.wiki/Game:Skills/900761. Pinned e7776e4 factor 107601 title/Spark triplets and exact source aliases. Owner 2026-12-27 19:00 ICT explicitly approved semantic Vietnamese localization of ordinary JP-script Skill titles, preserving official brand/Latin identities. Sakura Laurel's lyrical world in bloom, not an invented line about the world opening."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d5795112dedf18211f1709eb10e644026f24c12ee30cc9c145b757df6a3126de"
+    },
+    {
+      "uid": "zhcn:9452f9bdcfe7f2ecd450098a",
+      "source_batch": 246,
+      "entry_index": 4,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10800101"
+      ],
+      "key": null,
+      "source_text": "速度上限、力量上限和智力上限提升 ,\\n能获得「情报：已捕获」技能折扣的因子",
+      "source_fingerprint": "7c39cba927fc1acf59b92ff3e2a840df46a3bdb80ed93d93d01cc47a66971a6e",
+      "current_text": "Spark tăng giới hạn Speed, Power và Wit,\\nđồng thời giúp giảm chi phí học Skill 「Thông tin: Đã thu thập」",
+      "current_fingerprint": "0c13077d7648c40b7e88b325b517c11a6fe6532c3dddb090fae58bcddca92be5",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.verified_linked.100801",
+          "preferred": "Info: Acquired",
+          "accepted": [
+            "Info: Acquired"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "情报：已捕获"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact Japanese names of original Skill 100801 and inherited 900801: https://umamusu.wiki/Game:Skills/100801 and https://umamusu.wiki/Game:Skills/900801. Pinned exact same-source trainee 108001 factor/Spark triplets. Actual Japanese title is already Latin script, preserve matching current standalone titles exactly."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "38e9473e554dc06f0eefa1c46bb55ab9c5d1e3eff6df8edd854988bc24c6718b"
+    },
+    {
+      "uid": "zhcn:6c96531b455e464a70be1f89",
+      "source_batch": 246,
+      "entry_index": 5,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10800102"
+      ],
+      "key": null,
+      "source_text": "速度上限、力量上限和智力上限提升 ,\\n能获得「情报：已捕获」技能折扣的因子",
+      "source_fingerprint": "7c39cba927fc1acf59b92ff3e2a840df46a3bdb80ed93d93d01cc47a66971a6e",
+      "current_text": "Spark tăng giới hạn Speed, Power và Wit,\\nđồng thời giúp giảm chi phí học Skill 「Thông tin: Đã thu thập」",
+      "current_fingerprint": "0c13077d7648c40b7e88b325b517c11a6fe6532c3dddb090fae58bcddca92be5",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.verified_linked.100801",
+          "preferred": "Info: Acquired",
+          "accepted": [
+            "Info: Acquired"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "情报：已捕获"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact Japanese names of original Skill 100801 and inherited 900801: https://umamusu.wiki/Game:Skills/100801 and https://umamusu.wiki/Game:Skills/900801. Pinned exact same-source trainee 108001 factor/Spark triplets. Actual Japanese title is already Latin script, preserve matching current standalone titles exactly."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "38e9473e554dc06f0eefa1c46bb55ab9c5d1e3eff6df8edd854988bc24c6718b"
+    },
+    {
+      "uid": "zhcn:880c77f65d3f366a33fd4432",
+      "source_batch": 246,
+      "entry_index": 6,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10800103"
+      ],
+      "key": null,
+      "source_text": "速度上限、力量上限和智力上限提升 ,\\n能获得「情报：已捕获」技能折扣的因子",
+      "source_fingerprint": "7c39cba927fc1acf59b92ff3e2a840df46a3bdb80ed93d93d01cc47a66971a6e",
+      "current_text": "Spark tăng giới hạn Speed, Power và Wit,\\nđồng thời giúp giảm chi phí học Skill 「Thông tin: Đã thu thập」",
+      "current_fingerprint": "0c13077d7648c40b7e88b325b517c11a6fe6532c3dddb090fae58bcddca92be5",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.verified_linked.100801",
+          "preferred": "Info: Acquired",
+          "accepted": [
+            "Info: Acquired"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "情报：已捕获"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact Japanese names of original Skill 100801 and inherited 900801: https://umamusu.wiki/Game:Skills/100801 and https://umamusu.wiki/Game:Skills/900801. Pinned exact same-source trainee 108001 factor/Spark triplets. Actual Japanese title is already Latin script, preserve matching current standalone titles exactly."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "38e9473e554dc06f0eefa1c46bb55ab9c5d1e3eff6df8edd854988bc24c6718b"
+    },
+    {
+      "uid": "zhcn:6666cd230786b76b4d5e3a8d",
+      "source_batch": 246,
+      "entry_index": 40,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10860201"
+      ],
+      "key": null,
+      "source_text": "根性上限和力量上限提升 ,\\n能获得「至死不渝的爱」技能折扣的因子",
+      "source_fingerprint": "576940242fcc3982fc1ce17a1ddc6b0a99f978fc69b70c35d777917b9c279335",
+      "current_text": "Tăng giới hạn Guts và Power,\\nSpark giúp nhận giảm giá cho Skill 「Tình yêu không đổi đến chết」",
+      "current_fingerprint": "548ef46d7ae95deccb852284bf1ae03e24e8bd08c74bb705f5513c4e0ed8c796",
+      "risk_flags": [
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 16,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "proper_name.mejiro_ramonu_tokenu_yuime.skill110861",
+          "preferred": "Mối Duyên Chẳng Thể Gỡ",
+          "accepted": [
+            "Mối Duyên Chẳng Thể Gỡ"
+          ],
+          "forbidden": [
+            "至死不渝的爱",
+            "Tình yêu không đổi đến chết",
+            "解けぬ結い目"
+          ],
+          "matched_aliases": [
+            "至死不渝的爱"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Verified Japanese Skill 解けぬ結い目, exact IDs 110861, 910861: https://umamusu.wiki/Game:Skills/110861 https://umamusu.wiki/Game:Skills/910861. Pinned e7776e4 factor 108602 title/Spark triplets and exact source aliases. Owner 2026-12-27 19:00 ICT explicitly approved semantic Vietnamese localization of ordinary JP-script Skill titles, preserving official brand/Latin identities. Ramonu wedding costume: a knot/bond that cannot be untied, preserve the tie metaphor without Chinese lifelong/death extrapolation."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b00bacdb4e63d5a4daac34bd41934c7ab17a17945a3cfe541119c7b3dc7765e4"
+    },
+    {
+      "uid": "zhcn:496001d1558a1c91c168e1f9",
+      "source_batch": 246,
+      "entry_index": 41,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10860202"
+      ],
+      "key": null,
+      "source_text": "根性上限和力量上限提升 ,\\n能获得「至死不渝的爱」技能折扣的因子",
+      "source_fingerprint": "576940242fcc3982fc1ce17a1ddc6b0a99f978fc69b70c35d777917b9c279335",
+      "current_text": "Tăng giới hạn Guts và Power,\\nSpark giúp nhận giảm giá cho Skill 「Tình yêu không đổi đến chết」",
+      "current_fingerprint": "548ef46d7ae95deccb852284bf1ae03e24e8bd08c74bb705f5513c4e0ed8c796",
+      "risk_flags": [
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 16,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "proper_name.mejiro_ramonu_tokenu_yuime.skill110861",
+          "preferred": "Mối Duyên Chẳng Thể Gỡ",
+          "accepted": [
+            "Mối Duyên Chẳng Thể Gỡ"
+          ],
+          "forbidden": [
+            "至死不渝的爱",
+            "Tình yêu không đổi đến chết",
+            "解けぬ結い目"
+          ],
+          "matched_aliases": [
+            "至死不渝的爱"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Verified Japanese Skill 解けぬ結い目, exact IDs 110861, 910861: https://umamusu.wiki/Game:Skills/110861 https://umamusu.wiki/Game:Skills/910861. Pinned e7776e4 factor 108602 title/Spark triplets and exact source aliases. Owner 2026-12-27 19:00 ICT explicitly approved semantic Vietnamese localization of ordinary JP-script Skill titles, preserving official brand/Latin identities. Ramonu wedding costume: a knot/bond that cannot be untied, preserve the tie metaphor without Chinese lifelong/death extrapolation."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b00bacdb4e63d5a4daac34bd41934c7ab17a17945a3cfe541119c7b3dc7765e4"
+    },
+    {
+      "uid": "zhcn:3149171fad860a476e60ffc9",
+      "source_batch": 246,
+      "entry_index": 42,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10860203"
+      ],
+      "key": null,
+      "source_text": "根性上限和力量上限提升 ,\\n能获得「至死不渝的爱」技能折扣的因子",
+      "source_fingerprint": "576940242fcc3982fc1ce17a1ddc6b0a99f978fc69b70c35d777917b9c279335",
+      "current_text": "Tăng giới hạn Guts và Power,\\nSpark giúp nhận giảm giá cho Skill 「Tình yêu không đổi đến chết」",
+      "current_fingerprint": "548ef46d7ae95deccb852284bf1ae03e24e8bd08c74bb705f5513c4e0ed8c796",
+      "risk_flags": [
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 16,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "proper_name.mejiro_ramonu_tokenu_yuime.skill110861",
+          "preferred": "Mối Duyên Chẳng Thể Gỡ",
+          "accepted": [
+            "Mối Duyên Chẳng Thể Gỡ"
+          ],
+          "forbidden": [
+            "至死不渝的爱",
+            "Tình yêu không đổi đến chết",
+            "解けぬ結い目"
+          ],
+          "matched_aliases": [
+            "至死不渝的爱"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Verified Japanese Skill 解けぬ結い目, exact IDs 110861, 910861: https://umamusu.wiki/Game:Skills/110861 https://umamusu.wiki/Game:Skills/910861. Pinned e7776e4 factor 108602 title/Spark triplets and exact source aliases. Owner 2026-12-27 19:00 ICT explicitly approved semantic Vietnamese localization of ordinary JP-script Skill titles, preserving official brand/Latin identities. Ramonu wedding costume: a knot/bond that cannot be untied, preserve the tie metaphor without Chinese lifelong/death extrapolation."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b00bacdb4e63d5a4daac34bd41934c7ab17a17945a3cfe541119c7b3dc7765e4"
+    },
+    {
+      "uid": "zhcn:e5e585fdc69422170c4b5931",
+      "source_batch": 246,
+      "entry_index": 46,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10870201"
+      ],
+      "key": null,
+      "source_text": "速度上限和力量上限提升 ,\\n能获得「轻柔软绵时光」技能折扣的因子",
+      "source_fingerprint": "94431f546be17ee4a5f80e6c419af3d3d5e9fe246d6e684cf7c6ecaba0ab31a2",
+      "current_text": "Tăng giới hạn Speed và Power,\\nSpark giúp nhận giảm giá cho Skill 「Khoảnh khắc mềm mại dịu dàng」",
+      "current_fingerprint": "503580da4983d303f55044709d415275a7084f1267fa4d4e02ce8c44567df465",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.aston_machan.fuwamoko_hour.preserve_japanese_title",
+          "preferred": "Khoảnh Khắc Bồng Bềnh",
+          "accepted": [
+            "Khoảnh Khắc Bồng Bềnh"
+          ],
+          "forbidden": [
+            "Khoảnh khắc mềm mại êm ái",
+            "ふわもこアワー"
+          ],
+          "matched_aliases": [
+            "轻柔软绵时光"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified Japanese Skill ふわもこアワー, exact IDs 110871, 910871: https://umamusu.wiki/Game:Skills/110871 https://umamusu.wiki/Game:Skills/910871. Pinned e7776e4 factor 108702 title/Spark triplets and exact source aliases. Owner 2026-12-27 19:00 ICT explicitly approved semantic Vietnamese localization of ordinary JP-script Skill titles, preserving official brand/Latin identities. Aston Machan candy costume: fluffy/puffy soft moment, playful tactile imagery rather than arbitrary psychological gentleness."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "9a8a28d07975e82d81919dfdd33f4212ad5d0658c04bbd48716ed8d04ff91b32"
+    },
+    {
+      "uid": "zhcn:10937633de7cc9ddbebb7b0c",
+      "source_batch": 246,
+      "entry_index": 47,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10870202"
+      ],
+      "key": null,
+      "source_text": "速度上限和力量上限提升 ,\\n能获得「轻柔软绵时光」技能折扣的因子",
+      "source_fingerprint": "94431f546be17ee4a5f80e6c419af3d3d5e9fe246d6e684cf7c6ecaba0ab31a2",
+      "current_text": "Tăng giới hạn Speed và Power,\\nSpark giúp nhận giảm giá cho Skill 「Khoảnh khắc mềm mại dịu dàng」",
+      "current_fingerprint": "503580da4983d303f55044709d415275a7084f1267fa4d4e02ce8c44567df465",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.aston_machan.fuwamoko_hour.preserve_japanese_title",
+          "preferred": "Khoảnh Khắc Bồng Bềnh",
+          "accepted": [
+            "Khoảnh Khắc Bồng Bềnh"
+          ],
+          "forbidden": [
+            "Khoảnh khắc mềm mại êm ái",
+            "ふわもこアワー"
+          ],
+          "matched_aliases": [
+            "轻柔软绵时光"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified Japanese Skill ふわもこアワー, exact IDs 110871, 910871: https://umamusu.wiki/Game:Skills/110871 https://umamusu.wiki/Game:Skills/910871. Pinned e7776e4 factor 108702 title/Spark triplets and exact source aliases. Owner 2026-12-27 19:00 ICT explicitly approved semantic Vietnamese localization of ordinary JP-script Skill titles, preserving official brand/Latin identities. Aston Machan candy costume: fluffy/puffy soft moment, playful tactile imagery rather than arbitrary psychological gentleness."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "9a8a28d07975e82d81919dfdd33f4212ad5d0658c04bbd48716ed8d04ff91b32"
+    },
+    {
+      "uid": "zhcn:523577cb21f5136e11a59a36",
+      "source_batch": 246,
+      "entry_index": 48,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10870203"
+      ],
+      "key": null,
+      "source_text": "速度上限和力量上限提升 ,\\n能获得「轻柔软绵时光」技能折扣的因子",
+      "source_fingerprint": "94431f546be17ee4a5f80e6c419af3d3d5e9fe246d6e684cf7c6ecaba0ab31a2",
+      "current_text": "Tăng giới hạn Speed và Power,\\nSpark giúp nhận giảm giá cho Skill 「Khoảnh khắc mềm mại dịu dàng」",
+      "current_fingerprint": "503580da4983d303f55044709d415275a7084f1267fa4d4e02ce8c44567df465",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.aston_machan.fuwamoko_hour.preserve_japanese_title",
+          "preferred": "Khoảnh Khắc Bồng Bềnh",
+          "accepted": [
+            "Khoảnh Khắc Bồng Bềnh"
+          ],
+          "forbidden": [
+            "Khoảnh khắc mềm mại êm ái",
+            "ふわもこアワー"
+          ],
+          "matched_aliases": [
+            "轻柔软绵时光"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified Japanese Skill ふわもこアワー, exact IDs 110871, 910871: https://umamusu.wiki/Game:Skills/110871 https://umamusu.wiki/Game:Skills/910871. Pinned e7776e4 factor 108702 title/Spark triplets and exact source aliases. Owner 2026-12-27 19:00 ICT explicitly approved semantic Vietnamese localization of ordinary JP-script Skill titles, preserving official brand/Latin identities. Aston Machan candy costume: fluffy/puffy soft moment, playful tactile imagery rather than arbitrary psychological gentleness."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "9a8a28d07975e82d81919dfdd33f4212ad5d0658c04bbd48716ed8d04ff91b32"
+    },
+    {
+      "uid": "zhcn:88a79e573ec63c92e46c5b70",
+      "source_batch": 246,
+      "entry_index": 73,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10930101"
+      ],
+      "key": null,
+      "source_text": "速度上限和根性上限提升 ,\\n能获得「幸福的湛蓝光芒」技能折扣的因子",
+      "source_fingerprint": "4adb53934ea80d37bc0fd77fe43200e25336516c564fefb925ad7df3b641d926",
+      "current_text": "Tăng giới hạn Speed và Guts,\\nSpark giúp giảm chi phí học Skill 「Ánh xanh biếc của hạnh phúc」",
+      "current_fingerprint": "de5326c90c3dd0cdb038bd0e2ab04161bab1a48011bac3fe7a14f5c53effb3b6",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.verified_pair.100931",
+          "preferred": "Ánh Lam Hạnh Phúc",
+          "accepted": [
+            "Ánh Lam Hạnh Phúc"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "幸福的湛蓝光芒"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact Japanese names of unique Skill 100931 and inherited 900931: https://umamusu.wiki/Game:Skills/100931 and https://umamusu.wiki/Game:Skills/900931. Pinned source confirms matching trainee 109301 factor triplets. K.S. Miracle's poetic blue light of happiness, compact existing original."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b0eb9313beeed59031796339f05be83c31a6c06b9347e62e13cad4782cadb048"
+    },
+    {
+      "uid": "zhcn:c595eb898a51c1e47dc982db",
+      "source_batch": 246,
+      "entry_index": 74,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10930102"
+      ],
+      "key": null,
+      "source_text": "速度上限和根性上限提升 ,\\n能获得「幸福的湛蓝光芒」技能折扣的因子",
+      "source_fingerprint": "4adb53934ea80d37bc0fd77fe43200e25336516c564fefb925ad7df3b641d926",
+      "current_text": "Tăng giới hạn Speed và Guts,\\nSpark giúp giảm chi phí học Skill 「Ánh xanh biếc của hạnh phúc」",
+      "current_fingerprint": "de5326c90c3dd0cdb038bd0e2ab04161bab1a48011bac3fe7a14f5c53effb3b6",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.verified_pair.100931",
+          "preferred": "Ánh Lam Hạnh Phúc",
+          "accepted": [
+            "Ánh Lam Hạnh Phúc"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "幸福的湛蓝光芒"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact Japanese names of unique Skill 100931 and inherited 900931: https://umamusu.wiki/Game:Skills/100931 and https://umamusu.wiki/Game:Skills/900931. Pinned source confirms matching trainee 109301 factor triplets. K.S. Miracle's poetic blue light of happiness, compact existing original."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b0eb9313beeed59031796339f05be83c31a6c06b9347e62e13cad4782cadb048"
+    },
+    {
+      "uid": "zhcn:e0cd6b4dd94efec3c1d9d80f",
+      "source_batch": 246,
+      "entry_index": 75,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10930103"
+      ],
+      "key": null,
+      "source_text": "速度上限和根性上限提升 ,\\n能获得「幸福的湛蓝光芒」技能折扣的因子",
+      "source_fingerprint": "4adb53934ea80d37bc0fd77fe43200e25336516c564fefb925ad7df3b641d926",
+      "current_text": "Tăng giới hạn Speed và Guts,\\nSpark giúp giảm chi phí học Skill 「Ánh xanh biếc của hạnh phúc」",
+      "current_fingerprint": "de5326c90c3dd0cdb038bd0e2ab04161bab1a48011bac3fe7a14f5c53effb3b6",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.verified_pair.100931",
+          "preferred": "Ánh Lam Hạnh Phúc",
+          "accepted": [
+            "Ánh Lam Hạnh Phúc"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "幸福的湛蓝光芒"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact Japanese names of unique Skill 100931 and inherited 900931: https://umamusu.wiki/Game:Skills/100931 and https://umamusu.wiki/Game:Skills/900931. Pinned source confirms matching trainee 109301 factor triplets. K.S. Miracle's poetic blue light of happiness, compact existing original."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b0eb9313beeed59031796339f05be83c31a6c06b9347e62e13cad4782cadb048"
+    },
+    {
+      "uid": "zhcn:5474d097e5845783fb9539a3",
+      "source_batch": 247,
+      "entry_index": 46,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11040103"
+      ],
+      "key": null,
+      "source_text": "速度上限、力量上限和根性上限提升 ,\\n能获得「拂晓御旗『葛城荣主』！」技能折扣的因子",
+      "source_fingerprint": "1923d6b786a8d545ba64be5af0ae839ea838f6d9f4b897af8aff13943c90abe5",
+      "current_text": "Spark tăng giới hạn Speed, Power và Guts,\\nđồng thời giúp giảm chi phí học Skill 「Ngự Kỳ Bình Minh 『Katsuragi Ace』!」",
+      "current_fingerprint": "e000d31905169865e8aefb6ab8c970a901ed8c2f64b1f297e9095344bd62d8aa",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.katsuragi_ace.akatsuki_no_mihata",
+          "preferred": "Ngự Kỳ Bình Minh 『Katsuragi Ace』!",
+          "accepted": [
+            "Ngự Kỳ Bình Minh 『Katsuragi Ace』!"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "拂晓御旗『葛城荣主』！"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repository locator 47:101041 is verified as JP 暁の御旗『葛城栄主』！, Katsuragi Ace's unique Skill. The quoted 葛城栄主 is stylized kanji wordplay for Katsuragi Ace, so preserve the canonical Roman character name rather than calquing zh-CN 葛城荣主. The established Vietnamese rendering 'Ngự kỳ bình minh' is faithful to 暁の御旗; normalize game-title capitalization to 'Ngự Kỳ Bình Minh'. Contains matching is needed because the complete Skill title appears inside category-172 inheritance descriptions."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "681135a2a6e1fe2750f3fac932add55247dc4fb8c24cc75a5d33ccc2373acf7a"
+    },
+    {
+      "uid": "zhcn:1c37b0db6837785e690a5da8",
+      "source_batch": 247,
+      "entry_index": 47,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11040201"
+      ],
+      "key": null,
+      "source_text": "速度上限和力量上限提升 ,\\n能获得「决意一笔」技能折扣的因子",
+      "source_fingerprint": "ce6350d6c2d11f9a0063ba30939d4eb623f1c02186e75a931ad9ccbd0edf8e3f",
+      "current_text": "Spark tăng giới hạn Speed và Power,\\nđồng thời giúp giảm chi phí học Skill 「Nét Bút Quyết Tâm」",
+      "current_fingerprint": "5848e374db14d8bbd576f607b3543fbe8a7d049d3d55221b085382ef124b9f1a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.katsuragi_ace.ketsui_ippitsu",
+          "preferred": "Nét Bút Quyết Tâm",
+          "accepted": [
+            "Nét Bút Quyết Tâm"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "决意一笔"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Skill ID 111041 is verified as JP 決意一筆, Katsuragi Ace [雅号・墨龍]'s unique Skill. The zh-CN bridge 决意一笔 is only a simplified-script form and preserves the calligraphy motif exactly. The established Vietnamese rendering 'Nét bút quyết tâm' is semantically faithful; normalize it to repository game-title capitalization as 'Nét Bút Quyết Tâm'. Contains matching is needed because the title also appears inside category-172 inheritance descriptions."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "dbc521980d820237fa7bcba84a4cbdedc02e6b5de6016b398cc0f18eae8db77d"
+    },
+    {
+      "uid": "zhcn:494d95a7fbad29a5f5703250",
+      "source_batch": 247,
+      "entry_index": 48,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11040202"
+      ],
+      "key": null,
+      "source_text": "速度上限和力量上限提升 ,\\n能获得「决意一笔」技能折扣的因子",
+      "source_fingerprint": "ce6350d6c2d11f9a0063ba30939d4eb623f1c02186e75a931ad9ccbd0edf8e3f",
+      "current_text": "Spark tăng giới hạn Speed và Power,\\nđồng thời giúp giảm chi phí học Skill 「Nét Bút Quyết Tâm」",
+      "current_fingerprint": "5848e374db14d8bbd576f607b3543fbe8a7d049d3d55221b085382ef124b9f1a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.katsuragi_ace.ketsui_ippitsu",
+          "preferred": "Nét Bút Quyết Tâm",
+          "accepted": [
+            "Nét Bút Quyết Tâm"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "决意一笔"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Skill ID 111041 is verified as JP 決意一筆, Katsuragi Ace [雅号・墨龍]'s unique Skill. The zh-CN bridge 决意一笔 is only a simplified-script form and preserves the calligraphy motif exactly. The established Vietnamese rendering 'Nét bút quyết tâm' is semantically faithful; normalize it to repository game-title capitalization as 'Nét Bút Quyết Tâm'. Contains matching is needed because the title also appears inside category-172 inheritance descriptions."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "dbc521980d820237fa7bcba84a4cbdedc02e6b5de6016b398cc0f18eae8db77d"
+    },
+    {
+      "uid": "zhcn:b38c075b00a0b8490be38de4",
+      "source_batch": 247,
+      "entry_index": 49,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11040203"
+      ],
+      "key": null,
+      "source_text": "速度上限和力量上限提升 ,\\n能获得「决意一笔」技能折扣的因子",
+      "source_fingerprint": "ce6350d6c2d11f9a0063ba30939d4eb623f1c02186e75a931ad9ccbd0edf8e3f",
+      "current_text": "Spark tăng giới hạn Speed và Power,\\nđồng thời giúp giảm chi phí học Skill 「Nét Bút Quyết Tâm」",
+      "current_fingerprint": "5848e374db14d8bbd576f607b3543fbe8a7d049d3d55221b085382ef124b9f1a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.katsuragi_ace.ketsui_ippitsu",
+          "preferred": "Nét Bút Quyết Tâm",
+          "accepted": [
+            "Nét Bút Quyết Tâm"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "决意一笔"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Skill ID 111041 is verified as JP 決意一筆, Katsuragi Ace [雅号・墨龍]'s unique Skill. The zh-CN bridge 决意一笔 is only a simplified-script form and preserves the calligraphy motif exactly. The established Vietnamese rendering 'Nét bút quyết tâm' is semantically faithful; normalize it to repository game-title capitalization as 'Nét Bút Quyết Tâm'. Contains matching is needed because the title also appears inside category-172 inheritance descriptions."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "dbc521980d820237fa7bcba84a4cbdedc02e6b5de6016b398cc0f18eae8db77d"
+    },
+    {
+      "uid": "zhcn:ec48a79248754bb13dc82207",
+      "source_batch": 247,
+      "entry_index": 53,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11050201"
+      ],
+      "key": null,
+      "source_text": "力量上限、根性上限和智力上限提升 ,\\n能获得「U缘奇遇」技能折扣的因子",
+      "source_fingerprint": "2bcebdffdb02ed63f15dbea8a9a79f6a96344b892beacd62b612be1269ab0e82",
+      "current_text": "Spark tăng giới hạn Power, Guts và Wit,\\nđồng thời giúp giảm chi phí học Skill 「Encounter with U」",
+      "current_fingerprint": "74315817263514bf293c785fa8d374cc790580215b82ce17ed557ffdbbb55f97",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.encounter_with_u.inheritance172",
+          "preferred": "Encounter with U",
+          "accepted": [
+            "Encounter with U"
+          ],
+          "forbidden": [
+            "Kỳ ngộ nhờ duyên U"
+          ],
+          "matched_aliases": [
+            "U缘奇遇"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned curation identifies Skill 111051 by the official title Encounter with U. The zh-CN alias U缘奇遇 is a wordplay rewrite, so category-172 inheritance descriptions must preserve the verified title rather than calquing the bridge. The contains matcher is restricted to category 172 so the alias cannot overmatch unrelated text-data prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "57f78c70163e383d118e14fb8aa82fa95f1ca477a88ef97cfbfdebdc0ee9a4a1"
+    },
+    {
+      "uid": "zhcn:5ffd8946001f01192995d127",
+      "source_batch": 247,
+      "entry_index": 54,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11050202"
+      ],
+      "key": null,
+      "source_text": "力量上限、根性上限和智力上限提升 ,\\n能获得「U缘奇遇」技能折扣的因子",
+      "source_fingerprint": "2bcebdffdb02ed63f15dbea8a9a79f6a96344b892beacd62b612be1269ab0e82",
+      "current_text": "Spark tăng giới hạn Power, Guts và Wit,\\nđồng thời giúp giảm chi phí học Skill 「Encounter with U」",
+      "current_fingerprint": "74315817263514bf293c785fa8d374cc790580215b82ce17ed557ffdbbb55f97",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.encounter_with_u.inheritance172",
+          "preferred": "Encounter with U",
+          "accepted": [
+            "Encounter with U"
+          ],
+          "forbidden": [
+            "Kỳ ngộ nhờ duyên U"
+          ],
+          "matched_aliases": [
+            "U缘奇遇"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned curation identifies Skill 111051 by the official title Encounter with U. The zh-CN alias U缘奇遇 is a wordplay rewrite, so category-172 inheritance descriptions must preserve the verified title rather than calquing the bridge. The contains matcher is restricted to category 172 so the alias cannot overmatch unrelated text-data prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "57f78c70163e383d118e14fb8aa82fa95f1ca477a88ef97cfbfdebdc0ee9a4a1"
+    },
+    {
+      "uid": "zhcn:1329d5c317af9d0ceba2e879",
+      "source_batch": 247,
+      "entry_index": 55,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11050203"
+      ],
+      "key": null,
+      "source_text": "力量上限、根性上限和智力上限提升 ,\\n能获得「U缘奇遇」技能折扣的因子",
+      "source_fingerprint": "2bcebdffdb02ed63f15dbea8a9a79f6a96344b892beacd62b612be1269ab0e82",
+      "current_text": "Spark tăng giới hạn Power, Guts và Wit,\\nđồng thời giúp giảm chi phí học Skill 「Encounter with U」",
+      "current_fingerprint": "74315817263514bf293c785fa8d374cc790580215b82ce17ed557ffdbbb55f97",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.encounter_with_u.inheritance172",
+          "preferred": "Encounter with U",
+          "accepted": [
+            "Encounter with U"
+          ],
+          "forbidden": [
+            "Kỳ ngộ nhờ duyên U"
+          ],
+          "matched_aliases": [
+            "U缘奇遇"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned curation identifies Skill 111051 by the official title Encounter with U. The zh-CN alias U缘奇遇 is a wordplay rewrite, so category-172 inheritance descriptions must preserve the verified title rather than calquing the bridge. The contains matcher is restricted to category 172 so the alias cannot overmatch unrelated text-data prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "57f78c70163e383d118e14fb8aa82fa95f1ca477a88ef97cfbfdebdc0ee9a4a1"
+    }
+  ]
+}
