@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from datetime import datetime
 import json
+import subprocess
 from pathlib import Path
 from typing import Any
 
@@ -17,7 +19,7 @@ except ModuleNotFoundError:
 
 try:
     from scripts.translation_review_common import (
-        batch_item_contexts_unchanged,
+        batch_item_context_matches,
         contains_any,
         context_snapshot_hash,
         item_scoped_policy_hash,
@@ -34,7 +36,7 @@ try:
     )
 except ModuleNotFoundError:
     from translation_review_common import (  # type: ignore[no-redef]
-        batch_item_contexts_unchanged,
+        batch_item_context_matches,
         contains_any,
         context_snapshot_hash,
         item_scoped_policy_hash,
@@ -49,6 +51,83 @@ except ModuleNotFoundError:
         utc_now,
         write_json,
     )
+
+try:
+    from scripts.source_queue_recovery import resolve_restored_queue_ref
+    from scripts.review_partial_admission import partial_admitted_uids, result_digest
+except ModuleNotFoundError:
+    from source_queue_recovery import resolve_restored_queue_ref
+    from review_partial_admission import partial_admitted_uids, result_digest
+
+
+def _pinned_source_matches(repo_root: Path, item: dict[str, Any], cache: dict[tuple[str, int], Any]) -> bool:
+    """Prove a partial carry's source UID, path, text and fingerprint from its pin."""
+    try:
+        number, index = item["source_batch"], item["entry_index"]
+        if type(number) is not int or type(index) is not int or number < 1 or index < 0:
+            return False
+        marker = load_json(repo_root / "work/merged" / f"batch-{number:05d}.json", {})
+        if marker.get("status") != "merged" or marker.get("batch") != number:
+            return False
+        upstream, old_ref = marker.get("source_commit"), marker.get("source_batch_ref")
+        if not isinstance(upstream, str) or not upstream or not isinstance(old_ref, str):
+            return False
+        ref = resolve_restored_queue_ref(repo_root, old_ref, upstream)
+        if len(ref) != 40 or any(ch not in "0123456789abcdef" for ch in ref):
+            return False
+        cache_key = (ref, number)
+        if cache_key not in cache:
+            proc = subprocess.run(
+                ["git", "-C", str(repo_root), "show", f"{ref}:work/source_batches/batch-{number:05d}.json"],
+                check=True, capture_output=True, text=True, encoding="utf-8",
+            )
+            cache[cache_key] = json.loads(proc.stdout)
+        batch = cache[cache_key]
+        if batch.get("batch") != number or batch.get("source_commit") != upstream:
+            return False
+        entry = batch["entries"][index]
+        fields = ("uid", "kind", "source_path", "json_path", "source_text", "source_fingerprint")
+        if not isinstance(entry, dict) or any(item.get(k) != entry.get(k) for k in fields):
+            return False
+        path = entry["json_path"]
+        key = str(path[0]) if entry["source_path"] == "localize_dict.json" and len(path) == 1 else None
+        return item.get("key") == key
+    except (KeyError, IndexError, TypeError, ValueError, AttributeError, OSError, subprocess.SubprocessError):
+        return False
+
+
+def _partial_completion_owned(repo_root: Path, completion: dict[str, Any], result: dict[str, Any], item_count: int) -> bool:
+    """A partial carry must also have a complete, matching owner result/lease."""
+    try:
+        if result.get("status") != "complete" or type(result.get("completed_count")) is not int or result["completed_count"] != item_count:
+            return False
+        if not isinstance(completion.get("worker_id"), str) or not completion["worker_id"].strip():
+            return False
+        claim = load_json(repo_root / "work/translation_review/claims" / f"{completion['batch_id']}.json", {})
+        if not isinstance(claim, dict) or claim.get("status") not in {"active", "released", "complete"}:
+            return False
+        if any(claim.get(k) != completion.get(k) for k in ("plan_id", "batch_id", "claim_id", "worker_id")):
+            return False
+        if claim.get("partial_result_path") != completion.get("result_path"):
+            return False
+        claimed = datetime.fromisoformat(str(claim["claimed_at"]).replace("Z", "+00:00"))
+        expires = datetime.fromisoformat(str(claim["expires_at"]).replace("Z", "+00:00"))
+        completed = datetime.fromisoformat(str(completion["completed_at"]).replace("Z", "+00:00"))
+        return claimed <= completed <= expires
+    except (KeyError, TypeError, ValueError, OSError):
+        return False
+
+
+def _bridge_context_unchanged(item: dict[str, Any], term_rules: list[dict[str, Any]], risk_rules: list[dict[str, Any]]) -> bool:
+    """Even with a changed bridge registry, only identical item evidence carries."""
+    if not isinstance(item.get("source_bridge_terms"), list) or not isinstance(item.get("source_bridge_risks"), list):
+        return False
+    source, current = item["source_text"], item["current_text"]
+    terms = source_bridge_term_matches(source, current, term_rules, key=item.get("key"),
+                                       source_path=item.get("source_path"), json_path=item.get("json_path"))
+    risks = source_bridge_risk_matches(source, risk_rules)
+    return terms == item["source_bridge_terms"] and risks == item["source_bridge_risks"]
+
 
 CURRENT_POLICY_VERSION = 3
 _ALLOWED_ACTIONS = {"keep", "revise", "defer"}
@@ -206,13 +285,21 @@ def _validate_result(
         if result.get(field) != completion.get(field):
             errors.append(f"result/completion {field} mismatch")
 
-    assigned = {str(item["uid"]): item for item in batch.get("items", [])}
+    items = batch.get("items")
+    if not isinstance(items, list) or not all(isinstance(item, dict) and isinstance(item.get("uid"), str) and item["uid"] for item in items):
+        return [], errors + ["invalid assigned items"]
+    assigned = {item["uid"]: item for item in items}
+    if len(assigned) != len(items):
+        return [], errors + ["duplicate assigned UIDs"]
     decisions = result.get("decisions")
     if not isinstance(decisions, list):
         return [], errors + ["decisions must be a list"]
 
     by_uid: dict[str, dict[str, Any]] = {}
     for decision in decisions:
+        if not isinstance(decision, dict):
+            errors.append("decision must be an object")
+            continue
         uid = str(decision.get("uid", ""))
         if not uid:
             errors.append("decision missing uid")
@@ -363,6 +450,7 @@ def merge(repo_root: Path) -> dict[str, Any]:
     bridge_risk_rules = [item for item in bridge_config.get("untrusted_sources", []) if isinstance(item, dict)]
     docs: dict[str, Any] = {}
     dirty_docs: set[str] = set()
+    pinned_source_cache: dict[tuple[str, int], Any] = {}
     findings_path = repo_root / "glossary/canonical_findings.json"
     findings_ledger = load_json(findings_path, {"schema_version": 1, "findings": []}) or {"schema_version": 1, "findings": []}
     findings_ledger = refresh_review_resolutions(repo_root, findings_ledger)
@@ -377,6 +465,7 @@ def merge(repo_root: Path) -> dict[str, Any]:
         "stale_batches": [],
         "superseded_batches": [],
         "revalidated_item_policy_batches": [],
+        "partial_merged_batches": [],
         "already_merged": [],
         "counts": {"keep": 0, "revise": 0, "defer": 0},
         "revised_uids": [],
@@ -405,17 +494,35 @@ def merge(repo_root: Path) -> dict[str, Any]:
 
         plan, batch = _load_batch(repo_root, plan_id, batch_id)
         item_policy_changed = str(plan.get("item_scoped_policy_sha256", "")) != current_item_policy_hash
-        if (
-            int(plan.get("policy_version", 0)) != CURRENT_POLICY_VERSION
-            or str(plan.get("context_snapshot_sha256", "")) != current_context_hash
-            or (item_policy_changed and not batch_item_contexts_unchanged(repo_root, batch))
-        ):
-            if int(plan.get("policy_version", 0)) != CURRENT_POLICY_VERSION:
-                reason = "legacy_policy"
-            elif str(plan.get("context_snapshot_sha256", "")) != current_context_hash:
-                reason = "review_context_changed"
-            else:
+        reason = None
+        eligible: set[str] | None = None
+        skipped: dict[str, str] = {}
+        if int(plan.get("policy_version", 0)) != CURRENT_POLICY_VERSION:
+            reason = "legacy_policy"
+        elif str(plan.get("context_snapshot_sha256", "")) != current_context_hash:
+            reason = "review_context_changed"
+        elif item_policy_changed:
+            matches = batch_item_context_matches(repo_root, batch)
+            if not matches:
                 reason = "item_scoped_policy_changed"
+            elif len(matches) != len(batch["items"]):
+                # New partial behavior requires immutable pinned source proof
+                # for all possible admissions; no source proof => no carry.
+                if not all(_pinned_source_matches(repo_root, item, pinned_source_cache)
+                           for item in batch["items"] if item["uid"] in matches):
+                    reason = "item_scoped_policy_changed"
+                else:
+                    eligible = set(matches)
+                    for item in batch["items"]:
+                        uid = item["uid"]
+                        if uid not in matches:
+                            skipped[uid] = "item_scoped_context_changed"
+                        elif str(plan.get("source_bridge_policy_sha256", "")) != bridge_hash and not _bridge_context_unchanged(item, bridge_term_rules, bridge_risk_rules):
+                            eligible.remove(uid)
+                            skipped[uid] = "source_bridge_context_changed"
+                    if not eligible:
+                        reason = "item_scoped_policy_changed"
+        if reason is not None:
             write_json(merged_path, {
                 "schema_version": 1,
                 "status": "superseded",
@@ -434,6 +541,8 @@ def merge(repo_root: Path) -> dict[str, Any]:
         if completion.get("result_path") != expected_result.as_posix():
             raise ValueError(f"{batch_id}: completion result_path mismatch")
         result = _load_result(repo_root, expected_result, batch_id)
+        if eligible is not None and not _partial_completion_owned(repo_root, completion, result, len(batch["items"])):
+            raise ValueError(f"{batch_id}: incomplete or unowned partial-carry source result")
         decisions, errors = _validate_result(
             completion,
             result,
@@ -445,6 +554,27 @@ def merge(repo_root: Path) -> dict[str, Any]:
         )
         if errors:
             raise ValueError(f"{batch_id}: " + "; ".join(errors))
+
+        if eligible is not None:
+            # Complete schema validation runs first. Never apply any skipped
+            # row, finding report, regression event or reviewed-index record.
+            for decision in decisions:
+                uid = decision["uid"]
+                if uid not in eligible:
+                    continue
+                current = _current_text(repo_root, docs, decision["item"])
+                if current is None or text_fingerprint(current) != decision["item"]["current_fingerprint"]:
+                    eligible.remove(uid)
+                    skipped[uid] = "current_fingerprint_changed"
+            if not eligible:
+                write_json(merged_path, {
+                    "schema_version": 1, "status": "superseded", "plan_id": plan_id,
+                    "batch_id": batch_id, "claim_id": claim_id, "merged_at": utc_now(),
+                    "superseded_reason": "item_scoped_policy_changed",
+                })
+                report["superseded_batches"].append({"batch_id": batch_id, "reason": "item_scoped_policy_changed"})
+                continue
+            decisions = [decision for decision in decisions if decision["uid"] in eligible]
 
         batch_finding_reports: list[dict[str, Any]] = []
         for decision in decisions:
@@ -532,7 +662,7 @@ def merge(repo_root: Path) -> dict[str, Any]:
             counts[action] += 1
             report["counts"][action] += 1
 
-        write_json(merged_path, {
+        merged_marker = {
             "schema_version": 1,
             "status": "merged",
             "policy_version": int(plan["policy_version"]),
@@ -547,7 +677,25 @@ def merge(repo_root: Path) -> dict[str, Any]:
             "auto_deferred": auto_deferred_for_batch,
             "source_bridge_policy_sha256": bridge_hash,
             "item_scoped_policy_sha256": current_item_policy_hash,
-        })
+        }
+        if eligible is not None:
+            merged_marker.update({
+                "partial_merge": True,
+                "original_item_count": len(batch["items"]),
+                "admitted_uids": sorted(eligible),
+                "admitted_revision_uids": sorted(decision["uid"] for decision in decisions if decision["action"] == "revise"),
+                "admitted_actions": {decision["uid"]: decision["action"] for decision in decisions},
+                "result_digest_mode": "lf_normalized_json",
+                "result_sha256": result_digest((repo_root / expected_result).read_bytes()),
+                "skipped_uids": [{"uid": uid, "reason": skipped[uid]} for uid in sorted(skipped)],
+            })
+            # Strict partition/count check before writing a partial marker.
+            partial_admitted_uids(merged_marker, {item["uid"] for item in batch["items"]}, result_sha256=merged_marker["result_sha256"], result=result)
+            report["partial_merged_batches"].append({
+                "batch_id": batch_id, "admitted_uids": merged_marker["admitted_uids"],
+                "skipped_uids": merged_marker["skipped_uids"],
+            })
+        write_json(merged_path, merged_marker)
         report["merged_batches"].append(batch_id)
 
     for source_path in sorted(dirty_docs):

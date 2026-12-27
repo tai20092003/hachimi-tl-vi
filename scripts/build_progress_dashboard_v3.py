@@ -10,9 +10,11 @@ from pathlib import Path
 try:
     import build_progress_dashboard as legacy
     import build_progress_dashboard_v2 as v2
+    from review_partial_admission import partial_admitted_uids, result_digest
 except ModuleNotFoundError:
     from scripts import build_progress_dashboard as legacy
     from scripts import build_progress_dashboard_v2 as v2
+    from scripts.review_partial_admission import partial_admitted_uids, result_digest
 
 
 def translation_review(root: Path, now: datetime, canonical_entries: int):
@@ -25,15 +27,19 @@ def translation_review(root: Path, now: datetime, canonical_entries: int):
     candidate_count = int(active.get("candidate_count") or 0)
     plan_path = active.get("plan_path")
     plan = legacy.load(root / plan_path) if plan_path else {}
-    plan_ids = {
-        b.get("batch_id")
+    plan_batches = {
+        b["batch_id"]: b
         for b in (plan.get("batches") or [])
         if isinstance(b, dict) and b.get("batch_id")
     }
+    plan_ids = set(plan_batches)
 
     closed_ids: set[str] = set()
     applied_ids: set[str] = set()
     actions = Counter()
+    partial_batches = 0
+    partial_skipped_items = 0
+    invalid_partial_markers = 0
     merged_root = root / "work/translation_review/merged"
     for path in merged_root.glob("*.json") if merged_root.exists() else []:
         marker = legacy.load(path)
@@ -43,8 +49,33 @@ def translation_review(root: Path, now: datetime, canonical_entries: int):
         if bid:
             closed_ids.add(bid)
         if marker.get("status") == "merged":
+            try:
+                assigned: set[str] = set()
+                digest = None
+                result = None
+                if marker.get("partial_merge") is True:
+                    meta = plan_batches.get(bid) or {}
+                    batch_path = meta.get("batch_path")
+                    batch = legacy.load(root / batch_path) if isinstance(batch_path, str) else {}
+                    if batch.get("batch_id") != bid or batch.get("plan_id") != plan_id:
+                        raise ValueError("partial review batch metadata mismatch")
+                    items = batch.get("items") or []
+                    assigned = {item.get("uid") for item in items if isinstance(item, dict) and isinstance(item.get("uid"), str)}
+                    if len(assigned) != len(items):
+                        raise ValueError("invalid assigned partial UIDs")
+                    result_path = root / "work/translation_review/results" / bid / f"{marker.get('claim_id')}.json"
+                    raw = result_path.read_bytes()
+                    digest = result_digest(raw)
+                    result = json.loads(raw)
+                partial = partial_admitted_uids(marker, assigned, result_sha256=digest, result=result)
+            except (ValueError, OSError, TypeError):
+                invalid_partial_markers += 1
+                continue
             if bid:
                 applied_ids.add(bid)
+            if partial is not None:
+                partial_batches += 1
+                partial_skipped_items += len(marker["skipped_uids"])
             for key, value in (marker.get("counts") or {}).items():
                 if isinstance(value, int):
                     actions[key] += value
@@ -92,9 +123,12 @@ def translation_review(root: Path, now: datetime, canonical_entries: int):
         "total": total,
         "completed": len(completed_ids),
         "merged": len(applied_ids),
+        "partial_merged_batches": partial_batches,
+        "partial_skipped_items": partial_skipped_items,
+        "invalid_partial_markers": invalid_partial_markers,
         "pending_merge": len(completed_ids - closed_ids),
         "worker_percent": legacy.percent(len(completed_ids), total),
-        "merged_percent": legacy.percent(len(closed_ids), total),
+        "merged_percent": legacy.percent(len(applied_ids), total),
         "keep": actions["keep"],
         "revise": actions["revise"],
         "defer": actions["defer"],
@@ -142,6 +176,10 @@ def markdown(data):
         f"**{r['resolved_entries']:,} resolved = {r['resolved_percent']:.2f}%**; current-plan keep/revise/defer = "
         f"**{r['keep']}/{r['revise']}/{r['defer']}**; new-translation gate = **{gate_label}**.\n"
     )
+    if r.get("partial_merged_batches") or r.get("invalid_partial_markers"):
+        detail += (f"- Partial review reconciliation: **{r.get('partial_merged_batches', 0)}** batches, "
+                   f"**{r.get('partial_skipped_items', 0)}** items held for a fresh review; "
+                   f"**{r.get('invalid_partial_markers', 0)}** invalid partial markers excluded.\n")
     text = text.replace("- Active claims:", detail + "- Active claims:", 1)
     text = text.replace(
         f"UI **{data['ui_review']['claims']['active']}**; tổng **{data['workers']['active_total']}**.",
@@ -153,7 +191,7 @@ def markdown(data):
 
 def html(data):
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    return f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hachimi TL-VI Progress</title><style>body{{font:16px system-ui;margin:0;background:#101114;color:#f3f4f6}}main{{max-width:1100px;margin:auto;padding:28px 18px}}.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}}.card{{background:#191b20;border:1px solid #2c3038;border-radius:16px;padding:18px}}.big{{font-size:30px;font-weight:750}}.muted{{color:#9ca3af}}.bar{{height:10px;background:#30343c;border-radius:99px;overflow:hidden;margin-top:12px}}.fill{{height:100%;background:#f3f4f6}}table{{width:100%;border-collapse:collapse}}td{{padding:9px 0;border-bottom:1px solid #2c3038}}td:last-child{{text-align:right}}</style></head><body><main><h1>Hachimi TL-VI Progress</h1><p class="muted" id="meta"></p><div class="grid" id="cards"></div><div class="card" style="margin-top:14px"><table id="details"></table></div></main><script id="data" type="application/json">{blob}</script><script>const d=JSON.parse(document.getElementById('data').textContent),p=x=>Number(x||0).toFixed(2)+'%';document.getElementById('meta').textContent=`${{d.generated_at}} • ${{d.workers.active_total}} active claims • Translation review gate: ${{d.translation_review.gate_enabled?(d.translation_review.claims_allowed?'REVIEW ACTIVE / TRANSLATION OPEN':'LOCKED'):'OPEN'}}`;const a=[['Translation',d.translation.worker_percent,`${{d.translation.batches_worker_completed}} completed • ${{d.translation.batches_translated}} merged`],['Translation Review',d.translation_review.ledger_reviewed_percent,`${{d.translation_review.ledger_reviewed_entries}} reviewed at least once • ${{d.translation_review.resolved_percent.toFixed(2)}}% resolved`],['Speech',d.curation.speech.percent,`${{d.curation.speech.completed}} completed • ${{d.curation.speech.merged}} merged`],['Terminology',d.curation.terminology.percent,`${{d.curation.terminology.completed}} completed • ${{d.curation.terminology.merged}} merged`],['UI Review',d.ui_review.percent,`${{d.ui_review.completed}} completed • ${{d.ui_review.merged}} merged`]];document.getElementById('cards').innerHTML=a.map(x=>`<div class="card"><div class="muted">${{x[0]}}</div><div class="big">${{p(x[1])}}</div><div>${{x[2]}}</div><div class="bar"><div class="fill" style="width:${{x[1]}}%"></div></div></div>`).join('');const r=[['Translation canonical',p(d.translation.queue_percent)],['Translation held (unadmitted candidates)',(d.translation.parallel_entries_held||0).toLocaleString()],['Translation review ledger',p(d.translation_review.ledger_reviewed_percent)],['Translation review resolved',p(d.translation_review.resolved_percent)],['Current review generation',p(d.translation_review.worker_percent)],['Translation review gate',d.translation_review.gate_enabled?(d.translation_review.claims_allowed?'REVIEW ACTIVE / TRANSLATION OPEN':'LOCKED'):'OPEN'],['Speech canonical',p(d.curation.speech.merged_percent)],['Terminology canonical',p(d.curation.terminology.merged_percent)],['UI canonical',p(d.ui_review.merged_percent)],['Main commit',d.main_commit||'unknown']];document.getElementById('details').innerHTML=r.map(x=>`<tr><td>${{x[0]}}</td><td>${{x[1]}}</td></tr>`).join('');</script></body></html>'''
+    return f'''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hachimi TL-VI Progress</title><style>body{{font:16px system-ui;margin:0;background:#101114;color:#f3f4f6}}main{{max-width:1100px;margin:auto;padding:28px 18px}}.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}}.card{{background:#191b20;border:1px solid #2c3038;border-radius:16px;padding:18px}}.big{{font-size:30px;font-weight:750}}.muted{{color:#9ca3af}}.bar{{height:10px;background:#30343c;border-radius:99px;overflow:hidden;margin-top:12px}}.fill{{height:100%;background:#f3f4f6}}table{{width:100%;border-collapse:collapse}}td{{padding:9px 0;border-bottom:1px solid #2c3038}}td:last-child{{text-align:right}}</style></head><body><main><h1>Hachimi TL-VI Progress</h1><p class="muted" id="meta"></p><div class="grid" id="cards"></div><div class="card" style="margin-top:14px"><table id="details"></table></div></main><script id="data" type="application/json">{blob}</script><script>const d=JSON.parse(document.getElementById('data').textContent),p=x=>Number(x||0).toFixed(2)+'%';document.getElementById('meta').textContent=`${{d.generated_at}} • ${{d.workers.active_total}} active claims • Translation review gate: ${{d.translation_review.gate_enabled?(d.translation_review.claims_allowed?'REVIEW ACTIVE / TRANSLATION OPEN':'LOCKED'):'OPEN'}}`;const a=[['Translation',d.translation.worker_percent,`${{d.translation.batches_worker_completed}} completed • ${{d.translation.batches_translated}} merged`],['Translation Review',d.translation_review.ledger_reviewed_percent,`${{d.translation_review.ledger_reviewed_entries}} reviewed at least once • ${{d.translation_review.resolved_percent.toFixed(2)}}% resolved`],['Speech',d.curation.speech.percent,`${{d.curation.speech.completed}} completed • ${{d.curation.speech.merged}} merged`],['Terminology',d.curation.terminology.percent,`${{d.curation.terminology.completed}} completed • ${{d.curation.terminology.merged}} merged`],['UI Review',d.ui_review.percent,`${{d.ui_review.completed}} completed • ${{d.ui_review.merged}} merged`]];document.getElementById('cards').innerHTML=a.map(x=>`<div class="card"><div class="muted">${{x[0]}}</div><div class="big">${{p(x[1])}}</div><div>${{x[2]}}</div><div class="bar"><div class="fill" style="width:${{x[1]}}%"></div></div></div>`).join('');const r=[['Translation canonical',p(d.translation.queue_percent)],['Translation held (unadmitted candidates)',(d.translation.parallel_entries_held||0).toLocaleString()],['Translation review ledger',p(d.translation_review.ledger_reviewed_percent)],['Translation review resolved',p(d.translation_review.resolved_percent)],['Partial review skipped items',d.translation_review.partial_skipped_items||0],['Current review generation',p(d.translation_review.worker_percent)],['Translation review gate',d.translation_review.gate_enabled?(d.translation_review.claims_allowed?'REVIEW ACTIVE / TRANSLATION OPEN':'LOCKED'):'OPEN'],['Speech canonical',p(d.curation.speech.merged_percent)],['Terminology canonical',p(d.curation.terminology.merged_percent)],['UI canonical',p(d.ui_review.merged_percent)],['Main commit',d.main_commit||'unknown']];document.getElementById('details').innerHTML=r.map(x=>`<tr><td>${{x[0]}}</td><td>${{x[1]}}</td></tr>`).join('');</script></body></html>'''
 
 
 def main():
