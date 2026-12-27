@@ -5,8 +5,8 @@
   "batch_id": "tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5-b0068",
   "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227055844533",
   "worker_id": "dot-sol-review-2-20261227054945275",
-  "reviewed_at": "2026-12-27T05:59:16.757Z",
-  "completed_count": 10,
+  "reviewed_at": "2026-12-27T05:59:28.610Z",
+  "completed_count": 15,
   "decisions": [
     {
       "uid": "zhcn:c30e4ff14e3c00c2d905058b",
@@ -112,6 +112,59 @@
       "proposed_text": "Nhắm Tuyến Đầu",
       "reason": "Áp đúng tên canonical theo đối chiếu JP 前列狙い, không dịch literal zh-CN.",
       "terminology_basis": "skill.frontline_target: Nhắm Tuyến Đầu",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:15a24792f78489f8e57ba534",
+      "current_fingerprint": "99e2de0c468148fe64427ec9da23126beecd63764ae131a16a5da1bfc79d90b3",
+      "action": "revise",
+      "proposed_text": "Điềm Báo Tươi Sáng",
+      "reason": "Diễn đạt tự nhiên tên Skill theo nghĩa dấu hiệu tích cực/tươi sáng; không tự thêm cơ chế.",
+      "terminology_basis": "Nguồn trực tiếp; không có tên khóa.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c61279a9609fcc80aed924f4",
+      "current_fingerprint": "99e2de0c468148fe64427ec9da23126beecd63764ae131a16a5da1bfc79d90b3",
+      "action": "revise",
+      "proposed_text": "Điềm Báo Tươi Sáng",
+      "reason": "Diễn đạt tự nhiên tên Skill theo nghĩa dấu hiệu tích cực/tươi sáng; không tự thêm cơ chế.",
+      "terminology_basis": "Nguồn trực tiếp; không có tên khóa.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:5c72d503b57e3a4c65062df5",
+      "current_fingerprint": "99e2de0c468148fe64427ec9da23126beecd63764ae131a16a5da1bfc79d90b3",
+      "action": "revise",
+      "proposed_text": "Điềm Báo Tươi Sáng",
+      "reason": "Diễn đạt tự nhiên tên Skill theo nghĩa dấu hiệu tích cực/tươi sáng; không tự thêm cơ chế.",
+      "terminology_basis": "Nguồn trực tiếp; không có tên khóa.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:0c1d01b54faddd27f4ab96e9",
+      "current_fingerprint": "d746ffafa48e620199cae68dc3d9bb74dedcf2a779e4567735d140ff8ceb571a",
+      "action": "defer",
+      "reason": "Tên Skill Khí thế tràn đầy cấm Mood, nhưng khóa trạng thái 干劲 yêu cầu Mood.",
+      "terminology_basis": "skill.ikigomi_jubun: Khí thế tràn đầy; state.motivation: Mood",
+      "confidence": "high",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "干劲十足",
+        "suggested_target_vi": "Khí Thế Tràn Đầy",
+        "concept": "Legacy style/state rule conflicts with scoped Skill title",
+        "match_mode": "exact",
+        "scope": "source_path",
+        "reason": "Tên Skill Khí thế tràn đầy cấm Mood, nhưng khóa trạng thái 干劲 yêu cầu Mood.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:68e3fe24626b9f1f095ae157",
+      "current_fingerprint": "d746ffafa48e620199cae68dc3d9bb74dedcf2a779e4567735d140ff8ceb571a",
+      "action": "defer",
+      "reason": "Tên Skill Khí thế tràn đầy cấm Mood, nhưng khóa trạng thái 干劲 yêu cầu Mood.",
+      "terminology_basis": "skill.ikigomi_jubun: Khí thế tràn đầy; state.motivation: Mood",
       "confidence": "high"
     }
   ]
