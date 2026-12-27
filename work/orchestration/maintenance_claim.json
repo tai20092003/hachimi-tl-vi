@@ -1,20 +1,21 @@
 {
   "schema_version": 2,
   "task_id": "canonical-findings-maintenance",
-  "stage": "finalizing",
-  "status": "active",
+  "stage": "ready_for_finalize",
+  "status": "released",
   "claim_id": "canonical-astra62-serial-aggregate-W9-20261227105903934",
   "worker_id": "astra62-serial-aggregate-W9-20261227",
   "claimed_at": "2026-12-27T10:59:03.934Z",
-  "heartbeat_at": "2026-12-27T10:59:03.934Z",
-  "lease_expires_at": "2026-12-27T11:05:03.934Z",
+  "heartbeat_at": "2026-12-27T11:00:49.719Z",
+  "lease_expires_at": "2026-12-27T11:00:49.719Z",
   "branch": "audit/serial-aggregate-W9-20261227-1055",
   "handoff_from_claim_id": "canonical-astra62-serial-corrective-refresh-20261227104403750",
   "progress_token": "88f24271c0915d652e41917dc8807d3d9ee06223",
   "progress_kind": "branch_checkpoint",
   "progress_ref": "audit/serial-aggregate-W9-20261227-1055@88f24271c0915d652e41917dc8807d3d9ee06223",
-  "last_progress_at": "2026-12-27T10:59:03.934Z",
+  "last_progress_at": "2026-12-27T11:00:49.719Z",
   "completed_count": 47,
   "partial_result_path": "work/external_import_policy.json",
-  "continuation": "Exact native 1173, 41 owned/820+6 reviewed Claude/120, selected original artifacts immutable, actual 2939 review fingerprints exact, info.json and pending 1645 unchanged; await safe no-force aggregate-only CAS."
+  "continuation": "Validated aggregate-only candidate durable at audit/serial-aggregate-W9-20261227-1055@88f24271; 47 shards/940 proposed, exact full native1173 and current source/plan, but live main changed by disjoint concurrent raw completion uploads before final ref update. No aggregate/data published. Fresh quiet CAS required.",
+  "released_at": "2026-12-27T11:00:49.719Z"
 }
