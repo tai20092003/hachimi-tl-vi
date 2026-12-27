@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "plan_id": "tr-p3-67f8551f7780-5bc569260bc5-b5c0bcb3bd-89fcb93c01",
   "batch_id": "tr-p3-67f8551f7780-5bc569260bc5-b5c0bcb3bd-89fcb93c01-b0150",
   "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227074657669",
   "worker_id": "dot-sol-review-2-20261227054945275",
-  "reviewed_at": "2026-12-27T07:48:19.319Z",
-  "completed_count": 15,
+  "reviewed_at": "2026-12-27T07:48:30.801Z",
+  "completed_count": 20,
   "decisions": [
     {
       "uid": "zhcn:95e7ef6a4c1204a21b9c7281",
@@ -139,6 +139,49 @@
       "terminology_basis": "proper_name.erica_masaki.credit17, proper_name.satoru_kuwabara, proper_name.takuya_sakai",
       "confidence": "high",
       "proposed_text": "Lời: Erica Masaki\\nSáng tác: Satoru Kuwabara (Arte Refact)\\nPhối khí: Takuya Sakai (Arte Refact)"
+    },
+    {
+      "uid": "zhcn:1681e1255baf51590fc2eb44",
+      "current_fingerprint": "1a0338188ad2fdb24a9e8c949658866dde65dff6242e992031d47f1ed7855e67",
+      "action": "revise",
+      "reason": "Publisher official https://umamusume.lantis.jp/discography/winning-live-01/ confirms lyrics/composition/arrangement by Masamichi Nagai; preserve two lines, exclude bridge-only attribution.",
+      "terminology_basis": "proper_name.masamichi_nagai",
+      "confidence": "high",
+      "proposed_text": "Lời: Masamichi Nagai\\nSáng tác và phối khí: Masamichi Nagai"
+    },
+    {
+      "uid": "zhcn:2bcb065e42b311cb80e29eda",
+      "current_fingerprint": "72a61652703a2f49604af1be06915228402a7afe691ceeca13ff8a1ea22e6bb1",
+      "action": "defer",
+      "reason": "Native credits tên đã có khóa, nhưng chưa xác minh được nguồn label/album chính thức cho vai trò và xác nhận credit dịch zh-CN-only. Không xóa attribution khi chưa đủ bằng chứng.",
+      "terminology_basis": "proper_name.erica_masaki.credit17, proper_name.atsushi_harada.credit17, proper_name.masatomi_waki.credit17",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:85394995a1529316a07266fd",
+      "current_fingerprint": "ae5968fda941bc13e89ec9e4e92fd8e4b4c3ad7aeb9e35cc9a4131816369b323",
+      "action": "defer",
+      "reason": "Native credits tên đã có khóa, nhưng chưa xác minh được nguồn label/album chính thức cho vai trò và xác nhận credit dịch zh-CN-only. Không xóa attribution khi chưa đủ bằng chứng.",
+      "terminology_basis": "proper_name.tetsuya_uchida.credit17",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:3396bd18c3941a907b78e5c0",
+      "current_fingerprint": "0284a65c0e1275778181d93417c79428cc4044333acd6928bb91d84dee0ff05d",
+      "action": "revise",
+      "reason": "Romanization Taishi Kawai (Arte Refact) confirmed official https://hololive.hololivepro.com/en/music/243/; preserve roles and agency from supplied source.",
+      "terminology_basis": "proper_name.erica_masaki.credit17, proper_name.yuki_honda.credit17",
+      "confidence": "high",
+      "proposed_text": "Lời: Erica Masaki\\nSáng tác: Yuki Honda (Arte Refact)\\nPhối khí: Taishi Kawai (Arte Refact)"
+    },
+    {
+      "uid": "zhcn:0116e8b63d1b5006f80b3a77",
+      "current_fingerprint": "b3b0ba1dcebc9b74b40ad18c359e2b2d5c7a9f07e8d23e6e4a846c3dda83106a",
+      "action": "revise",
+      "reason": "Đối chiếu nguyên văn và cách gọi đã khóa; giữ đúng vai trò/ý nghĩa, cấu trúc, giọng và tên riêng.",
+      "terminology_basis": "proper_name.masataka_usui, proper_name.misaki_asada.credit17",
+      "confidence": "high",
+      "proposed_text": "Lời: Masataka Usui (Cygames)・Misaki Asada (Cygames)\\nSáng tác và phối khí: Misaki Asada (Cygames)\\n　"
     }
   ]
 }
