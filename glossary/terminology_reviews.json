@@ -12049,6 +12049,10 @@
       "target_vi": "Nhịp tim rộn ràng",
       "ja": [
         "胸の高鳴り"
+      ],
+      "exclude_alias_occurrences_within": [
+        "#心动不已？",
+        "☆闪亮★心动☆雀跃∞美妙∞"
       ]
     },
     {
@@ -71579,7 +71583,42 @@
       "ja": [
         "意気込み十分"
       ],
-      "note": "Verified curation locator 202312 identifies JP 意気込み十分; keep this Skill identity separate from the generic Mood state."
+      "note": "Verified JP Skill 意気込み十分, pinned 202312. The reviewed target Khí thế tràn đầy is enforced only in the seven named-skill records, not the other 38 narrative/enthusiasm occurrences.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "202312"
+        ],
+        [
+          "147",
+          "2023101"
+        ],
+        [
+          "147",
+          "2023102"
+        ],
+        [
+          "147",
+          "2023103"
+        ],
+        [
+          "172",
+          "2023101"
+        ],
+        [
+          "172",
+          "2023102"
+        ],
+        [
+          "172",
+          "2023103"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
     },
     {
       "decision_id": "audit.finding.skill-frontline-target",
@@ -71603,7 +71642,10 @@
       "ja": [
         "至上であれ"
       ],
-      "note": "Verified JP identity 至上であれ resolves the earlier curation uncertainty. Preserve the explicit exhortative であれ rather than retaining the compressed noun-only zh-CN sense."
+      "note": "Verified JP identity 至上であれ resolves the earlier curation uncertainty. Preserve the explicit exhortative であれ rather than retaining the compressed noun-only zh-CN sense.",
+      "exclude_alias_occurrences_within": [
+        "至高无上的爱"
+      ]
     },
     {
       "decision_id": "audit.finding.skill-abyss-terpsichore",
@@ -76540,6 +76582,850 @@
         [
           "88",
           "30305"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.song-kawaii-tte-itte",
+      "source_zh_cn": "#快夸我可爱吧？",
+      "action": "lock",
+      "target_vi": "#Kawaii tte Itte?",
+      "kind": "proper_name",
+      "category": "song",
+      "note": "Official named track metadata #カワイイって言って？ at https://umamusume.jp/news/detail?id=2847; preserve stable Latin title identity rather than semantic Chinese calque. Source queue e7776e4 category 16/1182 only.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "16",
+          "1182"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.song-watashi-ga-shuyaku-ja-dame-desu-ka",
+      "source_zh_cn": "我当主角不行吗？",
+      "action": "lock",
+      "target_vi": "Watashi ga Shuyaku ja Dame Desu ka?",
+      "kind": "proper_name",
+      "category": "song",
+      "note": "Official named track metadata 私が主役じゃダメですか？ at https://umamusume.jp/news/detail?id=2847; preserve stable Latin title identity rather than semantic Chinese calque. Source queue e7776e4 category 16/1183 only.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "16",
+          "1183"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.song-marine-blue-magic",
+      "source_zh_cn": "海蓝色・魔法♡",
+      "action": "lock",
+      "target_vi": "Marine Blue Magic♡",
+      "kind": "proper_name",
+      "category": "song",
+      "note": "Official named track metadata マリンブルー・マジック♡ at https://umamusume.jp/news/detail?id=2847; preserve stable Latin title identity rather than semantic Chinese calque. Source queue e7776e4 category 16/1185 only.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "16",
+          "1185"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.song-mahou-ga-nakucha-hajimaranai-desho",
+      "source_zh_cn": "没有魔法可没法开始吧？",
+      "action": "lock",
+      "target_vi": "Mahou ga Nakucha Hajimaranai Desho?",
+      "kind": "proper_name",
+      "category": "song",
+      "note": "Official named track metadata 魔法がなくちゃはじまらないでしょ？ at https://umamusume.jp/news/detail?id=2847; preserve stable Latin title identity rather than semantic Chinese calque. Source queue e7776e4 category 16/1186 only.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "16",
+          "1186"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.song-aogeba-touto-mission",
+      "source_zh_cn": "仰望即尊Mission!",
+      "action": "lock",
+      "target_vi": "Aogeba Touto Mission!",
+      "kind": "proper_name",
+      "category": "song",
+      "note": "Official named track metadata 仰げば尊Mission! at https://umamusume.jp/goods/detail/?id=2x16ohihb; preserve stable Latin title identity rather than semantic Chinese calque. Source queue e7776e4 category 16/1202 only.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "16",
+          "1202"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-110611",
+      "source_zh_cn": "威震八方！特雷森应援团！！",
+      "action": "lock",
+      "target_vi": "Vang Dội! Đội Cổ Vũ Tracen!!",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP 轟！トレセン応援団！！, Skill 110611. Official cheer-squad title; preserve Tracen identity and emphatic punctuation. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110611"
+        ],
+        [
+          "47",
+          "910611"
+        ],
+        [
+          "147",
+          "10610201"
+        ],
+        [
+          "147",
+          "10610202"
+        ],
+        [
+          "147",
+          "10610203"
+        ],
+        [
+          "172",
+          "10610201"
+        ],
+        [
+          "172",
+          "10610202"
+        ],
+        [
+          "172",
+          "10610203"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-100631",
+      "source_zh_cn": "百炼成钢",
+      "action": "lock",
+      "target_vi": "Bách Luyện Thành Cương",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP 百錬成鋼, Skill 100631. The original is the same concise literary motif of steel forged by repeated refinement. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100631"
+        ],
+        [
+          "47",
+          "900631"
+        ],
+        [
+          "147",
+          "10630101"
+        ],
+        [
+          "147",
+          "10630102"
+        ],
+        [
+          "147",
+          "10630103"
+        ],
+        [
+          "172",
+          "10630101"
+        ],
+        [
+          "172",
+          "10630102"
+        ],
+        [
+          "172",
+          "10630103"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-110631",
+      "source_zh_cn": "千岁，以此流转",
+      "action": "lock",
+      "target_vi": "Ngàn Năm, Luân Chuyển",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP 千歳、廻りて, Skill 110631. JP poetic image of a thousand years turning/passing; the factor-name alias differs, so only verified title and inheritance keys. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110631"
+        ],
+        [
+          "47",
+          "910631"
+        ],
+        [
+          "172",
+          "10630201"
+        ],
+        [
+          "172",
+          "10630202"
+        ],
+        [
+          "172",
+          "10630203"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-210322",
+      "source_zh_cn": "健健康康",
+      "action": "lock",
+      "target_vi": "Mãi Khỏe Mạnh",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP いつまでも健やかに, Skill 210322. Retained curation work/curation/results/term-0015/cur-20260826T092452Z-b8c41e7a.json verified the title and proposed Mãi khỏe mạnh; title capitalization per current policy. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "210322"
+        ],
+        [
+          "147",
+          "2103201"
+        ],
+        [
+          "147",
+          "2103202"
+        ],
+        [
+          "147",
+          "2103203"
+        ],
+        [
+          "172",
+          "2103201"
+        ],
+        [
+          "172",
+          "2103202"
+        ],
+        [
+          "172",
+          "2103203"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-210362",
+      "source_zh_cn": "原原本本",
+      "action": "lock",
+      "target_vi": "Cứ Như Vốn Có",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP あるがままに, Skill 210362. Retained curation work/curation/results/term-0023/b1c0f51e-16df-4b8e-a173-600501039761.json verified JP identity; preserve the sense of accepting things as they are rather than Chinese literal Nguyên bản. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "210362"
+        ],
+        [
+          "147",
+          "2103601"
+        ],
+        [
+          "147",
+          "2103602"
+        ],
+        [
+          "147",
+          "2103603"
+        ],
+        [
+          "172",
+          "2103601"
+        ],
+        [
+          "172",
+          "2103602"
+        ],
+        [
+          "172",
+          "2103603"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-110851",
+      "source_zh_cn": "苍炎",
+      "action": "lock",
+      "target_vi": "Lam Diễm",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP 蒼炎, Skill 110851. JP original denotes azure flames; compact evocative skill styling. Not the separate category 4/5 card title. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110851"
+        ],
+        [
+          "47",
+          "910851"
+        ],
+        [
+          "147",
+          "10850201"
+        ],
+        [
+          "147",
+          "10850202"
+        ],
+        [
+          "147",
+          "10850203"
+        ],
+        [
+          "172",
+          "10850201"
+        ],
+        [
+          "172",
+          "10850202"
+        ],
+        [
+          "172",
+          "10850203"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-110161",
+      "source_zh_cn": "灰色的临界点",
+      "action": "lock",
+      "target_vi": "Điểm Tới Hạn Xám",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP 灰色の臨界点, Skill 110161. Original gray critical-point imagery; verify JP via official Cygames and skill ID 110161, not English semantic rewrite. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110161"
+        ],
+        [
+          "47",
+          "910161"
+        ],
+        [
+          "147",
+          "10160201"
+        ],
+        [
+          "147",
+          "10160202"
+        ],
+        [
+          "147",
+          "10160203"
+        ],
+        [
+          "172",
+          "10160201"
+        ],
+        [
+          "172",
+          "10160202"
+        ],
+        [
+          "172",
+          "10160203"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-111101",
+      "source_zh_cn": "穿过岁月的潺潺溪流",
+      "action": "lock",
+      "target_vi": "Dòng Suối Xuyên Thời Gian",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP 時かけるせせらぎ, Skill 111101. Exact JP Skill 111101 title from game-data identity https://umamusu.wiki/Game:Skills/111101; preserve flowing-stream/time motif. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "111101"
+        ],
+        [
+          "47",
+          "911101"
+        ],
+        [
+          "147",
+          "11100201"
+        ],
+        [
+          "147",
+          "11100202"
+        ],
+        [
+          "147",
+          "11100203"
+        ],
+        [
+          "172",
+          "11100201"
+        ],
+        [
+          "172",
+          "11100202"
+        ],
+        [
+          "172",
+          "11100203"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-202452",
+      "source_zh_cn": "暴走",
+      "action": "lock",
+      "target_vi": "Bước Chân Bứt Phá",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP キレる脚, Skill 202452. Verified Skill 202452 by exact factor/title IDs and https://umamusu.wiki/Game:Skills/202452; JP denotes a sharp burst of running, not generic runaway behavior or distinct 暴走模式！. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "202452"
+        ],
+        [
+          "147",
+          "2024501"
+        ],
+        [
+          "147",
+          "2024502"
+        ],
+        [
+          "147",
+          "2024503"
+        ],
+        [
+          "172",
+          "2024501"
+        ],
+        [
+          "172",
+          "2024502"
+        ],
+        [
+          "172",
+          "2024503"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-120041",
+      "source_zh_cn": "灼然灵验无敌棒神谕",
+      "action": "lock",
+      "target_vi": "Thần Dụ Linh Ứng, Đỉnh Của Đỉnh!",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP 霊験灼然チョベリグ神託, Skill 120041. Official character https://umamusume.jp/character/maruzensky confirms her retro gyaru チョベリグ catchphrase; preserve divine oracle plus playful slang, not literal unmatched Chinese word. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "120041"
+        ],
+        [
+          "47",
+          "920041"
+        ],
+        [
+          "147",
+          "10040301"
+        ],
+        [
+          "147",
+          "10040302"
+        ],
+        [
+          "147",
+          "10040303"
+        ],
+        [
+          "172",
+          "10040301"
+        ],
+        [
+          "172",
+          "10040302"
+        ],
+        [
+          "172",
+          "10040303"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-100591",
+      "source_zh_cn": "超越彼方…",
+      "action": "lock",
+      "target_vi": "Về Phía Xa, Xa Hơn Nữa…",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP 彼方、その先へ…, Skill 100591. Official Cygames skill listing and https://umamusume.jp/character/mejirodober support quiet determined aspiration and ellipsis rather than a literal Chinese destination. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100591"
+        ],
+        [
+          "47",
+          "900591"
+        ],
+        [
+          "147",
+          "10590101"
+        ],
+        [
+          "147",
+          "10590102"
+        ],
+        [
+          "147",
+          "10590103"
+        ],
+        [
+          "172",
+          "10590101"
+        ],
+        [
+          "172",
+          "10590102"
+        ],
+        [
+          "172",
+          "10590103"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-110591",
+      "source_zh_cn": "奔向那名为悸动的彼方",
+      "action": "lock",
+      "target_vi": "Để Trái Tim Dẫn Lối",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP ときめきが呼ぶほうへ, Skill 110591. JP title calls toward what stirs the heart; summer Mejiro Dober, Skill 110591; avoid adding a literal race/run imperative absent from JP. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110591"
+        ],
+        [
+          "47",
+          "910591"
+        ],
+        [
+          "147",
+          "10590201"
+        ],
+        [
+          "147",
+          "10590202"
+        ],
+        [
+          "147",
+          "10590203"
+        ],
+        [
+          "172",
+          "10590201"
+        ],
+        [
+          "172",
+          "10590202"
+        ],
+        [
+          "172",
+          "10590203"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-100601",
+      "source_zh_cn": "一定就在前方…！",
+      "action": "lock",
+      "target_vi": "Nhất Định Vươn Xa Hơn…!",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP きっとその先へ…！, Skill 100601. Original determination to go farther; https://umamusume.jp/character/nicenature documents her modest self-image and aspiration; preserve emphatic ellipsis. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100601"
+        ],
+        [
+          "47",
+          "900601"
+        ],
+        [
+          "147",
+          "10600101"
+        ],
+        [
+          "147",
+          "10600102"
+        ],
+        [
+          "147",
+          "10600103"
+        ],
+        [
+          "172",
+          "10600101"
+        ],
+        [
+          "172",
+          "10600102"
+        ],
+        [
+          "172",
+          "10600103"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-100621",
+      "source_zh_cn": "咚、啪、呣",
+      "action": "lock",
+      "target_vi": "Nào, Nào, Mun!",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP どんっ、パッ、むんっ, Skill 100621. Cygames https://umamusume.jp/news/detail?id=1871 documents signature えい、えい、むん！ pose; preserve Mun catchphrase and enthusiastic rhythmic pep instead of inventing literal Chinese sound effects. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100621"
+        ],
+        [
+          "47",
+          "900621"
+        ],
+        [
+          "147",
+          "10620101"
+        ],
+        [
+          "147",
+          "10620102"
+        ],
+        [
+          "147",
+          "10620103"
+        ],
+        [
+          "172",
+          "10620101"
+        ],
+        [
+          "172",
+          "10620102"
+        ],
+        [
+          "172",
+          "10620103"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-120671",
+      "source_zh_cn": "钻石桥",
+      "action": "lock",
+      "target_vi": "Ponte de Diamant",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP ポンテ・デ・ディアマン, Skill 120671. Stylistic foreign proper title. Official JP listing confirms title; GameTora https://gametora.com/umamusume/characters/106703-satono-diamond and game-data wiki independently render Ponte de Diamant. Stable Latin interpretation, not claimed official Global English. Avoid unsupported literal bridge calque (French ponte and pont differ). Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "120671"
+        ],
+        [
+          "47",
+          "920671"
+        ],
+        [
+          "147",
+          "10670301"
+        ],
+        [
+          "147",
+          "10670302"
+        ],
+        [
+          "147",
+          "10670303"
+        ],
+        [
+          "172",
+          "10670301"
+        ],
+        [
+          "172",
+          "10670302"
+        ],
+        [
+          "172",
+          "10670303"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.verified-skill-100691",
+      "source_zh_cn": "憧憬着跨越樱花！",
+      "action": "lock",
+      "target_vi": "Khát Vọng Vượt Qua Hoa Anh Đào!",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "JP 憧れは桜を越える！, Skill 100691. Official Cygames https://umamusume.jp/news/detail?id=155 confirms skill; https://umamusume.jp/character/sakurachiyonoo shows aspiration to challenge Maruzensky and spring/blossoming sayings. Preserve Sakura flower/name motif without inventing obstacle. Scope is pinned skill/factor/description keys, not generic prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100691"
+        ],
+        [
+          "47",
+          "900691"
+        ],
+        [
+          "147",
+          "10690101"
+        ],
+        [
+          "147",
+          "10690102"
+        ],
+        [
+          "147",
+          "10690103"
+        ],
+        [
+          "172",
+          "10690101"
+        ],
+        [
+          "172",
+          "10690102"
+        ],
+        [
+          "172",
+          "10690103"
         ]
       ],
       "match_mode": "contains",
