@@ -37464,7 +37464,17 @@
         "source": "glossary/terminology_reviews.json"
       },
       "invalidation_scope": "item",
-      "note": "Verified as JP 春待つ蕾, Sakura Laurel's early-Career Condition after Make Debut. Direct English rendering is used because Sakura Laurel is not yet released on Global."
+      "note": "Verified as JP 春待つ蕾, Sakura Laurel's early-Career Condition after Make Debut. Direct English rendering is used because Sakura Laurel is not yet released on Global.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142",
+          "24"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.condition.5fc822b4cdf2",
@@ -43952,6 +43962,106 @@
       ],
       "match_mode": "exact",
       "note": "Official catalog title metadata 永遠の色彩 at https://umamusume.jp/goods/detail?id=mf_h33roq; stable Latin romanization of title identity, not asserted official Global EN. Pinned e7776e4 exact category16/1098 only."
+    },
+    {
+      "id": "reviewed.system_label.b03ab8fca0f8",
+      "category": "system",
+      "zh_cn": [
+        "后冠赛马娘"
+      ],
+      "target_vi": "Mã Nương tuyến Tiara",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.tiara-umamusume-verified",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "ティアラウマ娘"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json",
+        "character_system_text_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "163",
+          "1109"
+        ],
+        [
+          "88",
+          "10114"
+        ],
+        [
+          "181",
+          "501109116"
+        ],
+        [
+          "181",
+          "501109404"
+        ],
+        [
+          "1109",
+          "20037"
+        ],
+        [
+          "1109",
+          "70001"
+        ],
+        [
+          "1109",
+          "92002"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Cygames JP story glossary https://umamusume.jp/contents/game/mainstory/part2/ defines ティアラウマ娘 as those targeting the Tiara-route races, distinct from winners of the three titles. Exact 7 relevant e7776e4 profile/event/voice records; preserve Vietnamese Mã Nương and existing Triple Tiara terminology. Do not capture the 71 三后冠赛马娘 or one 双后冠赛马娘 race-commentary records."
+    },
+    {
+      "id": "reviewed.system_label.b0e5bc1d6839",
+      "category": "system",
+      "zh_cn": [
+        "习得槽"
+      ],
+      "target_vi": "Thanh bí quyết",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.ramen-acquisition-gauge-verified",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "習得ゲージ"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "localize_dict.json",
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "SingleModeScenarioRamen619076"
+        ],
+        [
+          "SingleModeScenarioRamen619077"
+        ],
+        [
+          "SingleModeScenarioRamen619078"
+        ],
+        [
+          "SingleModeScenarioRamen619097"
+        ],
+        [
+          "SingleModeScenarioRamen619098"
+        ],
+        [
+          "SingleModeScenarioRamen619114"
+        ],
+        [
+          "63",
+          "365"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Cygames official scenario mechanics https://umamusume.jp/contents/game/scenario/toresenken/ identifies 習得ゲージ as the meter accumulated to acquire Ramen Tips (ラーメンのコツ). This compact Vietnamese UI term describes its actual role without claiming an official Global label. All seven pinned e7776e4 occurrences verified, including tutorial."
     }
   ]
 }
