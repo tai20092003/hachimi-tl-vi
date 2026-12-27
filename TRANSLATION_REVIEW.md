@@ -56,7 +56,7 @@ The normal hot path is therefore three tiny control files plus one 20-entry batc
 `active_plan.json` provides `plan_id`, `batch_count`, and normally `priority_batch_ids`.
 
 1. Try `priority_batch_ids` first.
-2. A batch is unavailable if `work/translation_review/merged/<batch_id>.json` exists.
+2. A batch is unavailable if `work/translation_review/merged/<batch_id>.json` exists **or a complete result already has a completion marker for this active plan**, even when integration is delayed. Do not duplicate that review. Only a coordinator may archive a deterministically rejected completion and reopen such a batch.
 3. Inspect `work/translation_review/claims/<batch_id>.json` only for candidate batches.
 4. A non-expired `active` claim is busy.
 5. A `released` claim is immediately takeover-eligible even if its old expiry time has not passed.

@@ -53,7 +53,7 @@ A tool/policy/safety/transport rejection that prevents one GitHub write from rea
 
 No named external harness, plugin, local container, shell, MCP provider, or other execution backend is a prerequisite unless the repository explicitly declares it. A rate limit, EOF, DNS/network failure, unavailable shell/container, or transient tool failure is capability-local, **NOT a task-level blocker** while another repository path remains available.
 
-Prefer connected GitHub read/write capabilities for durable work and repository GitHub Actions/validation workflows for execution evidence when local execution is unavailable. Do not release/checkpoint merely because one backend failed. Required acceptance tests remain required before completion.
+Prefer connected GitHub read/write capabilities for durable work and repository GitHub Actions/validation workflows for execution evidence when local execution is unavailable. If Actions are disabled, ordinary workers can still write isolated claim/result/completion artifacts on main. One authorized integration owner at a time must run the same review/aggregation/validation scripts in an isolated checkout against live main and the pinned source queue, verify output and publish only via a safe fast-forward/CAS. Workers must not turn on Actions, publish a Pages site, or force-push main to compensate for unavailable automation. Do not release/checkpoint merely because one backend failed. Required acceptance tests remain required before completion.
 
 ## 3. Select exactly one work unit from live state
 

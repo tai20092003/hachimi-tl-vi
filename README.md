@@ -5,6 +5,8 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 <!-- AUTO_PROGRESS_START -->
 ## Live project control
 
+**Restore snapshot (27/12/2026):** exact upstream source pin and source queue rebuilt; no historical git data was recovered. GitHub Actions were disabled at the new repository when audited. Until automation is explicitly enabled, merge/aggregation is serialized manually by the coordinator. The metric block below is a restored September snapshot, not a live job count. See `work/source_queue_recovery.json`.
+
 **Spawn worker (the only prompt you need):** `Run tai20092003/hachimi-tl-vi/WORKER_START.md from main.`
 
 | Metric | Live state |
