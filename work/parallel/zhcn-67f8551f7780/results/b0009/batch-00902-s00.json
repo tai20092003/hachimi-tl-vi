@@ -1,105 +1,296 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "epoch": "zhcn-67f8551f7780",
   "task_id": "batch-00902-s00",
   "batch": 902,
   "shard": 0,
   "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
-  "source_queue_git_commit": "ba3815ed06a2a9bb3fddb38a6e1ea7ca64506da2",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
   "shard_start": 0,
   "shard_end_exclusive": 20,
-  "translated_count": 8,
-  "blocked_at_entry_index": 0,
-  "block_reason": "This shard is entirely category-47 individual Skill titles. 12 of 20 entries (indices 0,1,5,6,7,8,9,10,13,17,18,19) are recorded in glossary/terminology_reviews.json with an exact source_zh_cn match and action:defer, each noting no verified Japanese-source alias or canonical Vietnamese mapping is available yet (for example decision_ids parallel.ctx-67f8551f77807292-v1.term-0024.12 for entry 0, term-0062.05 for entry 1, term-0054.15 for entry 6, term-0023.03 for entry 8, term-0006.08 for entry 13, term-0053.04 for entry 19; the remaining deferred entries carry equivalent exact-match defer records in the same file). Do not invent titles for these; resume only after an explicit canonical_resolution lands. The other 8 entries (indices 2,3,4,11,12,14,15,16) map to glossary/term_registry.json locked skill_name terms and are translated below using their exact target_vi.",
+  "translated_count": 20,
   "entries": [
     {
-      "entry_index": 2,
+      "uid": "zhcn:21bbe564f728ba27ab022bc8",
+      "kind": "text_data",
+      "source_text": "后冠俯冲！",
+      "source_fingerprint": "a9aaa2ff34abb0d7fae8bd44e4855bd125eeb5251b01c077b28e6170e30b92fb",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "110902211"
+      ],
+      "entry_index": 0,
+      "target_text": "Tiara Dive!",
+      "reviewed": true
+    },
+    {
+      "uid": "zhcn:9a07d7e20d2243486d994984",
+      "kind": "text_data",
+      "source_text": "爱你☆假日！",
+      "source_fingerprint": "8b2d42e814a43d8459f6af6a0ccdde9ae8a462b7d519d25126ea4e77fd46ec01",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "110911"
+      ],
+      "entry_index": 1,
+      "target_text": "Je t'aime☆Vacances!",
+      "reviewed": true
+    },
+    {
       "uid": "zhcn:f1afa24ec4efbbac5b472535",
       "kind": "text_data",
       "source_text": "心意·奏响·奇迹",
       "source_fingerprint": "8222f397189fc34d1e681ca7dbe35a5c4d78d3e233ee8855a46e64208d7bb446",
       "source_path": "text_data_dict.json",
-      "json_path": ["47", "110931"],
+      "json_path": [
+        "47",
+        "110931"
+      ],
+      "entry_index": 2,
       "target_text": "Kỳ Tích・Tâm Ý・Tấu Vang",
       "reviewed": true
     },
     {
-      "entry_index": 3,
       "uid": "zhcn:528854ff0fafba316b8b2c80",
       "kind": "text_data",
       "source_text": "黄昏的血盟",
       "source_fingerprint": "833bddad48a7bfc372cf2e568600624bf723539a75f06b45c521e50e33a20d1d",
       "source_path": "text_data_dict.json",
-      "json_path": ["47", "110941"],
+      "json_path": [
+        "47",
+        "110941"
+      ],
+      "entry_index": 3,
       "target_text": "Huyết Minh Hoàng Hôn",
       "reviewed": true
     },
     {
-      "entry_index": 4,
       "uid": "zhcn:b8042f48625e027e194ab1c5",
       "kind": "text_data",
       "source_text": "五行之兽彩光合奏",
       "source_fingerprint": "365b3e3f914e3a5cf519c7ed2a91720994c05718addd95233a67a552b8604dc3",
       "source_path": "text_data_dict.json",
-      "json_path": ["47", "110981"],
+      "json_path": [
+        "47",
+        "110981"
+      ],
+      "entry_index": 4,
       "target_text": "Ngũ Thú Tề Tựu, Tấu Khúc Sắc Quang",
       "reviewed": true
     },
     {
-      "entry_index": 11,
+      "uid": "zhcn:00a5a1b011170525899c71e2",
+      "kind": "text_data",
+      "source_text": "飞吧☆泡泡贝壳",
+      "source_fingerprint": "a75039226a557a068089915425404d507b2bc9bee8761a6d8de36301a4eef943",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "110991"
+      ],
+      "entry_index": 5,
+      "target_text": "Bật Tung☆Vỏ Sò",
+      "reviewed": true
+    },
+    {
+      "uid": "zhcn:8f23d0c80678899d95ce902e",
+      "kind": "text_data",
+      "source_text": "汤守之和心",
+      "source_fingerprint": "060044ccf13a8c4be87f15b68238115caa17828f51b0495ddad71206bc65e597",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "111001"
+      ],
+      "entry_index": 6,
+      "target_text": "Tấm Lòng Hòa Nhã Người Giữ Suối",
+      "reviewed": true
+    },
+    {
+      "uid": "zhcn:f4826e9e58c82652a8e9b9bc",
+      "kind": "text_data",
+      "source_text": "甘为人梯",
+      "source_fingerprint": "bf62d152de3c5a91629cd6dbaf6319ad65fb0592b4f2f008b38eb6fe8a51387f",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "111001111"
+      ],
+      "entry_index": 7,
+      "target_text": "Hãy Là Nền Móng",
+      "reviewed": true
+    },
+    {
+      "uid": "zhcn:ede9b6edf8c5e14a610dc4a9",
+      "kind": "text_data",
+      "source_text": "华丽转身",
+      "source_fingerprint": "598fa972d6ed27bd02553898a0e402a130f9259a828cca06976af968653f52e5",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "111001211"
+      ],
+      "entry_index": 8,
+      "target_text": "Màn Chuyển Mình Tuyệt Mỹ",
+      "reviewed": true
+    },
+    {
+      "uid": "zhcn:737960c49d696509231e4094",
+      "kind": "text_data",
+      "source_text": "荣华之路、谁人能挡",
+      "source_fingerprint": "708ef9d79e525721ba8f4966a109ab2bb4a05e83d5022a7c07d545823de2c1da",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "111002111"
+      ],
+      "entry_index": 9,
+      "target_text": "Bước Đường Vinh Hoa, Ai Dám Cản",
+      "reviewed": true
+    },
+    {
+      "uid": "zhcn:78e5539376337aa1844a4649",
+      "kind": "text_data",
+      "source_text": "白纱的约定",
+      "source_fingerprint": "320580af208bacf685e9ad8df6ca096307a77da2c568aa9bcf9adc80fb11ac8f",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "111002211"
+      ],
+      "entry_index": 10,
+      "target_text": "Giao Ước Thuần Trắng",
+      "reviewed": true
+    },
+    {
       "uid": "zhcn:7048777f120fac22c20d9b86",
       "kind": "text_data",
       "source_text": "真是愉快！",
       "source_fingerprint": "611db75c6a35d5b1c12c2dc4d6d9472e39175cc8a9be60f0bc7451b2372a46c4",
       "source_path": "text_data_dict.json",
-      "json_path": ["47", "111021"],
+      "json_path": [
+        "47",
+        "111021"
+      ],
+      "entry_index": 11,
       "target_text": "Che Piacevole!",
       "reviewed": true
     },
     {
-      "entry_index": 12,
       "uid": "zhcn:551096de8a6cc2fe68215286",
       "kind": "text_data",
       "source_text": "决意一笔",
       "source_fingerprint": "d96f4fa1d5c3e97c06ee3999662c68823043f8085856478c996914e77e7c577c",
       "source_path": "text_data_dict.json",
-      "json_path": ["47", "111041"],
+      "json_path": [
+        "47",
+        "111041"
+      ],
+      "entry_index": 12,
       "target_text": "Nét Bút Quyết Tâm",
       "reviewed": true
     },
     {
-      "entry_index": 14,
+      "uid": "zhcn:6ba616404db73dc40e49f214",
+      "kind": "text_data",
+      "source_text": "U缘奇遇",
+      "source_fingerprint": "397ef2b6ba215e2b8925396a1b35d00165a21a2bed3baf37da56d551e95f039e",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "111051"
+      ],
+      "entry_index": 13,
+      "target_text": "Encounter with U",
+      "reviewed": true
+    },
+    {
       "uid": "zhcn:50e5a6114cdedad472c81125",
       "kind": "text_data",
       "source_text": "赠予你的小小奇迹♪",
       "source_fingerprint": "8d88c5e944193463ce85c352ebe0ad87223993d98cf9f511aac48d81671ee6c5",
       "source_path": "text_data_dict.json",
-      "json_path": ["47", "111061"],
+      "json_path": [
+        "47",
+        "111061"
+      ],
+      "entry_index": 14,
       "target_text": "Kỳ Tích Nhỏ Dành Cho Bạn♪",
       "reviewed": true
     },
     {
-      "entry_index": 15,
       "uid": "zhcn:8a405845b8e78c321ed6ccf6",
       "kind": "text_data",
       "source_text": "Romantic Horizon",
       "source_fingerprint": "cc1a6c792bc0fac2f9208112a648a7526f781bad6f6b08c658ba14625b781d2c",
       "source_path": "text_data_dict.json",
-      "json_path": ["47", "111071"],
+      "json_path": [
+        "47",
+        "111071"
+      ],
+      "entry_index": 15,
       "target_text": "Romantic Horizon",
       "reviewed": true
     },
     {
-      "entry_index": 16,
       "uid": "zhcn:10ab867884661350c30c2a06",
       "kind": "text_data",
       "source_text": "永远闪耀下去",
       "source_fingerprint": "67940374e091561a011e7e819e9598b9ec157f54d61bc673e365cf9b6f7f23ce",
       "source_path": "text_data_dict.json",
-      "json_path": ["47", "111091"],
+      "json_path": [
+        "47",
+        "111091"
+      ],
+      "entry_index": 16,
       "target_text": "Mãi Mãi Tỏa Sáng",
       "reviewed": true
+    },
+    {
+      "uid": "zhcn:7440565ac0567c6898ea1a22",
+      "kind": "text_data",
+      "source_text": "穿过岁月的潺潺溪流",
+      "source_fingerprint": "821271d1dd4552c4622e42fce5cf6f829e9d7444a557b62aa5d13530543d4a6a",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "111101"
+      ],
+      "entry_index": 17,
+      "target_text": "Dòng Suối Xuyên Thời Gian",
+      "reviewed": true
+    },
+    {
+      "uid": "zhcn:dce50c918a9c404422cd0ac9",
+      "kind": "text_data",
+      "source_text": "追逐母亲的身影",
+      "source_fingerprint": "520c1ff44ecaa5bd0e553e0c076d624479c4c26a8a56ca884705ac1b12d85423",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "111101111"
+      ],
+      "entry_index": 18,
+      "target_text": "Theo Dấu Hình Bóng Mẹ",
+      "reviewed": true
+    },
+    {
+      "uid": "zhcn:bffe4201fc94936703d0d65e",
+      "kind": "text_data",
+      "source_text": "步步为营的秘策",
+      "source_fingerprint": "46320cae2e73d2bc1c439e8dcf48ac32d214f8f5ec7da0dc99006b8cc2a52c1b",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "47",
+        "111101211"
+      ],
+      "entry_index": 19,
+      "target_text": "Bí Kế Vững Vàng",
+      "reviewed": true
     }
-  ]
+  ],
+  "worker_id": "sol-translate1-wave9-20261227"
 }
