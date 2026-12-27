@@ -17,12 +17,12 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 | Reviewed external import | **1,100 entries / 55 shards** actually imported; **0 owner approval records** (manual only; not readiness) |
 | Held translation candidates | **47,300 entries / 2,365 shards** — not counted as worker-complete or merged |
 | Deferred pinned entries | **1,027,265** — these must be promoted in later deterministic waves, not ignored |
-| Translation Audit Round 1 | **19,520 / 19,520 entries reviewed at least once (100.00%)** — ledger keep/revise/defer **14,746/4,435/339**; 17,801 / 19,520 currently resolved (91.19%); current generation **19 / 86 batches (22.09%)**, 0 merged decisions; 1,719 unresolved; gate **REVIEW ACTIVE / TRANSLATION OPEN** |
+| Translation Audit Round 1 | **19,520 / 19,520 entries reviewed at least once (100.00%)** — ledger keep/revise/defer **14,746/4,435/339**; 17,801 / 19,520 currently resolved (91.19%); current generation **21 / 86 batches (24.42%)**, 0 merged decisions; 1,719 unresolved; gate **REVIEW ACTIVE / TRANSLATION OPEN** |
 | Partial review carry | **0** batches; **0** items require fresh review; **0** invalid partial markers excluded |
-| Audit merge backlog | **19 completed batch** awaiting bounded reconciliation (normally ≤5 min) |
+| Audit merge backlog | **21 completed batch** awaiting bounded reconciliation (normally ≤5 min) |
 | UI review | **0 / 6,459 reviewed items (0.00%)** |
 | Context curation | Speech **100.00%**, terminology **99.60%** |
-| Active worker claims | **7** |
+| Active worker claims | **9** |
 
 **Roadmap:** ▶ Retrospective translation Audit Round 1
 
