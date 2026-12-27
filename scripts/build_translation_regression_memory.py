@@ -6,6 +6,11 @@ import json
 from pathlib import Path
 from typing import Any
 
+try:
+    from scripts.review_partial_admission import partial_admitted_uids, result_digest
+except ModuleNotFoundError:
+    from review_partial_admission import partial_admitted_uids, result_digest
+
 
 def load_json(path: Path, default: Any = None) -> Any:
     if not path.exists():
@@ -88,7 +93,8 @@ def _collect_translation_events(repo_root: Path) -> tuple[list[dict[str, Any]], 
             continue
 
         batch = _batch_for_marker(repo_root, "translation_review", marker)
-        result = load_json(review_root / "results" / batch_id / f"{claim_id}.json", {})
+        result_path = review_root / "results" / batch_id / f"{claim_id}.json"
+        result = load_json(result_path, {})
         if not isinstance(batch, dict) or not isinstance(result, dict):
             stats["skipped_incomplete"] += 1
             continue
@@ -108,8 +114,22 @@ def _collect_translation_events(repo_root: Path) -> tuple[list[dict[str, Any]], 
             for item in marker.get("auto_deferred", [])
             if isinstance(item, dict) and str(item.get("uid", ""))
         }
+        try:
+            # Existing full markers need no migration. A partial marker must
+            # prove an exact admitted partition and original result bytes.
+            partial = partial_admitted_uids(
+                marker, set(items),
+                result_sha256=result_digest(result_path.read_bytes()) if marker.get("partial_merge") is True and result_path.exists() else None,
+                result=result,
+            )
+        except (ValueError, OSError):
+            stats["skipped_incomplete"] += 1
+            continue
+        accepted_revision_uids = set(marker["admitted_revision_uids"]) if partial is not None else None
 
         for uid, decision in decisions.items():
+            if accepted_revision_uids is not None and uid not in accepted_revision_uids:
+                continue
             item = items.get(uid)
             if item is None or str(decision.get("action", "")) != "revise":
                 continue
