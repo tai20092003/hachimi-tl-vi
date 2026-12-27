@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00942-s02",
+  "snapshot": "f7f80afa201d5660b489a5a9f4d294618c00571a",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0009/batch-00942-s02.json",
+    "git_blob": "c1f189873e187d2ae35e5cbce60c22e4aea64937"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00942-s02.json",
+    "git_blob": "85a91b6ed62e688dd9fd759ed877f93999a6c690"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00942.json",
+    "git_blob": "bcfb65b6b23f7f105f35f6e7106eb827f269e911"
+  },
+  "policy_snapshot": "1155f351a04a7e25ff522df3e6c9613e187985ee",
+  "glossary_tree": "17dd9dacd990a64b52202df1390b8896b10ae87b",
+  "guard_source_tree": "1fce7c6f33f6b9a087a420222e4bb2ebd3793c61",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "96e5c6c05f267a95475a592e4ad93153531169bcb1d1ae5e339e212ce0aab29c",
+  "reviewer_id": "sol62-translate2-20261227T055009324Z",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:02c2aa6d0c75e6c6daed5cfc",
+      "entry_index": 40,
+      "source_fingerprint": "6194262d9019b97037936f82bc1a215294e03bd874ed2083527d7e604afee10d",
+      "original_target_sha256": "589290c10957204672b594ce0cfaaebbf991032a58734e8e0fda16d92ea3aaba",
+      "candidate_target_sha256": "755324b1f043b03fb05461fd9d1d7be478bacafdc0862221bc17fa759c7f1caa",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Established chặng giữa cuộc đua phrase, not generic midpoint."
+    },
+    {
+      "uid": "zhcn:8496c57b830791336c77066f",
+      "entry_index": 41,
+      "source_fingerprint": "d7d39fe004e968e72cfa9a0ba5f1d1975ca48e10e2bb5968f6f81e1a70e2fdde",
+      "original_target_sha256": "087a27b2e9afedbdb14b6da945ded59d1248c3b697d47717f923dd62264b0edf",
+      "candidate_target_sha256": "087a27b2e9afedbdb14b6da945ded59d1248c3b697d47717f923dd62264b0edf",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target."
+    },
+    {
+      "uid": "zhcn:a404afdacad21abfe5a696bf",
+      "entry_index": 42,
+      "source_fingerprint": "8138e628497fa5163d76cfe367810ee40db9be33faddeee077499fb5c413c858",
+      "original_target_sha256": "f8fe667e8c474f0895e7915801cf67e213536dc9a30411f941d5e5643e48f7cb",
+      "candidate_target_sha256": "e95ab8998369e8852d8ffce5f11e57266ad12416647fb652a263add5d3ba15cf",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Precisely express race has 200m remaining and preserve two-stage acceleration→Speed."
+    },
+    {
+      "uid": "zhcn:23794fad30b13ba8d19bb69c",
+      "entry_index": 43,
+      "source_fingerprint": "e00c211d1ceca2dd7ccab021cb68468325a86478b9b04f6b370c85eff5bac12a",
+      "original_target_sha256": "ed3a61d9ad6a914cb6132117be5d1574db2a6ff7c22133da3311ae62edcd697f",
+      "candidate_target_sha256": "5993631d680753225e2124166eedb114a5dff973a3fe084da2e9d93e1c8cbe0e",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Precisely express 200m remaining, preserve corner acceleration and subsequent Speed effect."
+    },
+    {
+      "uid": "zhcn:4038ac46e3ca7828c7aa4f5f",
+      "entry_index": 44,
+      "source_fingerprint": "0727fab0989311450c147bab8312c8a5270ca1061b8f1d543d9cbc6ca81baef7",
+      "original_target_sha256": "58a7dd2f1f9fc19ba8c245fbce42f1829d37c68f08127b74984d6577489f08b8",
+      "candidate_target_sha256": "fe5180198de65de5b53504213c02ae096f35dcecd56ebb9a6effb82cd3089912",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Clarify distance to leader, ≤4 horse lengths, end-phase acceleration then final straight Speed."
+    },
+    {
+      "uid": "zhcn:c7127f26b5c86bbc3cce35e3",
+      "entry_index": 45,
+      "source_fingerprint": "1b519aac8cfa05043bafff9b7f48293168393c55b1774bb6a25a1ec5296757e5",
+      "original_target_sha256": "30898afced57355084f780c4d53dd7d980a89806bb03fc199cc8bbb4511abdad",
+      "candidate_target_sha256": "6a4d98e0b331c708ec3e15987c6697d9fd30d057a6d5d17ce46bdf505a745f60",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Clarify midrace straight rather than middle of a segment; plain small forward surge."
+    },
+    {
+      "uid": "zhcn:5a9464c4d3d011b088d6b833",
+      "entry_index": 46,
+      "source_fingerprint": "0be6f069c4639c0070de57ac4c9e498f58738495f11bdc93016bb144d3788bd0",
+      "original_target_sha256": "eaf437bc837a6fd3c4cfcb74c95819dfa4672f5e065a627c3c5a095c9dbc18fe",
+      "candidate_target_sha256": "eb3194f76b83f2b94bd503fc92f6d75293d8cd8d89ec423b8c6dde3d4dc1f354",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact midrace duration and modest Stamina restoration in natural Vietnamese."
+    },
+    {
+      "uid": "zhcn:df183529ea3906e56f580ef5",
+      "entry_index": 47,
+      "source_fingerprint": "fe37debeb2f06aea14d212a5f08443e75590b81343618ebe795e390a2800a1c0",
+      "original_target_sha256": "9d216eb96ea8394158ac9daf359b34f4dc97c6bc9e73b60e5b845032d5b2690a",
+      "candidate_target_sha256": "9d216eb96ea8394158ac9daf359b34f4dc97c6bc9e73b60e5b845032d5b2690a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target."
+    },
+    {
+      "uid": "zhcn:510cb86428ccf2a5b07e72bb",
+      "entry_index": 48,
+      "source_fingerprint": "a3d686de5de37e507843955b73bff1871fda711c03f6fe059481ea207c9c5093",
+      "original_target_sha256": "c0ea477626a5e55ff30aabc453335c9906b953b673e934f93e6d8573afeda419",
+      "candidate_target_sha256": "f24f56583060eed25f4e46e7b6a104bf6a2fa8114ef5329b7387508e96f50a68",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Clearly tie 2000m minimum, early/mid position contest or being passed to strong Speed increase."
+    },
+    {
+      "uid": "zhcn:c69fd7493e8a8228b3cdd7e7",
+      "entry_index": 49,
+      "source_fingerprint": "048d6607d93ab529daf5b330e75ba7e7849a25a5b077c0ccc47b5812609984bc",
+      "original_target_sha256": "61dfb999a667c45565d883a1d5952e6af728b85f9e4f4c287405ff344a014739",
+      "candidate_target_sha256": "61dfb999a667c45565d883a1d5952e6af728b85f9e4f4c287405ff344a014739",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target."
+    },
+    {
+      "uid": "zhcn:e0ee1537899cb864d00d338b",
+      "entry_index": 50,
+      "source_fingerprint": "993899e2726057ef348c87de2ad711bca71baada64ea831147e04b0aad08f3ef",
+      "original_target_sha256": "e244c405566500303e8e1dc4141a2e73c43d99d9c714a34e5995e7f12f59193a",
+      "candidate_target_sha256": "925eb5f6cbb4d63a531bedbd8f33b47afdc9e7646cf1ab36cbbe96f63fd3a0c3",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Plain forward surge of duration; avoid overstated 'vọt', precise midrace."
+    },
+    {
+      "uid": "zhcn:20eee6e9c1f262f74c928928",
+      "entry_index": 51,
+      "source_fingerprint": "62f1f6bcf3d68f64ec3207becf32e8e3c7cf8bed63dd2c5d33ed0ff7df9c71ca",
+      "original_target_sha256": "c0887a0f8a29c9c780b58e694f5cc1260b4493255e75c70d4ab881b78e9ba1f7",
+      "candidate_target_sha256": "611d439727a041f121b88763d348d584261d44b95ea1b36b97e243e45cb890c7",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Straight track segment is đoạn thẳng, not road."
+    },
+    {
+      "uid": "zhcn:06a11cb2da3c2b450d961aba",
+      "entry_index": 52,
+      "source_fingerprint": "7fe9bf86e6a632680314449cf388c31e94e7cb5d77a95355ef2f8c232f6bdbbe",
+      "original_target_sha256": "f272a271d856562d40a145e8b8e01abd2db0ca938442307a13a06b709b4aa67c",
+      "candidate_target_sha256": "df9b85ebf33c006fe41a0ba20bd41f50d6b33d68ce95a385f5c2093165bce51c",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact midrace phase phrasing."
+    },
+    {
+      "uid": "zhcn:2bc912806170de2dad0ea58f",
+      "entry_index": 53,
+      "source_fingerprint": "92aceb9f38f255f1be3601af2cd4005221c471477dae01669a176aada629c8dc",
+      "original_target_sha256": "0fbda66ca7e62151ec409e5f52025224af7ad3ee03c07093d8f41e159d9935c0",
+      "candidate_target_sha256": "259872cb2a7c8e0c6bd16081a385aedb09d9590fbcc66ee530079222c8a8e914",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Attenuated forward effect preserves source magnitude, not contradictory hơi lao vọt."
+    },
+    {
+      "uid": "zhcn:4c9e28eed6a98093dc12cb81",
+      "entry_index": 54,
+      "source_fingerprint": "cc87a5b5a5a26d390ae323822d1c9034558c24b20ad4cd6f4236ec29b1158af6",
+      "original_target_sha256": "3f454fbaf17398069c0fe555565e5f4fff83c53e940f71b80891284043d88721",
+      "candidate_target_sha256": "21f983731cbbee16578928171583a0582803fae5bdd4b336af0e2d136ed1fbeb",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact forward half of pack, still far from finish, then final straight surge; use đoạn thẳng."
+    },
+    {
+      "uid": "zhcn:7e8234667b67a2eca075285e",
+      "entry_index": 55,
+      "source_fingerprint": "18256dbce2b8975c80d94045c98cf10787daf11cb31d15a43aa1cd9d8ca9e24a",
+      "original_target_sha256": "89aee130c9c225383be0e342574d547818ed46a1541ade8b96ad295168d22c16",
+      "candidate_target_sha256": "6701208daf79963dc8da2c6ae52573db6d259866c801e8d81e1aac9cbad1e45b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact middle-or-rear position, slight surge despite raw 'vọt'."
+    },
+    {
+      "uid": "zhcn:1c9731e69d2a0f3ab1fb23f3",
+      "entry_index": 56,
+      "source_fingerprint": "1229a3e31f42fa53f28ee26a8baf85d6956b7c14419ee9e8d14e53ab55aafc7f",
+      "original_target_sha256": "72e9c1e9c09aff98a9b8a701a0af6a99e63133ecc9f1bdded8b02e18a7a2a8ad",
+      "candidate_target_sha256": "d2ad28e73295f26364ae9b182a0665645bfb6abf618abbbf519064af83902731",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact midrace phase and typed Medium/Long restriction."
+    },
+    {
+      "uid": "zhcn:0e0ca2bf6ac1e6e9b911edfe",
+      "entry_index": 57,
+      "source_fingerprint": "3c08a13dc89e8f223181a448fbedfb03728063174d2dcc2dffb1ca7ad90f625c",
+      "original_target_sha256": "164ea6644011fbdfaf2e9e4a1fc26056110c0c773c54cca75cd04d1880c040a5",
+      "candidate_target_sha256": "ac01ac02811742bf56c287ded69e5aeca89aec1fdbe7c5715964c6833f50cd34",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact midrace duration phrasing."
+    },
+    {
+      "uid": "zhcn:83d717104542545e313d0e13",
+      "entry_index": 58,
+      "source_fingerprint": "e7d1d50c62c188258335347f046a9faf870dce85b501e22abacb98f8006d08ee",
+      "original_target_sha256": "4b2842dd2be1f49febd16b8994f9792ea83d27d58bafe06d0c9de9adeca585a7",
+      "candidate_target_sha256": "807f394225d57fc4ee4c678c507c0beea8310ced6996034a53d8d96c1dfb8d9a",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Clarify corner during midrace, not midpoint corner; preserve duration, small Speed gain then slight final straight surge."
+    },
+    {
+      "uid": "zhcn:e5198d27fcc2cb75a54e53f1",
+      "entry_index": 59,
+      "source_fingerprint": "9dec8fb1c82a79835d3af18909e7c2a03e99b10a9fa994ecd1010e55b14fee72",
+      "original_target_sha256": "bacab58adcadf70f62f840bf5b4d4ec77f4a5d82cd0d41b496eb6cfc20f79b29",
+      "candidate_target_sha256": "bacab58adcadf70f62f840bf5b4d4ec77f4a5d82cd0d41b496eb6cfc20f79b29",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target."
+    }
+  ],
+  "deterministic_qa": {
+    "operations": 20,
+    "errors": [],
+    "passed": true
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z.",
+  "review_evidence": {
+    "audit_commit": "052509bed35b0a54dd0a1f7f85c655bcf1d0d5d2",
+    "audit_path": "docs/audit/astra-t2-external-cat48-delta-20261227T1145Z.json",
+    "audit_blob": "370ec50d036bd5a34734ab1fdd1155e198dc3f9c"
+  }
+}

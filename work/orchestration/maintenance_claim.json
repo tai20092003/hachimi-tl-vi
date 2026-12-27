@@ -1,20 +1,21 @@
 {
   "schema_version": 2,
   "task_id": "canonical-findings-maintenance",
-  "stage": "finalizing",
-  "status": "active",
+  "stage": "ready_for_finalize",
+  "status": "released",
   "claim_id": "canonical-astra62-serial-aggregate-W13-20261227T121718893",
   "worker_id": "astra62-serial-aggregate-W13-20261227",
   "claimed_at": "2026-12-27T12:17:18.893Z",
-  "heartbeat_at": "2026-12-27T12:17:18.893Z",
-  "lease_expires_at": "2026-12-27T12:23:18.893Z",
+  "heartbeat_at": "2026-12-27T12:17:28.657Z",
+  "lease_expires_at": "2026-12-27T12:17:28.657Z",
   "branch": "audit/serial-aggregate-W13-20261227T1206Z",
   "handoff_from_claim_id": "canonical-astra62-serial-W13-20261227T114544924",
   "progress_token": "4832f49b5838a5ba605bd189b3ea998e4a99cae7",
   "progress_kind": "branch_checkpoint",
   "progress_ref": "audit/serial-aggregate-W13-20261227T1206Z@4832f49b5838a5ba605bd189b3ea998e4a99cae7",
-  "last_progress_at": "2026-12-27T12:17:18.893Z",
+  "last_progress_at": "2026-12-27T12:17:28.657Z",
   "completed_count": 82,
   "partial_result_path": "work/external_import_policy.json",
-  "continuation": "Exact validated 82 shards/1640: 37 owned740 +45 independently approved and reviewed external900, W13 actual native1216 and index/plan proof. Hold 901-s00 intact; no release."
+  "continuation": "Aggregated 82 verified shards/1640; 37 owned740 and 45 independently reviewed-only900, original 901-s00 held unchanged; no release.",
+  "released_at": "2026-12-27T12:17:28.657Z"
 }
