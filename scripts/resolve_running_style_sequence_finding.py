@@ -47,11 +47,13 @@ def _canonical_sequence_is_ready(repo_root: Path) -> bool:
     return True
 
 
-def resolve(repo_root: Path = ROOT) -> bool:
+def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> bool:
     findings_path = repo_root / "glossary" / "canonical_findings.json"
-    payload = _load(findings_path)
+    payload = _load(findings_path) if ledger is None else ledger
     before = json.dumps(payload, ensure_ascii=False, sort_keys=True)
 
+    if not any(isinstance(row, dict) and row.get("finding_id") == FINDING_ID for row in payload.get("findings", [])):
+        return False
     if not _canonical_sequence_is_ready(repo_root):
         return False
 
@@ -75,7 +77,7 @@ def resolve(repo_root: Path = ROOT) -> bool:
         break
 
     changed = before != json.dumps(payload, ensure_ascii=False, sort_keys=True)
-    if changed:
+    if changed and ledger is None:
         _write(findings_path, payload)
     return changed
 

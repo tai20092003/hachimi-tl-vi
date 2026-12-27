@@ -29,9 +29,9 @@ def _write(path: Path, payload: dict[str, Any]) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
-def resolve(repo_root: Path = ROOT) -> bool:
+def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> bool:
     path = repo_root / "glossary" / "canonical_findings.json"
-    payload = _load(path)
+    payload = _load(path) if ledger is None else ledger
     community_terms = load_community_terms(repo_root)
     before = json.dumps(payload, ensure_ascii=False, sort_keys=True)
 
@@ -74,9 +74,9 @@ def resolve(repo_root: Path = ROOT) -> bool:
         break
 
     changed = before != json.dumps(payload, ensure_ascii=False, sort_keys=True)
-    if changed:
+    if changed and ledger is None:
         _write(path, payload)
-    sequence_changed = resolve_sequence(repo_root)
+    sequence_changed = resolve_sequence(repo_root, ledger=ledger)
     return changed or sequence_changed
 
 

@@ -28,9 +28,9 @@ def _write(path: Path, payload: dict[str, Any]) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
-def resolve(repo_root: Path = ROOT) -> int:
+def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> int:
     path = repo_root / "glossary/canonical_findings.json"
-    payload = _load(path)
+    payload = _load(path) if ledger is None else ledger
     terms = load_community_terms(repo_root)
     changed = 0
     for finding in payload.get("findings", []):
@@ -72,7 +72,7 @@ def resolve(repo_root: Path = ROOT) -> int:
             "target_vi": target,
         }
         changed += 1
-    if changed:
+    if changed and ledger is None:
         _write(path, payload)
     return changed
 
