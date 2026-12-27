@@ -80895,6 +80895,29 @@
       ],
       "match_mode": "exact",
       "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.skill.super_lucky_seven.201561",
+      "source_zh_cn": "豪运7号",
+      "ja": [
+        "スーパーラッキーセブン"
+      ],
+      "action": "lock",
+      "target_vi": "Super Lucky Seven",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "Cygames explicitly lists スーパーラッキーセブン and ラッキーセブン https://umamusume.jp/news/detail?id=3413; exact Global Skill 201561 https://umamusu.wiki/Game:Skills/201561. Preserve official Super Lucky Seven, matching distinct existing Lucky Seven 201562; only exact gold title key.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201561"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
     }
   ]
 }

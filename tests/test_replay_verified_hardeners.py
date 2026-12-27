@@ -11,6 +11,8 @@ def test_reviewed_hardener_coverage_and_precedence():
     order = r.checked_order(ROOT)
     assert order.index("harden_verified_title_metadata") < order.index("harden_verified_standalone_skill_collisions")
     assert order.index("harden_verified_standalone_skill_collisions") < order.index("harden_wonder_acute_yumori_wagokoro_finding")
+    assert order.index("harden_verified_runner_horsepower") < order.index("harden_verified_lucky_seven_titles")
+    assert "harden_verified_lucky_seven_titles" in r.COMPILE_AFTER
 
 
 def test_unknown_verified_hardener_is_fail_closed(tmp_path, monkeypatch):
