@@ -19,6 +19,8 @@ on:
       - "WORKER_START.md"
       - "AUTOPILOT.md"
       - "work/orchestration/**"
+      - "!work/orchestration/maintenance_claim.json"
+      - "!work/orchestration/domain_claims/**"
       - "scripts/update_root_readme_progress.py"
       - "scripts/build_progress_dashboard.py"
       - "scripts/build_progress_dashboard_v2.py"
@@ -28,6 +30,10 @@ on:
       - "work/merged/**"
       - "work/completions/**"
       - "work/parallel/**"
+      # Refresh transient worker status on the existing schedule; only durable
+      # completion/aggregation/epoch changes need immediate push updates.
+      - "!work/parallel/*/claims/**"
+      - "!work/parallel/*/results/**"
       - "work/translation_review/active_plan.json"
       - "work/translation_review/completions/**"
       - "work/translation_review/merged/**"

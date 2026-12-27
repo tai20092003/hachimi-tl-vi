@@ -13,6 +13,12 @@ on:
       - "work/translation_review/claims/**"
       - "work/translation_review/results/**"
       - "work/translation_review/completions/**"
+      # Worker checkpoints are validated by the shard/merge pipeline; final
+      # parallel completion markers and code/data changes still trigger CI.
+      - "work/parallel/*/claims/**"
+      - "work/parallel/*/results/**"
+      - "work/orchestration/maintenance_claim.json"
+      - "work/orchestration/domain_claims/**"
   pull_request:
   workflow_dispatch:
 
