@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-from collections import Counter
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -10,7 +9,12 @@ from typing import Any
 
 from hachimi_tl_vi.term_alias_mask import mask_alias_occurrences
 from hachimi_tl_vi.dialogue_stat_scope import explicit_dialogue_stat_aliases, item_term_policy_view
-from hachimi_tl_vi.numeric_unit_identity import is_verified_unit_scope, verified_unit_equivalence
+from hachimi_tl_vi.numeric_unit_identity import (
+    existing_lucky_seven_spark_numeric_view,
+    is_verified_unit_scope,
+    numeric_token_counts,
+    verified_unit_equivalence,
+)
 
 try:
     from scripts.canonical_findings import active_findings, finding_matches_item, finding_semantic_view
@@ -19,7 +23,6 @@ except ModuleNotFoundError:
 
 # Letters/ideographs only; do not classify JP punctuation such as U+30FB middle dot as leakage.
 _CJK_RE = re.compile(r"[\u3041-\u3096\u30a1-\u30fa\u3400-\u4dbf\u4e00-\u9fff]")
-_NUMBER_RE = re.compile(r"(?<![\w{])\d+(?:\.\d+)?%?")
 
 # Only files that deterministically define the normal review policy belong in the
 # global plan snapshot. Character/speech evidence is intentionally lazy and
@@ -234,12 +237,16 @@ def _context_matches(
     return True
 
 
-def _matched_aliases(source: str, aliases: list[str], term: dict[str, Any], source_path: str | None = None) -> list[str]:
+def _matched_aliases(
+    source: str, aliases: list[str], term: dict[str, Any],
+    source_path: str | None = None, json_path: list[Any] | None = None,
+) -> list[str]:
     qualified = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
     if qualified is not None:
         return qualified
     mode = str(term.get("match_mode", "contains"))
-    return [alias for alias in aliases if _alias_matches(mask_alias_occurrences(source, term), alias, mode)]
+    mask = mask_alias_occurrences(source, term, source_path=source_path, json_path=json_path)
+    return [alias for alias in aliases if _alias_matches(mask, alias, mode)]
 
 
 def _source_is_excluded(source: str, term: dict[str, Any]) -> bool:
@@ -272,7 +279,7 @@ def item_scoped_context_hash(
             if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
                 continue
             aliases = _strings(term.get(alias_field))
-            if not _matched_aliases(source, aliases, term, source_path):
+            if not _matched_aliases(source, aliases, term, source_path, json_path):
                 continue
             matched.append({"layer": layer, "term": item_term_policy_view(term, source_path)})
     for finding in canonical_findings or []:
@@ -308,7 +315,7 @@ def locked_term_matches(
         if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
             continue
         aliases = [str(v) for v in term.get("zh_cn", []) if str(v)]
-        matched_aliases = _matched_aliases(source, aliases, term, source_path)
+        matched_aliases = _matched_aliases(source, aliases, term, source_path, json_path)
         if not matched_aliases:
             continue
         expected = str(term["target_vi"])
@@ -342,7 +349,7 @@ def community_term_matches(
         if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
             continue
         aliases = [str(v) for v in term.get("source_aliases", []) if str(v)]
-        matched_aliases = _matched_aliases(source, aliases, term, source_path)
+        matched_aliases = _matched_aliases(source, aliases, term, source_path, json_path)
         if not matched_aliases:
             continue
         accepted = list(dict.fromkeys(
@@ -481,7 +488,7 @@ def source_bridge_term_matches(
         if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
             continue
         aliases = [str(v) for v in term.get("zh_cn", []) if str(v)]
-        matched_aliases = _matched_aliases(source, aliases, term, source_path)
+        matched_aliases = _matched_aliases(source, aliases, term, source_path, json_path)
         if not matched_aliases:
             continue
         accepted = [str(v) for v in term.get("accepted", []) if str(v)]
@@ -569,8 +576,11 @@ def semantic_guard_flags(
 ) -> list[str]:
     """Conservative semantic tripwires that only prioritize review; they never auto-rewrite text."""
     flags: list[str] = []
-    source_numbers = Counter(_NUMBER_RE.findall(source))
-    target_numbers = Counter(_NUMBER_RE.findall(target))
+    source_numbers = numeric_token_counts(source)
+    numeric_view = existing_lucky_seven_spark_numeric_view(
+        source, target, source_path=source_path, json_path=json_path,
+    )
+    target_numbers = numeric_token_counts(numeric_view)
     unit_scope = is_verified_unit_scope(
         source, source_path=source_path, json_path=json_path,
     )
