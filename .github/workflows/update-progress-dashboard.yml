@@ -24,6 +24,10 @@ on:
       - "work/completions/**"
       - "work/parallel_state.json"
       - "work/parallel/**"
+      # Refresh transient worker status on the existing schedule; only durable
+      # completion/aggregation/epoch changes need immediate push updates.
+      - "!work/parallel/*/claims/**"
+      - "!work/parallel/*/results/**"
       - "work/translation_review/active_plan.json"
       - "work/translation_review/completions/**"
       - "work/translation_review/merged/**"
