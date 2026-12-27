@@ -38,6 +38,9 @@ REVIEW = {
     "target_vi": TARGET,
     "kind": "system_label",
     "category": "system_label",
+    "source_paths": ["localize_dict.json"],
+    "invalidation_scope": "item",
+    "match_mode": "exact",
     "note": (
         "Character701065 in localize_dict.json is the Spark/factor selection UI's standalone Unique-factor "
         "label. Lock it to Độc nhất, consistent with the 固有因子 -> Spark độc nhất convention."
@@ -90,6 +93,25 @@ def harden(repo_root: Path = ROOT) -> bool:
     _upsert(decisions, "decision_id", DECISION_ID, REVIEW)
     if before != json.dumps(reviews, ensure_ascii=False, sort_keys=True):
         _write(reviews_path, reviews)
+        changed = True
+    registry_path = repo_root / "glossary" / "term_registry.json"
+    registry = _load(registry_path, {"terms": []})
+    before = json.dumps(registry, ensure_ascii=False, sort_keys=True)
+    for term in registry.get("terms", []):
+        if (
+            isinstance(term, dict)
+            and term.get("id") == "reviewed.system_label.79ccba4482c3"
+            and term.get("locked") is True
+            and term.get("zh_cn") == [ALIAS]
+            and term.get("target_vi") == TARGET
+        ):
+            term.update(
+                source_paths=["localize_dict.json"],
+                invalidation_scope="item",
+                match_mode="exact",
+            )
+    if before != json.dumps(registry, ensure_ascii=False, sort_keys=True):
+        _write(registry_path, registry)
         changed = True
     return changed
 
