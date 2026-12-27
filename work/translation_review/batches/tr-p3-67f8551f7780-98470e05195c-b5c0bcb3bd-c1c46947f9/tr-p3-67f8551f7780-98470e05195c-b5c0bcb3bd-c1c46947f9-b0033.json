@@ -1,0 +1,994 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-98470e05195c-b5c0bcb3bd-c1c46947f9",
+  "batch_id": "tr-p3-67f8551f7780-98470e05195c-b5c0bcb3bd-c1c46947f9-b0033",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "9f9f705179544c3cecdd73584192cae63915f47b04e090e4e9096bd49f97bcb8",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:d3d9ff751e36ec8490fcc40a",
+      "source_batch": 102,
+      "entry_index": 73,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding408045"
+      ],
+      "key": "TeamBuilding408045",
+      "source_text": "队伍轨迹 名册加成",
+      "source_fingerprint": "3c5ab7df9b0c9c7daa03a2748a22b3ae97a48e6de7827c8e984e7f16b795a23c",
+      "current_text": "Bonus danh sách Dấu ấn đội",
+      "current_fingerprint": "bfa8455c6c3c87887210202e8403a3c5a3ca1d80cadea782704398dd27bd0597",
+      "risk_flags": [
+        "canonical_finding"
+      ],
+      "risk_score": 40,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [
+        {
+          "finding_id": "cf-b36d40eeba1e350c",
+          "status": "open",
+          "source_zh_cn": "队伍轨迹",
+          "match_mode": "contains",
+          "source_paths": [
+            "localize_dict.json"
+          ],
+          "key_exact": [],
+          "json_path_prefixes": [],
+          "suggested_targets_vi": [],
+          "concepts": [
+            "Team Building mode 队伍轨迹 label"
+          ],
+          "kinds": [
+            "system_label"
+          ],
+          "review_action": "defer",
+          "review_target_vi": ""
+        }
+      ],
+      "item_context_sha256": "0e222ea501efc0e2dd509061bd1d1b9df46077d28eeb948eeb3ad7cbff52f9a9"
+    },
+    {
+      "uid": "zhcn:d8681e0fe1dcb4bb8573410f",
+      "source_batch": 102,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding408048"
+      ],
+      "key": "TeamBuilding408048",
+      "source_text": "・自己的队伍的赛马娘，干劲变为绝好调",
+      "source_fingerprint": "909733bb892e6eebac894826257058b7ecb89606de8a81c2212b5ea738a2a30b",
+      "current_text": "・Mood của Mã Nương trong đội bạn trở thành Great",
+      "current_fingerprint": "27c606a5696cebc87967bd000cd5b98eb550ab5108feeeeb7d87305bbc6de087",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "9f9f705179544c3cecdd73584192cae63915f47b04e090e4e9096bd49f97bcb8",
+      "canonical_findings": [],
+      "item_context_sha256": "fb190843f0e57c6c845bc2c4f86f6ce060672b22c93a76faefe341f9e5eb0664"
+    },
+    {
+      "uid": "zhcn:60a4bc8df053eebfeba6834f",
+      "source_batch": 102,
+      "entry_index": 78,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding408050"
+      ],
+      "key": "TeamBuilding408050",
+      "source_text": "・将重新抽取枠号与干劲",
+      "source_fingerprint": "2e1890cc2b31e2c2feb8fb460780ab4a69c7fcc3a41b11343e70c21840d7edcb",
+      "current_text": "・Sẽ bốc lại số ô xuất phát và Mood",
+      "current_fingerprint": "57773214ca39c3e07ddbbc682e7f470fb6732f5ff6b67fba0b446f295f5b4517",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "9f9f705179544c3cecdd73584192cae63915f47b04e090e4e9096bd49f97bcb8",
+      "canonical_findings": [],
+      "item_context_sha256": "99de11c1cbd8277e724307cb632f5f9f2fe44f037956e2eecd8e886ba2d87821"
+    },
+    {
+      "uid": "zhcn:e35b967620b80a0b1d131b9a",
+      "source_batch": 103,
+      "entry_index": 3,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424004"
+      ],
+      "key": "TeamBuilding424004",
+      "source_text": "签约Pt",
+      "source_fingerprint": "e08c9bf0aea1f3f1033ad1ab4b81c8601dfb12325f58cb30717e62e35f182b4c",
+      "current_text": "Scout Points",
+      "current_fingerprint": "515e05f6f8db3199052581adf44d8f3ee42dea64d91f5704e2fed9d31ff721c5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        },
+        {
+          "id": "reviewed.terminology.e08c9bf0aea1",
+          "target_vi": "Scout Points",
+          "matched_aliases": [
+            "签约Pt"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "4e655b01735a7c1f6e26fb8ca42e325733314e38cc11549ca09741eda8f1aa7b"
+    },
+    {
+      "uid": "zhcn:232a16063768929d50e8f78e",
+      "source_batch": 103,
+      "entry_index": 5,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424101"
+      ],
+      "key": "TeamBuilding424101",
+      "source_text": "签约确认",
+      "source_fingerprint": "050ef46089c7e717c888eacae98d758ab7f4e6ba09b6a487c3bdba24a92ed372",
+      "current_text": "Xác nhận Scout",
+      "current_fingerprint": "40128c51e3514393fbdc4e5dc1ca59f642719a471961a8a7b11604f1ebbd2d42",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "84aa5cd920e712d2b789f02a04f2f3d63550737a7f08c378f397ce347dbdc71d"
+    },
+    {
+      "uid": "zhcn:e948070670fc91ac433e077f",
+      "source_batch": 103,
+      "entry_index": 6,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424102"
+      ],
+      "key": "TeamBuilding424102",
+      "source_text": "将替换队伍中的赛马娘，并与此赛马娘签约\n确定吗？",
+      "source_fingerprint": "ff77d3f66612f87eb4ff732514acad05fc123c6494161ada9e93fd0bfba32640",
+      "current_text": "Mã Nương trong đội sẽ bị thay thế để Scout Mã Nương này\nBạn chắc chắn chứ?",
+      "current_fingerprint": "710501e43eb78322871de0f842ca194538b8da934acbad9338cbe2be8f326e10",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "72a23c2e107a1efc368aced4af8c19328610e3cb074680cc482babf3c1d49d58"
+    },
+    {
+      "uid": "zhcn:693ec45ddfe833789091d8c1",
+      "source_batch": 103,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424103"
+      ],
+      "key": "TeamBuilding424103",
+      "source_text": "将在签约后<color=#ff911c>变更队长</color>",
+      "source_fingerprint": "24709042c83f2463d9d691a3d5ad55dd2ce33891d27933e1458b1e7a10a26292",
+      "current_text": "Sau khi Scout sẽ <color=#ff911c>đổi Đội trưởng</color>",
+      "current_fingerprint": "13e9dbe1399296fe166aea30493f3a8bd522080d4bb6a7fb1660bb559a5a4403",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "84aa5cd920e712d2b789f02a04f2f3d63550737a7f08c378f397ce347dbdc71d"
+    },
+    {
+      "uid": "zhcn:94c229d024197fe195914799",
+      "source_batch": 103,
+      "entry_index": 8,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424104"
+      ],
+      "key": "TeamBuilding424104",
+      "source_text": "将签约的赛马娘",
+      "source_fingerprint": "863f83e14e9575288570e907a858256d26999cf4109cec2260161a18dd834ca7",
+      "current_text": "Mã Nương được Scout",
+      "current_fingerprint": "31f5e743a01a1fabf4696e5bb1c0e72575a7d9ffb0844f8a74d96910dcd8f2e3",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "72a23c2e107a1efc368aced4af8c19328610e3cb074680cc482babf3c1d49d58"
+    },
+    {
+      "uid": "zhcn:ce411356da50e1c07a1d8e3c",
+      "source_batch": 103,
+      "entry_index": 10,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424106"
+      ],
+      "key": "TeamBuilding424106",
+      "source_text": "签约Pt不足",
+      "source_fingerprint": "49f641ab2704576036de0c3b004f153f186dde3b65316c4b201b60df25c83948",
+      "current_text": "Không đủ Scout Points",
+      "current_fingerprint": "5fe510ae3461a763a09a64c7d5bb2aa826442cab6392aa0c550ae296dc35de10",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        },
+        {
+          "id": "reviewed.terminology.e08c9bf0aea1",
+          "target_vi": "Scout Points",
+          "matched_aliases": [
+            "签约Pt"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "4e655b01735a7c1f6e26fb8ca42e325733314e38cc11549ca09741eda8f1aa7b"
+    },
+    {
+      "uid": "zhcn:20c7b6ad321dc8338f104b86",
+      "source_batch": 103,
+      "entry_index": 11,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424107"
+      ],
+      "key": "TeamBuilding424107",
+      "source_text": "签约选择",
+      "source_fingerprint": "632b597323082b53d0d492a521fd0f91c3ad069e11b546c59d5ed4d33f23165d",
+      "current_text": "Chọn Scout",
+      "current_fingerprint": "88043843947e20436a4cb34a52a9a2972b4bcdae8e95144ca81ef4de2930a605",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "84aa5cd920e712d2b789f02a04f2f3d63550737a7f08c378f397ce347dbdc71d"
+    },
+    {
+      "uid": "zhcn:05b87075c683d95a645beb48",
+      "source_batch": 103,
+      "entry_index": 12,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424108"
+      ],
+      "key": "TeamBuilding424108",
+      "source_text": "请选择要签约的\n对方队伍的赛马娘",
+      "source_fingerprint": "211d5f199e33d8ffe89f95fbdd7308bb39af8c49d005bff58db4e03645cecb3f",
+      "current_text": "Hãy chọn Mã Nương của đội đối phương\nmuốn Scout",
+      "current_fingerprint": "25fed7a0b28a2d4920dd417b02812ea5cabc770ea034b9652d29bedce833dfd1",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "72a23c2e107a1efc368aced4af8c19328610e3cb074680cc482babf3c1d49d58"
+    },
+    {
+      "uid": "zhcn:a76c42bdfbc304d6eaa3d1dc",
+      "source_batch": 103,
+      "entry_index": 14,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424110"
+      ],
+      "key": "TeamBuilding424110",
+      "source_text": "签约结束确认",
+      "source_fingerprint": "66bfc98e96d52771af801aa86392ce44e8d0714db7915fc559feb40abbcf6a55",
+      "current_text": "Xác nhận kết thúc Scout",
+      "current_fingerprint": "248fc869fa24f40c3ebd4a1efcae122d6c85bd4cbc5835b0a28cbf68171bbdbe",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "84aa5cd920e712d2b789f02a04f2f3d63550737a7f08c378f397ce347dbdc71d"
+    },
+    {
+      "uid": "zhcn:973fde0ae4e87267efda87fc",
+      "source_batch": 103,
+      "entry_index": 15,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424111"
+      ],
+      "key": "TeamBuilding424111",
+      "source_text": "要结束签约吗？",
+      "source_fingerprint": "ea83b33c3b7d5eb2a4899bce64d444045e7256ed1e227dbf14793e8d3f015648",
+      "current_text": "Bạn có muốn kết thúc Scout không?",
+      "current_fingerprint": "322034b46e05173374058577e7d10a2a6439e1927badab97d558af6d71d0acd0",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "84aa5cd920e712d2b789f02a04f2f3d63550737a7f08c378f397ce347dbdc71d"
+    },
+    {
+      "uid": "zhcn:6227549fe50b4ddc1c1be645",
+      "source_batch": 103,
+      "entry_index": 17,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424113"
+      ],
+      "key": "TeamBuilding424113",
+      "source_text": "请选择要签约、替换的赛马娘",
+      "source_fingerprint": "d448112ba59950b4d310d9953cc242bc5ca2f53adaa332f165aff20a855e83ed",
+      "current_text": "Hãy chọn Mã Nương muốn Scout và thay thế",
+      "current_fingerprint": "72ab420b2c0772f47cc021b9785f3e92dc12d9ac3d921f89571a9511e367609a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "72a23c2e107a1efc368aced4af8c19328610e3cb074680cc482babf3c1d49d58"
+    },
+    {
+      "uid": "zhcn:afee8d0881df3254a7091d8d",
+      "source_batch": 103,
+      "entry_index": 18,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424114"
+      ],
+      "key": "TeamBuilding424114",
+      "source_text": "因自己队伍中有相同赛马娘，不能签约",
+      "source_fingerprint": "c6f9837e2c1ca66650915c692dd4d7bc001d81138c890f3c21ad6de4d2bb63f6",
+      "current_text": "Không thể Scout vì đội đã có Mã Nương cùng tên",
+      "current_fingerprint": "ccb50a16d3749740cb72e257069b66ad42961daec386ca4b5c28d836c62a25ed",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "72a23c2e107a1efc368aced4af8c19328610e3cb074680cc482babf3c1d49d58"
+    },
+    {
+      "uid": "zhcn:8f9b59b12b0e5f82f2229cf6",
+      "source_batch": 103,
+      "entry_index": 19,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424115"
+      ],
+      "key": "TeamBuilding424115",
+      "source_text": "因要签约的赛马娘与队长同名\n需要<color=#FF911C>变更队长</color>",
+      "source_fingerprint": "383f56cea23f259a8f043c45c66dd2c73f2a24f323d53373b15cdf3494f09d19",
+      "current_text": "Mã Nương muốn Scout trùng tên với Đội trưởng\nCần <color=#FF911C>đổi Đội trưởng</color>",
+      "current_fingerprint": "0928d94a61d2d697948beacf7141d10702a5e4c8f247b32941813a8be5268afd",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "72a23c2e107a1efc368aced4af8c19328610e3cb074680cc482babf3c1d49d58"
+    },
+    {
+      "uid": "zhcn:635f665f960941e5972b6868",
+      "source_batch": 103,
+      "entry_index": 29,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424202"
+      ],
+      "key": "TeamBuilding424202",
+      "source_text": "{0}连胜中\n 签约Pt  +{1}％",
+      "source_fingerprint": "8e0b86d32fa8abf3e5002b20a529f880be5bdf23a08817509572b92b7413079e",
+      "current_text": "Đang thắng {0} trận liên tiếp\n Scout Points  +{1}％",
+      "current_fingerprint": "1f9a92f90d1a13545c7628ce248fd1540314230adf1ff15f0e3f496881ef7078",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        },
+        {
+          "id": "reviewed.terminology.e08c9bf0aea1",
+          "target_vi": "Scout Points",
+          "matched_aliases": [
+            "签约Pt"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "4e655b01735a7c1f6e26fb8ca42e325733314e38cc11549ca09741eda8f1aa7b"
+    },
+    {
+      "uid": "zhcn:c756182651443b7a5f6e593b",
+      "source_batch": 103,
+      "entry_index": 39,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424212"
+      ],
+      "key": "TeamBuilding424212",
+      "source_text": "签约中，不能变更",
+      "source_fingerprint": "460fc7fda8971a659b0a3e9eb87bbec729926713257e5409872071f9f033e04d",
+      "current_text": "Đang Scout, không thể thay đổi",
+      "current_fingerprint": "65483483a68876d20b7b22a5015df09b9fd319dc347fa72eba7f4505876aea90",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "84aa5cd920e712d2b789f02a04f2f3d63550737a7f08c378f397ce347dbdc71d"
+    },
+    {
+      "uid": "zhcn:b95bceb94f1d090715e2e860",
+      "source_batch": 103,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424310"
+      ],
+      "key": "TeamBuilding424310",
+      "source_text": "在签约赛开始时，若作为队长的赛马娘对该比赛的适性\r\n未达到B，显示确认窗口",
+      "source_fingerprint": "ee22f1ce29de19eeb5b057a3bcabfb621f2eda0a7cfb8f8ac430c0953f3e8064",
+      "current_text": "Khi bắt đầu Cuộc đua Scout, nếu Aptitude của Mã Nương làm Đội trưởng với Cuộc đua đó\r\nchưa đạt B, sẽ hiển thị cửa sổ xác nhận",
+      "current_fingerprint": "b0f1d8fcf696c103afe8883fc65a481b15b61219885151403a09d7d49f40ff07",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        },
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.aptitude",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "适性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version system term."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "effbb649a405bbe7e207813457581df0e9d4396fbc5a45e34c862a104d5f7bf4"
+    },
+    {
+      "uid": "zhcn:be3f91ef55b6a823f947925d",
+      "source_batch": 103,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424311"
+      ],
+      "key": "TeamBuilding424311",
+      "source_text": "签约取消确认",
+      "source_fingerprint": "e6ab90c187babf229576b324f8678cca8cdbc98cb53f01d40a6778f02756eb8e",
+      "current_text": "Xác nhận hủy Scout",
+      "current_fingerprint": "66774e13dc4202f5e889c4f1f342b1cf259b09dc6cdb308d300eb6ba8c09baf6",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "84aa5cd920e712d2b789f02a04f2f3d63550737a7f08c378f397ce347dbdc71d"
+    }
+  ]
+}

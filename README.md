@@ -5,25 +5,24 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 <!-- AUTO_PROGRESS_START -->
 ## Live project control
 
+**Verified serial-integration snapshot (2026-12-27 06:21 UTC).** This snapshot reflects merged data, not pending completion markers. Six-worker continuous pool resumes on the new validated plan; subsequent Actions refreshes may update this block.
+
 **Spawn worker (the only prompt you need):** `Run tai20092003/hachimi-tl-vi/WORKER_START.md from main.`
 
-| Metric | Live state |
+| Metric | Verified snapshot |
 | --- | --- |
 | Current phase | **retrospective_translation_review** |
-| Primary integration lane | **Retrospective translation Audit Round 1** — stage **mass_review** (`main`) |
-| Canonical parallelism | **ON** — domain work parallel / integration serial; 0 active-or-claimable domain lanes, 0 ready for integration, 7 canonical domains complete; configured domain-worker cap 5 |
-| Pinned source coverage | **38,180 / 1,158,825 (3.29%)** — 1,120,645 remaining |
-| Current translation wave | **38,180 / 131,560 (29.02%)** — 93,380 queued remaining |
-| Deferred pinned entries | **1,027,265** — these must be promoted in later deterministic waves, not ignored |
-| Translation Audit Round 1 | **19,520 / 19,520 entries reviewed at least once (100.00%)** — ledger keep/revise/defer **14,781/2,913/1,826**; 17,169 / 19,520 currently resolved (87.96%); current generation **14 / 118 batches (11.86%)**, 0 merged decisions; 2,351 unresolved; gate **REVIEW ACTIVE / TRANSLATION OPEN** |
-| Audit merge backlog | **14 completed batch** awaiting bounded reconciliation (normally ≤5 min) |
-| UI review | **0 / 6,459 reviewed items (0.00%)** |
-| Context curation | Speech **100.00%**, terminology **99.60%** |
-| Active worker claims | **7** |
+| Pinned source coverage | **38,520 / 1,158,825 (3.32%)** - 1,120,305 remaining |
+| Current translation wave | **38,520 / 131,560 (29.28%)** - 93,040 queued remaining |
+| Deferred pinned entries | **1,027,265** - later deterministic waves |
+| Translation Audit Round 1 | **17,201 / 19,520 currently resolved (88.12%)**; 2,319 unresolved across 116 batches |
+| Current review ledger | keep/revise/defer 14,795/3,004/1,721; historical decisions do not alone certify current context |
+| Canonical findings | **71 active**; initial canonical domain hardening complete |
+| Review gate | **REVIEW ACTIVE / TRANSLATION OPEN** when both review lanes staffed |
+| Serial wave checkpoint | 340 accepted translations; 111 resolved review decisions; 160 superseded decisions retained for exact re-review, 9 defers; 250-s01 requeued, 2 asset-template shards pending |
+| Claims | No active ordinary worker claims at serial snapshot; pool immediately reclaims from validated plan |
 
-**Roadmap:** ▶ Retrospective translation Audit Round 1
-
-Machine routing lives in `work/orchestration/state.json`; canonical parallel rules are in `CANONICAL_PARALLEL.md`; detailed lifecycle is in `AUTOPILOT.md`. This block is generated from canonical repository state. The `status` branch keeps the timestamped detailed progress snapshot.
+UI review, deferred corpus waves and post-completion audits remain later phases. Machine routing lives in `work/orchestration/state.json`, `work/parallel_state.json`, and `work/translation_review/active_plan.json`; integration evidence: `work/orchestration/checkpoints/wave3-integration-20261227.md`.
 <!-- AUTO_PROGRESS_END -->
 
 Mục tiêu dài hạn là ưu tiên **JP → VI** trực tiếp. Để bootstrap với dữ liệu đủ mới trong 2026, dự án hiện dùng snapshot Hachimi zh-CN của **server JP** làm semantic bridge, được pin theo commit để mọi worker dịch cùng một corpus bất biến.

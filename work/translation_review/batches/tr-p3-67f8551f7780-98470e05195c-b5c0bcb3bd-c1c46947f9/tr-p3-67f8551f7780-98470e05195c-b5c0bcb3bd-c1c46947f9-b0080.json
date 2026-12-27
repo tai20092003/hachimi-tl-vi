@@ -1,0 +1,1913 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-98470e05195c-b5c0bcb3bd-c1c46947f9",
+  "batch_id": "tr-p3-67f8551f7780-98470e05195c-b5c0bcb3bd-c1c46947f9-b0080",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "9f9f705179544c3cecdd73584192cae63915f47b04e090e4e9096bd49f97bcb8",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:f3a18a86bd9f57860ce471f5",
+      "source_batch": 207,
+      "entry_index": 29,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30055"
+      ],
+      "key": null,
+      "source_text": "速度加成&初始智力提升",
+      "source_fingerprint": "af25217d9e49f133d2dd97739812c82b2c57e238ba276593079f81a17ea510e8",
+      "current_text": "Speed Bonus & Tăng Wit ban đầu",
+      "current_fingerprint": "15383fce09a2dd3aadad2a352c5a8032a90131a0eac2365ce01f6c8aabb3cdbf",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "support.speed_bonus.effect155",
+          "preferred": "Speed Bonus",
+          "accepted": [
+            "Speed Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Tốc độ",
+            "Thưởng tốc độ"
+          ],
+          "matched_aliases": [
+            "速度加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "90eeeea71bf14517c5afb233954ea3a657195724f15ea1adb804e2956c147d43"
+    },
+    {
+      "uid": "zhcn:b2c93a6d7191356dca328337",
+      "source_batch": 207,
+      "entry_index": 31,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30057"
+      ],
+      "key": null,
+      "source_text": "力量加成&折扣触发率提升",
+      "source_fingerprint": "9e8ee87558c477202ccab8eb7e7728688f310caf79e8d452a2f972dc5f562aab",
+      "current_text": "Power Bonus&Tăng tỷ lệ kích hoạt giảm giá",
+      "current_fingerprint": "84a735df4a297e4703748f97df75fd5954330321d0192dcdcf428a732a7345b2",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "92336f776441b38ca86a88f4e87ece39b4f017b88af3290411971eb01b2c06e1"
+    },
+    {
+      "uid": "zhcn:7223296a92770a2e1f8bf9b1",
+      "source_batch": 207,
+      "entry_index": 32,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30058"
+      ],
+      "key": null,
+      "source_text": "力量加成&初始力量提升",
+      "source_fingerprint": "c18a1b94c9bcbdc3b8dc209091a47411544904c47dd42fc9b844b6691fe54312",
+      "current_text": "Power Bonus&Tăng Power ban đầu",
+      "current_fingerprint": "02d5636da3c1be14fe5eed7747ea002aa66b57c105adc08921f5292a53c7fcdf",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "92336f776441b38ca86a88f4e87ece39b4f017b88af3290411971eb01b2c06e1"
+    },
+    {
+      "uid": "zhcn:01f2be1b55017378a875bbe4",
+      "source_batch": 207,
+      "entry_index": 35,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30061"
+      ],
+      "key": null,
+      "source_text": "智力加成&初始牵绊值提升",
+      "source_fingerprint": "a9c369c81a1101646fbfe144397e4300c237a34171a6c203f4aa832a0b844d48",
+      "current_text": "Wit Bonus&Initial Friendship",
+      "current_fingerprint": "91a7c67e78e4f300cdfbe237c92ff3f63cb1a2497d1b8ec46751a76df06401e8",
+      "risk_flags": [
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "support.initial_friendship.effect151",
+          "target_vi": "Initial Friendship",
+          "matched_aliases": [
+            "初始牵绊值提升"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        },
+        {
+          "id": "support.wit_bonus.effect155",
+          "preferred": "Wit Bonus",
+          "accepted": [
+            "Wit Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Trí tuệ",
+            "Thưởng trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1bae61020788ae8459b1799ba4b4013ba4e493dfbd155210efaae93101f33c4d"
+    },
+    {
+      "uid": "zhcn:4b7a6ca1757e8104628b130b",
+      "source_batch": 207,
+      "entry_index": 38,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30064"
+      ],
+      "key": null,
+      "source_text": "友情加成&初始牵绊值提升",
+      "source_fingerprint": "7213b2df432b8822d509913bc8f7bf8372ffb281ad6610f11dd4d8f5dade0be2",
+      "current_text": "Friendship Bonus&Initial Friendship",
+      "current_fingerprint": "cd2a79091aa8dd5c6792f645565130089794cb8d83ff76bb31c7fb98aca2381f",
+      "risk_flags": [
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "support.initial_friendship.effect151",
+          "target_vi": "Initial Friendship",
+          "matched_aliases": [
+            "初始牵绊值提升"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "support.friendship_bonus.effect155",
+          "preferred": "Friendship Bonus",
+          "accepted": [
+            "Friendship Bonus"
+          ],
+          "forbidden": [
+            "Thưởng tình bạn",
+            "thưởng tình bạn"
+          ],
+          "matched_aliases": [
+            "友情加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect label in category 155; scope prevents ordinary friendship prose from matching."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "0c201c782eda4ebfc242a006eb3d2b7e4a7ee493a7b75432a1e89e5a52108975"
+    },
+    {
+      "uid": "zhcn:832d29c0a40ebcdaa0215476",
+      "source_batch": 207,
+      "entry_index": 41,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30067"
+      ],
+      "key": null,
+      "source_text": "牵绊值达到80以上时，\\n技能点数加成",
+      "source_fingerprint": "a640f9b0923e5eacde093960c87ff015a848af65434fd2d322390c96383ed131",
+      "current_text": "Khi giá trị liên kết đạt từ 80 trở lên,\\nSkill Pt Bonus",
+      "current_fingerprint": "e6d2a9789786d82a393a685e125eecd35487fec9369fc49ad166bf61c85a953d",
+      "risk_flags": [
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 21,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.skill_points",
+          "preferred": "Skill Pt",
+          "accepted": [
+            "Skill Pt",
+            "Skill Pts",
+            "Skill Points"
+          ],
+          "forbidden": [
+            "Điểm kỹ năng",
+            "điểm kỹ năng",
+            "điểm Skill",
+            "Pt kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能点",
+            "技能点数"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established player-facing resource terminology. UI may display Skill Pt; grammatical/plural prose may use Skill Pts or Skill Points. Generic points outside the full source aliases do not match this rule."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "牵绊值"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1b35d8082e03985dc5b529267a9f19ec961b1e6a12bddcb0142cb60f26e77a71"
+    },
+    {
+      "uid": "zhcn:b83aa25e2eb2a1258d7ca28e",
+      "source_batch": 207,
+      "entry_index": 42,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30068"
+      ],
+      "key": null,
+      "source_text": "干劲效果提升&比赛加成",
+      "source_fingerprint": "b3e061fcd638ddc5072dd4eb0ed1b36de411b9c73ca3e756a2b5bcc8894f0d0d",
+      "current_text": "Mood Effect tăng & Thưởng Cuộc đua",
+      "current_fingerprint": "8f2748016037c4a7282673f0c164f1cb83d465a2a324e59cec83fe7dd08d3038",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "9f9f705179544c3cecdd73584192cae63915f47b04e090e4e9096bd49f97bcb8",
+      "canonical_findings": [],
+      "item_context_sha256": "4beecfb53e48e5f08a1234f0f54854c50dd86ed60d6ea37300e18df52570d6f2"
+    },
+    {
+      "uid": "zhcn:7c9dc1c0872e52ba8e7c1b40",
+      "source_batch": 207,
+      "entry_index": 44,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30070"
+      ],
+      "key": null,
+      "source_text": "友情加成&初始牵绊值提升",
+      "source_fingerprint": "7213b2df432b8822d509913bc8f7bf8372ffb281ad6610f11dd4d8f5dade0be2",
+      "current_text": "Friendship Bonus&Initial Friendship",
+      "current_fingerprint": "cd2a79091aa8dd5c6792f645565130089794cb8d83ff76bb31c7fb98aca2381f",
+      "risk_flags": [
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "support.initial_friendship.effect151",
+          "target_vi": "Initial Friendship",
+          "matched_aliases": [
+            "初始牵绊值提升"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "support.friendship_bonus.effect155",
+          "preferred": "Friendship Bonus",
+          "accepted": [
+            "Friendship Bonus"
+          ],
+          "forbidden": [
+            "Thưởng tình bạn",
+            "thưởng tình bạn"
+          ],
+          "matched_aliases": [
+            "友情加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect label in category 155; scope prevents ordinary friendship prose from matching."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "0c201c782eda4ebfc242a006eb3d2b7e4a7ee493a7b75432a1e89e5a52108975"
+    },
+    {
+      "uid": "zhcn:daf0eb371fc2ea1920c5dfab",
+      "source_batch": 207,
+      "entry_index": 45,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30071"
+      ],
+      "key": null,
+      "source_text": "力量加成&初始牵绊值提升",
+      "source_fingerprint": "9e02ec338154664f126fc8a063400826602a0d6afb823648d4d9c72257daae83",
+      "current_text": "Power Bonus&Initial Friendship",
+      "current_fingerprint": "3d08cb87273daa16d578a1171a0a56a5ceb43dff5a0dd76eb2a281e2b53054d7",
+      "risk_flags": [
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "support.initial_friendship.effect151",
+          "target_vi": "Initial Friendship",
+          "matched_aliases": [
+            "初始牵绊值提升"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "cf820433cfcb56d4afd02c1d37c12dd1365dd62a3b552c7f7867156220c1d534"
+    },
+    {
+      "uid": "zhcn:b8bf16e4baa686a7233d816e",
+      "source_batch": 207,
+      "entry_index": 46,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30072"
+      ],
+      "key": null,
+      "source_text": "力量加成&初始牵绊值提升",
+      "source_fingerprint": "9e02ec338154664f126fc8a063400826602a0d6afb823648d4d9c72257daae83",
+      "current_text": "Power Bonus&Initial Friendship",
+      "current_fingerprint": "3d08cb87273daa16d578a1171a0a56a5ceb43dff5a0dd76eb2a281e2b53054d7",
+      "risk_flags": [
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "support.initial_friendship.effect151",
+          "target_vi": "Initial Friendship",
+          "matched_aliases": [
+            "初始牵绊值提升"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "cf820433cfcb56d4afd02c1d37c12dd1365dd62a3b552c7f7867156220c1d534"
+    },
+    {
+      "uid": "zhcn:1bc95cac1dfedf7bf47d01e9",
+      "source_batch": 207,
+      "entry_index": 52,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30078"
+      ],
+      "key": null,
+      "source_text": "干劲效果提升&失败率下降",
+      "source_fingerprint": "b6a9fb44c61a18b30869fcbd2bc08ed7fc1f6c0ad3dda5b8742ca012b5b5e8f7",
+      "current_text": "Mood Effect & Giảm tỷ lệ thất bại",
+      "current_fingerprint": "3dd947244a8b1e0c8ae17192be1cd2a723a9b7091d557489917b56c4019c0c96",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "9f9f705179544c3cecdd73584192cae63915f47b04e090e4e9096bd49f97bcb8",
+      "canonical_findings": [],
+      "item_context_sha256": "07682d099be36b999744b0c910a69491041dec47c4cd9486736ddad157a9d4e3"
+    },
+    {
+      "uid": "zhcn:b9eb57dc058b8d5c0d7ae62c",
+      "source_batch": 207,
+      "entry_index": 55,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30081"
+      ],
+      "key": null,
+      "source_text": "牵绊值达到80以上时，\\n训练效果提升",
+      "source_fingerprint": "e5c2db96d2283af9c0cbeee52765e501d686bea0b986dc94db1763bb171ca180",
+      "current_text": "Khi giá trị liên kết đạt từ 80 trở lên,\\nTraining Effectiveness",
+      "current_fingerprint": "515013513ee1ed13e7b41d2fc54c3284667cbacbe262903149d5a85821afffe4",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch",
+        "numeric_token_mismatch",
+        "increase_direction_risk"
+      ],
+      "risk_score": 29,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "牵绊值"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.training_effectiveness.effect155",
+          "preferred": "Training Effectiveness",
+          "accepted": [
+            "Training Effectiveness"
+          ],
+          "forbidden": [
+            "Tăng hiệu quả huấn luyện",
+            "tăng hiệu quả huấn luyện",
+            "Hiệu quả huấn luyện"
+          ],
+          "matched_aliases": [
+            "训练效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label for training effectiveness, limited to support-effect category 155."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "5e65d2140aadbee3f0697ee3606250d200d5f28ca8e08da79a492c06bbfb8399"
+    },
+    {
+      "uid": "zhcn:61c2da24881ba9555dd5923b",
+      "source_batch": 207,
+      "entry_index": 56,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30082"
+      ],
+      "key": null,
+      "source_text": "牵绊值达到100以上时，\\n智力加成",
+      "source_fingerprint": "cab85b9dda059638536c4a7ad580c495d84f72eee17f5492adb54198b2c260b9",
+      "current_text": "Khi giá trị liên kết đạt từ 100 trở lên,\\nWit Bonus",
+      "current_fingerprint": "e40f2d43041175d98aabf1bdd0fc6f3b9209fde5a2667dc2ea7813e72f0a538b",
+      "risk_flags": [
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 21,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "牵绊值"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.wit_bonus.effect155",
+          "preferred": "Wit Bonus",
+          "accepted": [
+            "Wit Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Trí tuệ",
+            "Thưởng trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b8e090561e000d003de8795b99cc7c862dbb79070fdaeb858fc0e043dfe49194"
+    },
+    {
+      "uid": "zhcn:1031709a13b3b7144b1e1da4",
+      "source_batch": 209,
+      "entry_index": 46,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30233"
+      ],
+      "key": null,
+      "source_text": "羁绊值在80以上时，\\n速度加成和智力加成",
+      "source_fingerprint": "1ae5a141d3a68bf833be4566d5027d1e77a969bbf5cb7d83cccf5d575e0c03d6",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nSpeed Bonus & Wit Bonus",
+      "current_fingerprint": "fd8b906d9defaf72bb7047293baa2a64e7b51c69050edf50d63192950b4c8de4",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "羁绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.speed_bonus.effect155",
+          "preferred": "Speed Bonus",
+          "accepted": [
+            "Speed Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Tốc độ",
+            "Thưởng tốc độ"
+          ],
+          "matched_aliases": [
+            "速度加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        },
+        {
+          "id": "support.wit_bonus.effect155",
+          "preferred": "Wit Bonus",
+          "accepted": [
+            "Wit Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Trí tuệ",
+            "Thưởng trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "e2acd1f4b6aac9e948f029876eae26dd8169ecbdad4900db5703c7ea44f2161f"
+    },
+    {
+      "uid": "zhcn:5da55a39a70f78968dafc300",
+      "source_batch": 209,
+      "entry_index": 47,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30234"
+      ],
+      "key": null,
+      "source_text": "羁绊值在80以上时，\\n耐力加成和力量加成",
+      "source_fingerprint": "4f00e4e10ca8d922a78129a0f79bf0ad7e611030f651b4d23ee8bde5f35e86d1",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nStamina Bonus & Power Bonus",
+      "current_fingerprint": "3253923ff987cf7b2724679d464279998c87cd38791f9462d946c3ed810abd02",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "羁绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.stamina_bonus.effect155",
+          "preferred": "Stamina Bonus",
+          "accepted": [
+            "Stamina Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Thể lực",
+            "Thưởng thể lực"
+          ],
+          "matched_aliases": [
+            "耐力加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1c014591d9be43848f01308782fc88cdf4cc57fad5660652824ebd3213aa11d1"
+    },
+    {
+      "uid": "zhcn:2aedbfedc696423a0c084b15",
+      "source_batch": 209,
+      "entry_index": 55,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30242"
+      ],
+      "key": null,
+      "source_text": "羁绊值在80以上时，\\n力量加成和技能Pt加成",
+      "source_fingerprint": "b7d694d372764d116c24f16a2a464c9b9e1b8ef0a7a4866b3ab50c260b73cb86",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nPower Bonus & Skill Pt Bonus",
+      "current_fingerprint": "029b2f4a1a588d8f12168182fc6e95400f6d981ae0d5b4784def894427daf97a",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.skill_points",
+          "preferred": "Skill Pt",
+          "accepted": [
+            "Skill Pt",
+            "Skill Pts",
+            "Skill Points"
+          ],
+          "forbidden": [
+            "Điểm kỹ năng",
+            "điểm kỹ năng",
+            "điểm Skill",
+            "Pt kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能Pt"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established player-facing resource terminology. UI may display Skill Pt; grammatical/plural prose may use Skill Pts or Skill Points. Generic points outside the full source aliases do not match this rule."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "羁绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        },
+        {
+          "id": "support.skill_pt_bonus.effect155",
+          "preferred": "Skill Pt Bonus",
+          "accepted": [
+            "Skill Pt Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Điểm kỹ năng",
+            "Thưởng điểm kỹ năng",
+            "Thưởng Skill Pt"
+          ],
+          "matched_aliases": [
+            "技能Pt加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "781e1756b950842b0042fe3c61e019e0824f1eab31ac4cc8aa9e2b430a530fdf"
+    },
+    {
+      "uid": "zhcn:44bf2c6ae442df7837acb58d",
+      "source_batch": 209,
+      "entry_index": 56,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30243"
+      ],
+      "key": null,
+      "source_text": "羁绊值在80以上时，\\n力量加成",
+      "source_fingerprint": "16d54752cf0696da7bce2535700980ebef20f0e1053d5f4616444e21543df562",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nPower Bonus",
+      "current_fingerprint": "303adce89feebea791d8149eae2511f7a53ae3fe2b6b94e05cd00b36497d269d",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "羁绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "294fc6bd4437512ee23ae0aefb97328bb0cb80d1fd52e42d7313fd400cee3f36"
+    },
+    {
+      "uid": "zhcn:976f062a9d9bf819fa632f00",
+      "source_batch": 209,
+      "entry_index": 58,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30245"
+      ],
+      "key": null,
+      "source_text": "羁绊值在80以上时，\\n耐力加成和力量加成",
+      "source_fingerprint": "4f00e4e10ca8d922a78129a0f79bf0ad7e611030f651b4d23ee8bde5f35e86d1",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nStamina Bonus & Power Bonus",
+      "current_fingerprint": "3253923ff987cf7b2724679d464279998c87cd38791f9462d946c3ed810abd02",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "羁绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.stamina_bonus.effect155",
+          "preferred": "Stamina Bonus",
+          "accepted": [
+            "Stamina Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Thể lực",
+            "Thưởng thể lực"
+          ],
+          "matched_aliases": [
+            "耐力加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1c014591d9be43848f01308782fc88cdf4cc57fad5660652824ebd3213aa11d1"
+    },
+    {
+      "uid": "zhcn:c570bcf371e4e215810de386",
+      "source_batch": 209,
+      "entry_index": 59,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30246"
+      ],
+      "key": null,
+      "source_text": "羁绊值在80以上时，\\n速度加成和力量加成",
+      "source_fingerprint": "d1cff766a44246c1df1ad12c908b5060c27e540f587e10da54c404e31786102f",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nSpeed Bonus & Power Bonus",
+      "current_fingerprint": "081182f2996a518028cbe2acef4c6ecc2cde662a4e2172ccf4bca0bf264011fc",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "羁绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.speed_bonus.effect155",
+          "preferred": "Speed Bonus",
+          "accepted": [
+            "Speed Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Tốc độ",
+            "Thưởng tốc độ"
+          ],
+          "matched_aliases": [
+            "速度加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "17875a0cc2300a1222195fb02b087f063390ab959e9d1d4a9d2913c31ea2a388"
+    },
+    {
+      "uid": "zhcn:0bba5774a878c2fbf2d3cba5",
+      "source_batch": 209,
+      "entry_index": 61,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30248"
+      ],
+      "key": null,
+      "source_text": "羁绊值在80以上时，\\n智力加成",
+      "source_fingerprint": "aa5e958774bc38817293eae1177878bd4dce3069ec13cb4920b26d091daf0532",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nWit Bonus",
+      "current_fingerprint": "04c00541af9c991414b6b975b225e8a004d3f896c4a48a739d43296f9b990956",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "羁绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.wit_bonus.effect155",
+          "preferred": "Wit Bonus",
+          "accepted": [
+            "Wit Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Trí tuệ",
+            "Thưởng trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b8e090561e000d003de8795b99cc7c862dbb79070fdaeb858fc0e043dfe49194"
+    }
+  ]
+}
