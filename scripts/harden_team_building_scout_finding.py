@@ -44,6 +44,9 @@ TEAM_BUILDING_SCOUT_DECISION = {
     "target_vi": "Scout",
     "kind": "terminology",
     "category": "event",
+    "source_paths": ["localize_dict.json"],
+    "invalidation_scope": "item",
+    "match_mode": "contains",
     "note": "Aim for the Stars!/Team Building scouting action. In localize_dict.json at the pinned source snapshot, all 签约 occurrences belong to this event mechanic; do not render them as literal contract signing.",
 }
 
@@ -54,6 +57,9 @@ TEAM_BUILDING_SCOUT_POINTS_DECISION = {
     "target_vi": "Scout Points",
     "kind": "terminology",
     "category": "event_resource",
+    "source_paths": ["localize_dict.json"],
+    "invalidation_scope": "item",
+    "match_mode": "contains",
     "note": "Player-facing Aim for the Stars! event currency used to scout characters; source-path scoping keeps unrelated source domains unaffected.",
 }
 
@@ -109,6 +115,18 @@ def harden(repo_root: Path = ROOT) -> bool:
         _write(reviews_path, reviews)
         changed = True
 
+    registry_path = repo_root / "glossary" / "term_registry.json"
+    registry = _load(registry_path, {"terms": []})
+    before = json.dumps(registry, ensure_ascii=False, sort_keys=True)
+    for term in registry.get("terms", []):
+        if not isinstance(term, dict):
+            continue
+        for term_id, alias, target in [('reviewed.terminology.83aa8186e118', '签约', 'Scout'), ('reviewed.terminology.e08c9bf0aea1', '签约Pt', 'Scout Points')]:
+            if term.get("id") == term_id and term.get("zh_cn") == [alias] and term.get("target_vi") == target and term.get("locked"):
+                term.update(source_paths=["localize_dict.json"], invalidation_scope="item", match_mode="contains")
+    if before != json.dumps(registry, ensure_ascii=False, sort_keys=True):
+        _write(registry_path, registry)
+        changed = True
     return changed
 
 

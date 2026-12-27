@@ -5566,7 +5566,7 @@
       "zh_cn": [
         "弯道加速×"
       ],
-      "target_vi": "Khúc cua tăng tốc×",
+      "target_vi": "Gia Tốc Khúc Cua×",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0037.06",
@@ -5575,7 +5575,7 @@
       "ja": [
         "コーナー加速×"
       ],
-      "note": "The Japanese graded skill family is verified; use the registry's established Khúc cua pattern and preserve × exactly.",
+      "note": "Verified コーナー加速 grade family; use the established compact project Skill-title example with grade symbol preserved.",
       "invalidation_scope": "item"
     },
     {
@@ -5584,7 +5584,7 @@
       "zh_cn": [
         "弯道加速○"
       ],
-      "target_vi": "Khúc cua tăng tốc○",
+      "target_vi": "Gia Tốc Khúc Cua○",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0037.07",
@@ -5593,7 +5593,7 @@
       "ja": [
         "コーナー加速○"
       ],
-      "note": "Current Japanese references verify コーナー加速○; pair it consistently with the × variant and preserve ○.",
+      "note": "Verified コーナー加速 grade family; use the established compact project Skill-title example with grade symbol preserved.",
       "invalidation_scope": "item"
     },
     {
@@ -36597,7 +36597,12 @@
         "decision_id": "audit.finding.aim-for-the-stars-scout",
         "source": "glossary/terminology_reviews.json"
       },
-      "note": "Aim for the Stars!/Team Building scouting action. Do not translate this scoped event use as literal contract signing; event-specific matching is enforced by event.aim_for_the_stars.scout."
+      "note": "Aim for the Stars!/Team Building scouting action. Do not translate this scoped event use as literal contract signing; event-specific matching is enforced by event.aim_for_the_stars.scout.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "invalidation_scope": "item",
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.terminology.e08c9bf0aea1",
@@ -36611,7 +36616,12 @@
         "decision_id": "audit.finding.aim-for-the-stars-scout-points",
         "source": "glossary/terminology_reviews.json"
       },
-      "note": "Player-facing Aim for the Stars! event currency used to scout characters; scoped community rule prevents unrelated 签约 uses from matching."
+      "note": "Player-facing Aim for the Stars! event currency used to scout characters; scoped community rule prevents unrelated 签约 uses from matching.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "invalidation_scope": "item",
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.proper_name.1087da1706a2",
@@ -37200,7 +37210,17 @@
         "decision_id": "audit.finding.race-state-rushed",
         "source": "glossary/terminology_reviews.json"
       },
-      "note": "Use released Global race-state label Rushed for zh-CN 焦躁 when it denotes JP 掛かり in category-131 race objectives; do not apply this lock to unrelated 焦躁 compounds or prose."
+      "note": "Use released Global race-state label Rushed for zh-CN 焦躁 when it denotes JP 掛かり in category-131 race objectives; do not apply this lock to unrelated 焦躁 compounds or prose.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "131"
+        ]
+      ],
+      "invalidation_scope": "item",
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.system_label.203e204d9ccb",
@@ -40840,6 +40860,66 @@
       ],
       "match_mode": "contains",
       "note": "Verified creator identity: WINNING LIVE 11 / DRAMATIC JOURNEY, composer/arranger; official evidence https://www.youtube.com/watch?v=ysr6DfdDfds"
+    },
+    {
+      "id": "reviewed.skill_name.18cdd49925cb",
+      "category": "skill_name",
+      "zh_cn": [
+        "居中焦躁"
+      ],
+      "target_vi": "Nôn nóng Late Surger",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.debuff-late_surger-flustered",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "差し焦り"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "147"
+        ],
+        [
+          "172"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP locator 200901, https://xn--gck1f423k.xn--1bvt37a.tools/skills/200901; this is a skill-specific 焦り stamina debuff, not named 掛かり/Rushed race state. Align the verified 逃げ焦り/先行焦り Vietnamese title family."
+    },
+    {
+      "id": "reviewed.skill_name.39cef81745c5",
+      "category": "skill_name",
+      "zh_cn": [
+        "追赶焦躁"
+      ],
+      "target_vi": "Nôn nóng End Closer",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.debuff-end_closer-flustered",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "追込焦り"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "147"
+        ],
+        [
+          "172"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP locator 200931, https://xn--gck1f423k.xn--1bvt37a.tools/skills/200931; this is a skill-specific 焦り stamina debuff, not named 掛かり/Rushed race state. Align the verified 逃げ焦り/先行焦り Vietnamese title family."
     }
   ]
 }

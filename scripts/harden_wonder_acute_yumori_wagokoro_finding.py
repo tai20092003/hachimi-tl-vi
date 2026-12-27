@@ -89,7 +89,17 @@ def harden(repo_root: Path = ROOT) -> bool:
     community_path = repo_root / "glossary" / "ui_community_terms.json"
     community = _load(community_path, {"schema_version": 1, "terms": []})
     before = json.dumps(community, ensure_ascii=False, sort_keys=True)
-    _upsert(community.setdefault("terms", []), RULE, "id")
+    terms = community.setdefault("terms", [])
+    # Stale historical JP-only duplicate: its exact same alias contradicts
+    # the already reviewed two-alias Vietnamese title. Preserve unrelated rows.
+    terms[:] = [term for term in terms if not (
+        isinstance(term, dict)
+        and term.get("id") == "skill.wonder_acute.yumori_no_wagokoro"
+        and term.get("source_aliases") == [SOURCE_ZH]
+        and term.get("preferred") == SOURCE_JA
+        and term.get("source_paths") == ["text_data_dict.json"]
+    )]
+    _upsert(terms, RULE, "id")
     if before != json.dumps(community, ensure_ascii=False, sort_keys=True):
         _write(community_path, community)
         changed = True
