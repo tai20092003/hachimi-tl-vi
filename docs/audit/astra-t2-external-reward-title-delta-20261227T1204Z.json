@@ -1,0 +1,2734 @@
+{
+  "schema_version": 1,
+  "status": "independent_review_draft_and_deferred_not_imported",
+  "import_allowed": false,
+  "purpose": "Audit-only reward and achievement-title QA. Clearly defer unresolved aliases/currency/source; no authority to merge or import any item. Re-read raw result/marker and exact active policy. Song metadata only, no musical content.",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "total_shards": 7,
+  "total_rows": 140,
+  "native_ready_shards": 3,
+  "deferred_shards": 4,
+  "decisions": {
+    "revise": 55,
+    "keep": 64,
+    "defer": 21
+  },
+  "items": [
+    {
+      "filename": "external-review-batch-00974-s00.json",
+      "local_file_sha256": "1c27bbb00ce7127c4f0a423aabfbe6e1edacc2f7407cf36cd3cda1869f1d9b6a",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_deferred_not_imported",
+        "task_id": "batch-00974-s00",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "f997e918d5eb5aa38f7de8951162b3835c3f0bec",
+        "external_result_blob_sha": "bac5eeafbdc493482396f40edaabf402e14c4db2",
+        "external_completion_blob_sha": "7c7ae24f7f782efc00080c8fcaf8504f975e1526",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00974-s00",
+          "batch": 974,
+          "shard": 0,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00974-s00.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:48.699546Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:55:22.980Z",
+        "raw_qa": {
+          "chunk_id": "91ca0a",
+          "wall_time_seconds": 0.358805211,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00974-s00: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "e55599",
+          "wall_time_seconds": 0.312631484,
+          "exit_code": 1,
+          "original_token_count": 53,
+          "output": "batch-00974-s00: 20 operations, 2 errors\nentry 6: persistent quality guard failed: community_required:common.world.umamusume\nentry 7: persistent quality guard failed: community_required:common.world.umamusume\n"
+        },
+        "rows": [
+          {
+            "entry_index": 0,
+            "uid": "zhcn:067623704c50dbbe220f8c18",
+            "json_path": [
+              "64",
+              "10106"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "cc6f2c84721b346bdf4c4d83c8148a68faf59a2bfcbc8ba0294f808f1febfe23",
+            "source_text": "这是 WINNING LIVE 32 的购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 32.",
+            "candidate_target": "Đây là quà tặng kèm khi mua WINNING LIVE 32.",
+            "reason": "购买特典 is purchase bonus, not privilege to purchase.",
+            "original_target_sha256": "0774b94989ae6dd0a42adb4ad2e3958603e6a519e980ee52e423c8fa0ff0c8e1",
+            "candidate_target_sha256": "eb7b9af97fad007ae846e7b0ab87552d1559c6b0289117c340e0e6b37253ff53"
+          },
+          {
+            "entry_index": 1,
+            "uid": "zhcn:b91468cf434fa909a7808ba3",
+            "json_path": [
+              "64",
+              "10107"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "216be2d06390fef6e5d0072d9c5e54b2d6dd37bed9aff22becc7497470eaa34a",
+            "source_text": "这是 WINNING LIVE 33 的购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 33.",
+            "candidate_target": "Đây là quà tặng kèm khi mua WINNING LIVE 33.",
+            "reason": "Purchase bonus, exact product title retained.",
+            "original_target_sha256": "d14e58dce22b46b8942b0ca083d6f77770c884cdb660c1ddb017ee1f9e4fcd46",
+            "candidate_target_sha256": "2c8209fdd3f17f60af10e071c6808efef3f1bd115fa9bc7e043ad2e09b1d1537"
+          },
+          {
+            "entry_index": 2,
+            "uid": "zhcn:fc75f3974d08b8496b4c419b",
+            "json_path": [
+              "64",
+              "10108"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6bc543565210d9be77dbd79b6dfbbda77ae2ee9a98d4b4fcf8a69492d0b3366c",
+            "source_text": "通过关联Cygames ID参与「GOLD WEEK」限定纯金硬币抽奖活动的特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền tham gia rút thăm xu vàng ròng giới hạn 「GOLD WEEK」 qua liên kết Cygames ID.",
+            "candidate_target": "Quà đặc biệt khi liên kết Cygames ID và tham gia chương trình bốc thăm đồng xu vàng nguyên chất giới hạn 「GOLD WEEK」.",
+            "reason": "Natural bonus for linking Cygames ID to participate in promotional Gold Week draw; no participation action.",
+            "original_target_sha256": "283cfa15c1ea35a909f297b2bca5c03e18483b095d982e6eff8078891dc1cccf",
+            "candidate_target_sha256": "05f5a0abf11a75ab01c104c951a828aeca26c7e1491977ead42a2d1a92e131dc"
+          },
+          {
+            "entry_index": 3,
+            "uid": "zhcn:721db78cc2c8e04b1bcc73af",
+            "json_path": [
+              "64",
+              "10109"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "16bcf1f551017567f89a77ef51310611fd34907c582f098de4cf92f7cbf4d442",
+            "source_text": "这是 WINNING LIVE 34 的购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 34.",
+            "candidate_target": "Đây là quà tặng kèm khi mua WINNING LIVE 34.",
+            "reason": "Purchase bonus, exact product title retained.",
+            "original_target_sha256": "fda6b13598181ba712adcc1b1e4a8fe0c894f7c2ef30fba52bc3578c2476c930",
+            "candidate_target_sha256": "b4585d0c6e5a74882d983635915bac5be22fc71caf5728967d7a740c1d82d9cb"
+          },
+          {
+            "entry_index": 4,
+            "uid": "zhcn:bbd9770108d57db72830f2dc",
+            "json_path": [
+              "64",
+              "10112"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9efe414497c61b44555b6c13ef14c0917b47c0cbb92a6781cb535c877bd7c07f",
+            "source_text": "周刊Fami通 Cygames 15周年纪念 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua Weekly Famitsu kỷ niệm 15 năm Cygames.",
+            "candidate_target": "Quà tặng kèm khi mua Weekly Famitsu kỷ niệm 15 năm Cygames.",
+            "reason": "Purchase bonus for anniversary magazine; exact publisher/15-year metadata.",
+            "original_target_sha256": "ae4e94c0f901a99c20f87a0dca1663ae5f2b62747dcbd5a1e7bc5ce61188705f",
+            "candidate_target_sha256": "97703bd47572bde3b61dff76bf9d31b8e96b04416cb3f865b88f8fcc57eb6b30"
+          },
+          {
+            "entry_index": 5,
+            "uid": "zhcn:6a1d0e64b55da4b8303ea9b8",
+            "json_path": [
+              "64",
+              "11"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fd2e5d495b764b284a3edc70a3a3abb24f2d02fc4dd7669c918cd2f2c74be9ab",
+            "source_text": "剧情「{0}」所获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ cốt truyện 「{0}」.",
+            "candidate_target": "Phần thưởng nhận được từ cốt truyện 「{0}」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "0491640d9a664f476cfddf11b738ca2a2d35630524e940b4d983e8a727d9748e",
+            "candidate_target_sha256": "0491640d9a664f476cfddf11b738ca2a2d35630524e940b4d983e8a727d9748e"
+          },
+          {
+            "entry_index": 6,
+            "uid": "zhcn:bbd0d69d7311f79b58ab1c7e",
+            "json_path": [
+              "64",
+              "19"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "48ec11c9078a4f19566058219b14b2b44ab4866ca5f59754c5ec82b5b45034a6",
+            "source_text": "赛马娘兑换点数所获得的物品。",
+            "decision": "defer",
+            "original_target": "Vật phẩm nhận được bằng điểm đổi Mã Nương.",
+            "candidate_target": "Vật phẩm nhận được từ Exchange Points của Trainee.",
+            "reason": "Provisional correct Exchange Points of Trainee; source shortened compound omitted 育成, existing approved resource identity. Current guard conflicts with generic world alias; defer formal scoped repair.",
+            "original_target_sha256": "41545e4b2e01e2b1ca73e6e9e063da7a0260b17c4d5fcc0f9007068e62a90c93",
+            "candidate_target_sha256": "ae2663e179e4fc289511c5afe56f163b5222461b4a7b371dc5423f03b66a3fb2"
+          },
+          {
+            "entry_index": 7,
+            "uid": "zhcn:25fe4d5890e2e41c3d0bd905",
+            "json_path": [
+              "64",
+              "20"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "076fa634322dc1e83c97a1c5ccb49e36d9f7f5a32087ebd84d2387a15306d077",
+            "source_text": "过期的赛马娘兑换点数自动转换所获得的物品。",
+            "decision": "defer",
+            "original_target": "Vật phẩm nhận được khi điểm đổi Mã Nương hết hạn được tự động quy đổi.",
+            "candidate_target": "Vật phẩm nhận được do Exchange Points của Trainee hết hạn tự động chuyển đổi.",
+            "reason": "Provisional correct Exchange Points expiry auto-conversion; current guard generic alias conflict, defer formal repair.",
+            "original_target_sha256": "71b1641137decbf625708858db07d5c81f8f52ecdc4fc7e0b0b7204678c5ada0",
+            "candidate_target_sha256": "926e4c4a46f15ee04775510684a155efdd47d5f05adee96483c39d4105a78f52"
+          },
+          {
+            "entry_index": 8,
+            "uid": "zhcn:60d3212796d2e90b594b3759",
+            "json_path": [
+              "64",
+              "22"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6b60828926879ee831bbd965efe348876c90371a52d1992829fad3dc9c9beb18",
+            "source_text": "银质女神像兑换所获得的物品。",
+            "decision": "revise",
+            "original_target": "Vật phẩm nhận được khi đổi Tượng Nữ thần Bạc.",
+            "candidate_target": "Vật phẩm nhận được khi đổi Silver Cleat.",
+            "reason": "Independent full pinned source audit by maintenance found colored Goddess Statue aliases only these three gift labels; exactly corresponding contiguous item23/48–50 银蹄铁/金蹄铁/彩虹蹄铁, shop39/7002,7001,7000 and descriptions40; existing approved item/Shop0130–32 Silver Cleat/Gold Cleat/Rainbow Cleat. Official Cygames FAQ separately confirms actual Goddess Statue vs support-card Cleat; source is obsolete mislabel, not new colored statue item.",
+            "original_target_sha256": "f49771482f8448ee6cc223672d049afd9446592db04feda2a894b67b9cd14c9d",
+            "candidate_target_sha256": "100e53193bcd323ae11eda22ce135f2d942ceb557622fd56bd1629f9b66a05c6"
+          },
+          {
+            "entry_index": 9,
+            "uid": "zhcn:c9e22520722ef55766a83cbc",
+            "json_path": [
+              "64",
+              "23"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3d8a314968e580ed5876461ea363e7ee5a4afc5bbc9fbf327e1c9f92aa9266f5",
+            "source_text": "金质女神像兑换所获得的物品。",
+            "decision": "revise",
+            "original_target": "Vật phẩm nhận được khi đổi Tượng Nữ thần Vàng.",
+            "candidate_target": "Vật phẩm nhận được khi đổi Gold Cleat.",
+            "reason": "Independent full pinned source audit by maintenance found colored Goddess Statue aliases only these three gift labels; exactly corresponding contiguous item23/48–50 银蹄铁/金蹄铁/彩虹蹄铁, shop39/7002,7001,7000 and descriptions40; existing approved item/Shop0130–32 Silver Cleat/Gold Cleat/Rainbow Cleat. Official Cygames FAQ separately confirms actual Goddess Statue vs support-card Cleat; source is obsolete mislabel, not new colored statue item.",
+            "original_target_sha256": "474c9ff7e8f330190eeec1f9de1e3c1eadce77f8b45411941f41022d682b0c31",
+            "candidate_target_sha256": "389181e548e6d4b525b0bdd270034e3ffde563f5346568c096261721f3660a81"
+          },
+          {
+            "entry_index": 10,
+            "uid": "zhcn:1ec8c952992f3390c7b0a62b",
+            "json_path": [
+              "64",
+              "24"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "537aeea5b8ca75abcf9d47cc30f4f7b17a6d20a26fb6a94ce37120e29c05f75b",
+            "source_text": "彩虹女神像兑换所获得的物品。",
+            "decision": "revise",
+            "original_target": "Vật phẩm nhận được khi đổi Tượng Nữ thần Cầu vồng.",
+            "candidate_target": "Vật phẩm nhận được khi đổi Rainbow Cleat.",
+            "reason": "Independent full pinned source audit by maintenance found colored Goddess Statue aliases only these three gift labels; exactly corresponding contiguous item23/48–50 银蹄铁/金蹄铁/彩虹蹄铁, shop39/7002,7001,7000 and descriptions40; existing approved item/Shop0130–32 Silver Cleat/Gold Cleat/Rainbow Cleat. Official Cygames FAQ separately confirms actual Goddess Statue vs support-card Cleat; source is obsolete mislabel, not new colored statue item.",
+            "original_target_sha256": "07d4d754f666dd5ebc5959dece0f20fbd5b29bd778bf0ce72c14519a6bf8f7e3",
+            "candidate_target_sha256": "9c871bfea84438d2340f51059ab64d0ffc18c031782756d7c10a3edd8679ddcb"
+          },
+          {
+            "entry_index": 11,
+            "uid": "zhcn:86c15006fa214ccfa48fcd73",
+            "json_path": [
+              "64",
+              "26"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "19fe259a468460037d8ca83009017b471c3c2eb2c0855964f15863629ac26eb8",
+            "source_text": "兑换所获得的物品。",
+            "decision": "keep",
+            "original_target": "Vật phẩm nhận được khi đổi.",
+            "candidate_target": "Vật phẩm nhận được khi đổi.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a42775797ea120c001d669f675258e3102fd2193897be743fb0a85f0d37e3b4c",
+            "candidate_target_sha256": "a42775797ea120c001d669f675258e3102fd2193897be743fb0a85f0d37e3b4c"
+          },
+          {
+            "entry_index": 12,
+            "uid": "zhcn:4d0ad4af781ad0e1cedb56e7",
+            "json_path": [
+              "64",
+              "27"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f961b2a2906e70d4cb54781e4f65e16355e00aa6f6a22ed600c4b62721253493",
+            "source_text": "{0}所获得的物品。",
+            "decision": "keep",
+            "original_target": "Vật phẩm nhận được từ {0}.",
+            "candidate_target": "Vật phẩm nhận được từ {0}.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "2b5126d55b088ca7e400233342643249291bad4edf8db1085c8faf69b3f10cf6",
+            "candidate_target_sha256": "2b5126d55b088ca7e400233342643249291bad4edf8db1085c8faf69b3f10cf6"
+          },
+          {
+            "entry_index": 13,
+            "uid": "zhcn:3983161bf52b9d8aaa3aef68",
+            "json_path": [
+              "64",
+              "28"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "78e58ae42ec31d0374a54ba9d3f58752699a2e668f19ed1e241e943eccfed8b4",
+            "source_text": "在假日比赛预选赛取得第{0}名的奖励。",
+            "decision": "defer",
+            "original_target": "Phần thưởng đạt hạng {0} tại vòng sơ loại cuộc đua ngày lễ.",
+            "candidate_target": "Phần thưởng đạt hạng {0} tại vòng loại cuộc đua ngày nghỉ.",
+            "reason": "Holiday/day-off race event exact JP identity not yet established; provisional literal cuộc đua ngày nghỉ; defer.",
+            "original_target_sha256": "559d4f72e3ec0fd31de62997459ee1a4e0f9c61c168599ef343566d9c136afb1",
+            "candidate_target_sha256": "ca2365ad62bdc1cce854917c11630f93ff2ee6cf9b90b14fcbc8ea2f69063321"
+          },
+          {
+            "entry_index": 14,
+            "uid": "zhcn:4714d937f850dd3faca75ccb",
+            "json_path": [
+              "64",
+              "29"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ff0a3be598a708f1f721cdb74444cda1b45fb7b4a0648631cf5fb750409940dd",
+            "source_text": "在假日比赛终选赛取得第{0}名的奖励。",
+            "decision": "defer",
+            "original_target": "Phần thưởng đạt hạng {0} tại vòng chung tuyển cuộc đua ngày lễ.",
+            "candidate_target": "Phần thưởng đạt hạng {0} tại vòng cuối cuộc đua ngày nghỉ.",
+            "reason": "Final phase event exact identity not established; provisional literal ngày nghỉ, defer.",
+            "original_target_sha256": "fc468c5ea4e4f1289c7b283f7a18cfa60f018f249a2a89cb834a67161ecf9e14",
+            "candidate_target_sha256": "88fc0de72b689492cce00acb7d41fdfaaaf20e4fe4fb59ab5b60532eebb1fb60"
+          },
+          {
+            "entry_index": 15,
+            "uid": "zhcn:4e4c48b8438d28d1bca0d220",
+            "json_path": [
+              "64",
+              "30"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c80c335027845410f03ef9f6742e07cb9696b1bfd2573fe805dd9cc64e8a2b53",
+            "source_text": "在假日比赛预选赛排名第{0}位的奖励。",
+            "decision": "defer",
+            "original_target": "Phần thưởng xếp thứ {0} tại vòng sơ loại cuộc đua ngày lễ.",
+            "candidate_target": "Phần thưởng xếp hạng {0} tại vòng loại cuộc đua ngày nghỉ.",
+            "reason": "Qualifier event identity not established; defer.",
+            "original_target_sha256": "9cd3dda20f486835c770d715ed36df0d20b581ed42f8f6c343fbcf8c9252bf1b",
+            "candidate_target_sha256": "474b0111ec1a5de2efa4a9f6f7de740cf46fded918d933f5b8eb75fd225f959f"
+          },
+          {
+            "entry_index": 16,
+            "uid": "zhcn:2275afa2de4a2aa657e0df84",
+            "json_path": [
+              "64",
+              "31"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ae016619f436546576630403e9af58aed0180902a502c7f18385facd6825368a",
+            "source_text": "赛马娘应援投票所获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ bình chọn cổ vũ Mã Nương.",
+            "candidate_target": "Phần thưởng nhận được từ bình chọn cổ vũ Mã Nương.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "2f158f39c8743082804ca0a13c3ccd2335ddb99961a6fc9d8c322fa41928e14b",
+            "candidate_target_sha256": "2f158f39c8743082804ca0a13c3ccd2335ddb99961a6fc9d8c322fa41928e14b"
+          },
+          {
+            "entry_index": 17,
+            "uid": "zhcn:2c8bc6a08ec5fd8757a8fe17",
+            "json_path": [
+              "64",
+              "32"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e09c9dbe37a506a2fd95d7d40d372ed23c08325b1cc0907ebd688947e0d2f236",
+            "source_text": "{0}月粉丝数排名第{1}位的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng hạng {1} về Số fan tháng {0}.",
+            "candidate_target": "Phần thưởng hạng {1} về Số fan tháng {0}.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "7f70f8482dc2ad852b5ffd141be581b8ce3b12ca66793a9f9ceab3adb7a2cd15",
+            "candidate_target_sha256": "7f70f8482dc2ad852b5ffd141be581b8ce3b12ca66793a9f9ceab3adb7a2cd15"
+          },
+          {
+            "entry_index": 18,
+            "uid": "zhcn:f3eaffdf1e0325a89a50698e",
+            "json_path": [
+              "64",
+              "33"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "196bc063672bfcef5ff99943ab69df3777ab7502f83505d65783830f624768da",
+            "source_text": "优骏奖章兑换所获得的物品。",
+            "decision": "defer",
+            "original_target": "Vật phẩm nhận được khi đổi huy chương Yushun.",
+            "candidate_target": "Vật phẩm nhận được khi đổi huy chương ưu tú.",
+            "reason": "Exact 优骏奖章 resource identity not yet verified, likely obsolete name; defer no invented English title.",
+            "original_target_sha256": "6e3cca98f1f949deb1983b6cb413dd02351e9232ce1a80eb11005c248b80367d",
+            "candidate_target_sha256": "2b3ebba6e64e41fdc129eec292ac0cedb4444319e43a7374a18860ebb866db18"
+          },
+          {
+            "entry_index": 19,
+            "uid": "zhcn:ed168c448b64c305c534089d",
+            "json_path": [
+              "64",
+              "34"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0dbafb22b1fc558acb4e0954805898d77b961420295d8a785ff3b32304be2c26",
+            "source_text": "育成好结局所获得的物品。",
+            "decision": "revise",
+            "original_target": "Vật phẩm nhận được từ Good Ending của Career.",
+            "candidate_target": "Vật phẩm nhận được khi đạt kết thúc tốt trong Career.",
+            "reason": "Prior reviewed wording 好结局= kết thúc tốt; natural exact Career reward.",
+            "original_target_sha256": "512f0bfc8d52606ea8f2e5a87c70169292326aedb0e6da021c2ddc49ef22f82b",
+            "candidate_target_sha256": "2312797e7ab7c338298437b0e2dc9efe174390b95c97646cee26be9fdbf1276e"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00974-s01.json",
+      "local_file_sha256": "41330054f21bb0cee86fbe79b630a65921c52bbd5cab5bac86395d089b5b7b06",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00974-s01",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "f997e918d5eb5aa38f7de8951162b3835c3f0bec",
+        "external_result_blob_sha": "3bd54bad0e02c8784312b3aecce4dd5c2ed1370f",
+        "external_completion_blob_sha": "9d0c20d9e8334699ec2472b6fe293b3a542cee3b",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00974-s01",
+          "batch": 974,
+          "shard": 1,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00974-s01.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:48.810330Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:56:24.455Z",
+        "raw_qa": {
+          "chunk_id": "0d0f7e",
+          "wall_time_seconds": 0.340458322,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00974-s01: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "244f6c",
+          "wall_time_seconds": 0.570015416,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00974-s01: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 20,
+            "uid": "zhcn:c3940f0a1c22c1fc720f7cdf",
+            "json_path": [
+              "64",
+              "35"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9cce11064c6d2c5905fa28d589e1aa0b45ad485b4ee3fabad1e9755d45b30645",
+            "source_text": "育成所获得的物品。",
+            "decision": "keep",
+            "original_target": "Vật phẩm nhận được từ Career.",
+            "candidate_target": "Vật phẩm nhận được từ Career.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "704f6fca5755a32838995bbc7c669e6111fee848b2c5da9380bb2a4142856514",
+            "candidate_target_sha256": "704f6fca5755a32838995bbc7c669e6111fee848b2c5da9380bb2a4142856514"
+          },
+          {
+            "entry_index": 21,
+            "uid": "zhcn:785c7c2aae1637fbd1c34978",
+            "json_path": [
+              "64",
+              "36"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f961b2a2906e70d4cb54781e4f65e16355e00aa6f6a22ed600c4b62721253493",
+            "source_text": "{0}所获得的物品。",
+            "decision": "keep",
+            "original_target": "Vật phẩm nhận được từ {0}.",
+            "candidate_target": "Vật phẩm nhận được từ {0}.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "2b5126d55b088ca7e400233342643249291bad4edf8db1085c8faf69b3f10cf6",
+            "candidate_target_sha256": "2b5126d55b088ca7e400233342643249291bad4edf8db1085c8faf69b3f10cf6"
+          },
+          {
+            "entry_index": 22,
+            "uid": "zhcn:fba6e8314ff00862da4fca6b",
+            "json_path": [
+              "64",
+              "37"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e9c504c3f220626d9c996ac2db52ac3d132f2a136d59c41811b767e2b6d3e6bb",
+            "source_text": "{0}第{1}天获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được ngày thứ {1} của {0}.",
+            "candidate_target": "Phần thưởng nhận được ngày thứ {1} của {0}.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "1af5c6cc22d14e2d7efc704c7b07cbeb6824b8ac7af4728caee669dfa1f15eba",
+            "candidate_target_sha256": "1af5c6cc22d14e2d7efc704c7b07cbeb6824b8ac7af4728caee669dfa1f15eba"
+          },
+          {
+            "entry_index": 23,
+            "uid": "zhcn:373c9497be2f9935fb14e1c5",
+            "json_path": [
+              "64",
+              "38"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0edb28d64857cd3e7a0d94143bcfb3e2005099ab18e29c6654f78cb50b7890d4",
+            "source_text": "{0}中未领取到的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng chưa nhận trong {0}.",
+            "candidate_target": "Phần thưởng chưa nhận trong {0}.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "77f73868a52b2041170e17682aee14bf21551e715ad3b09e5f3486e3dd305dd8",
+            "candidate_target_sha256": "77f73868a52b2041170e17682aee14bf21551e715ad3b09e5f3486e3dd305dd8"
+          },
+          {
+            "entry_index": 24,
+            "uid": "zhcn:44e80781fa61299e77352055",
+            "json_path": [
+              "64",
+              "39"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a6094b19c22caa53a917ec3c244763f561b1a99a097ccce6673e15c9abbb9b83",
+            "source_text": "{0}年{1}月的社团排名奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng xếp hạng Circle tháng {1} năm {0}.",
+            "candidate_target": "Phần thưởng xếp hạng CLB tháng {1} năm {0}.",
+            "reason": "Existing reviewed 社团=CLB in project UI (Danh thiếp CLB); exact month/year and ranking.",
+            "original_target_sha256": "e834970ba688e4dfd4199892bac6a461d36f304971e4ee8e6cad4eca5bb4148b",
+            "candidate_target_sha256": "e6b267f81b6bee196ec3b349b90fa37ffe343bed6e93a25ad78dfd5266d06f1c"
+          },
+          {
+            "entry_index": 25,
+            "uid": "zhcn:54933afb786d76a427c72c41",
+            "json_path": [
+              "64",
+              "40"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f760451ba5c7dcd7860aa9482d274b12759eef1cc54b2e4b6202007aa29e30f0",
+            "source_text": "设置的育成支援，支援了{0}人的报酬。",
+            "decision": "revise",
+            "original_target": "Thù lao vì Career hỗ trợ đã thiết lập đã giúp {0} người.",
+            "candidate_target": "Phần thưởng khi hỗ trợ Career bạn thiết lập đã giúp {0} người.",
+            "reason": "Source refers configured Career support, not malformed 'Career hỗ trợ'; avoid narrowing to Support Card alone, exact count preserved.",
+            "original_target_sha256": "a5d94c3b10adda54e02d47e609178503477b88b2ce28c5ea6b59104c8687f06c",
+            "candidate_target_sha256": "f385564e72e78a7133b1076a2fc907e6bcbdf82bc66e8cd53996c64df921317b"
+          },
+          {
+            "entry_index": 26,
+            "uid": "zhcn:1feef9c489f7a64e2a7eb3b0",
+            "json_path": [
+              "64",
+              "41"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "bd27fced9bdc83ea7982c6c6971b23d17a49459f33de6a0e34b8cbff14761b8a",
+            "source_text": "通过物品请求收到的物品。",
+            "decision": "keep",
+            "original_target": "Vật phẩm nhận được qua yêu cầu vật phẩm.",
+            "candidate_target": "Vật phẩm nhận được qua yêu cầu vật phẩm.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "f8cdc6a40c07fdd6d64f1321c9c990c80e1b012b2e689cdf2a7a6aea878a151a",
+            "candidate_target_sha256": "f8cdc6a40c07fdd6d64f1321c9c990c80e1b012b2e689cdf2a7a6aea878a151a"
+          },
+          {
+            "entry_index": 27,
+            "uid": "zhcn:e48fee05960204a7bf2b5da5",
+            "json_path": [
+              "64",
+              "42"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d78fba2952316ef3c78fd3e589e1dfa0d6e399b135eed2c27f52732b4f8afa5d",
+            "source_text": "名鉴等级提升奖励",
+            "decision": "revise",
+            "original_target": "Phần thưởng tăng cấp Archive",
+            "candidate_target": "Phần thưởng tăng Archive Level",
+            "reason": "Previously reviewed Archive Level label, consistent tutorial UI.",
+            "original_target_sha256": "b4de7a89408a46abdf153637f026404a1a2ce41800c2b1e26b7835de63bc2e79",
+            "candidate_target_sha256": "a4f1b4cf9156595517f4bfbea1feb91fb90ef000dc548c6662619505e5dfda89"
+          },
+          {
+            "entry_index": 28,
+            "uid": "zhcn:dae885234e7974d955981fd2",
+            "json_path": [
+              "64",
+              "43"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f935b7cef2227316dda128922c51e948df28de8ef2e1e934fa5b735279695c36",
+            "source_text": "奖杯收集奖励",
+            "decision": "keep",
+            "original_target": "Phần thưởng sưu tập cúp",
+            "candidate_target": "Phần thưởng sưu tập cúp",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "e6f6d7c00b464dfcf6f9dd9f9e3262131245125139827bf3f44c9a678be828cd",
+            "candidate_target_sha256": "e6f6d7c00b464dfcf6f9dd9f9e3262131245125139827bf3f44c9a678be828cd"
+          },
+          {
+            "entry_index": 29,
+            "uid": "zhcn:e7c9509c8347c2c5e830e0ee",
+            "json_path": [
+              "64",
+              "44"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fe31bb2bee61c6dcb5ed643007f8a9cfa4c12e1638cb9e9822a6a4fdd8fc8def",
+            "source_text": "团队竞技场阶段奖励",
+            "decision": "keep",
+            "original_target": "Phần thưởng giai đoạn Team Trials",
+            "candidate_target": "Phần thưởng giai đoạn Team Trials",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "5946e60a9e0689206196e6bc2faf97d598130b0239acb5124169a8c7511754fe",
+            "candidate_target_sha256": "5946e60a9e0689206196e6bc2faf97d598130b0239acb5124169a8c7511754fe"
+          },
+          {
+            "entry_index": 30,
+            "uid": "zhcn:a3b770d431f4d7623fed0433",
+            "json_path": [
+              "64",
+              "45"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c3c50f7cd72571f7b734647bafdb0932722727dd86938eb92777d7857baa6ffc",
+            "source_text": "团队最高评价点刷新奖励",
+            "decision": "revise",
+            "original_target": "Thưởng phá kỷ lục Evaluation Score cao nhất của đội",
+            "candidate_target": "Phần thưởng lập kỷ lục điểm đánh giá đội mới",
+            "reason": "Natural reward for new team highest evaluation record; preserve record refresh meaning.",
+            "original_target_sha256": "cbb1ead878d50e5dddfa3a23adc63200845f5a88df62549a957cbc6e45e57dfb",
+            "candidate_target_sha256": "3dfc04fced7b84dad8775315f5d051f624f11e9023e10072793cb7c9ee6429e6"
+          },
+          {
+            "entry_index": 31,
+            "uid": "zhcn:87f33fadc19a3b314adbf2d9",
+            "json_path": [
+              "64",
+              "46"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2aa9359b587738bd9f0cb6b06b33bd699033804a9209d5f2175d3b27961864ac",
+            "source_text": "亲密度提升奖励",
+            "decision": "revise",
+            "original_target": "Phần thưởng tăng Friendship Level",
+            "candidate_target": "Phần thưởng tăng độ thân thiết",
+            "reason": "亲密度 is character closeness (prior reviewed độ thân thiết), not support-card Friendship Level distinct mechanic.",
+            "original_target_sha256": "a39f8ef9c4bcf7e84fe91a09cec4ce712976b8c0d13a01ab5ff38841a0f7eb07",
+            "candidate_target_sha256": "033a95fdb6d8b74370cedeacd71049d550520c1b68c65f746611c8d495b1a656"
+          },
+          {
+            "entry_index": 32,
+            "uid": "zhcn:4737e0c261db968e827c9a22",
+            "json_path": [
+              "64",
+              "47"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d7d237c2b9ab62018f3f71ea71dcc6e15dae3eb8877ae247600543715ca748c6",
+            "source_text": "代表赛马娘被租借所获得的报酬。（每日上限100）",
+            "decision": "revise",
+            "original_target": "Thù lao khi cho mượn Mã Nương đại diện.（Tối đa 100 mỗi ngày）",
+            "candidate_target": "Phần thưởng khi Mã Nương đại diện được mượn.（Giới hạn 100 mỗi ngày）",
+            "reason": "Natural reward phrasing and exact daily maximum 100.",
+            "original_target_sha256": "c0801a9ea82c1d3ea1b4a1c732a693a362deb87ff6e0197225df91a3d1f065a5",
+            "candidate_target_sha256": "e62dbbca3d89bcbf0f2bdb15af75eeac84c313625a7ef00f1f9dd821766de7bd"
+          },
+          {
+            "entry_index": 33,
+            "uid": "zhcn:1a25aa681d33d76be286798d",
+            "json_path": [
+              "64",
+              "48"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d1d57d904ed115f8730915009b12882377d8955501fcf5b428fa0d1d33d54f68",
+            "source_text": "「{0}」获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ 「{0}」.",
+            "candidate_target": "Phần thưởng nhận được từ 「{0}」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "809e0ff61d7f37e7ec6e598fad401929e883f7a7245e9ed8ec3f40370f1eb63c",
+            "candidate_target_sha256": "809e0ff61d7f37e7ec6e598fad401929e883f7a7245e9ed8ec3f40370f1eb63c"
+          },
+          {
+            "entry_index": 34,
+            "uid": "zhcn:ba14080594e6fb3a8dad28ff",
+            "json_path": [
+              "64",
+              "49"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c0594797123e523f5592da0d056ea681cac3b0481ce5d71bd3b3ce7dd8766cf1",
+            "source_text": "传奇比赛限定任务所获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ nhiệm vụ giới hạn Legend Race.",
+            "candidate_target": "Phần thưởng nhận được từ nhiệm vụ giới hạn Legend Race.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "934552431b810e3923890f687e752027659c62f9709a03a3dc1e77173feda1f1",
+            "candidate_target_sha256": "934552431b810e3923890f687e752027659c62f9709a03a3dc1e77173feda1f1"
+          },
+          {
+            "entry_index": 35,
+            "uid": "zhcn:687cebbefbbf7cbf14d9b3be",
+            "json_path": [
+              "64",
+              "50"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1b2cf79c5f7d0727074a40dbdee1edf05e67cc956ea8c001380fc0874f032e93",
+            "source_text": "剧本纪录奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng kỷ lục Scenario.",
+            "candidate_target": "Phần thưởng kỷ lục kịch bản.",
+            "reason": "Natural Vietnamese kỷ lục kịch bản, no invented Scenario label.",
+            "original_target_sha256": "efedbc9933bca13405df5a7a2d54cfa70e7b5c3768ff68e1990eea605c4cec7e",
+            "candidate_target_sha256": "5b14b026fc79b41db41d43c91fd408b936731f0950a363673937d591818bc7a1"
+          },
+          {
+            "entry_index": 36,
+            "uid": "zhcn:632f1ea3dacef66cbea6f0d2",
+            "json_path": [
+              "64",
+              "51"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "14b4a26bfbc458134fee13ecf8bf274dd3e8fb60d8e142033958022d1824d4f4",
+            "source_text": "群英月赛中获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được trong Champions Meeting.",
+            "candidate_target": "Phần thưởng nhận được trong Champions Meeting.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "11aa6d9c76e776823fed05f91f9e21c375e8c71a376c4cf984785c0f5dffdd5d",
+            "candidate_target_sha256": "11aa6d9c76e776823fed05f91f9e21c375e8c71a376c4cf984785c0f5dffdd5d"
+          },
+          {
+            "entry_index": 37,
+            "uid": "zhcn:62e34bad17f8e00ec8a51a29",
+            "json_path": [
+              "64",
+              "52"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c4288e9cbbd2df0800076d3632a6e6a2fa8bbffa6c44e31864219e5e055dd624",
+            "source_text": "多余转盘币转换而成的金币。",
+            "decision": "revise",
+            "original_target": "Monies quy đổi từ Coin vòng quay dư.",
+            "candidate_target": "Monies chuyển đổi từ Xu Roulette còn dư.",
+            "reason": "Review memory 转盘币 = Xu Roulette; preserve conversion of leftover currency to Monies.",
+            "original_target_sha256": "01e3a44b7f008b10d51c7ba1ebb83c409ad7054848596746d7e0e3292832c81e",
+            "candidate_target_sha256": "8ba08affff7385fed9b2150ed91a373a6b0ddf33e587d6e7cb474373e92b5318"
+          },
+          {
+            "entry_index": 38,
+            "uid": "zhcn:9ac79243a4950f78aa76a391",
+            "json_path": [
+              "64",
+              "53"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5b2be9533ab1c7cd4b395249d04a6747cb1e66d771041d42be45b513e682b383",
+            "source_text": "「每日任务」中获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ 「Nhiệm vụ hằng ngày」.",
+            "candidate_target": "Phần thưởng nhận được từ 「Nhiệm vụ hằng ngày」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "5006abc0f85a77697c0477d21ec0062f8796f61ff8faa3f6ff4d13ba1046b0ab",
+            "candidate_target_sha256": "5006abc0f85a77697c0477d21ec0062f8796f61ff8faa3f6ff4d13ba1046b0ab"
+          },
+          {
+            "entry_index": 39,
+            "uid": "zhcn:825367a56bcc53c1fe2c4546",
+            "json_path": [
+              "64",
+              "54"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d1d57d904ed115f8730915009b12882377d8955501fcf5b428fa0d1d33d54f68",
+            "source_text": "「{0}」获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ 「{0}」.",
+            "candidate_target": "Phần thưởng nhận được từ 「{0}」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "809e0ff61d7f37e7ec6e598fad401929e883f7a7245e9ed8ec3f40370f1eb63c",
+            "candidate_target_sha256": "809e0ff61d7f37e7ec6e598fad401929e883f7a7245e9ed8ec3f40370f1eb63c"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00974-s02.json",
+      "local_file_sha256": "acd0ef0c71b7d2fc68dc024c65a3a213fc9f45fe7cf506ed2fd68409071b3142",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00974-s02",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "f997e918d5eb5aa38f7de8951162b3835c3f0bec",
+        "external_result_blob_sha": "ec949c52a69ea18244fd3764b61dbbd55a8b6230",
+        "external_completion_blob_sha": "0e0120dd77dc1de4f1e65657adc9b601c2a336ae",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00974-s02",
+          "batch": 974,
+          "shard": 2,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00974-s02.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:48.922492Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:57:53.438Z",
+        "raw_qa": {
+          "chunk_id": "91abb2",
+          "wall_time_seconds": 0.46819526,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00974-s02: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "2da7d1",
+          "wall_time_seconds": 0.417066777,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00974-s02: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 40,
+            "uid": "zhcn:6b28fbc38964110fd8372849",
+            "json_path": [
+              "64",
+              "55"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5b2be9533ab1c7cd4b395249d04a6747cb1e66d771041d42be45b513e682b383",
+            "source_text": "「每日任务」中获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ 「Nhiệm vụ hằng ngày」.",
+            "candidate_target": "Phần thưởng nhận được từ 「Nhiệm vụ hằng ngày」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "5006abc0f85a77697c0477d21ec0062f8796f61ff8faa3f6ff4d13ba1046b0ab",
+            "candidate_target_sha256": "5006abc0f85a77697c0477d21ec0062f8796f61ff8faa3f6ff4d13ba1046b0ab"
+          },
+          {
+            "entry_index": 41,
+            "uid": "zhcn:089a91a8a61ee27fde817d57",
+            "json_path": [
+              "64",
+              "56"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "04c8cfebbbbde6f81db7455d2204ecc8304eba6162662d1a83d76300b1622701",
+            "source_text": "「训练员技能考试」中获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ 「Kỳ thi Skill của Trainer」.",
+            "candidate_target": "Phần thưởng nhận được từ 「Kỳ thi Skill của Trainer」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "61e89ff4cfaa4e2eede2af43f5321b244f663d484bd5621e8b2a85f648dd7445",
+            "candidate_target_sha256": "61e89ff4cfaa4e2eede2af43f5321b244f663d484bd5621e8b2a85f648dd7445"
+          },
+          {
+            "entry_index": 42,
+            "uid": "zhcn:2e039da497e0b08aeb832486",
+            "json_path": [
+              "64",
+              "57"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a49f74ec8a27e0b3bede201b278d5c5d718d69090c52ed06423ff423628c0648",
+            "source_text": "「训练员技能考试」未领取的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng chưa nhận của 「Kỳ thi Skill của Trainer」.",
+            "candidate_target": "Phần thưởng chưa nhận của 「Kỳ thi Skill của Trainer」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "22eb2c4a379878057f3fa098e495696d19aee51f3ed7d86dc040c0364d594ad9",
+            "candidate_target_sha256": "22eb2c4a379878057f3fa098e495696d19aee51f3ed7d86dc040c0364d594ad9"
+          },
+          {
+            "entry_index": 43,
+            "uid": "zhcn:d1275623e5ab4a8f01de48ac",
+            "json_path": [
+              "64",
+              "58"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9ef62270df175ec5699788bd95b72b1a71f84fa3a3caf49da847455953e93d68",
+            "source_text": "Google Play Point中\\n未显示的奖励补充。",
+            "decision": "revise",
+            "original_target": "Bù phần thưởng không hiển thị\\ntrong Google Play Point.",
+            "candidate_target": "Bổ sung phần thưởng chưa hiển thị\\ntrong Google Play Points.",
+            "reason": "Official Google Play Points brand plural; clearer supplemental missing reward text.",
+            "original_target_sha256": "b8df11160de846a46a76b5c219b9893a343ae8beb0a505864d435dd4220e1cee",
+            "candidate_target_sha256": "414fc3b5d8c3a5f3f1aedb0eab1ab25b745118dec0ba49b4b733e26db7f887d7"
+          },
+          {
+            "entry_index": 44,
+            "uid": "zhcn:9bb934f31d754d0ef8bd9b90",
+            "json_path": [
+              "64",
+              "59"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b27d4ddd6f89fc04df4eac98b2dbf9d52c1068c05f0e746e157b97122505e4d9",
+            "source_text": "竞速嘉年华限定任务中获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ nhiệm vụ giới hạn Racing Carnival.",
+            "candidate_target": "Phần thưởng nhận được từ nhiệm vụ giới hạn Racing Carnival.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "e1d8d187ee37e6745150cd2e5a344d9f4f8608fc4c4ea321b1bd56295b3c90ee",
+            "candidate_target_sha256": "e1d8d187ee37e6745150cd2e5a344d9f4f8608fc4c4ea321b1bd56295b3c90ee"
+          },
+          {
+            "entry_index": 45,
+            "uid": "zhcn:6ddae22e1a3c9b5973655da4",
+            "json_path": [
+              "64",
+              "6"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d1d57d904ed115f8730915009b12882377d8955501fcf5b428fa0d1d33d54f68",
+            "source_text": "「{0}」获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được từ 「{0}」.",
+            "candidate_target": "Phần thưởng nhận được từ 「{0}」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "809e0ff61d7f37e7ec6e598fad401929e883f7a7245e9ed8ec3f40370f1eb63c",
+            "candidate_target_sha256": "809e0ff61d7f37e7ec6e598fad401929e883f7a7245e9ed8ec3f40370f1eb63c"
+          },
+          {
+            "entry_index": 46,
+            "uid": "zhcn:eb4fa3cc0420f35bf9233066",
+            "json_path": [
+              "64",
+              "60"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6b247013d2753c02584e9c69abe3d54b4ea83d0ba0618496556b09b1fa0f487b",
+            "source_text": "大家一起参与的顶尖马娘偶像Project中获得的奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng nhận được từ Project thần tượng Mã Nương hàng đầu mà mọi người cùng tham gia.",
+            "candidate_target": "Phần thưởng nhận được từ Dự án Thần tượng Mã Nương hàng đầu cùng mọi người.",
+            "reason": "Natural Dự án Thần tượng Mã Nương hàng đầu title without invented English; preserve everyone participation.",
+            "original_target_sha256": "b7341121b2f7f923c8d1d3dd93bdb8667e9bc0648dd38ee0cd4c2635ec246b51",
+            "candidate_target_sha256": "1c5ecbb5793c81263cba2cb82fb4494ee19a6ec41f097babde56a252fdf4bcba"
+          },
+          {
+            "entry_index": 47,
+            "uid": "zhcn:9badd33b2ced927cdbe6b129",
+            "json_path": [
+              "64",
+              "61"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e0fb287a626a7f9bf2809e7f17e37916cc6a71be20dc30bbb0d118ee40e33859",
+            "source_text": "目标是！最强队伍的限定任务中获得的奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng nhận được từ nhiệm vụ giới hạn của Aim for the Stars!.",
+            "candidate_target": "Phần thưởng nhận được từ nhiệm vụ giới hạn của Aim for the Stars!",
+            "reason": "Exact established event title, remove redundant punctuation after official !.",
+            "original_target_sha256": "9096743e7b6a275c7c8fe56ba45641e2436cf423c12e810c2204b432acf31320",
+            "candidate_target_sha256": "4daac1ceb952eed2efb19496928aa47a353499704cff58661d2e0bbcc7410b43"
+          },
+          {
+            "entry_index": 48,
+            "uid": "zhcn:06d977ed84832d0854426089",
+            "json_path": [
+              "64",
+              "62"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b924bceea9243d055a0296f2ab29f146d7039ff14c05b2495de1a2c2e86a54d6",
+            "source_text": "「马娘散步活动」获得的奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng nhận được từ 「Sự kiện dạo chơi cùng Mã Nương」.",
+            "candidate_target": "Phần thưởng nhận được từ 「Sự kiện đi dạo cùng Mã Nương」.",
+            "reason": "Prior reviewed exact 马娘散步活动 label=Sự kiện đi dạo cùng Mã Nương.",
+            "original_target_sha256": "061cb64249660080dc18cda3e751e92f1dab823ebf2a69207348972202331c5e",
+            "candidate_target_sha256": "56af00632a8faba3dfb2fd70c6d15697b81b6de7cb18df5446a9abf9cd6474ae"
+          },
+          {
+            "entry_index": 49,
+            "uid": "zhcn:a401e9c5832a3a39e2ff8c6b",
+            "json_path": [
+              "64",
+              "63"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "321bfe3e98ce3162c68f81c5c376e2163c52fb0d9df4eba128c9039b739d3367",
+            "source_text": "「{0}」获得的圣诞礼物。",
+            "decision": "keep",
+            "original_target": "Quà Giáng sinh nhận được từ 「{0}」.",
+            "candidate_target": "Quà Giáng sinh nhận được từ 「{0}」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "b9f7518f28f74008d47bfa9329bcbc1e690a6822783e978f5b82fc9eeec751d1",
+            "candidate_target_sha256": "b9f7518f28f74008d47bfa9329bcbc1e690a6822783e978f5b82fc9eeec751d1"
+          },
+          {
+            "entry_index": 50,
+            "uid": "zhcn:aee6d2262e8cc801a3b60101",
+            "json_path": [
+              "64",
+              "64"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f759af3fedda2714d242a0e11d7363e5c5c056044b1bdf63bd468d35c55ef7f7",
+            "source_text": "英雄联赛中获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được trong League of Heroes.",
+            "candidate_target": "Phần thưởng nhận được trong League of Heroes.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "02f517ebd5f567195ed727b54380a1f42321643845b0ba1b79aa3b94d195af5d",
+            "candidate_target_sha256": "02f517ebd5f567195ed727b54380a1f42321643845b0ba1b79aa3b94d195af5d"
+          },
+          {
+            "entry_index": 51,
+            "uid": "zhcn:4148f386bf49097752f05687",
+            "json_path": [
+              "64",
+              "65"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f7107f57e85c7c1666d8f97471c0f903606f963effe462e2a8be99e774f13a50",
+            "source_text": "活动「{0}」中\\n达成的活动个人奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng cá nhân sự kiện đạt được\\ntrong sự kiện 「{0}」.",
+            "candidate_target": "Phần thưởng cá nhân đạt được\\ntrong sự kiện 「{0}」.",
+            "reason": "Remove duplicate event wording; preserve individual reward and exact placeholder.",
+            "original_target_sha256": "efc48516c8c3fa30cff465786745d4e98bed62e3840d29731344f9ec2b249489",
+            "candidate_target_sha256": "0e2fdf5b2be04d06fd78781becd8ff82e0b64c96f92e3f5bb6a549887900df7c"
+          },
+          {
+            "entry_index": 52,
+            "uid": "zhcn:648243926fe84b0734b8cb22",
+            "json_path": [
+              "64",
+              "66"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7401d207666f2f93b4c2997ae2afab2573688514611f1c266b648ab4d383e70c",
+            "source_text": "活动「{0}」中\\n达成的活动全体奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng toàn thể sự kiện đạt được\\ntrong sự kiện 「{0}」.",
+            "candidate_target": "Phần thưởng tập thể đạt được\\ntrong sự kiện 「{0}」.",
+            "reason": "Natural collective reward phrase and no repeated event; preserve exact placeholder.",
+            "original_target_sha256": "551f12cc5253ece48acc963bfc4b0af2eb22c30f8bce48f173b2d1569e4bb938",
+            "candidate_target_sha256": "f2eaf10626d61a2aa22abfb56f67b22149838efd5be4821abe3584b7d33ea956"
+          },
+          {
+            "entry_index": 53,
+            "uid": "zhcn:6567113a544fb8110aeaa7e3",
+            "json_path": [
+              "64",
+              "67"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4441e0e3273b0b02c94bc0c8b8d3d31a77791d2c294c1c2296a60bc0d6b34f42",
+            "source_text": "活动「{0}」\\n的Live乐曲。",
+            "decision": "revise",
+            "original_target": "Ca khúc Live\\ncủa sự kiện 「{0}」.",
+            "candidate_target": "Bài hát LIVE của\\nsự kiện 「{0}」.",
+            "reason": "Use consistent LIVE casing and metadata description; no music content reproduced.",
+            "original_target_sha256": "8d1d54a022d004959622f6efcdfd525c44963756e178cbfa3b31abb9e38e07ec",
+            "candidate_target_sha256": "7d09fcedfca6bc000216defa2601872306f231ff524fdcf61e91249498733e12"
+          },
+          {
+            "entry_index": 54,
+            "uid": "zhcn:1f3445eccc100bae7e3a97db",
+            "json_path": [
+              "64",
+              "69"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e075ae406ec32efa73958d9c271d7af5b34ac2e30352445de09a2095f7e1084e",
+            "source_text": "「{0}」中获得的奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng nhận được trong 「{0}」.",
+            "candidate_target": "Phần thưởng nhận được trong 「{0}」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "6900f238827aecc3f104975caac213c885eb4bcc8bf8f3ba6a449a7390380d47",
+            "candidate_target_sha256": "6900f238827aecc3f104975caac213c885eb4bcc8bf8f3ba6a449a7390380d47"
+          },
+          {
+            "entry_index": 55,
+            "uid": "zhcn:ba034cc5fba99cb9b4521c8b",
+            "json_path": [
+              "64",
+              "70"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6003baad3f2a4559475cab58f7979ec9c7ddc746df0da545085daaccde27490c",
+            "source_text": "购买宝石350个的特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền khi mua 350 Jewel.",
+            "candidate_target": "Quà tặng kèm khi mua 350 Jewels.",
+            "reason": "Purchase bonus rather than purchase privilege, exact 350 Jewels.",
+            "original_target_sha256": "24261d8c0d271209b3dc62ba08c90075db3044a4f25cac47a161b718c5fb98ff",
+            "candidate_target_sha256": "d9169ac098fd1e43e798af202c5e18f386ba0ec84afa516f2300c11cb058b305"
+          },
+          {
+            "entry_index": 56,
+            "uid": "zhcn:a0e01fbf994c92f1ebc61a38",
+            "json_path": [
+              "64",
+              "71"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6e206ce8deca6fea390c46783f471f8172c1be21c7306b4841d3dd766b306556",
+            "source_text": "「训练通行证」结束，统计期间的奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng của kỳ thống kê khi 「Thông hành Huấn luyện」 kết thúc.",
+            "candidate_target": "Phần thưởng của kỳ tổng hợp khi 「Training Pass」 kết thúc.",
+            "reason": "Consistent Training Pass label and reward in final tally period.",
+            "original_target_sha256": "9e832b9498d50277c17e31b4c89ca4c1f6c8a99b068b4054e51680db8f94775f",
+            "candidate_target_sha256": "fe9430b1aaa5dba05e002f87c2e22dcd859f35cf811a7fdd56861249739cc5f4"
+          },
+          {
+            "entry_index": 57,
+            "uid": "zhcn:e42a4d3ea5bb608097b7f8cf",
+            "json_path": [
+              "64",
+              "72"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "420ee1483c59afaecaeaea025a1d0db0b208bb4d8ea1c7db267d67dac2445974",
+            "source_text": "这是在集章奖池中获得的奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng nhận được từ Chiêu mộ thẻ sưu tập dấu.",
+            "candidate_target": "Đây là phần thưởng nhận được từ Chiêu mộ tích dấu.",
+            "reason": "Actual stamp-sheet Scout reward, official Cygames https://umamusume.jp/news/detail?id=3536 confirms stamps generated by Scout pulls and rewards delivered to gifts; concise Chiêu mộ tích dấu avoids invented stamp cards.",
+            "original_target_sha256": "b2bf56a0a230b681e1a1db365b6941f242695869835360ee52ce149c5e784b0a",
+            "candidate_target_sha256": "fee0beef33432408acd5587280eb3fd0bf6d42c6be27c8b3d7237366af11f901"
+          },
+          {
+            "entry_index": 58,
+            "uid": "zhcn:1d85c9c278d02c97e7a6d005",
+            "json_path": [
+              "64",
+              "9000"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "169fbbf23b994d9726a40df90811ad04c3fae0b01f5ff8fb97ebe73e68f5fa75",
+            "source_text": "运营赠予的礼物。",
+            "decision": "keep",
+            "original_target": "Quà từ ban vận hành.",
+            "candidate_target": "Quà từ ban vận hành.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "34e03cb3a6a5ce7353c225dfa991c57e6440056744a72365bdabe5256dc510bf",
+            "candidate_target_sha256": "34e03cb3a6a5ce7353c225dfa991c57e6440056744a72365bdabe5256dc510bf"
+          },
+          {
+            "entry_index": 59,
+            "uid": "zhcn:7db8722f9e0c9d07cd6c3888",
+            "json_path": [
+              "64",
+              "9001"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "203c90a55f3eceb4b8d6afa5c9b45d3c875446b9530f3222f97eade0d9f34bce",
+            "source_text": "运营的致歉。",
+            "decision": "keep",
+            "original_target": "Lời xin lỗi từ ban vận hành.",
+            "candidate_target": "Lời xin lỗi từ ban vận hành.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "6f47315e3e81d6ffc915d22c0146cab48667b41b8fc8ade2b3c67dd29a817bd4",
+            "candidate_target_sha256": "6f47315e3e81d6ffc915d22c0146cab48667b41b8fc8ade2b3c67dd29a817bd4"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00974-s03.json",
+      "local_file_sha256": "2e3a082b3a98bfacf75eee49e6248d503b495fe08c64d68807731da12889d5a3",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00974-s03",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "f997e918d5eb5aa38f7de8951162b3835c3f0bec",
+        "external_result_blob_sha": "2d34464b2d65a74cafcca9b920addb7c89c153a4",
+        "external_completion_blob_sha": "d8db74088a369210d2d038dba8f088d3afff66c0",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00974-s03",
+          "batch": 974,
+          "shard": 3,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00974-s03.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:49.035998Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:58:59.027Z",
+        "raw_qa": {
+          "chunk_id": "67ae86",
+          "wall_time_seconds": 0.305735839,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00974-s03: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "208ead",
+          "wall_time_seconds": 0.312445132,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00974-s03: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 60,
+            "uid": "zhcn:5f0b3120f806824d112b2c56",
+            "json_path": [
+              "64",
+              "9002"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "13b9e26ac7b890a399dfdb4d79b273b1c43c37c6b3f950c4f233eb865a7c9921",
+            "source_text": "运营的补偿。",
+            "decision": "keep",
+            "original_target": "Đền bù từ ban vận hành.",
+            "candidate_target": "Đền bù từ ban vận hành.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "e8337d8d5e2b4b03343deee095b6881f416db13386694b12d3ea4cba78243aa2",
+            "candidate_target_sha256": "e8337d8d5e2b4b03343deee095b6881f416db13386694b12d3ea4cba78243aa2"
+          },
+          {
+            "entry_index": 61,
+            "uid": "zhcn:ebf8a01b6700089218476edc",
+            "json_path": [
+              "64",
+              "9003"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d212cb1599aa69501c01ca48a5091ceee773c85dc7d6a37805cb224fd31c0c96",
+            "source_text": "提前注册活动达成奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng đạt mốc chiến dịch đăng ký trước.",
+            "candidate_target": "Phần thưởng đạt mốc chiến dịch đăng ký trước.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "904432b817a3d630d4c866fbbfc7933ea48e087477e39f325c927bd682e4e137",
+            "candidate_target_sha256": "904432b817a3d630d4c866fbbfc7933ea48e087477e39f325c927bd682e4e137"
+          },
+          {
+            "entry_index": 62,
+            "uid": "zhcn:a44842cbd744ca3ea991f58e",
+            "json_path": [
+              "64",
+              "9004"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "627835d1b69e6cd3562f93be270e4dffacde9ec6e5d9eeaae8131ff36be3797c",
+            "source_text": "提前注册活动第二弹目标达成奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng đạt mục tiêu đợt hai của chiến dịch đăng ký trước.",
+            "candidate_target": "Phần thưởng đạt mục tiêu đợt hai của chiến dịch đăng ký trước.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "8a59f34fc3df8227aab7e98132655629f421c5be915570adc654192f586cd49a",
+            "candidate_target_sha256": "8a59f34fc3df8227aab7e98132655629f421c5be915570adc654192f586cd49a"
+          },
+          {
+            "entry_index": 63,
+            "uid": "zhcn:ebe82c7f350b39b9e01eb40f",
+            "json_path": [
+              "64",
+              "9005"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "cdfcb91ea8249d61db72ac00248487f8ca55817671730b887b5f5f66b72c1f1f",
+            "source_text": "协助维护的回礼。",
+            "decision": "keep",
+            "original_target": "Quà cảm ơn vì đã hợp tác khi bảo trì.",
+            "candidate_target": "Quà cảm ơn vì đã hợp tác khi bảo trì.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "b754d270c9649ca2b3b67c90fc026036992acb9b33d5629a6986375bf7ce6dcf",
+            "candidate_target_sha256": "b754d270c9649ca2b3b67c90fc026036992acb9b33d5629a6986375bf7ce6dcf"
+          },
+          {
+            "entry_index": 64,
+            "uid": "zhcn:6637271f7cddbee90f4660b7",
+            "json_path": [
+              "64",
+              "9006"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ea6f5cc4153506f5d43955f3454665343a76e545b1617e635b7dbe6adfcdc351",
+            "source_text": "协助升级版本的回礼。",
+            "decision": "keep",
+            "original_target": "Quà cảm ơn vì đã hợp tác khi nâng cấp phiên bản.",
+            "candidate_target": "Quà cảm ơn vì đã hợp tác khi nâng cấp phiên bản.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "24fbc1e53fc2030c39d576867a6299b4746935d546119610d23bc16929ec887c",
+            "candidate_target_sha256": "24fbc1e53fc2030c39d576867a6299b4746935d546119610d23bc16929ec887c"
+          },
+          {
+            "entry_index": 65,
+            "uid": "zhcn:2ac76977e6bf9980f60c26ec",
+            "json_path": [
+              "64",
+              "9007"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5d60dba7ee3bccb720d687431798c5100907e5430053108045d0e6d3462398a3",
+            "source_text": "提前注册登录特别奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng đăng nhập đặc biệt khi đăng ký trước.",
+            "candidate_target": "Phần thưởng đăng nhập đặc biệt khi đăng ký trước.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a676c3751d0e4ce0c8ea3a47ada2465586e321107f7a56777b977dbc1e2fd384",
+            "candidate_target_sha256": "a676c3751d0e4ce0c8ea3a47ada2465586e321107f7a56777b977dbc1e2fd384"
+          },
+          {
+            "entry_index": 66,
+            "uid": "zhcn:6562e8278cb9fda799276c89",
+            "json_path": [
+              "64",
+              "9209"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ad4fac18b87a49230efc4c03139748e6c5cc96250b222d494b297038c39020f8",
+            "source_text": "LinksMate的奖励。",
+            "decision": "revise",
+            "original_target": "Phần thưởng LinksMate.",
+            "candidate_target": "Phần thưởng từ LinksMate.",
+            "reason": "Natural nguồn phần thưởng from LinksMate, not named reward item.",
+            "original_target_sha256": "54e6459066e12a2e600023de80fa4d3f2a9b3e68679863c0d4307992e3685fe7",
+            "candidate_target_sha256": "4a582b2a74c1a8f4c6453faa25b123acfff174fb79d7282045b142bde0753269"
+          },
+          {
+            "entry_index": 67,
+            "uid": "zhcn:9bfbbbb458f121659613654d",
+            "json_path": [
+              "64",
+              "9210"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4d6b5e5b1ac0f6398cbff12d5f518fb4d243681538e7e4a161d524338fe04e26",
+            "source_text": "DMM GAMES版\\n应援活动奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng chiến dịch cổ vũ\\nbản DMM GAMES.",
+            "candidate_target": "Phần thưởng chiến dịch cổ vũ\\nbản DMM GAMES.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "d1ee0bc9f7886c2b659ec3b2a27c17f2b9fedcaaa33f9b98a99300c56e1f7262",
+            "candidate_target_sha256": "d1ee0bc9f7886c2b659ec3b2a27c17f2b9fedcaaa33f9b98a99300c56e1f7262"
+          },
+          {
+            "entry_index": 68,
+            "uid": "zhcn:f01af0009489748f15132fe7",
+            "json_path": [
+              "64",
+              "9211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ead56bf7f74557ec0230051cb21134b2477d771869dc18421bf791558a3b45be",
+            "source_text": "主要任务「进行数据连携吧」奖励变更的补偿。",
+            "decision": "keep",
+            "original_target": "Đền bù do thay đổi phần thưởng nhiệm vụ chính 「Hãy liên kết dữ liệu」.",
+            "candidate_target": "Đền bù do thay đổi phần thưởng nhiệm vụ chính 「Hãy liên kết dữ liệu」.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "09a6930e7e259af2b14c1d3f20987e12fd68a0bea99caa0df55900069f6b9c05",
+            "candidate_target_sha256": "09a6930e7e259af2b14c1d3f20987e12fd68a0bea99caa0df55900069f6b9c05"
+          },
+          {
+            "entry_index": 69,
+            "uid": "zhcn:514994da67cb22cc597964cb",
+            "json_path": [
+              "64",
+              "9212"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4ef9912f8f2a2b2920b413d760db4479420818fcdb7e4f53316ea387649a74bd",
+            "source_text": "LinksStore中兑换的商品。",
+            "decision": "revise",
+            "original_target": "Hàng đã đổi tại LinksStore.",
+            "candidate_target": "Sản phẩm đổi tại LinksStore.",
+            "reason": "Natural sản phẩm đổi at LinksStore, clear item metadata.",
+            "original_target_sha256": "0d05da8806659e6f7939b9fda1f14cd442a3b4382f10747cc3106a7e88364f07",
+            "candidate_target_sha256": "74c9d1701ac76080c0b761bd458b2b473afed7fb9d184f28fb425a5521785960"
+          },
+          {
+            "entry_index": 70,
+            "uid": "zhcn:5f6b047126f292d8cb368b20",
+            "json_path": [
+              "65",
+              "100101"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c2814acf58cca54d150211830eeae5640e61a7c568c13143d2e948409a8072f7",
+            "source_text": "新人训练员",
+            "decision": "revise",
+            "original_target": "Trainer tân binh",
+            "candidate_target": "Trainer Tân Binh",
+            "reason": "Consistent achievement-title capitalization, preserve rookie trainer.",
+            "original_target_sha256": "6237ae1789306a7e99c2594fa5f253005512d7c3fd14c1d4965e5400e47ab664",
+            "candidate_target_sha256": "04a630e64d426ab4b1f7166a018fc16fe7eaaa5f7618712356f1c7b94701a4ac"
+          },
+          {
+            "entry_index": 71,
+            "uid": "zhcn:dc672324b2f1f658b4945976",
+            "json_path": [
+              "65",
+              "100102"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "217cd8238eb8746f7d980e8c8f2872f036cc30217b4eaa2ab7d6912a5c51a3db",
+            "source_text": "可靠训练员",
+            "decision": "revise",
+            "original_target": "Trainer đáng tin cậy",
+            "candidate_target": "Trainer Đáng Tin Cậy",
+            "reason": "Consistent achievement-title capitalization.",
+            "original_target_sha256": "daf479e559db306eea5c9f02b04c8b62f84828349f62b25475ef077ba8992cad",
+            "candidate_target_sha256": "465589d09547d8aca479ec6dc8f536503e25c8d12ec76992d700e04990fa19d6"
+          },
+          {
+            "entry_index": 72,
+            "uid": "zhcn:34167839deca1f3b882add4a",
+            "json_path": [
+              "65",
+              "100103"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f0e5584c3cb99d8bdca31a777c0c8b05644dd3c6a9cdf1918b8423e3053861bc",
+            "source_text": "资深训练员",
+            "decision": "revise",
+            "original_target": "Trainer kỳ cựu",
+            "candidate_target": "Trainer Kỳ Cựu",
+            "reason": "Keep precise experienced/veteran trainer identity, compact title style.",
+            "original_target_sha256": "cd8d58753e66ead1181b1089866b96cee70368637d6d8a009c1ae48ccc2f2833",
+            "candidate_target_sha256": "8d97cd84202a6d7d7092ff431ee80e6189c778ce67497dcbd5c62382972d86fa"
+          },
+          {
+            "entry_index": 73,
+            "uid": "zhcn:8d71c86af728d2eecb17a1e8",
+            "json_path": [
+              "65",
+              "100104"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9267abb5d64ed962381f0e92ec7bb3a7a28008f3588d5122c70d3578bc22153d",
+            "source_text": "顶级训练员",
+            "decision": "revise",
+            "original_target": "Trainer hàng đầu",
+            "candidate_target": "Trainer Hàng Đầu",
+            "reason": "Preserve exact top-tier meaning with title capitalization.",
+            "original_target_sha256": "869703f176691967cd0c06c31be0c5e146e070084f1716f34615a81f8a9dc3bc",
+            "candidate_target_sha256": "3848bce6782c989395baaea772441c2d4f14c2172b7e2acda0b47b1eb6386cf4"
+          },
+          {
+            "entry_index": 74,
+            "uid": "zhcn:c855fb5410101fec85c86663",
+            "json_path": [
+              "65",
+              "100105"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "152358e8bef42f9ea25d31b20a2323e6ee9394050d2e8e0556b6b262596ab241",
+            "source_text": "明星训练员",
+            "decision": "revise",
+            "original_target": "Trainer ngôi sao",
+            "candidate_target": "Trainer Ngôi Sao",
+            "reason": "Consistent achievement-title capitalization.",
+            "original_target_sha256": "d5839df4e3044f60b19da684f07dd16a3a93023e7cbb7c3045f86ffe9ce32742",
+            "candidate_target_sha256": "d0b6c756218f90564f5ac1c3223e512da98e69b5e0046a7aa1d1dc6e257d9fb9"
+          },
+          {
+            "entry_index": 75,
+            "uid": "zhcn:64d258320f3745cad346aba7",
+            "json_path": [
+              "65",
+              "100106"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1ac632b15d1609aeb0ede956fdbe4ebfe5d73f10200d21d38e8e5b058abc6865",
+            "source_text": "传奇训练员",
+            "decision": "revise",
+            "original_target": "Trainer huyền thoại",
+            "candidate_target": "Trainer Huyền Thoại",
+            "reason": "Consistent achievement-title capitalization.",
+            "original_target_sha256": "e3abe7af9e3a7458ed1f0d98d7185383e6cfa48fd45a2e1ce41e2f408dece4c7",
+            "candidate_target_sha256": "327219cda0c5a1ee4e2980d39d6c741b9a51a19a1521abf3a8d929252adbbe15"
+          },
+          {
+            "entry_index": 76,
+            "uid": "zhcn:e073d8da4ba51bee0df008bd",
+            "json_path": [
+              "65",
+              "100120"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9eb708b8579981638090c20ce114e156146d9866e0d5f0b46dc273ae6183f88f",
+            "source_text": "1000次冲刺",
+            "decision": "revise",
+            "original_target": "1000 lần nước rút",
+            "candidate_target": "1000 Lần Bứt Tốc",
+            "reason": "Natural compact title bứt tốc and exact 1000 numeric, not word-for-word sprint phrasing.",
+            "original_target_sha256": "457d560aa02b3776b6436e6838318a1bb8cb738b24a6fb312fe85f3b0c611c1d",
+            "candidate_target_sha256": "f827594d38fd88bb9d2143d74553794ca645f561024b207520c34e07e2a0fb1b"
+          },
+          {
+            "entry_index": 77,
+            "uid": "zhcn:7c7b892f6cb407bd72b708ef",
+            "json_path": [
+              "65",
+              "100130"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "930a087bbaf111ee5e3aa12e769da1b05aa41f10f4811166226d6a90c2d8b2d2",
+            "source_text": "状态良好",
+            "decision": "revise",
+            "original_target": "Phong độ tốt",
+            "candidate_target": "Phong Độ Tốt",
+            "reason": "Consistent title capitalization and exact form meaning.",
+            "original_target_sha256": "7ae3d4078f3bf1b1aa7c8d256591fb1cb1b9b6e29296a1585500aaf574df8cda",
+            "candidate_target_sha256": "5c795425b554aac78721d326ee79ef2d7ab43d9b29a13de01f8bfb07e2627ca0"
+          },
+          {
+            "entry_index": 78,
+            "uid": "zhcn:cfe7d470e1529d5666f8eb39",
+            "json_path": [
+              "65",
+              "100150"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fb495af24bc0ca0a6dd71c3b2790e59ea5099cebb382d1ce099037cee6a9c0ad",
+            "source_text": "Finals・Champion",
+            "decision": "keep",
+            "original_target": "Finals・Champion",
+            "candidate_target": "Finals・Champion",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "fb495af24bc0ca0a6dd71c3b2790e59ea5099cebb382d1ce099037cee6a9c0ad",
+            "candidate_target_sha256": "fb495af24bc0ca0a6dd71c3b2790e59ea5099cebb382d1ce099037cee6a9c0ad"
+          },
+          {
+            "entry_index": 79,
+            "uid": "zhcn:cc02c1ec220db20062bfee31",
+            "json_path": [
+              "65",
+              "100151"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "cf96943f8d54f6a95dde3ddb86a10e506469ceeec401eaef146a8a18bd6cd256",
+            "source_text": "八大赛事完全制霸",
+            "decision": "revise",
+            "original_target": "Chinh phục trọn Bát Đại Cuộc Đua",
+            "candidate_target": "Chinh Phục Trọn Tám Cuộc Đua Lớn",
+            "reason": "Natural Vietnamese full conquest of eight major races, avoids Chinese calque Bát Đại Cuộc Đua while preserving all eight.",
+            "original_target_sha256": "d6f5eca1b2c5c7c4c06cb311f4338b01d5ff71877f5915817a878a1189c1bc41",
+            "candidate_target_sha256": "d89e8c0a1ea526eea386bbe19d30baa256d8f4beeb64f8526da15c2df74d2f74"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00975-s01.json",
+      "local_file_sha256": "ef43fe5fec5f2ccca7c74676c842feacbfd3bb4fc422021d47ece4b9c375aa13",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_deferred_not_imported",
+        "task_id": "batch-00975-s01",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "f997e918d5eb5aa38f7de8951162b3835c3f0bec",
+        "external_result_blob_sha": "d1293f741e0ae8969f6b020c4939613601ebfeeb",
+        "external_completion_blob_sha": "669b7027ea15b256b3e72cb2247cb07d22565db9",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00975-s01",
+          "batch": 975,
+          "shard": 1,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00975-s01.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:49.257628Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T12:01:34.048Z",
+        "raw_qa": {
+          "chunk_id": "3a21f4",
+          "wall_time_seconds": 0.349097891,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00975-s01: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "895e5f",
+          "wall_time_seconds": 0.382883713,
+          "exit_code": 1,
+          "original_token_count": 55,
+          "output": "batch-00975-s01: 20 operations, 2 errors\nentry 38: persistent quality guard failed: community_required:common.style.front_runner\nentry 39: persistent quality guard failed: community_required:common.style.front_runner\n"
+        },
+        "rows": [
+          {
+            "entry_index": 20,
+            "uid": "zhcn:e489d53b0d4f86242e0f3c93",
+            "json_path": [
+              "65",
+              "100214"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "761b254757bf75ae75f5e0a36df702c0840f7ed359b02178148c5ee1496e8c21",
+            "source_text": "因子之神",
+            "decision": "keep",
+            "original_target": "Thần Spark",
+            "candidate_target": "Thần Spark",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "9e0dd7e329ed528bd137df1daf347d9a92147d7521783bbfb26c7f3431afe6a1",
+            "candidate_target_sha256": "9e0dd7e329ed528bd137df1daf347d9a92147d7521783bbfb26c7f3431afe6a1"
+          },
+          {
+            "entry_index": 21,
+            "uid": "zhcn:9baff8557d1782cab66545b7",
+            "json_path": [
+              "65",
+              "100251"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7434580c4793622fbffd2f53b5d25086a36f9a92da6bae32a5d9bcfda76f64e2",
+            "source_text": "领放专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia Front Runner",
+            "candidate_target": "Chuyên gia Front Runner",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "506dfb9fc906daf8609ea95de8d497627e128c64489b2c3b554aad581470eec9",
+            "candidate_target_sha256": "506dfb9fc906daf8609ea95de8d497627e128c64489b2c3b554aad581470eec9"
+          },
+          {
+            "entry_index": 22,
+            "uid": "zhcn:a0f5635d732b1468461addce",
+            "json_path": [
+              "65",
+              "100252"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "66e3d95105eca76a31f367dedb7c5dac3073a5ec3abb431dfc11abd84aa40c3a",
+            "source_text": "先行专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia Pace Chaser",
+            "candidate_target": "Chuyên gia Pace Chaser",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "96bd99b5306bbf98c8562cf0996661ad31e2b2c11b1919001c9ff294add2ab6e",
+            "candidate_target_sha256": "96bd99b5306bbf98c8562cf0996661ad31e2b2c11b1919001c9ff294add2ab6e"
+          },
+          {
+            "entry_index": 23,
+            "uid": "zhcn:baba4853408d771fec83e2f3",
+            "json_path": [
+              "65",
+              "100253"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "eb40708136975e862c197068f6799889dbd60fe52913e6e46adfc7f58d3e8893",
+            "source_text": "居中专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia Late Surger",
+            "candidate_target": "Chuyên gia Late Surger",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a5c8cd1e4709dcbebe0f0472fe66c63baa9d500af2a31d5ec7c87c42f8fc5bc2",
+            "candidate_target_sha256": "a5c8cd1e4709dcbebe0f0472fe66c63baa9d500af2a31d5ec7c87c42f8fc5bc2"
+          },
+          {
+            "entry_index": 24,
+            "uid": "zhcn:4677689d6498f4d9844eaa7f",
+            "json_path": [
+              "65",
+              "100254"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2c4192a648f6033b58bcadb1df7e6162a47dba531ab15c292d14ef627da4be4c",
+            "source_text": "追赶专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia End Closer",
+            "candidate_target": "Chuyên gia End Closer",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "adcd0c2ea60db1d5492cfc43e3d2215dd3fa13e4a3c34f890dc2274e49df2675",
+            "candidate_target_sha256": "adcd0c2ea60db1d5492cfc43e3d2215dd3fa13e4a3c34f890dc2274e49df2675"
+          },
+          {
+            "entry_index": 25,
+            "uid": "zhcn:52ccaac220a66f4d601b1069",
+            "json_path": [
+              "65",
+              "100255"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b4d4f395e4c911ab79eb04299fae4069d528ff32875409320fc3589017943274",
+            "source_text": "短距离专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia Sprint",
+            "candidate_target": "Chuyên gia Sprint",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "2e39b44594c29d9600740db2e853f9838386db81c6c94eb9de8f3f2d710ee908",
+            "candidate_target_sha256": "2e39b44594c29d9600740db2e853f9838386db81c6c94eb9de8f3f2d710ee908"
+          },
+          {
+            "entry_index": 26,
+            "uid": "zhcn:5546dd11861c69a2ca81e658",
+            "json_path": [
+              "65",
+              "100256"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b2605499d9923cf83f54c2c1b39be4258b08ff42d4ebf5fed563be1b6486dd4e",
+            "source_text": "英里专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia Mile",
+            "candidate_target": "Chuyên gia Mile",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "8cd8942c2773d315642e6329336e1b1a621d25966e01a57d1fb823f9f4b2413d",
+            "candidate_target_sha256": "8cd8942c2773d315642e6329336e1b1a621d25966e01a57d1fb823f9f4b2413d"
+          },
+          {
+            "entry_index": 27,
+            "uid": "zhcn:32b19acd4c5321db438142ec",
+            "json_path": [
+              "65",
+              "100257"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3d9b283a3ecfa969cfffb281d230e57e0a158e3f0fa8a18c6422408832721f49",
+            "source_text": "中距离专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia Medium",
+            "candidate_target": "Chuyên gia Medium",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "ffd2bf4f4b6fce35d1d816ecb8ddc6a75922de1d470cfe390b41de5b14a5cc66",
+            "candidate_target_sha256": "ffd2bf4f4b6fce35d1d816ecb8ddc6a75922de1d470cfe390b41de5b14a5cc66"
+          },
+          {
+            "entry_index": 28,
+            "uid": "zhcn:b80cbfd8cc5aea208d925403",
+            "json_path": [
+              "65",
+              "100258"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ab08edd080018c65270ac98433ff1c66bd90b03633cec0831541015ebe0cf99c",
+            "source_text": "长距离专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia Long",
+            "candidate_target": "Chuyên gia Long",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "5326a2908d124c9d0a0dac7caceaf7bc7b48e52347436de4ae2b41450767cdb8",
+            "candidate_target_sha256": "5326a2908d124c9d0a0dac7caceaf7bc7b48e52347436de4ae2b41450767cdb8"
+          },
+          {
+            "entry_index": 29,
+            "uid": "zhcn:315c12230866d8c58cb0987a",
+            "json_path": [
+              "65",
+              "100259"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "30c29311d6dc7ab5b53a79c60130361e1508a683cf026b5f9b812bc4432b1674",
+            "source_text": "草地专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia Turf",
+            "candidate_target": "Chuyên gia Turf",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a37b7183e8c77508a6b6edda705383a4582ac38f97bfd9e455b211c209d209fc",
+            "candidate_target_sha256": "a37b7183e8c77508a6b6edda705383a4582ac38f97bfd9e455b211c209d209fc"
+          },
+          {
+            "entry_index": 30,
+            "uid": "zhcn:0a5c16ed1cb9c6febc2a45b5",
+            "json_path": [
+              "65",
+              "100260"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3996252f9081722f3e3ece2db5102a0d574fce64b077ee942ec8e3021423b0e8",
+            "source_text": "沙土专家",
+            "decision": "keep",
+            "original_target": "Chuyên gia Dirt",
+            "candidate_target": "Chuyên gia Dirt",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "60b115764bf677cc53db00551ca5b13d7b76cad881d86ba057259d43047c8569",
+            "candidate_target_sha256": "60b115764bf677cc53db00551ca5b13d7b76cad881d86ba057259d43047c8569"
+          },
+          {
+            "entry_index": 31,
+            "uid": "zhcn:515c521df8d5a6d38be72ea4",
+            "json_path": [
+              "65",
+              "100301"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d6d3e29abedc71cb5f8b047b253fc5efb063835b15238bc72da21510a9ddb541",
+            "source_text": "令人期待的新锐",
+            "decision": "revise",
+            "original_target": "Tân binh đáng mong đợi",
+            "candidate_target": "Tài Năng Mới Đầy Triển Vọng",
+            "reason": "Natural achievement title for promising newcomer, not awkward 'đáng mong đợi'.",
+            "original_target_sha256": "bfef63c26d16944e37801fa41f713fbdec1c3187e033beb076937573152d1ce1",
+            "candidate_target_sha256": "b9eab644e78ef9ff180eded1da736a90ef7b702d5da867d7ec8fff5f157fe2e5"
+          },
+          {
+            "entry_index": 32,
+            "uid": "zhcn:18a7c1cf937dba8d9cc4c2ad",
+            "json_path": [
+              "65",
+              "100302"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5ef26d1661da3a48d0fb7b9283d0435a4166fc883c865041d26878411f5c92ab",
+            "source_text": "身经百战的强者",
+            "decision": "revise",
+            "original_target": "Cường giả dạn trận",
+            "candidate_target": "Cường Giả Trăm Trận",
+            "reason": "Compact idiomatic veteran warrior achievement; preserve fought hundred battles meaning.",
+            "original_target_sha256": "25365b9eeb0dd0b52b30e6cf78b01b699dc40627c81b241a719bf473b413de5f",
+            "candidate_target_sha256": "5c715b79168575130f1af83401268d96d6814a09153dc811a78e5116fc95c192"
+          },
+          {
+            "entry_index": 33,
+            "uid": "zhcn:ef42bc331ed88bd5832378c0",
+            "json_path": [
+              "65",
+              "100303"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5052130f99a6d2645e8506c69a29226603701e4671f63b83df4fedf314ef0655",
+            "source_text": "新的传说",
+            "decision": "revise",
+            "original_target": "Huyền thoại mới",
+            "candidate_target": "Huyền Thoại Mới",
+            "reason": "Consistent title capitalization.",
+            "original_target_sha256": "d2fb484e605a91eb02bdc17f10886a66f0df1aeb2765759836da02bffd8d2867",
+            "candidate_target_sha256": "024a232aa400742041bff5cfc0a5b3325359dc20a69426a0160c62c84cc2fb95"
+          },
+          {
+            "entry_index": 34,
+            "uid": "zhcn:e120acba1bd20f9e24c4496e",
+            "json_path": [
+              "65",
+              "100304"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2712a32ef1eea4d899277f508745273e04a1e6f4ea6c0e059c6d8857a8950835",
+            "source_text": "天下无双",
+            "decision": "revise",
+            "original_target": "Thiên hạ vô song",
+            "candidate_target": "Vô Song Thiên Hạ",
+            "reason": "Idiomatic title Vô Song Thiên Hạ, same source meaning.",
+            "original_target_sha256": "a1c91e5aaf45498820cdf9be76deb4b63d2bf5744a02ada2df9044f8063b0b0f",
+            "candidate_target_sha256": "8cfc356553067654b348d6e1805ad55818141381035ddcce4a663c107ff2f821"
+          },
+          {
+            "entry_index": 35,
+            "uid": "zhcn:e1a821e8354d0aa0f426b3d6",
+            "json_path": [
+              "65",
+              "100401"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f6ab57a39d392883b1b8530b9db1d9702830445751d51562fdf509f5263e8037",
+            "source_text": "GⅢ制霸",
+            "decision": "keep",
+            "original_target": "Chinh phục G3",
+            "candidate_target": "Chinh phục G3",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "0685a70b031432213cae1e3ddef67605e539f2c0d9ed2600c9f4c1aafa6e6f61",
+            "candidate_target_sha256": "0685a70b031432213cae1e3ddef67605e539f2c0d9ed2600c9f4c1aafa6e6f61"
+          },
+          {
+            "entry_index": 36,
+            "uid": "zhcn:00ff87c48c3471a593aaf58a",
+            "json_path": [
+              "65",
+              "100402"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0aafc648ea4c5690e10d3295e4574d6990ce4758ab5a6be0af97a78a08593781",
+            "source_text": "GⅡ制霸",
+            "decision": "keep",
+            "original_target": "Chinh phục G2",
+            "candidate_target": "Chinh phục G2",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "089ee9de53a10250b429012fb040a027ec11dba96404970dc981bc037dd129c9",
+            "candidate_target_sha256": "089ee9de53a10250b429012fb040a027ec11dba96404970dc981bc037dd129c9"
+          },
+          {
+            "entry_index": 37,
+            "uid": "zhcn:1cae760ad14ba26585022bd5",
+            "json_path": [
+              "65",
+              "100403"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "82db4e8fc5de4e23662abbd9d57405218664f5fae67dffa9d6644fa7d89b22d1",
+            "source_text": "GⅠ制霸",
+            "decision": "keep",
+            "original_target": "Chinh phục G1",
+            "candidate_target": "Chinh phục G1",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "d049345e8d67e1c3a856950fb1d94d21a7fd24acc33eed5d9cc5d86398e883cd",
+            "candidate_target_sha256": "d049345e8d67e1c3a856950fb1d94d21a7fd24acc33eed5d9cc5d86398e883cd"
+          },
+          {
+            "entry_index": 38,
+            "uid": "zhcn:1f30a101eb5332e5cf0fb184",
+            "json_path": [
+              "65",
+              "100501"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f0cfb2f727b53d36d150326437532d2c4fc892767f54f8061a8a0d5bc3d2cddc",
+            "source_text": "札幌领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Sapporo",
+            "candidate_target": "Bá Chủ Sapporo",
+            "reason": "Exact Japanese title 札幌リーディング earned by 200 racecourse wins, confirmed https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; not Front Runner style. Traditional CN 札幌霸主 exact title identity. Current native guard false style lock; defer until exact canonical scope.",
+            "original_target_sha256": "f2dd22b8fb7de94598917b5dd7ea5f8e2774073f82b371dba809635bb0b4cf08",
+            "candidate_target_sha256": "5653ad3b8a09c6071364516eddbad011449f8f85ffd60460780629c2e2e865d1"
+          },
+          {
+            "entry_index": 39,
+            "uid": "zhcn:02037b35982f89164ad9406d",
+            "json_path": [
+              "65",
+              "100502"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "12266a1c71a396d6f6b4030f1c749dfdc531ae0430e76a2d2606c06c67a7eacd",
+            "source_text": "函馆领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Hakodate",
+            "candidate_target": "Bá Chủ Hakodate",
+            "reason": "Exact Japanese 函館リーディング, 200 racecourse wins, no strategy. Native guard false style lock; defer.",
+            "original_target_sha256": "9fab28785ce3f38cd554df8b17ac02ba3dbf7538317352d035b8d907d36d6d01",
+            "candidate_target_sha256": "49ed29963ff3cd2d78182920a006665207b31466e38e5552d25e37ad58223953"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00975-s02.json",
+      "local_file_sha256": "afff06847cd70a1c99f0a32d9418402292be1bab80c6a4d0bb4bae90cd99aa4f",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_deferred_not_imported",
+        "task_id": "batch-00975-s02",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "f997e918d5eb5aa38f7de8951162b3835c3f0bec",
+        "external_result_blob_sha": "0b02110d0a3444afeedead5a76ddd77e9b187112",
+        "external_completion_blob_sha": "ec2cadead3bc592e27627fc0676cd13dfedc9f11",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00975-s02",
+          "batch": 975,
+          "shard": 2,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00975-s02.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:49.372346Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T12:02:19.728Z",
+        "raw_qa": {
+          "chunk_id": "0d0dd3",
+          "wall_time_seconds": 0.397702293,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00975-s02: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "d74132",
+          "wall_time_seconds": 0.455575713,
+          "exit_code": 1,
+          "original_token_count": 275,
+          "output": "batch-00975-s02: 20 operations, 12 errors\nentry 40: persistent quality guard failed: community_required:common.style.front_runner\nentry 41: persistent quality guard failed: community_required:common.style.front_runner\nentry 42: persistent quality guard failed: community_required:common.style.front_runner\nentry 43: persistent quality guard failed: community_required:common.style.front_runner\nentry 44: persistent quality guard failed: community_required:common.style.front_runner\nentry 45: persistent quality guard failed: community_required:common.style.front_runner\nentry 46: persistent quality guard failed: community_required:common.style.front_runner\nentry 47: persistent quality guard failed: community_required:common.style.front_runner\nentry 48: persistent quality guard failed: community_required:common.style.front_runner\nentry 49: persistent quality guard failed: community_required:common.style.front_runner\nentry 50: persistent quality guard failed: community_required:common.style.front_runner\nentry 51: persistent quality guard failed: community_required:common.style.front_runner\n"
+        },
+        "rows": [
+          {
+            "entry_index": 40,
+            "uid": "zhcn:a7ab086a6492f30b636cd2c5",
+            "json_path": [
+              "65",
+              "100503"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "076852d941ab38a4f86dbece5353d09c3e8b5cc360c18aa134a60d142acf669a",
+            "source_text": "新潟领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Niigata",
+            "candidate_target": "Bá Chủ Niigata",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "dbcc329575a9594793bd48a002c2d4efbff007d2303f30a509fa79f8f172f498",
+            "candidate_target_sha256": "24922388a3ddb4137cc5aa1f16f3f64ca240e3c42cd703962ad4eef10f979900"
+          },
+          {
+            "entry_index": 41,
+            "uid": "zhcn:4162383f2309a357ea8c88c9",
+            "json_path": [
+              "65",
+              "100504"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e0220d40065853d883b28392da00fa2fdbbc623b2408319c0c1a195695aeffca",
+            "source_text": "福岛领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Fukushima",
+            "candidate_target": "Bá Chủ Fukushima",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "0856fa9e520db01c7a3c662fa7c185d5f433001d6ee48c4ef2b17d0741dc01f7",
+            "candidate_target_sha256": "7f9a74c2e6ad3956bae57b485bc4510bf69dc7a5924e5f1e68978f08a7f9014f"
+          },
+          {
+            "entry_index": 42,
+            "uid": "zhcn:240cd26f1245d08127a59ce1",
+            "json_path": [
+              "65",
+              "100505"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "bafe347b53d7cb9195dc33c1dbd74766fb303bde0fe9506333cb18559fbb3de3",
+            "source_text": "中山领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Nakayama",
+            "candidate_target": "Bá Chủ Nakayama",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "5e946be5c25bb1098144f37c455c957c21be0f6f5fd821e9c57a58f24a384c37",
+            "candidate_target_sha256": "a413ceda95b473e5c1ba194c7e31feb3d2ce647f8f7e09be9c1c064952f5e272"
+          },
+          {
+            "entry_index": 43,
+            "uid": "zhcn:7630c2c56fb4b614dde26d1a",
+            "json_path": [
+              "65",
+              "100506"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8f992d65677a8168c89711ff2f88358be100d411e6aeb6963859050a5e073602",
+            "source_text": "东京领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Tokyo",
+            "candidate_target": "Bá Chủ Tokyo",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "adeb5d9ba89175edffba3510550debb0e20a60138b91a0ff47da364edb9c2021",
+            "candidate_target_sha256": "1b385c8ffb0a6c2fd17f5c2eb01bacd0c6bd54be0dbcd6de38b7e4e186b98674"
+          },
+          {
+            "entry_index": 44,
+            "uid": "zhcn:6a30e96ac1f32ec700e9c23b",
+            "json_path": [
+              "65",
+              "100507"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "cfa7f16e4d5f1114cbb172d19207e65a5b64b0a8f4ed0f7550a7c93f5f9a8314",
+            "source_text": "中京领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Chukyo",
+            "candidate_target": "Bá Chủ Chukyo",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "bcfa09f0e0b56ac91f0f4a8107f081862010106a6cca9ae4ebe8f4485142133b",
+            "candidate_target_sha256": "5d5f964df0560244d94b976cc2b6db9f7d424d2245298b7c8bbd88c409c66cee"
+          },
+          {
+            "entry_index": 45,
+            "uid": "zhcn:4ab1ca366b6730a90a73fa88",
+            "json_path": [
+              "65",
+              "100508"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "677c3e1bece19e838a03799efbf7674dc834b6d34670f1c590826e5bc63f3cb4",
+            "source_text": "京都领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Kyoto",
+            "candidate_target": "Bá Chủ Kyoto",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "b194c6d999cb19d8e18336a1ddc104d48a8c64ac8a0200e8fcb8eeef32db4da8",
+            "candidate_target_sha256": "b1e20f1bb598d9ad395b25255f982285fa0f49a7984c4a02fe53c4fc5d61140a"
+          },
+          {
+            "entry_index": 46,
+            "uid": "zhcn:afc6bbbe65ef65bdac05911c",
+            "json_path": [
+              "65",
+              "100509"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d02fe3a7ac1f7865c28f03bc70536a9f300d2a46f6700069e1d8d6e3246def42",
+            "source_text": "阪神领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Hanshin",
+            "candidate_target": "Bá Chủ Hanshin",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "c20fa750157f0ac8b65aff2260643446bee0e72897841d0c6d654f62bba125df",
+            "candidate_target_sha256": "52f68e80582c3aa87faeff93223a3a91ed24829b03f1ca7a4a573d253a6e5ce8"
+          },
+          {
+            "entry_index": 47,
+            "uid": "zhcn:63cc85af9efc8a41bca66e55",
+            "json_path": [
+              "65",
+              "100510"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3f985cc5c60f0e1998efdc47e105500ef621a61eb636e6871f015670388432f7",
+            "source_text": "小仓领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Kokura",
+            "candidate_target": "Bá Chủ Kokura",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "73bce497e68c36a34e9e1dff883871ca90d8c9804b44de00b3f250f07bf80374",
+            "candidate_target_sha256": "3164e849eda1f6d41811e41a5185b5c056bd01edd69a6291658edb46d2e1a9d6"
+          },
+          {
+            "entry_index": 48,
+            "uid": "zhcn:d0080aedb6becd918ccb60cb",
+            "json_path": [
+              "65",
+              "100511"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7c6336887bcff6f3e35c5d03a033a90b27a81b0568d417035ccf4c6218e5f1b5",
+            "source_text": "大井领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Oi",
+            "candidate_target": "Bá Chủ Oi",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "4bc493902b8aa4675806b73d12aed0f0bfa40ce78b88a775a39a70f4cf01cf57",
+            "candidate_target_sha256": "80850024edd7c95aed5a79534d0582bcdff729a2d07e5dfc2150fdb2f23c6820"
+          },
+          {
+            "entry_index": 49,
+            "uid": "zhcn:a9c0a4493b884dc5e3cf8780",
+            "json_path": [
+              "65",
+              "100512"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4dda80ace2b8742ccc02a507e84b7f72e61982a980f09a81c3fe3cc49d15c206",
+            "source_text": "川崎领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Kawasaki",
+            "candidate_target": "Bá Chủ Kawasaki",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "b7bb4d5150b2d6ddea0a0e6351eb03408d08af13573712cb17f80c1ae9c9d357",
+            "candidate_target_sha256": "aabe2059220db3835ac86f2700cc56059a27a12340e7a2823032d3e1620f73a1"
+          },
+          {
+            "entry_index": 50,
+            "uid": "zhcn:83a159417c64fabf557f3ec4",
+            "json_path": [
+              "65",
+              "100513"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7c0f7eb79900e94661348f2afc857efa0e95fedd38eed2572059442a1a7a34c4",
+            "source_text": "船桥领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Funabashi",
+            "candidate_target": "Bá Chủ Funabashi",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "387c6e8728cd27141609fecb7b398cf40c3a6db70bdcc4e6eb98af3b20d54fe0",
+            "candidate_target_sha256": "2c5f234be05908de380aaa306cd2ff5bb9e5eb42d92c04b71f3781dce8c3ca48"
+          },
+          {
+            "entry_index": 51,
+            "uid": "zhcn:adb885a95d215b855bbeaf6e",
+            "json_path": [
+              "65",
+              "100514"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e6cd7b8957f8e02bf61d3d4b466303016ec5cd90f0966685d733fd6a467d5f50",
+            "source_text": "盛岡领跑者",
+            "decision": "defer",
+            "original_target": "Front Runner Morioka",
+            "candidate_target": "Bá Chủ Morioka",
+            "reason": "Exact racecourse リーディング achievement family earned via wins at named track, not running Style; raw Front Runner is semantically wrong. Independent title/condition evidence https://wiki.biligame.com/umamusume/称号 and https://gamewith.jp/uma-musume/article/show/290132; current native alias false positive, defer until scoped canonical policy.",
+            "original_target_sha256": "d71733554450478dfcfab30f5b152b2903b27eb5c5f008e3d9af20d8cedec875",
+            "candidate_target_sha256": "e6773f742e85d80bfd4be117f5ab1cfbd0abafc5ee3094ad64ae3872bc37d1e0"
+          },
+          {
+            "entry_index": 52,
+            "uid": "zhcn:47a22ebc16df288f76edcacf",
+            "json_path": [
+              "65",
+              "100530"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5180bb51415bb7edff94ea1063c878b220b4fe51844e4fb35ba9dcc7115387ed",
+            "source_text": "STEP BY STEP",
+            "decision": "keep",
+            "original_target": "STEP BY STEP",
+            "candidate_target": "STEP BY STEP",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "5180bb51415bb7edff94ea1063c878b220b4fe51844e4fb35ba9dcc7115387ed",
+            "candidate_target_sha256": "5180bb51415bb7edff94ea1063c878b220b4fe51844e4fb35ba9dcc7115387ed"
+          },
+          {
+            "entry_index": 53,
+            "uid": "zhcn:b253f61a8d4448a9d44a841b",
+            "json_path": [
+              "65",
+              "100540"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f3d477c4ca64ed32214e0f6ddc5822e283ae26a1711ff60585d0a9c3dfcdb864",
+            "source_text": "迈向传说的第一步",
+            "decision": "revise",
+            "original_target": "Bước đầu đến huyền thoại",
+            "candidate_target": "Bước Đầu Tới Huyền Thoại",
+            "reason": "Natural concise achievement-title wording and consistent capitalization.",
+            "original_target_sha256": "f08c5379ec8560f9c4e25b5cd0ae1e2451a7ca31f7fefb11f026c79d25a61ef1",
+            "candidate_target_sha256": "8f531fc5db842f6fc53c1287b8b296fc5745ef8fce01a731649520be627ca5b2"
+          },
+          {
+            "entry_index": 54,
+            "uid": "zhcn:bf281d2c12a81e32e91371ab",
+            "json_path": [
+              "65",
+              "100541"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f2de47ccafb94f714e4d7c80b24363d7dad4a0bf2129700006d67ea5582c895d",
+            "source_text": "传奇杀手",
+            "decision": "revise",
+            "original_target": "Sát thủ huyền thoại",
+            "candidate_target": "Kẻ Hạ Gục Huyền Thoại",
+            "reason": "Legend Killer means defeating legends, not an assassin who is legendary. Natural achievement title.",
+            "original_target_sha256": "5f05b541759a0a6d48b938845b72a65b0e0bb5b3c537d9a8b66448106bac00ee",
+            "candidate_target_sha256": "67ac93f6f04e91911f000abaa16f6a55fe2bb0a71340cf52d5c73d1c52e74b95"
+          },
+          {
+            "entry_index": 55,
+            "uid": "zhcn:45f632af7eed41fa23615db3",
+            "json_path": [
+              "65",
+              "100550"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f7aa29a2d89d194cddaa49eb0ab6e9c21e175aa290edc57b9c7dcd8c3db2dff6",
+            "source_text": "团结一致",
+            "decision": "revise",
+            "original_target": "Đoàn kết một lòng",
+            "candidate_target": "Đồng Lòng Nhất Trí",
+            "reason": "Natural concise achievement-title wording and consistent capitalization.",
+            "original_target_sha256": "2e6a4deec801dceb7a78183761eace851a52d5b577449cd23a234bea13449d53",
+            "candidate_target_sha256": "063549f693be55dd980f1b4c477d52f78e8552cb5373882bf342bdb2a67a4d76"
+          },
+          {
+            "entry_index": 56,
+            "uid": "zhcn:b9ee84518029fcab9124c13c",
+            "json_path": [
+              "65",
+              "100551"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "bad5275f13ec796ccfb98f574e323f9586363ec5291afbd6725657f7f6ed70b7",
+            "source_text": "Top Class",
+            "decision": "keep",
+            "original_target": "Top Class",
+            "candidate_target": "Top Class",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "bad5275f13ec796ccfb98f574e323f9586363ec5291afbd6725657f7f6ed70b7",
+            "candidate_target_sha256": "bad5275f13ec796ccfb98f574e323f9586363ec5291afbd6725657f7f6ed70b7"
+          },
+          {
+            "entry_index": 57,
+            "uid": "zhcn:32259fc72024e02e05521ae7",
+            "json_path": [
+              "65",
+              "100552"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "04c165e8f0972aaea1e0f9de2287dd90f06803687ce98597ce81a9fc2a167287",
+            "source_text": "宝藏猎人",
+            "decision": "revise",
+            "original_target": "Thợ săn kho báu",
+            "candidate_target": "Thợ Săn Kho Báu",
+            "reason": "Natural concise achievement-title wording and consistent capitalization.",
+            "original_target_sha256": "4e52354bad5888dd2b83f2435413159967704515a4bb82df3ed4f6c4ba20660b",
+            "candidate_target_sha256": "d3983b7a69e7c19132578107f9c912e9b0b7035b47f557a0d62d2fdfdb5bc58e"
+          },
+          {
+            "entry_index": 58,
+            "uid": "zhcn:7b27c779a38be40e4cd903e1",
+            "json_path": [
+              "65",
+              "100561"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0dbf30412a6ea56f099229d3f0061d12cc9453aebc6007cc6e9b1f70ba54805e",
+            "source_text": "百万马力",
+            "decision": "revise",
+            "original_target": "Trăm vạn mã lực",
+            "candidate_target": "Triệu Mã Lực",
+            "reason": "百万バリキ Team Trials million-score achievement, title pun means one million horsepower; concise natural Triệu Mã Lực, no numeric mismatch.",
+            "original_target_sha256": "86244af713b840823cefe72459ce73978a95a7f72db2ec7213ceb36c416b55d0",
+            "candidate_target_sha256": "1ea60180444688f4af029f5fb504fe06afaf7f450ef39eee1d627034df9ff6b7"
+          },
+          {
+            "entry_index": 59,
+            "uid": "zhcn:bc4b58f3694e7b37a0a29c0e",
+            "json_path": [
+              "65",
+              "100571"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "78817bccf470f8026adcb3ece0eb1f5adcf302fb4a22c564dc36de71e9fdebe0",
+            "source_text": "One・Two・Three！",
+            "decision": "keep",
+            "original_target": "One・Two・Three！",
+            "candidate_target": "One・Two・Three！",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "78817bccf470f8026adcb3ece0eb1f5adcf302fb4a22c564dc36de71e9fdebe0",
+            "candidate_target_sha256": "78817bccf470f8026adcb3ece0eb1f5adcf302fb4a22c564dc36de71e9fdebe0"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00975-s03.json",
+      "local_file_sha256": "7c9652d81b530fc5cbac9a50f505d56206675ba1242ad80fb01a94b8b57260e0",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_deferred_not_imported",
+        "task_id": "batch-00975-s03",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "f997e918d5eb5aa38f7de8951162b3835c3f0bec",
+        "external_result_blob_sha": "3d3f2371b04be0ce24e80368f8c724f9f4bddec5",
+        "external_completion_blob_sha": "bcefa549c9b499bcafaaeb6f1dee1ba700fc06b9",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00975-s03",
+          "batch": 975,
+          "shard": 3,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00975-s03.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:49.486812Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T12:03:54.447Z",
+        "raw_qa": {
+          "chunk_id": "7fc3e6",
+          "wall_time_seconds": 0.462275862,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00975-s03: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "49ed6f",
+          "wall_time_seconds": 0.433398227,
+          "exit_code": 1,
+          "original_token_count": 30,
+          "output": "batch-00975-s03: 20 operations, 1 errors\nentry 72: persistent quality guard failed: locked_term_required:race.generic\n"
+        },
+        "rows": [
+          {
+            "entry_index": 60,
+            "uid": "zhcn:02204597f04ad12f9469c3ae",
+            "json_path": [
+              "65",
+              "100572"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5d742e156b1621146c2d4e5fbe9d3d32a0eca10c25b92d6ee758012de8239a08",
+            "source_text": "完・全・胜・利！",
+            "decision": "revise",
+            "original_target": "Toàn・Diện・Thắng・Lợi！",
+            "candidate_target": "Thắng・Lợi・Hoàn・Toàn！",
+            "reason": "Natural Vietnamese expression Thắng・Lợi・Hoàn・Toàn and source four segmented punctuation; avoids awkward literal Toàn Diện.",
+            "original_target_sha256": "5a5949575f8015a1b642ade33c0bab94e40b3a78f6826c7a7446aabd860b321f",
+            "candidate_target_sha256": "c1e07daada0952c9be212b34e8ca6cde58e213d40fe36d0916a6db92d7d8d0d4"
+          },
+          {
+            "entry_index": 61,
+            "uid": "zhcn:cd21ce5118a49d886f250ff7",
+            "json_path": [
+              "65",
+              "100573"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a52e0c1463b7aef531e0cc3a6b42564d2be162bb2fc7ddbe041b4a9732716b14",
+            "source_text": "目白家族",
+            "decision": "revise",
+            "original_target": "Gia tộc Mejiro",
+            "candidate_target": "Gia Tộc Mejiro",
+            "reason": "Achievement title capitalization, exact Mejiro family name.",
+            "original_target_sha256": "ae028edef16d28ba3700a8725576e4393088c7cb49f495a718fcf91a105c335d",
+            "candidate_target_sha256": "8e6249e38d3112a2dc797a11745fb98dd01a327b5767a8ea94035ac0c773ce5f"
+          },
+          {
+            "entry_index": 62,
+            "uid": "zhcn:0103a454213708d0643e2135",
+            "json_path": [
+              "65",
+              "100574"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f0c6ff8d2e5f4fd43a090a326c4fc4b9e5cb1a0d952c826a690c58d95bba9368",
+            "source_text": "BNW",
+            "decision": "keep",
+            "original_target": "BNW",
+            "candidate_target": "BNW",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "f0c6ff8d2e5f4fd43a090a326c4fc4b9e5cb1a0d952c826a690c58d95bba9368",
+            "candidate_target_sha256": "f0c6ff8d2e5f4fd43a090a326c4fc4b9e5cb1a0d952c826a690c58d95bba9368"
+          },
+          {
+            "entry_index": 63,
+            "uid": "zhcn:e1c839c6a37a0290e0d6fe3d",
+            "json_path": [
+              "65",
+              "100575"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fa682b03fa50e06aba66bb6f26ba9562303cbfd753fe70711b58e218be0fb2f2",
+            "source_text": "学生会",
+            "decision": "revise",
+            "original_target": "Hội học sinh",
+            "candidate_target": "Hội Học Sinh",
+            "reason": "Achievement title capitalization.",
+            "original_target_sha256": "d73ab7b109aaa9d11792b07db6c356ac2cfd93e077cf9b1783a51bf7f0a753b2",
+            "candidate_target_sha256": "3b53d22910666f4e6a3da672d7768a13b35bf62d360050eedde2da89b65c9512"
+          },
+          {
+            "entry_index": 64,
+            "uid": "zhcn:62fcbef80ad0c0c8d382e7a1",
+            "json_path": [
+              "65",
+              "100576"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d6358b6961595cf0188d6de82972b44ba7072238bea83f16b14c2fc0b848708e",
+            "source_text": "永世三强",
+            "decision": "revise",
+            "original_target": "Tam cường vĩnh thế",
+            "candidate_target": "Tam Hùng Vĩnh Cửu",
+            "reason": "Compact idiomatic Tam Hùng Vĩnh Cửu for established Oguri/Super Creek/Inari One trio, not Chinese calque.",
+            "original_target_sha256": "a8bd0b0235b6807e832b8aa003fad5cfae3cd610660acae9b0ca509ed35cf2b7",
+            "candidate_target_sha256": "8e01f47eb3130842cbc8fb59971e62a0851478d654227ad71bf7a08dcc4a0f07"
+          },
+          {
+            "entry_index": 65,
+            "uid": "zhcn:24821217ba8bdfaaa3a8494a",
+            "json_path": [
+              "65",
+              "100601"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "956e7864543d157e33fdd14b7b21547b94767f9e7e6111b919d91a3a516a23f8",
+            "source_text": "马儿蹦跳传说",
+            "decision": "revise",
+            "original_target": "Umapyoi Densetsu",
+            "candidate_target": "Umapyoi Legend",
+            "reason": "Official English Cygames uses title Umapyoi Legend https://magazine.cygames.co.jp/en/archives/117039508/; preserve known song title metadata, not translated music.",
+            "original_target_sha256": "4ce60fc339548fba4b8812bc7252ea1713c2ee792ae9e8596c845e3a5cb4b8a8",
+            "candidate_target_sha256": "3928271e71814764a0e44798e5754e4b2fb0e71c3c3ad7be4bb25d39fc4cf68d"
+          },
+          {
+            "entry_index": 66,
+            "uid": "zhcn:9e2ba8ea81a921ed36ed5c2a",
+            "json_path": [
+              "65",
+              "100602"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "bf2a2211c709c78b89276ac1ad4d4c7b2052c435cb76129f8bfad734747ab8ff",
+            "source_text": "彩 Phantasia",
+            "decision": "keep",
+            "original_target": "Irodori Phantasia",
+            "candidate_target": "Irodori Phantasia",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "da7d4636d555895f04957b810ad113f40adbffcb21330b947a03fcd3d87a0a68",
+            "candidate_target_sha256": "da7d4636d555895f04957b810ad113f40adbffcb21330b947a03fcd3d87a0a68"
+          },
+          {
+            "entry_index": 67,
+            "uid": "zhcn:f3553fb904e8256e80fdce19",
+            "json_path": [
+              "65",
+              "100603"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "891d12e3d838ded6a4c962991d2b36cd311ff4f00757f3babe58fda814dff299",
+            "source_text": "Make debut!",
+            "decision": "keep",
+            "original_target": "Make debut!",
+            "candidate_target": "Make debut!",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "891d12e3d838ded6a4c962991d2b36cd311ff4f00757f3babe58fda814dff299",
+            "candidate_target_sha256": "891d12e3d838ded6a4c962991d2b36cd311ff4f00757f3babe58fda814dff299"
+          },
+          {
+            "entry_index": 68,
+            "uid": "zhcn:2d86a75ba73d078847fdf02f",
+            "json_path": [
+              "65",
+              "100604"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8895195ff50d969b6cb37a41a439629a026278b924049b030b76d4d4b024f686",
+            "source_text": "ENDLESS DREAM!!",
+            "decision": "keep",
+            "original_target": "ENDLESS DREAM!!",
+            "candidate_target": "ENDLESS DREAM!!",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "8895195ff50d969b6cb37a41a439629a026278b924049b030b76d4d4b024f686",
+            "candidate_target_sha256": "8895195ff50d969b6cb37a41a439629a026278b924049b030b76d4d4b024f686"
+          },
+          {
+            "entry_index": 69,
+            "uid": "zhcn:f4c1bbf18aeb004b07192a97",
+            "json_path": [
+              "65",
+              "100605"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e0773329bafefb813037a8f6d177dcbc89b201b5a5621f83b1e7020fe0a3c5de",
+            "source_text": "NEXT FRONTIER",
+            "decision": "keep",
+            "original_target": "NEXT FRONTIER",
+            "candidate_target": "NEXT FRONTIER",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "e0773329bafefb813037a8f6d177dcbc89b201b5a5621f83b1e7020fe0a3c5de",
+            "candidate_target_sha256": "e0773329bafefb813037a8f6d177dcbc89b201b5a5621f83b1e7020fe0a3c5de"
+          },
+          {
+            "entry_index": 70,
+            "uid": "zhcn:7a9cf977a6630e3d20553d4b",
+            "json_path": [
+              "65",
+              "100606"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f10e2c1bf0d830a8642dbcb051a56ae063db60d6d3806666767774af8afeddc1",
+            "source_text": "UNLIMITED IMPACT",
+            "decision": "keep",
+            "original_target": "UNLIMITED IMPACT",
+            "candidate_target": "UNLIMITED IMPACT",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "f10e2c1bf0d830a8642dbcb051a56ae063db60d6d3806666767774af8afeddc1",
+            "candidate_target_sha256": "f10e2c1bf0d830a8642dbcb051a56ae063db60d6d3806666767774af8afeddc1"
+          },
+          {
+            "entry_index": 71,
+            "uid": "zhcn:05850a4cdbe4eff9e6f4e4a9",
+            "json_path": [
+              "65",
+              "100607"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c5ebc4bdeea32d5959a89d7b9690cec8f4faa6cce1e4974873a7c4820f15fd79",
+            "source_text": "Special Record!",
+            "decision": "keep",
+            "original_target": "Special Record!",
+            "candidate_target": "Special Record!",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "c5ebc4bdeea32d5959a89d7b9690cec8f4faa6cce1e4974873a7c4820f15fd79",
+            "candidate_target_sha256": "c5ebc4bdeea32d5959a89d7b9690cec8f4faa6cce1e4974873a7c4820f15fd79"
+          },
+          {
+            "entry_index": 72,
+            "uid": "zhcn:6cde4a65467792c7b131f2bc",
+            "json_path": [
+              "65",
+              "100608"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ed3b9f793a09e57e18f509cc037b315e259078f034273db214d50701c7370417",
+            "source_text": "比赛开始的信号",
+            "decision": "defer",
+            "original_target": "Hiệu lệnh cuộc đua bắt đầu",
+            "candidate_target": "Hajimari no Signal",
+            "reason": "Exact JP title はじまりのSignal from Lantis official WINNING LIVE01 and achievement ID65/100608; not ordinary race-start signal. Current guard false race.generic, defer exact scope.",
+            "original_target_sha256": "243fb3cc99c156b45c8917f63da26d578fc8489eba11af48db55b5ebe6275ea4",
+            "candidate_target_sha256": "d8650c64e908505c0c5e5c039ef6fbd6f57e21fad6a91588cad5cf1017e40beb"
+          },
+          {
+            "entry_index": 73,
+            "uid": "zhcn:bd734db0f952a212cb08e77e",
+            "json_path": [
+              "65",
+              "100609"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2349e6047473c48cf988745d3b728737c0ae8cccb59094cb35ec05c5944818df",
+            "source_text": "小小的祈愿",
+            "decision": "revise",
+            "original_target": "Lời nguyện cầu nhỏ bé",
+            "candidate_target": "Sasayaka na Inori",
+            "reason": "Exact prior approved Romanized song title Sasayaka na Inori (glossary) for Rice Shower song; not literal translation.",
+            "original_target_sha256": "0b34473fb94352c3d45c4eb8788070b6b474f5f2b7ef6e35f919fd0952d41792",
+            "candidate_target_sha256": "450291fa7d13b8b0622c2c8d0830aaeecf3b73fbdb134caee776a7d6461b668b"
+          },
+          {
+            "entry_index": 74,
+            "uid": "zhcn:324817287e3b799b30ce99a5",
+            "json_path": [
+              "65",
+              "100610"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d638c50f682d84d0b76fe195c6015e6f14df678cde86a5407c9d8b32937a9f70",
+            "source_text": "本能的速度",
+            "decision": "keep",
+            "original_target": "Honnou Speed",
+            "candidate_target": "Honnou Speed",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "5cb3c330172fc8c2849aa50a778140609c7d05837a673bbf912d012cc23b6519",
+            "candidate_target_sha256": "5cb3c330172fc8c2849aa50a778140609c7d05837a673bbf912d012cc23b6519"
+          },
+          {
+            "entry_index": 75,
+            "uid": "zhcn:c45e8cbb18d4f07329549867",
+            "json_path": [
+              "65",
+              "100611"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f072ef77ba52f6aae68f977fcf13ea810bea5ec2828ae2d1733e77778a81dad8",
+            "source_text": "winning the soul",
+            "decision": "keep",
+            "original_target": "winning the soul",
+            "candidate_target": "winning the soul",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "f072ef77ba52f6aae68f977fcf13ea810bea5ec2828ae2d1733e77778a81dad8",
+            "candidate_target_sha256": "f072ef77ba52f6aae68f977fcf13ea810bea5ec2828ae2d1733e77778a81dad8"
+          },
+          {
+            "entry_index": 76,
+            "uid": "zhcn:3571c1fd13a40d470bb454b1",
+            "json_path": [
+              "65",
+              "100612"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "160475ec297ca8fdea36bdebfff804502c2a61f175547f37b6ed1c7a77dcfad4",
+            "source_text": "让梦想成真吧！",
+            "decision": "revise",
+            "original_target": "Hãy biến ước mơ thành thật!",
+            "candidate_target": "Yume wo Kakeru!",
+            "reason": "Exact named song metadata ユメヲカケル！, official Lantis ANIMATION DERBY Season2 vol1, preserve Romanized identity rather than literal wish.",
+            "original_target_sha256": "be9b358cc61171e5c7728540d875f29d407dc18e605bf2f5e9ab04d09326fa1a",
+            "candidate_target_sha256": "797044d0ae1562d26bd18f541367d5202f7d00ec210ac1b74684ec38f7f02900"
+          },
+          {
+            "entry_index": 77,
+            "uid": "zhcn:510c3ca4114876455dfe31ba",
+            "json_path": [
+              "65",
+              "100613"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "12da0d82e2e76ccc44321e43a2b0cbf97861cdab4f6912548392ce48a46e70f0",
+            "source_text": "梦想的三连冠",
+            "decision": "keep",
+            "original_target": "Cú ăn ba trong mơ",
+            "candidate_target": "Cú ăn ba trong mơ",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "e72813bea90971dcc1b1834a33892c2c4e64d7350259d22dbc49f1c1e94840ea",
+            "candidate_target_sha256": "e72813bea90971dcc1b1834a33892c2c4e64d7350259d22dbc49f1c1e94840ea"
+          },
+          {
+            "entry_index": 78,
+            "uid": "zhcn:3a70016ea0e7270eea26c06c",
+            "json_path": [
+              "65",
+              "100614"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9c4a0093cc7f36abebfef2b5bc47ed65c8f9918ee3b084cd8c63f9f60698a18e",
+            "source_text": "泪水闪耀着迎接明天！",
+            "decision": "revise",
+            "original_target": "Lệ lấp lánh đón ngày mai!",
+            "candidate_target": "Namida Hikatte Ashita ni Nare!",
+            "reason": "Exact prior approved Romanized name Namida Hikatte Ashita ni Nare! and official Lantis WINNING LIVE02 title; metadata only.",
+            "original_target_sha256": "beaaa3188c7dc52bdcff35b263179b59507a7e6fb50070fb9753eba7e6e8aaf8",
+            "candidate_target_sha256": "fb7a87a57d1da94fb65f5a0632f75ba7926a110e6c39049091bfee4788d97e43"
+          },
+          {
+            "entry_index": 79,
+            "uid": "zhcn:746e3fd1be48e026c68fc4b1",
+            "json_path": [
+              "65",
+              "100616"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "037f0479b84750ba248b0e435cb1d700a847e63a5b09144e897061635d739b77",
+            "source_text": "BLAZE",
+            "decision": "keep",
+            "original_target": "BLAZE",
+            "candidate_target": "BLAZE",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "037f0479b84750ba248b0e435cb1d700a847e63a5b09144e897061635d739b77",
+            "candidate_target_sha256": "037f0479b84750ba248b0e435cb1d700a847e63a5b09144e897061635d739b77"
+          }
+        ]
+      }
+    }
+  ]
+}
