@@ -1,0 +1,1366 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-5bc569260bc5-b5c0bcb3bd-89fcb93c01",
+  "batch_id": "tr-p3-67f8551f7780-5bc569260bc5-b5c0bcb3bd-89fcb93c01-b0081",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:c97444e3eebe65833f620db0",
+      "source_batch": 132,
+      "entry_index": 33,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20003"
+      ],
+      "key": null,
+      "source_text": "「必得★2以上赛马娘抽奖券第１R」专用奖池",
+      "source_fingerprint": "1b58e703f6abf0fb424433bb29230aabe07538e69d4bb8c5c837b9669dec1dcf",
+      "current_text": "Gacha dành riêng cho 「Vé Gacha đảm bảo Mã Nương ★2 trở lên - R1」",
+      "current_fingerprint": "0a226db0872a152f3fc176d08f07a2165fc8d00666ae596c687566da6de45ca7",
+      "risk_flags": [
+        "very_long_target",
+        "locked_term_mismatch",
+        "community_term"
+      ],
+      "risk_score": 13,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6bb3f85ddf6189a1968568b3fe1319fd5e0e429208f04db4387099f418ffa010"
+    },
+    {
+      "uid": "zhcn:6b0c62514b970dce6c0a4a07",
+      "source_batch": 132,
+      "entry_index": 34,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20004"
+      ],
+      "key": null,
+      "source_text": "「必得SR以上支援卡抽奖券第１R」专用奖池",
+      "source_fingerprint": "6a16c50b8ab820534a911341fc9075345a3ab080ea267d897f6322cdefaa8d2e",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Support Card SR trở lên - R1」",
+      "current_fingerprint": "9aaae20c567c85038f6fd10679aaaac4511d54fa810ccc9344378ab90a96d1a2",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:33e35dbc7406da890b17ce0f",
+      "source_batch": 132,
+      "entry_index": 35,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20005"
+      ],
+      "key": null,
+      "source_text": "「必得★3赛马娘抽奖券第２R」专用奖池",
+      "source_fingerprint": "290d58f8ad258a1aa79e5bbc919d26d03cc5ea920a882f0eb557cd0711ed5110",
+      "current_text": "Gacha dành riêng cho 「Vé Gacha đảm bảo Mã Nương ★3 - R2」",
+      "current_fingerprint": "8b5abf96d2ed7274307becd80c2891620de07c837cbe198d6bc069044b0b75d1",
+      "risk_flags": [
+        "locked_term_mismatch",
+        "community_term"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6bb3f85ddf6189a1968568b3fe1319fd5e0e429208f04db4387099f418ffa010"
+    },
+    {
+      "uid": "zhcn:9490cdef668edcfa8e8a62bb",
+      "source_batch": 132,
+      "entry_index": 36,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20006"
+      ],
+      "key": null,
+      "source_text": "「必得SSR支援卡抽奖券第２R」专用奖池",
+      "source_fingerprint": "4b906ac17d9970671ffff4a28357587963eb329ce16beb6866f7456dadb45555",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Support Card SSR - R2」",
+      "current_fingerprint": "1f6879bc240d1ae009b8fc06da0a3883ca721c81cefd9c400ec84d4497b2c1f6",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:029287ba95ee3bb707ac351f",
+      "source_batch": 132,
+      "entry_index": 37,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20007"
+      ],
+      "key": null,
+      "source_text": "「必得★2以上赛马娘抽奖券第２R」专用奖池",
+      "source_fingerprint": "86c190e5b9cb7534024fddabab43b6221a1c3591d3c1c0428ec19b9ffa7233cf",
+      "current_text": "Gacha dành riêng cho 「Vé Gacha đảm bảo Mã Nương ★2 trở lên - R2」",
+      "current_fingerprint": "1dae66954b160d801101e8cf887fda899c198e6f8ecd046b53fc5f4601afd7f9",
+      "risk_flags": [
+        "very_long_target",
+        "locked_term_mismatch",
+        "community_term"
+      ],
+      "risk_score": 13,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6bb3f85ddf6189a1968568b3fe1319fd5e0e429208f04db4387099f418ffa010"
+    },
+    {
+      "uid": "zhcn:3b07fdf15d6c769315fe2382",
+      "source_batch": 132,
+      "entry_index": 38,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20008"
+      ],
+      "key": null,
+      "source_text": "「必得SR以上支援卡抽奖券第２R」专用奖池",
+      "source_fingerprint": "8c09009705495c01b990af6bec5e6d2cfa0afa82ad7a5dc9f33bc32bdc88eb9f",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Support Card SR trở lên - R2」",
+      "current_fingerprint": "ac837b882a9f2822b19526d27605f2264517a9dfbe96ce98c8d07477789453d2",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:41a500c42b1d64dfd84365ff",
+      "source_batch": 132,
+      "entry_index": 39,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20009"
+      ],
+      "key": null,
+      "source_text": "「必得★3赛马娘抽奖券第３R」专用奖池",
+      "source_fingerprint": "e73902b1e1893334bdaf07ed92600493ed8fbad36076bc3a78c51e1a3d15504a",
+      "current_text": "Gacha dành riêng cho 「Vé Gacha đảm bảo Mã Nương ★3 - R3」",
+      "current_fingerprint": "c7c525c7b07808da3c0fde62c012557a33a8b2b22e3d50c760ace05407a9437a",
+      "risk_flags": [
+        "locked_term_mismatch",
+        "community_term"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6bb3f85ddf6189a1968568b3fe1319fd5e0e429208f04db4387099f418ffa010"
+    },
+    {
+      "uid": "zhcn:540bf3de0dfd2aa4efe92c14",
+      "source_batch": 132,
+      "entry_index": 40,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20010"
+      ],
+      "key": null,
+      "source_text": "「必得SSR支援卡抽奖券第３R」专用奖池",
+      "source_fingerprint": "a6600a0c6d3d8a4f6490ef1bae8c1a2f8710753396b65d7faf8aab7205b02b11",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Support Card SSR - R3」",
+      "current_fingerprint": "dadae7cec8ecc01064eeb843e18356fcab8027d64a89b57f3c97827dc639449c",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:1ad17da9cd1d015bab437be8",
+      "source_batch": 132,
+      "entry_index": 41,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20011"
+      ],
+      "key": null,
+      "source_text": "「必得★2以上赛马娘抽奖券第３R」专用奖池",
+      "source_fingerprint": "687926d115a2d9a7a983fca677244bf8e82b7fd51635a6bac6a7908a59d7bd2a",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Mã Nương ★2 trở lên - R3」",
+      "current_fingerprint": "496831c52131041f917c1d10595ef8d2c2e574b1457fa8099611f8be77c4987f",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6bb3f85ddf6189a1968568b3fe1319fd5e0e429208f04db4387099f418ffa010"
+    },
+    {
+      "uid": "zhcn:69ca13a29af938b01c8de441",
+      "source_batch": 132,
+      "entry_index": 42,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20012"
+      ],
+      "key": null,
+      "source_text": "「必得SR以上支援卡抽奖券第３R」专用奖池",
+      "source_fingerprint": "6b38f169203c5512ca4c37e4eaf4f2347f667f549121d9cfd98eae1e661ca5b0",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Support Card SR trở lên - R3」",
+      "current_fingerprint": "7eed3da155c1f460cc681acbc72fd5a0a332c4cf6e703a18a7056356c8785440",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:fd44dc7d927cc297585e5140",
+      "source_batch": 132,
+      "entry_index": 44,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20014"
+      ],
+      "key": null,
+      "source_text": "「必得★3赛马娘抽奖券第４R」专用奖池",
+      "source_fingerprint": "eeb907d04739f4abd1a762cd862425623e71a106914b1e93b63ae610a4ea8a57",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Mã Nương ★3 - R4」",
+      "current_fingerprint": "18d5670a4607f4232fbba8e5f8c3c21bb1e8f868be39708142eb648f3a147e6a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6bb3f85ddf6189a1968568b3fe1319fd5e0e429208f04db4387099f418ffa010"
+    },
+    {
+      "uid": "zhcn:b9ef8cf684d3466ca62b9b0b",
+      "source_batch": 132,
+      "entry_index": 45,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20015"
+      ],
+      "key": null,
+      "source_text": "「必得SSR支援卡抽奖券第４R」专用奖池",
+      "source_fingerprint": "514696a650f1bddde78c304b75e810b036125b55ad0094837f48b62ba81ad32f",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Support Card SSR - R4」",
+      "current_fingerprint": "c84eebc03ace5928de7223b5acdb987e22ff851664368269a59223ae815015e8",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:6e7c13d5de58f9e54e078e07",
+      "source_batch": 132,
+      "entry_index": 46,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20016"
+      ],
+      "key": null,
+      "source_text": "「必得★2以上赛马娘抽奖券第４R」专用奖池",
+      "source_fingerprint": "6541498f1d1e1f37c42c30bfaec71e43172fb0bbf5148c38c2c864ff46872cea",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Mã Nương ★2 trở lên - R4」",
+      "current_fingerprint": "1b92a8b97d32c389507cffc0c4a3b4a4dcd1f5d0f313c9d09f33311b78958214",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6bb3f85ddf6189a1968568b3fe1319fd5e0e429208f04db4387099f418ffa010"
+    },
+    {
+      "uid": "zhcn:693193da44db80f47864960e",
+      "source_batch": 132,
+      "entry_index": 47,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "20017"
+      ],
+      "key": null,
+      "source_text": "「必得SR以上支援卡抽奖券第４R」专用奖池",
+      "source_fingerprint": "c051fd483349219f3f68c2f6177753b9c682e49fed3e51b16b4007bd756f2219",
+      "current_text": "Chiêu mộ dành riêng cho 「Vé Gacha đảm bảo Support Card SR trở lên - R4」",
+      "current_fingerprint": "3cd7d5ab06a9284de6bc8c5d56b3a72f3e7cf72b854942ec6d48b77779448a71",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:cb65a905640563c47234ac46",
+      "source_batch": 132,
+      "entry_index": 52,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "30003"
+      ],
+      "key": null,
+      "source_text": "「10次抽奖！」必得1张SR以上支援卡！",
+      "source_fingerprint": "260aaec01472c815d3cfc2893752e623b8a5dbae9fd3276f1123c44d1e0900c7",
+      "current_text": "「Gacha 10 lần!」Đảm bảo 1 Support Card SR trở lên!",
+      "current_fingerprint": "d4deca31112dfd617c10a5df78518653c35cc2062134673bb883c1c98f84aec4",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:35f156df4655a57b84db5409",
+      "source_batch": 132,
+      "entry_index": 54,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "30005"
+      ],
+      "key": null,
+      "source_text": "Pick Up支援卡的出现率限时提升！",
+      "source_fingerprint": "c5f3b16b52599ee8b0a85b45c56cf287e3e2fa997ecf073e065536f1696545b7",
+      "current_text": "Tỷ lệ xuất hiện của Support Card Pick Up tăng trong thời gian giới hạn!",
+      "current_fingerprint": "b80ad53144f4b4b23f20a97ce593e50ccaed057a1f11530930d62f6a1c7b06fb",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:867cc5bc7880879e894a1d97",
+      "source_batch": 132,
+      "entry_index": 56,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "30007"
+      ],
+      "key": null,
+      "source_text": "Pick Up支援卡的出现率限时提升！",
+      "source_fingerprint": "c5f3b16b52599ee8b0a85b45c56cf287e3e2fa997ecf073e065536f1696545b7",
+      "current_text": "Tỷ lệ xuất hiện của Support Card Pick Up tăng trong thời gian giới hạn!",
+      "current_fingerprint": "b80ad53144f4b4b23f20a97ce593e50ccaed057a1f11530930d62f6a1c7b06fb",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:772b4d34c3b5241aa763ba1a",
+      "source_batch": 132,
+      "entry_index": 58,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "30009"
+      ],
+      "key": null,
+      "source_text": "Pick Up支援卡的出现率限时提升！",
+      "source_fingerprint": "c5f3b16b52599ee8b0a85b45c56cf287e3e2fa997ecf073e065536f1696545b7",
+      "current_text": "Tỷ lệ xuất hiện của Support Card Pick Up tăng trong thời gian giới hạn!",
+      "current_fingerprint": "b80ad53144f4b4b23f20a97ce593e50ccaed057a1f11530930d62f6a1c7b06fb",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:ebb1f155c1418a154344237d",
+      "source_batch": 132,
+      "entry_index": 60,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "30011"
+      ],
+      "key": null,
+      "source_text": "Pick Up支援卡的出现率限时提升！",
+      "source_fingerprint": "c5f3b16b52599ee8b0a85b45c56cf287e3e2fa997ecf073e065536f1696545b7",
+      "current_text": "Tỷ lệ xuất hiện của Support Card Pick Up tăng trong thời gian giới hạn!",
+      "current_fingerprint": "b80ad53144f4b4b23f20a97ce593e50ccaed057a1f11530930d62f6a1c7b06fb",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:e434617030970afc1a0914a4",
+      "source_batch": 132,
+      "entry_index": 62,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "13",
+        "30013"
+      ],
+      "key": null,
+      "source_text": "Pick Up支援卡的出现率限时提升！",
+      "source_fingerprint": "c5f3b16b52599ee8b0a85b45c56cf287e3e2fa997ecf073e065536f1696545b7",
+      "current_text": "Tỷ lệ xuất hiện của Support Card Pick Up tăng trong thời gian giới hạn!",
+      "current_fingerprint": "b80ad53144f4b4b23f20a97ce593e50ccaed057a1f11530930d62f6a1c7b06fb",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    }
+  ]
+}

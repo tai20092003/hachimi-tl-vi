@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-5bc569260bc5-b5c0bcb3bd-89fcb93c01",
+  "batch_id": "tr-p3-67f8551f7780-5bc569260bc5-b5c0bcb3bd-89fcb93c01-b0150",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:95e7ef6a4c1204a21b9c7281",
+      "source_batch": 221,
+      "entry_index": 32,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "163",
+        "9043"
+      ],
+      "key": null,
+      "source_text": "我是佐岳五月！欧洲比赛的分析\\n就交给我吧。制霸『凯旋门赏』这个\\n前所未有的梦想，就请同我一起去实现吧！",
+      "source_fingerprint": "3b5794249e7626292863f1a828178f6de642159e79a6f45f9be3a69c105ef4dd",
+      "current_text": "Tôi là Satake Mei! Việc phân tích các cuộc đua châu Âu\\ncứ giao cho tôi. Giấc mơ chưa từng có là chinh phục\\n『Prix de l'Arc de Triomphe』, hãy cùng tôi biến nó thành hiện thực!",
+      "current_fingerprint": "c199f334703e4cacfb6241de2cd1bea44dcf12f4dae019c2f68c04543bdb2174",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "race.prix_arc_de_triomphe.text_data_reference",
+          "preferred": "Prix de l'Arc de Triomphe",
+          "accepted": [
+            "Prix de l'Arc de Triomphe"
+          ],
+          "forbidden": [
+            "Khải Hoàn Môn",
+            "Khải hoàn môn"
+          ],
+          "matched_aliases": [
+            "凯旋门赏"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "凯旋门赏 is the established Prix de l'Arc de Triomphe race identity. The exact race-name alias is safe in text_data references, including category 130, while source-path scoping prevents unrelated localize_dict matching."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "78d396a674cb63bca009b3b4986b676576690d7ad0476f75bb4464e77d20875c"
+    },
+    {
+      "uid": "zhcn:3f342e52b70003dc13256af8",
+      "source_batch": 221,
+      "entry_index": 34,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "163",
+        "9046"
+      ],
+      "key": null,
+      "source_text": "圣烈特。\\n作为首位获得“三荣冠”之人\\n向尔等授予智慧与祝福",
+      "source_fingerprint": "6d2acdf0559e494eb0be43337d6590c34ee290933f9eff84bdc77f1db5f065d7",
+      "current_text": "Saint Lite.\\nLà người đầu tiên giành được 『Triple Crown』,\\nta ban cho các con trí tuệ và phúc lành.",
+      "current_fingerprint": "821cc8a474921bdde069f36e23990fdc4d3c05d0347fc58d2ca3533f2ea86693",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "character.saint_lite",
+          "target_vi": "Saint Lite",
+          "matched_aliases": [
+            "圣烈特"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "54070911274c58bf0b3f92186469aa2ae12403486fc15de44e09ba32a76de1ea"
+    },
+    {
+      "uid": "zhcn:3ae920b5f28f440a4102ddba",
+      "source_batch": 222,
+      "entry_index": 41,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "164",
+        "1084"
+      ],
+      "key": null,
+      "source_text": "神话、哲学、Vu行的发音、业余木工",
+      "source_fingerprint": "c8d713a79a6b51733cc4271d133915b452de31732b1dd32473fb0b6393094dc4",
+      "current_text": "Thần thoại, triết học, phát âm các âm V, làm đồ gỗ DIY",
+      "current_fingerprint": "e43a70bef77455bce973db5b359192a7d3aae79ed24f9620616e2304bfa181ac",
+      "risk_flags": [
+        "very_long_target",
+        "source_bridge_term"
+      ],
+      "risk_score": 6,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.c8d713a79a6b",
+          "target_vi": "Thần thoại, triết học, phát âm các âm V, làm đồ gỗ DIY",
+          "matched_aliases": [
+            "神话、哲学、Vu行的发音、业余木工"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "source_bridge.tanino_gimlet.v_row_profile",
+          "preferred": "Thần thoại, triết học, phát âm các âm V, làm đồ gỗ DIY",
+          "accepted": [
+            "Thần thoại, triết học, phát âm các âm V, làm đồ gỗ DIY"
+          ],
+          "forbidden": [
+            "Thần thoại, triết học, phát âm hàng Vu, nghề mộc nghiệp dư"
+          ],
+          "matched_aliases": [
+            "神话、哲学、Vu行的发音、业余木工"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [],
+          "note": ""
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "e39cc4680bdbda69d9b47ecf4354042e3a8c5e67ddc3851803277be2a3c3853d"
+    },
+    {
+      "uid": "zhcn:1fbdb6d41f8ec0cfe20a1f8a",
+      "source_batch": 224,
+      "entry_index": 63,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "165",
+        "1143"
+      ],
+      "key": null,
+      "source_text": "解智力扣",
+      "source_fingerprint": "1124b1c9f967f611e074e991da5113c4071d683437b1037440ec83fa7b3376b9",
+      "current_text": "Giải vòng khóa trí tuệ",
+      "current_fingerprint": "58b3f27447ef86a1621d891ccadc374e9461a7ec36b3406799daac06149d3c8e",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a320c8ec87f8a19ecbd61492",
+      "source_batch": 225,
+      "entry_index": 0,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "166",
+        "1016"
+      ],
+      "key": null,
+      "source_text": "听到比赛前的号角声就会热血沸腾",
+      "source_fingerprint": "8ee5bfa69d2edbdea1ef1b4ef02d39f98c1f960f232df04d129e95342005c4bc",
+      "current_text": "Nghe tiếng kèn hiệu trước cuộc đua là máu nóng lại sục sôi",
+      "current_fingerprint": "c80238f942a4eb2330185bd12ab5928d653f4e6392701cca06c62467470f4b9e",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:efb71d1d73f5704bec15faec",
+      "source_batch": 225,
+      "entry_index": 23,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "166",
+        "1039"
+      ],
+      "key": null,
+      "source_text": "自认为拥有在赛马娘中最适合皇冠的耳朵",
+      "source_fingerprint": "ead5a51e33acb7818cf569de7ddc92480e1aa5ce2014acacef258331138ef77a",
+      "current_text": "Tự nhận mình có đôi tai hợp với vương miện nhất trong số các Mã Nương",
+      "current_fingerprint": "14a9a36cfb4c2d428aa6d496d03c45375556aadc2e7be5c4f54baf03b93de20a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "060adc3bda6e59e88f460b79219b60cf73a602f66a197823755b8e8b8e919042"
+    },
+    {
+      "uid": "zhcn:bceb2dc4e1fc548af1bd433d",
+      "source_batch": 226,
+      "entry_index": 6,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "166",
+        "1104"
+      ],
+      "key": null,
+      "source_text": "换衣服时最后带上耳罩，充满了干劲",
+      "source_fingerprint": "1764e1efc6ea2d9f49e3ee9f0b5ede0c1ee9fdd4324270926c569ff05c1fa10a",
+      "current_text": "Khi thay đồ, đeo bịt tai sau cùng là thấy Mood lên hẳn",
+      "current_fingerprint": "7c900382cc12ed60068525cd02eb79187ba1109cdba976ec0c4ea3989f266d4d",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:4e9bab369ea906c1fcc44cd8",
+      "source_batch": 226,
+      "entry_index": 63,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "167",
+        "1026"
+      ],
+      "key": null,
+      "source_text": "有着能够依靠尾巴来支撑自己的力量……据说",
+      "source_fingerprint": "f09b97728c3c3f3deaa47df12a4d523acec6dd53874cedfbbb8f20990ab3be3c",
+      "current_text": "Nghe nói có sức mạnh đủ để dùng đuôi chống đỡ cả cơ thể……",
+      "current_fingerprint": "de4c347f0b04724d4de5c512fb25203df0a09b0b416f76f88543407992a411a1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:94c4d8986397fe8d462dc682",
+      "source_batch": 227,
+      "entry_index": 27,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "167",
+        "1070"
+      ],
+      "key": null,
+      "source_text": "有焦躁时就会缩起来的习惯",
+      "source_fingerprint": "eb7bec3329627182cb0f2c199cbb56dc96554803379a474dc8af240869531193",
+      "current_text": "Có thói quen co đuôi lại khi sốt ruột",
+      "current_fingerprint": "3610f2a940ea822dc95de9e89ec748b7645694d322893f47cba976258d872aa0",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:fea13bb73c7ae2d305747849",
+      "source_batch": 230,
+      "entry_index": 15,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "169",
+        "1032"
+      ],
+      "key": null,
+      "source_text": "自己是在赛马娘界声名显赫的家族中的特立独行者",
+      "source_fingerprint": "426b176097b9dd976b4f6687e97c0388dd13a97c4b59314875053eea20b453ce",
+      "current_text": "Là người khác biệt trong một gia tộc lừng danh của giới Uma Musume",
+      "current_fingerprint": "fbabd43b7c33b6b674558bfd10627749e70aeeb8c34c9c158adf92a9783eea29",
+      "risk_flags": [
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 16,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "060adc3bda6e59e88f460b79219b60cf73a602f66a197823755b8e8b8e919042"
+    },
+    {
+      "uid": "zhcn:b1a8dc0bc1a1899a218c1531",
+      "source_batch": 230,
+      "entry_index": 50,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "169",
+        "1067"
+      ],
+      "key": null,
+      "source_text": "父亲是知名的绅士，也是赛马娘界里的慈善家",
+      "source_fingerprint": "4a8fdcf6c9c749ff9e81908286b3d5c0180b9573cbfba9a5a68c60b836391733",
+      "current_text": "Bố là một quý ông nổi tiếng, đồng thời là nhà từ thiện trong giới Uma Musume",
+      "current_fingerprint": "7948de46575b9d9240abb7779a4b37bbd7c6ea64f2189ada50edf366fb5018ce",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 19,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "060adc3bda6e59e88f460b79219b60cf73a602f66a197823755b8e8b8e919042"
+    },
+    {
+      "uid": "zhcn:15533ade4b3a26ff5a8d5650",
+      "source_batch": 230,
+      "entry_index": 78,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "169",
+        "1096"
+      ],
+      "key": null,
+      "source_text": "父亲在家时也会用战鼓给女儿的比赛加油",
+      "source_fingerprint": "9a4e0562d66cedd2a1d351a6f0741c12ba9f4513099e0dcb0151f638b6d3b46c",
+      "current_text": "Ngay cả khi ở nhà, bố cũng dùng trống trận để cổ vũ các cuộc đua của con gái",
+      "current_fingerprint": "b3b69cc29cb72c85076436e33d46c0aa7d2ec983cdb52dbf2c89d226ac90fc39",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:2e90f87cb604eca48716feb4",
+      "source_batch": 231,
+      "entry_index": 39,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "17",
+        "1004"
+      ],
+      "key": null,
+      "source_text": "作词：磯谷佳江\\n作曲：ヤナガワタカオ 编曲：睦月周平\\n译：SinonJZH（萌娘百科）",
+      "source_fingerprint": "605f80904af67d53bb38019a17bb5d971e04d6a8c72c709c0a4b726f53ec2e0b",
+      "current_text": "Lời: 磯谷佳江\\nSáng tác: ヤナガワタカオ  Phối khí: 睦月周平\\nDịch: SinonJZH（萌娘百科）",
+      "current_fingerprint": "c1f7e4d351b65ff37722f7a208794cec6857f21e02aaaf8c69dde66c5c3e674a",
+      "risk_flags": [
+        "cjk_in_target",
+        "locked_term_mismatch",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 32,
+      "locked_terms": [
+        {
+          "id": "proper_name.takao_yanagawa",
+          "target_vi": "Takao Yanagawa",
+          "matched_aliases": [
+            "ヤナガワタカオ"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "proper_name.yoshie_isogai",
+          "preferred": "Yoshie Isogai",
+          "accepted": [
+            "Yoshie Isogai"
+          ],
+          "forbidden": [
+            "磯谷佳江"
+          ],
+          "matched_aliases": [
+            "磯谷佳江"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "The lyricist's own profile identifies 磯谷佳江 as Yoshie Isogai; Uta-Net independently uses the same Latin spelling. Use Yoshie Isogai for Vietnamese release creator credits."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "274a7346d87a5d2a10364337e44602be10593e65a202435d8d18567ee89a71a7"
+    },
+    {
+      "uid": "zhcn:1052a337eb7583b679599913",
+      "source_batch": 231,
+      "entry_index": 42,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "17",
+        "1007"
+      ],
+      "key": null,
+      "source_text": "作词：矶谷佳江 作曲：内田哲也 (Cygames)\\n编曲：内田哲也 (Cygames)・滝泽俊辅 (TRYTONELABO)\\n译：南千和（Bilibili）",
+      "source_fingerprint": "fdc267245f9cbf6532c1bd34bdf4129dcce5f332e31139f3add0cacf5af24dbe",
+      "current_text": "Lời: 矶谷佳江  Sáng tác: 内田哲也 (Cygames)\\nPhối khí: 内田哲也 (Cygames)・滝泽俊辅 (TRYTONELABO)\\nDịch: 南千和（Bilibili）",
+      "current_fingerprint": "8e15f29e30cb6e4a3cba4fe4d2cae78375dc444b4099ccdc54f8d90888406a00",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 24,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "proper_name.tetsuya_uchida.credit17",
+          "preferred": "Tetsuya Uchida",
+          "accepted": [
+            "Tetsuya Uchida"
+          ],
+          "forbidden": [
+            "内田哲也"
+          ],
+          "matched_aliases": [
+            "内田哲也"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Verified creator identity: WINNING LIVE 11 / DRAMATIC JOURNEY, composer; official evidence https://www.youtube.com/watch?v=ysr6DfdDfds"
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "7918ffde5d6306dd1487e026cca673003af44e8d2b4ed9099f938e050934ab0e"
+    },
+    {
+      "uid": "zhcn:3a601f5cc3829edcab340a44",
+      "source_batch": 231,
+      "entry_index": 46,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "17",
+        "1012"
+      ],
+      "key": null,
+      "source_text": "作词：真崎エリカ\\n作曲：桑原聖 (Arte Refact) 编曲：酒井拓也 (Arte Refact)\\n译：雪村あおいaoi（Bilibili）",
+      "source_fingerprint": "1d63b0abc4f70adedbad9ebca5376aa17e399d05fd2f00251860ccc5c2a40c71",
+      "current_text": "Lời: Erica Masaki\\nSáng tác: 桑原聖 (Arte Refact)  Phối khí: 酒井拓也 (Arte Refact)\\nDịch: 雪村あおいaoi（Bilibili）",
+      "current_fingerprint": "092ba6d066ff31bdde2e6b07969dfad80901ba53be080e4a5051f9651dd394f5",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 24,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "proper_name.erica_masaki.credit17",
+          "preferred": "Erica Masaki",
+          "accepted": [
+            "Erica Masaki"
+          ],
+          "forbidden": [
+            "真崎エリカ"
+          ],
+          "matched_aliases": [
+            "真崎エリカ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Creator/staff credits in Vietnamese release text require a verified Latin/Roman spelling. Independent music-credit catalog evidence consistently identifies Japanese lyricist 真崎エリカ as Erica Masaki. Scope this mapping to text_data category 17 credits so unrelated text cannot inherit a person-name replacement merely from a matching substring."
+        },
+        {
+          "id": "proper_name.satoru_kuwabara",
+          "preferred": "Satoru Kuwabara",
+          "accepted": [
+            "Satoru Kuwabara"
+          ],
+          "forbidden": [
+            "桑原聖"
+          ],
+          "matched_aliases": [
+            "桑原聖"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Arte Refact's official creator profile identifies 桑原 聖 as SATORU KUWABARA. Use the official company's Latin spelling Satoru Kuwabara for Vietnamese release credits."
+        },
+        {
+          "id": "proper_name.takuya_sakai",
+          "preferred": "Takuya Sakai",
+          "accepted": [
+            "Takuya Sakai"
+          ],
+          "forbidden": [
+            "酒井拓也"
+          ],
+          "matched_aliases": [
+            "酒井拓也"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Arte Refact's official creator profile identifies 酒井拓也 as TAKUYA SAKAI. Use the official creator/company Latin spelling Takuya Sakai for Vietnamese release credits."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "7cb6bb3a9fe69c9b151f2c0e7fd4eac166f288f2a0134f88873266861671ddf6"
+    },
+    {
+      "uid": "zhcn:1681e1255baf51590fc2eb44",
+      "source_batch": 231,
+      "entry_index": 51,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "17",
+        "1025"
+      ],
+      "key": null,
+      "source_text": "作词・作曲・编曲：永井正道\\n译：南千和（Bilibili）",
+      "source_fingerprint": "4beeb8e937bdd3a79ec92565e9d36fab0394de34b9a3b4e58d7791dfacb13eeb",
+      "current_text": "Lời ・ Sáng tác ・ Phối khí: Masamichi Nagai\\nDịch: 南千和（Bilibili）",
+      "current_fingerprint": "1a0338188ad2fdb24a9e8c949658866dde65dff6242e992031d47f1ed7855e67",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "proper_name.masamichi_nagai",
+          "preferred": "Masamichi Nagai",
+          "accepted": [
+            "Masamichi Nagai"
+          ],
+          "forbidden": [
+            "永井正道"
+          ],
+          "matched_aliases": [
+            "永井正道"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "POPHOLIC's creator profile identifies 永井正道 as Masamichi Nagai and explicitly lists Umamusume: Pretty Derby / はじまりのSignal among his works. MusicBrainz independently credits 永井正道 (Masamichi Nagai) on WINNING LIVE 01. Treat the full creator name as a proper name; the separate Skill 正道 rule already excludes this full string, so the two concepts remain disjoint."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "9320bed03251b380212a99c1a00c0f70088a24b810a8cf2c79d0bd11a6879a21"
+    },
+    {
+      "uid": "zhcn:2bcb065e42b311cb80e29eda",
+      "source_batch": 231,
+      "entry_index": 56,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "17",
+        "1030"
+      ],
+      "key": null,
+      "source_text": "作词：真崎エリカ\\n作曲：原田篤 (Arte Refact) 编曲：脇眞富 (Arte Refact)\\n译：Suzuka Sairensu（萌娘百科）",
+      "source_fingerprint": "ba51519d41a57cbe526bce6912f6a252a8c922b483dedc6fbac489d18488c1c3",
+      "current_text": "Lời: Erica Masaki\\nSáng tác: 原田篤 (Arte Refact)  Phối khí: 脇眞富 (Arte Refact)\\nDịch: Suzuka Sairensu（萌娘百科）",
+      "current_fingerprint": "72a61652703a2f49604af1be06915228402a7afe691ceeca13ff8a1ea22e6bb1",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 24,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "proper_name.erica_masaki.credit17",
+          "preferred": "Erica Masaki",
+          "accepted": [
+            "Erica Masaki"
+          ],
+          "forbidden": [
+            "真崎エリカ"
+          ],
+          "matched_aliases": [
+            "真崎エリカ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Creator/staff credits in Vietnamese release text require a verified Latin/Roman spelling. Independent music-credit catalog evidence consistently identifies Japanese lyricist 真崎エリカ as Erica Masaki. Scope this mapping to text_data category 17 credits so unrelated text cannot inherit a person-name replacement merely from a matching substring."
+        },
+        {
+          "id": "proper_name.atsushi_harada.credit17",
+          "preferred": "Atsushi Harada",
+          "accepted": [
+            "Atsushi Harada"
+          ],
+          "forbidden": [
+            "原田篤"
+          ],
+          "matched_aliases": [
+            "原田篤"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Verified creator identity: ANIMATION DERBY Season 2 vol.3 / Negai no Katachi, composer/lyricist; official evidence https://www.youtube.com/watch?v=xVHBTM754Iw"
+        },
+        {
+          "id": "proper_name.masatomi_waki.credit17",
+          "preferred": "Masatomi Waki",
+          "accepted": [
+            "Masatomi Waki"
+          ],
+          "forbidden": [
+            "脇眞富"
+          ],
+          "matched_aliases": [
+            "脇眞富"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Verified creator identity: ANIMATION DERBY Season 2 vol.3 / Negai no Katachi, arranger; official evidence https://www.youtube.com/watch?v=xVHBTM754Iw"
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "9eac5904402b87b89b3d846cf5e657efb324a763897e64b3d24a4c204f47cda4"
+    },
+    {
+      "uid": "zhcn:85394995a1529316a07266fd",
+      "source_batch": 231,
+      "entry_index": 60,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "17",
+        "1034"
+      ],
+      "key": null,
+      "source_text": "作词：corochi\\n作曲・编曲：内田哲也 (Cygames)\\n译：南千和（Bilibili）",
+      "source_fingerprint": "1281c89a09f809295eb19696e1039fb5aed289eebba3eec44e3595d0fc0e6db7",
+      "current_text": "Lời: corochi\\nSáng tác ・ Phối khí: 内田哲也 (Cygames)\\nDịch: 南千和（Bilibili）",
+      "current_fingerprint": "ae5968fda941bc13e89ec9e4e92fd8e4b4c3ad7aeb9e35cc9a4131816369b323",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 24,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "proper_name.tetsuya_uchida.credit17",
+          "preferred": "Tetsuya Uchida",
+          "accepted": [
+            "Tetsuya Uchida"
+          ],
+          "forbidden": [
+            "内田哲也"
+          ],
+          "matched_aliases": [
+            "内田哲也"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Verified creator identity: WINNING LIVE 11 / DRAMATIC JOURNEY, composer; official evidence https://www.youtube.com/watch?v=ysr6DfdDfds"
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "7918ffde5d6306dd1487e026cca673003af44e8d2b4ed9099f938e050934ab0e"
+    },
+    {
+      "uid": "zhcn:3396bd18c3941a907b78e5c0",
+      "source_batch": 231,
+      "entry_index": 67,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "17",
+        "1043"
+      ],
+      "key": null,
+      "source_text": "作词：真崎エリカ\\n作曲：本多友紀 (Arte Refact)\\n编曲：河合泰志 (Arte Refact)",
+      "source_fingerprint": "7e24c17c7058e259da74e99bb7de70ae055c69bd1c476d935cbdf119c8ddae0c",
+      "current_text": "Lời: Erica Masaki\\nSáng tác: 本多友紀 (Arte Refact)\\nPhối khí: 河合泰志 (Arte Refact)",
+      "current_fingerprint": "0284a65c0e1275778181d93417c79428cc4044333acd6928bb91d84dee0ff05d",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 24,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "proper_name.erica_masaki.credit17",
+          "preferred": "Erica Masaki",
+          "accepted": [
+            "Erica Masaki"
+          ],
+          "forbidden": [
+            "真崎エリカ"
+          ],
+          "matched_aliases": [
+            "真崎エリカ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Creator/staff credits in Vietnamese release text require a verified Latin/Roman spelling. Independent music-credit catalog evidence consistently identifies Japanese lyricist 真崎エリカ as Erica Masaki. Scope this mapping to text_data category 17 credits so unrelated text cannot inherit a person-name replacement merely from a matching substring."
+        },
+        {
+          "id": "proper_name.yuki_honda.credit17",
+          "preferred": "Yuki Honda",
+          "accepted": [
+            "Yuki Honda"
+          ],
+          "forbidden": [
+            "本多友紀"
+          ],
+          "matched_aliases": [
+            "本多友紀"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Verified creator identity: Umayuru album / Eien no Shikisai, composer; cross-check Japanese task and source; official evidence https://www.youtube.com/watch?v=l4twV79zP5s"
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b1c45634372a73e878ac9b342597162770b3b6e6bc8b8bef766457312e76ac6a"
+    },
+    {
+      "uid": "zhcn:0116e8b63d1b5006f80b3a77",
+      "source_batch": 231,
+      "entry_index": 72,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "17",
+        "1049"
+      ],
+      "key": null,
+      "source_text": "作词：碓井雅隆 (Cygames)・淺田美咲 (Cygames)\\n作曲・编曲：淺田美咲 (Cygames)\\n　",
+      "source_fingerprint": "9e6c68648efa2fe2caf30b8580198a93e95408100b808416abcc3d3a47fc3e72",
+      "current_text": "Lời: 碓井雅隆 (Cygames)・淺田美咲 (Cygames)\\nSáng tác ・ Phối khí: 淺田美咲 (Cygames)\\n　",
+      "current_fingerprint": "b3b0ba1dcebc9b74b40ad18c359e2b2d5c7a9f07e8d23e6e4a846c3dda83106a",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 24,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "proper_name.masataka_usui",
+          "preferred": "Masataka Usui",
+          "accepted": [
+            "Masataka Usui"
+          ],
+          "forbidden": [
+            "碓井雅隆"
+          ],
+          "matched_aliases": [
+            "碓井雅隆"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "English-facing music metadata for Umamusume Pretty Derby WINNING LIVE 06 credits the lyricist as Masataka Usui, while Japanese release/lyrics catalogs credit 碓井雅隆 (Cygames) on the same songs. This locks only the full creator name in text_data_dict.json."
+        },
+        {
+          "id": "proper_name.misaki_asada.credit17",
+          "preferred": "Misaki Asada",
+          "accepted": [
+            "Misaki Asada"
+          ],
+          "forbidden": [
+            "淺田美咲"
+          ],
+          "matched_aliases": [
+            "淺田美咲"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Verified creator identity: WINNING LIVE 06 / Golshin Golshin Golshinshin, songwriter; official evidence https://www.youtube.com/watch?v=iRy-MGdFtH8"
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "c059834f0e00b17dbce6e3b61cb4a7d60f47772bc04d495b9261bf7f52bafad4"
+    }
+  ]
+}
