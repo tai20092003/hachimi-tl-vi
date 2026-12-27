@@ -18,3 +18,8 @@ Historical regression rebuild examined 3,647 accepted merged markers (3,547 tran
 ## 04:48 UTC independent no-op proof
 
 Copied scripts, source package and exact post-merge glossary to isolated second checkout. Re-executed full review workflow's canonical ledger refresh (base 113), scoped overrides + seven resolvers, terminology queue rebuild. Final SHA256 of every glossary JSON equals the first pass byte-for-byte; no changed glossary files. Actual production full source-refresh workflow and Actions were not triggered. New review plan generation from immutable source queue is still running.
+
+
+## 04:50 UTC completed new-plan acceptance
+
+Rebuilt review plan against exact restored immutable queue and composed canonical state: tr-p3-67f8551f7780-e911c024a1a5-b5c0bcb3bd-65dd4811df, 2,515 unique unresolved entries in 126 batches (19,520 frozen scope less 17,005 resolved). Verified global context hash b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967, bridge hash 9f9f705179544c3cecdd73584192cae63915f47b04e090e4e9096bd49f97bcb8, item policy hash 65dd4811dffd4879081ee088a741a668159dffca6041817b2392e9f91195c720. Second unchanged active plan build returned changed=false, byte-identical active plan and semantically unchanged gate; helper restored only volatile no-op timestamp. Gate active, claims_allowed=true, review_worker_cap=2. First independent priority batches b0041 and b0043. Candidate local output commit eda33e3440fb877dfad3b991da18fc49c5115901, rebase over only owned checkpoint/lease updates validated. LF normalization of generated terminology queue leaves JSON values identical. Ready for final fast-forward publication with serial claim release. 
