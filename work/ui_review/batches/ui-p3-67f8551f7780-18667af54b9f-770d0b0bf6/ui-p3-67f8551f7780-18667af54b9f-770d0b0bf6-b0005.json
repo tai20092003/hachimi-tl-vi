@@ -1,0 +1,1303 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "ui-p3-67f8551f7780-18667af54b9f-770d0b0bf6",
+  "batch_id": "ui-p3-67f8551f7780-18667af54b9f-770d0b0bf6-b0005",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "terminology_snapshot_sha256": "770d0b0bf6fd7c1528ed4fb70d8cc19e4074a6d3ce386825c6f0e97a6c05e9ba",
+  "review_generation": "full-semantic-community-reset",
+  "items": [
+    {
+      "key": "TransferEvent0020",
+      "path": [
+        "TransferEvent0020"
+      ],
+      "source_text": "本日的募集全部结束了",
+      "source_fingerprint": "f65c263096a596796234a06719eb08e00a598298c6e7ed64379a3f5c62f83097",
+      "source_batch": 109,
+      "uid": "zhcn:50ee6557de614281a68a8f91",
+      "current_text": "Đợt tuyển chọn hôm nay đã kết thúc",
+      "current_fingerprint": "f3331de6bc7ae650a44aadee9697baa6f5ecbc51eb731a9793e262fb8d5db9de",
+      "source_visual_width": 10.0,
+      "current_visual_width": 17.97,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 14,
+      "community_terms": [
+        {
+          "id": "common_ui.all.common0020",
+          "preferred": "Tất cả",
+          "accepted": [
+            "Tất cả"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0020 is the generic All filter/selection label. Exact-key scope keeps generic all/every prose natural."
+        }
+      ]
+    },
+    {
+      "key": "Champions0093",
+      "path": [
+        "Champions0093"
+      ],
+      "source_text": "群英月赛已结束\n返回主页",
+      "source_fingerprint": "1f9ae27068aa94bd7b6f748de53bfd95e5448055c445722a48046290c521b017",
+      "source_batch": 5,
+      "uid": "zhcn:d41e816f370124f6c8c4a9f0",
+      "current_text": "Champions Meeting đã kết thúc\nTrở về trang chủ",
+      "current_fingerprint": "cab06160109a562894a15c90bb78fc8a268d46e9055496c075edec385fa8488f",
+      "source_visual_width": 7.0,
+      "current_visual_width": 15.82,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    },
+    {
+      "key": "Character0050",
+      "path": [
+        "Character0050"
+      ],
+      "source_text": "固有加成",
+      "source_fingerprint": "826d2de05670051d446e65bf7eed3e37b68f4dfa95bccfa09d38ad2ac7bb588b",
+      "source_batch": 6,
+      "uid": "zhcn:26546cfbee2ad52a18089d7d",
+      "current_text": "Unique Effect",
+      "current_fingerprint": "dfbd6e1a204b3952b93e5e632007fad0f2f7ecf9af298bf74ed9c8ddf0c28ea4",
+      "source_visual_width": 4.0,
+      "current_visual_width": 7.29,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.spark.unique_label",
+          "preferred": "Độc nhất",
+          "accepted": [
+            "Độc nhất"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Standalone localize_dict.json Character701065 label sits in the factor/Spark selection UI (neighboring keys cover priority Spark selection and inheritance specialization). This matches the established 固有因子 -> Spark độc nhất convention (common.spark.localize_ui), so the bare modifier form locks to Độc nhất rather than an ad-hoc calque elsewhere."
+        },
+        {
+          "id": "support.unique_effect.label",
+          "preferred": "Unique Effect",
+          "accepted": [
+            "Unique Effect"
+          ],
+          "forbidden": [
+            "Bonus riêng",
+            "Hiệu ứng riêng",
+            "Unique Bonus"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "JP support-card UI labels this section 固有ボーナス and released English/Global-facing support-card references render it as Unique Effect. Repository canonical policy prefers verified Global-facing game terminology for player-facing identities. The zh-CN bridge 固有加成 is reused in 固有加成详情, so the alias remains contains-matched but is restricted to the two known localize UI keys; category-150 individual unique-effect names and unrelated prose stay outside scope."
+        },
+        {
+          "id": "common.character.unique_bonus",
+          "preferred": "Unique Effect",
+          "accepted": [
+            "Unique Effect"
+          ],
+          "forbidden": [
+            "Bonus riêng",
+            "bonus riêng",
+            "Hiệu ứng riêng",
+            "Unique Bonus"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Fresh identity verification maps the JP generic support-card section 固有ボーナス to the verified Global-facing label Unique Effect. Repository canonical policy prefers that released player-facing terminology over a locally invented Vietnamese synonym. Scope the reusable zh-CN alias 固有加成 to the two known localize UI keys so category-150 proper/display names and unrelated generic 固有 wording elsewhere are untouched."
+        }
+      ]
+    },
+    {
+      "key": "Character0196",
+      "path": [
+        "Character0196"
+      ],
+      "source_text": "固有加成详情",
+      "source_fingerprint": "9bf23ebc9ad6ea81decf9bf0a92ecd3cdae98ce8c5adef47b722e9d12fb0a295",
+      "source_batch": 7,
+      "uid": "zhcn:cb7b1f876dfff8485b93e960",
+      "current_text": "Chi tiết Unique Effect",
+      "current_fingerprint": "0e3c17156a1fc18ad2f7518f06c9a857f281e132c549bc4fd70896fa0574f4da",
+      "source_visual_width": 6.0,
+      "current_visual_width": 12.01,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.details.roommatch0117",
+          "preferred": "Chi tiết",
+          "accepted": [
+            "Chi tiết"
+          ],
+          "forbidden": [],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "RoomMatch0117 is a standalone Details control. Exact-key scope avoids matching the same source word inside compound detail headings."
+        },
+        {
+          "id": "common.spark.unique_label",
+          "preferred": "Độc nhất",
+          "accepted": [
+            "Độc nhất"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Standalone localize_dict.json Character701065 label sits in the factor/Spark selection UI (neighboring keys cover priority Spark selection and inheritance specialization). This matches the established 固有因子 -> Spark độc nhất convention (common.spark.localize_ui), so the bare modifier form locks to Độc nhất rather than an ad-hoc calque elsewhere."
+        },
+        {
+          "id": "support.unique_effect.label",
+          "preferred": "Unique Effect",
+          "accepted": [
+            "Unique Effect"
+          ],
+          "forbidden": [
+            "Bonus riêng",
+            "Hiệu ứng riêng",
+            "Unique Bonus"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "JP support-card UI labels this section 固有ボーナス and released English/Global-facing support-card references render it as Unique Effect. Repository canonical policy prefers verified Global-facing game terminology for player-facing identities. The zh-CN bridge 固有加成 is reused in 固有加成详情, so the alias remains contains-matched but is restricted to the two known localize UI keys; category-150 individual unique-effect names and unrelated prose stay outside scope."
+        },
+        {
+          "id": "common.character.unique_bonus",
+          "preferred": "Unique Effect",
+          "accepted": [
+            "Unique Effect"
+          ],
+          "forbidden": [
+            "Bonus riêng",
+            "bonus riêng",
+            "Hiệu ứng riêng",
+            "Unique Bonus"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Fresh identity verification maps the JP generic support-card section 固有ボーナス to the verified Global-facing label Unique Effect. Repository canonical policy prefers that released player-facing terminology over a locally invented Vietnamese synonym. Scope the reusable zh-CN alias 固有加成 to the two known localize UI keys so category-150 proper/display names and unrelated generic 固有 wording elsewhere are untouched."
+        }
+      ]
+    },
+    {
+      "key": "Character608001",
+      "path": [
+        "Character608001"
+      ],
+      "source_text": "购买马娘计划后解锁",
+      "source_fingerprint": "cfe8ea9b83f9572d69ce5b688aae1857ec400bb54987da554a5d3accaca70e37",
+      "source_batch": 8,
+      "uid": "zhcn:5fc9a41e8d63b576877ee6d5",
+      "current_text": "Mở khóa sau khi mua Uma Plan",
+      "current_fingerprint": "41d4773afcf8f60a0fa0bc2f0cc70f2ef550d312f793d853e6a73418ee1ab07a",
+      "source_visual_width": 9.0,
+      "current_visual_width": 14.74,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "system.uma_plan.subscription",
+          "preferred": "Uma Plan",
+          "accepted": [
+            "Uma Plan"
+          ],
+          "forbidden": [
+            "Gói Umamusume",
+            "Gói Uma Musume",
+            "Kế hoạch Umamusume",
+            "Kế hoạch Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Official Cygames JP service name is ウマプラン (Uma Plan), introduced as a monthly subscription on 2026-02-24. Scope is pinned to the proven subscription UI keys Character608001 and Character701022 so unrelated plan/package prose cannot overmatch."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "CollectEvent424105",
+      "path": [
+        "CollectEvent424105"
+      ],
+      "source_text": "登录奖励领取",
+      "source_fingerprint": "b03abc9e98b1dcd6679b176daa2aaa49a3af1bdcd78e6ce83624078960158c9b",
+      "source_batch": 13,
+      "uid": "zhcn:12ff0ff584fd10aefd497756",
+      "current_text": "Nhận thưởng đăng nhập",
+      "current_fingerprint": "43aed9226f7665750b50b047d9d5f0fc97411d26196a74ae63b3401ca8d2ddee",
+      "source_visual_width": 6.0,
+      "current_visual_width": 11.43,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.login_bonus.text171_12",
+          "preferred": "Login Bonus",
+          "accepted": [
+            "Login Bonus"
+          ],
+          "forbidden": [
+            "Phần thưởng đăng nhập",
+            "phần thưởng đăng nhập"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The exact text_data 171/12 system label is Login Bonus. The path guard prevents matching generic prose that merely mentions logging in or receiving a reward."
+        },
+        {
+          "id": "common.login_bonus.text171_13",
+          "preferred": "Login Bonus",
+          "accepted": [
+            "Login Bonus"
+          ],
+          "forbidden": [
+            "Phần thưởng đăng nhập",
+            "phần thưởng đăng nhập"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The exact text_data 171/13 system label is Login Bonus. The path guard prevents matching generic prose that merely mentions logging in or receiving a reward."
+        },
+        {
+          "id": "common.reward_claim.present",
+          "preferred": "Nhận",
+          "accepted": [
+            "Nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Present0003 is the standalone claim action in the Present Box. Exact-key scope avoids forcing generic 领取 prose into a button label."
+        }
+      ]
+    },
+    {
+      "key": "CollectEvent508021",
+      "path": [
+        "CollectEvent508021"
+      ],
+      "source_text": "可领取奖励",
+      "source_fingerprint": "c27ee1a638bdcde80d125f0d3761f2101f8a29144fae7d594c344e2cb2817a01",
+      "source_batch": 14,
+      "uid": "zhcn:23a54e9068c1482b55c3fc7e",
+      "current_text": "Có thể nhận thưởng",
+      "current_fingerprint": "354d0601ecdc7c9054699562e7c77a9035231cbe9e36ddc3863e4adf139f9923",
+      "source_visual_width": 5.0,
+      "current_visual_width": 9.69,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.reward_claim.present",
+          "preferred": "Nhận",
+          "accepted": [
+            "Nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Present0003 is the standalone claim action in the Present Box. Exact-key scope avoids forcing generic 领取 prose into a button label."
+        },
+        {
+          "id": "common.reward_claim.story_event",
+          "preferred": "Nhận phần thưởng",
+          "accepted": [
+            "Nhận phần thưởng"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "StoryEvent0054 is the standalone Story Event reward-claim action; keep explanatory reward sentences outside the rule."
+        }
+      ]
+    },
+    {
+      "key": "Common0140",
+      "path": [
+        "Common0140"
+      ],
+      "source_text": "返回标题",
+      "source_fingerprint": "df0379d3d6af30b2a1bba574e44d0e11ddc013159833d58cff8b19235c4e52db",
+      "source_batch": 16,
+      "uid": "zhcn:927085fcf0d1aa3be9443a59",
+      "current_text": "Quay về màn hình tiêu đề",
+      "current_fingerprint": "7d89a0440309bd513e59b71a033becd5f93e1bc660c41ebcccfe2870388c4478",
+      "source_visual_width": 4.0,
+      "current_visual_width": 12.67,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    },
+    {
+      "key": "Error0003",
+      "path": [
+        "Error0003"
+      ],
+      "source_text": "返回标题",
+      "source_fingerprint": "df0379d3d6af30b2a1bba574e44d0e11ddc013159833d58cff8b19235c4e52db",
+      "source_batch": 19,
+      "uid": "zhcn:ea2abd5bcf1d1f40309e96ff",
+      "current_text": "Về màn hình tiêu đề",
+      "current_fingerprint": "5688a3ea771cc5e546bfe1adfde57f214e7695513e011e996275795fcb4281b6",
+      "source_visual_width": 4.0,
+      "current_visual_width": 10.02,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    },
+    {
+      "key": "Error0036",
+      "path": [
+        "Error0036"
+      ],
+      "source_text": "返回商店顶部",
+      "source_fingerprint": "28766619dec9816fa634deb17d308d346de8b6730a75db55b27387fa4e11aeba",
+      "source_batch": 19,
+      "uid": "zhcn:2fcba595158eae87c72228a0",
+      "current_text": "Về đầu trang cửa hàng",
+      "current_fingerprint": "54fe57b93605448223c815af2cd0661dd061601d5fa2e97382b8a86cdfbb9491",
+      "source_visual_width": 6.0,
+      "current_visual_width": 11.18,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    },
+    {
+      "key": "Gacha0027",
+      "path": [
+        "Gacha0027"
+      ],
+      "source_text": "每日{0}时重置",
+      "source_fingerprint": "dd19243ff3b841ca83d7e5f24f46a95b504fe08985c4e2eeb5bec01f02726632",
+      "source_batch": 21,
+      "uid": "zhcn:92f21140021f4d2e4e5b431a",
+      "current_text": "Reset lúc {0} giờ mỗi ngày",
+      "current_fingerprint": "715883d85c30a2352bdb539f9ba2b6cc975f84b47f94def2a490a475a1202b61",
+      "source_visual_width": 5.58,
+      "current_visual_width": 12.67,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.reset.common0096",
+          "preferred": "Đặt lại",
+          "accepted": [
+            "Đặt lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0096 is the generic Reset control. Exact-key scope avoids treating reset/restart prose as a fixed UI label."
+        }
+      ]
+    },
+    {
+      "key": "Gacha0048",
+      "path": [
+        "Gacha0048"
+      ],
+      "source_text": "育成赛马娘兑换点数",
+      "source_fingerprint": "fea72a31f1533dc8d60c8f23612825af933fe1967b032aab18cf104f6a50afa0",
+      "source_batch": 21,
+      "uid": "zhcn:d9b986d4732264d500a2ccb0",
+      "current_text": "Exchange Points của Trainee",
+      "current_fingerprint": "06a56457e543aa348486b069677e70f708fd5c43d6e1443874881455a4871c55",
+      "source_visual_width": 9.0,
+      "current_visual_width": 14.91,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "career.ui.trainee.text_data",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The repository already defines the full compound 育成赛马娘 / 育成ウマ娘 as the player-facing Trainee concept and explicitly excludes it from generic Umamusume matching. Extend that same full-compound identity to text_data descriptions. This does not map bare 育成 or bare 赛马娘 and therefore avoids the ambiguity that required the original localize_dict key scoping."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "Gacha0070",
+      "path": [
+        "Gacha0070"
+      ],
+      "source_text": "兑换育成赛马娘后\n获得了女神像和碎片",
+      "source_fingerprint": "20aff241456842ac60a31adefc6c19b7be53c2abaedba8279e54317415315aa9",
+      "source_batch": 21,
+      "uid": "zhcn:7ba56351f2b5735fdd7df4f0",
+      "current_text": "Đổi Trainee xong\nnhận Goddess Statues và mảnh",
+      "current_fingerprint": "c1ab75f0659dbb00935a5036f10ee366b164897af07fdbd643ad64958cff6daf",
+      "source_visual_width": 9.0,
+      "current_visual_width": 15.24,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "career.ui.trainee.text_data",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The repository already defines the full compound 育成赛马娘 / 育成ウマ娘 as the player-facing Trainee concept and explicitly excludes it from generic Umamusume matching. Extend that same full-compound identity to text_data descriptions. This does not map bare 育成 or bare 赛马娘 and therefore avoids the ambiguity that required the original localize_dict key scoping."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "Gacha539008",
+      "path": [
+        "Gacha539008"
+      ],
+      "source_text": "出现★3育成赛马娘一览",
+      "source_fingerprint": "3682cebe96ac00ee44df85bbf52a5d31048fd8e6278aa8d6224066d2fd0a654f",
+      "source_batch": 23,
+      "uid": "zhcn:5d8f9be6971a229768fa315b",
+      "current_text": "Danh sách Trainee ★3 xuất hiện",
+      "current_fingerprint": "7116e1c53e23e7bda724523c998731d2a58226d0426bde66e659e00e2ce90636",
+      "source_visual_width": 9.96,
+      "current_visual_width": 15.95,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "career.ui.trainee.text_data",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The repository already defines the full compound 育成赛马娘 / 育成ウマ娘 as the player-facing Trainee concept and explicitly excludes it from generic Umamusume matching. Extend that same full-compound identity to text_data descriptions. This does not map bare 育成 or bare 赛马娘 and therefore avoids the ambiguity that required the original localize_dict key scoping."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "Gacha570010",
+      "path": [
+        "Gacha570010"
+      ],
+      "source_text": "视频读取失败\n返回标题",
+      "source_fingerprint": "8f26254c8cf97067fb9789a37f1fc42abd08e2c56382762c98f1d308b086310d",
+      "source_batch": 23,
+      "uid": "zhcn:dc02fc81540e040be4dbe8b5",
+      "current_text": "Không tải được video\nQuay về tiêu đề",
+      "current_fingerprint": "d10396df907b3074e8674bf5d0f4b6c17691818025819e41db31d1393d860141",
+      "source_visual_width": 6.0,
+      "current_visual_width": 10.85,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    },
+    {
+      "key": "Heroes408018",
+      "path": [
+        "Heroes408018"
+      ],
+      "source_text": "确定比赛对手",
+      "source_fingerprint": "cbca115e568de2042a66bc69d7bab36d84d74bf1402eaabd4450d3c2393cb884",
+      "source_batch": 25,
+      "uid": "zhcn:fb64d6e08e1c566d39530c0b",
+      "current_text": "Xác định đối thủ cho Cuộc đua",
+      "current_fingerprint": "1e050b4d7e6a98fc78f3cb67722d4caa625c44991895fdafcbcb14aef9d8ad34",
+      "source_visual_width": 6.0,
+      "current_visual_width": 15.32,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.confirm.common0001",
+          "preferred": "Xác nhận",
+          "accepted": [
+            "Xác nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0001 is the primary generic Confirm control. Exact-key scope prevents the broad source verb from forcing prose."
+        }
+      ]
+    },
+    {
+      "key": "Home0044",
+      "path": [
+        "Home0044"
+      ],
+      "source_text": "给予殿堂赛马娘",
+      "source_fingerprint": "3e2a0d60ba50253967bf3bf7ade41f91477003fa475a178e60fc774801b6d346",
+      "source_batch": 28,
+      "uid": "zhcn:d0f302eac8b78d3da7e1a5b8",
+      "current_text": "Tặng cho Veteran Umamusume",
+      "current_fingerprint": "764fb8e09ebac038223a0d14120ffbc66b6bda4027603eedd12d8e28de589686",
+      "source_visual_width": 7.0,
+      "current_visual_width": 14.33,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        },
+        {
+          "id": "system.veteran_umamusume",
+          "preferred": "Veteran Umamusume",
+          "accepted": [
+            "Veteran Umamusume"
+          ],
+          "forbidden": [
+            "Mã Nương Điện Danh Vọng",
+            "Mã Nương Đại sảnh Danh vọng",
+            "Mã Nương Danh vọng"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Official Cygames Global news https://umamusume.com/news/1214/ (Champions Meeting), https://umamusume.com/news/1233/ (Spark Research) and https://umamusume.com/news/1241/ (Transfer Requests) explicitly use Veteran Umamusume for the trained-character system. Japanese official race event guide https://umamusume.jp/contents/game/raceevent/?t=3 denotes the same concept 殿堂入りウマ娘. All 106 pinned e7776e4 exact Chinese compound occurrences reviewed across four source paths; not a Hall of Fame award or generic Mã Nương. Preserve separate generic world aliases."
+        }
+      ]
+    },
+    {
+      "key": "Menu0014",
+      "path": [
+        "Menu0014"
+      ],
+      "source_text": "返回标题画面",
+      "source_fingerprint": "ce36c4047307eee77a2209ce774c2a7cd37dbc55351f6d912457c67fcce7cba0",
+      "source_batch": 33,
+      "uid": "zhcn:a3372f9f658a6fdd2cfad5b2",
+      "current_text": "Trở về màn hình tiêu đề",
+      "current_fingerprint": "6f50f45bf46063946fae00de820ca0b1d89854308789ce0aa718689d05ed3f99",
+      "source_visual_width": 6.0,
+      "current_visual_width": 12.09,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    },
+    {
+      "key": "Outgame0176",
+      "path": [
+        "Outgame0176"
+      ],
+      "source_text": "可确认赛马娘的秘密",
+      "source_fingerprint": "a81cc8fa5d56dbc99187c34d2d92837098f999cb5429a0c753c87ddd90f225d5",
+      "source_batch": 35,
+      "uid": "zhcn:bab4926cf8cc841d361a0292",
+      "current_text": "Có thể xem bí mật của Mã Nương",
+      "current_fingerprint": "fc6623cfe3f8d9864837518d3be531d0e38ba4341b71d0943bae73eb10ae4baf",
+      "source_visual_width": 9.0,
+      "current_visual_width": 15.65,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "common_ui.confirm.common0009",
+          "preferred": "Xác nhận",
+          "accepted": [
+            "Xác nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0009 is the generic Confirm control. Exact-key scope prevents confirmation prose from being treated as a fixed control label."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "Outgame0308",
+      "path": [
+        "Outgame0308"
+      ],
+      "source_text": "由于要确认下载数据\n返回标题",
+      "source_fingerprint": "60fc6f1e00bf724a525e5c2ea80bd7206f25b54ebb2b74b16f0e8694aac5a854",
+      "source_batch": 36,
+      "uid": "zhcn:31c77d8ad6ec72656dc99733",
+      "current_text": "Để xác nhận dữ liệu tải xuống\nsẽ quay về màn hình tiêu đề",
+      "current_fingerprint": "ca07bbf4ea9d0722df2eafc401d65a90efcde38e2f00fdc0bd3b100ec5bf6fb8",
+      "source_visual_width": 9.0,
+      "current_visual_width": 15.32,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.confirm.common0009",
+          "preferred": "Xác nhận",
+          "accepted": [
+            "Xác nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0009 is the generic Confirm control. Exact-key scope prevents confirmation prose from being treated as a fixed control label."
+        },
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    }
+  ]
+}

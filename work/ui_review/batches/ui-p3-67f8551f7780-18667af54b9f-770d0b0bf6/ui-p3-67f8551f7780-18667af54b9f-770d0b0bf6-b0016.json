@@ -1,0 +1,1641 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "ui-p3-67f8551f7780-18667af54b9f-770d0b0bf6",
+  "batch_id": "ui-p3-67f8551f7780-18667af54b9f-770d0b0bf6-b0016",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "terminology_snapshot_sha256": "770d0b0bf6fd7c1528ed4fb70d8cc19e4074a6d3ce386825c6f0e97a6c05e9ba",
+  "review_generation": "full-semantic-community-reset",
+  "items": [
+    {
+      "key": "Outgame647003",
+      "path": [
+        "Outgame647003"
+      ],
+      "source_text": "领取该赛马娘的500亲密度",
+      "source_fingerprint": "8366cc7199c4377169ec3331c4d123bea8fec70416b7839bc4229d9ed0c5dbf5",
+      "source_batch": 47,
+      "uid": "zhcn:14e2f4b3680b8e3d76e6f45d",
+      "current_text": "Nhận 500 điểm thân mật với Mã Nương này",
+      "current_fingerprint": "ba0686809069f635d9dca5d0ef70f5b69b524fe152601059f4874adaa3454444",
+      "source_visual_width": 11.74,
+      "current_visual_width": 20.62,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "common.reward_claim.present",
+          "preferred": "Nhận",
+          "accepted": [
+            "Nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Present0003 is the standalone claim action in the Present Box. Exact-key scope avoids forcing generic 领取 prose into a button label."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "Outgame699001",
+      "path": [
+        "Outgame699001"
+      ],
+      "source_text": "汤驹温泉乡活动录",
+      "source_fingerprint": "7df7709cf99c76e1f7736cf2ce13aa08ada111b3a6c24f6683165ee79bb6a04a",
+      "source_batch": 47,
+      "uid": "zhcn:656f1737871850f37e0c751d",
+      "current_text": "Nhật ký sự kiện Yukoma Onsenkyo",
+      "current_fingerprint": "3078de948fcd9c8191c97b0845ccef8a750c996e4818ccdd419efec9e926a20a",
+      "source_visual_width": 8.0,
+      "current_visual_width": 16.73,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "proper_name.yukoma_onsenkyo.scenario120",
+          "preferred": "Yukoma Onsenkyo",
+          "accepted": [
+            "Yukoma Onsenkyo"
+          ],
+          "forbidden": [
+            "汤驹温泉乡",
+            "Làng suối nước nóng Yukoma"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named setting of the JP training scenario ごくらく♪ゆこま温泉郷. Cygames scenario coverage identifies the main facility/place as ゆこま温泉郷; preserve the distinctive proper name as Yukoma Onsenkyo rather than translating it as a generic hot-springs village. Scope is limited to scenario descriptions in text_data category 120."
+        }
+      ]
+    },
+    {
+      "key": "Outgame699017",
+      "path": [
+        "Outgame699017"
+      ],
+      "source_text": "需为「极乐♪汤驹温泉乡」的\n剧本链接角色",
+      "source_fingerprint": "f66b70b4c0f1ce8d47a7d63052c19635201d2176bc2586e36a72f21ffaacf858",
+      "source_batch": 47,
+      "uid": "zhcn:b7092b2066b99b74819033be",
+      "current_text": "Phải là nhân vật liên kết kịch bản của\n「Gokuraku♪ Yukoma Onsenkyo」",
+      "current_fingerprint": "ae291918a616cb26ee7feb272f697cd4aa8dce517643b0c0f353b61f0cef4640",
+      "source_visual_width": 11.14,
+      "current_visual_width": 20.04,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "proper_name.yukoma_onsenkyo.scenario120",
+          "preferred": "Yukoma Onsenkyo",
+          "accepted": [
+            "Yukoma Onsenkyo"
+          ],
+          "forbidden": [
+            "汤驹温泉乡",
+            "Làng suối nước nóng Yukoma"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named setting of the JP training scenario ごくらく♪ゆこま温泉郷. Cygames scenario coverage identifies the main facility/place as ゆこま温泉郷; preserve the distinctive proper name as Yukoma Onsenkyo rather than translating it as a generic hot-springs village. Scope is limited to scenario descriptions in text_data category 120."
+        }
+      ]
+    },
+    {
+      "key": "PracticeRace400123",
+      "path": [
+        "PracticeRace400123"
+      ],
+      "source_text": "取消所有选择",
+      "source_fingerprint": "d0224649affdf06f01da116e81e11239cc92f02b3a85367fd195b9cc6b3a018b",
+      "source_batch": 48,
+      "uid": "zhcn:9c6b96cbb6b6a78ebd1d01ea",
+      "current_text": "Bỏ chọn tất cả",
+      "current_fingerprint": "fa61578e9a57ba2d0902859772c377d9cf2d3d557f064e4a107b8084d2e87e39",
+      "source_visual_width": 6.0,
+      "current_visual_width": 7.37,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common_ui.cancel.circle0086",
+          "preferred": "Hủy",
+          "accepted": [
+            "Hủy"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Circle0086 is a standalone Cancel control in the club UI. Exact-key scope excludes prose such as an application having been cancelled."
+        },
+        {
+          "id": "common_ui.cancel.common0002_0004",
+          "preferred": "Hủy",
+          "accepted": [
+            "Hủy"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0002 and Common0004 are generic Cancel controls. Exact-key scope excludes cancelled-status prose and action-specific compounds."
+        }
+      ]
+    },
+    {
+      "key": "PracticeRace400134",
+      "path": [
+        "PracticeRace400134"
+      ],
+      "source_text": "没有参赛登记中的赛马娘",
+      "source_fingerprint": "d96b9fce9f808dea36541c296e95cc16504728e0099aebf0f43dd25b60c2d1b7",
+      "source_batch": 48,
+      "uid": "zhcn:9e5be00069464b25114acef1",
+      "current_text": "Không có Mã Nương nào đăng ký dự thi",
+      "current_fingerprint": "585e44a089003a33ffdda77f75f2a3aeda1a8dda05d6bdbb347157e9552b84f0",
+      "source_visual_width": 11.0,
+      "current_visual_width": 18.88,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "PracticeRace600002",
+      "path": [
+        "PracticeRace600002"
+      ],
+      "source_text": "已关注好友的\n代表赛马娘",
+      "source_fingerprint": "0b82c0e8c6eb6cecd7d7b10d4c3fb92f4ab2583a900bb5f9463077de7ba61baa",
+      "source_batch": 49,
+      "uid": "zhcn:7f2d1c1baa8dd616a95540fe",
+      "current_text": "Mã Nương đại diện\ncủa những bạn bè bạn đang theo dõi",
+      "current_fingerprint": "e0373355823d36df3000a4a59c73fc6088f1cf3ea35df87cbf5c1df498f910b5",
+      "source_visual_width": 6.0,
+      "current_visual_width": 17.97,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "Present0002",
+      "path": [
+        "Present0002"
+      ],
+      "source_text": "<color=#ff911c>支援卡</color>达到了拥有上限",
+      "source_fingerprint": "3c47b34a8a77830cf76574592364278000f2868544898e0a783f43e50e605024",
+      "source_batch": 49,
+      "uid": "zhcn:2cd161eb62d0d0bf2b75e58f",
+      "current_text": "Số <color=#ff911c>Support Card</color> sở hữu đã đạt giới hạn.",
+      "current_fingerprint": "0e8cbde167b638203c4242df8c2582562967227d895c2365e6c1850db94d498e",
+      "source_visual_width": 10.0,
+      "current_visual_width": 20.42,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ]
+    },
+    {
+      "key": "ProfileCard0004",
+      "path": [
+        "ProfileCard0004"
+      ],
+      "source_text": "排名/竞技场段位",
+      "source_fingerprint": "693117a72c21f6c5a91404656bd11181eb0cb0fb095f79994ff898b8f620284f",
+      "source_batch": 49,
+      "uid": "zhcn:e36a93f9dc2ce88ef81dea56",
+      "current_text": "Xếp hạng/Hạng Đấu trường",
+      "current_fingerprint": "93bb2ed64bab154b5b2c758823eeb29d7b1eabd4586350bfab2fb2e74315ef2b",
+      "source_visual_width": 7.38,
+      "current_visual_width": 12.97,
+      "risk_flags": [
+        "overflow_risk",
+        "slash_compound"
+      ],
+      "risk_score": 8,
+      "community_terms": []
+    },
+    {
+      "key": "ProfileCard0018",
+      "path": [
+        "ProfileCard0018"
+      ],
+      "source_text": "育成赛马娘背景",
+      "source_fingerprint": "93d612c180a12fea90ee461c555f948f3d2212eb91291059f445a63857126f83",
+      "source_batch": 49,
+      "uid": "zhcn:76740ce177a8bdc6360586f0",
+      "current_text": "Nền Trainee",
+      "current_fingerprint": "aabba53721a1b147491d73619a4453e2c29eb54e61bb06ec9bbe1f7ae4b2f0ac",
+      "source_visual_width": 7.0,
+      "current_visual_width": 6.13,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "career.ui.trainee.text_data",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The repository already defines the full compound 育成赛马娘 / 育成ウマ娘 as the player-facing Trainee concept and explicitly excludes it from generic Umamusume matching. Extend that same full-compound identity to text_data descriptions. This does not map bare 育成 or bare 赛马娘 and therefore avoids the ambiguity that required the original localize_dict key scoping."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "ProfileCard0037",
+      "path": [
+        "ProfileCard0037"
+      ],
+      "source_text": "育成赛马娘",
+      "source_fingerprint": "e8ef19037601b7524ceea18b1d8b500cd036700b3c70bfe98d2a74188af68a28",
+      "source_batch": 49,
+      "uid": "zhcn:ffafdc3d679aeb88f55b0eb1",
+      "current_text": "Trainee",
+      "current_fingerprint": "c2058925b2aeb81f3ee0aea04d10653bf5e925536e6db70d26f6a9acaaee0833",
+      "source_visual_width": 5.0,
+      "current_visual_width": 4.06,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "career.ui.trainee.text_data",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The repository already defines the full compound 育成赛马娘 / 育成ウマ娘 as the player-facing Trainee concept and explicitly excludes it from generic Umamusume matching. Extend that same full-compound identity to text_data descriptions. This does not map bare 育成 or bare 赛马娘 and therefore avoids the ambiguity that required the original localize_dict key scoping."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "ProfileCard0042",
+      "path": [
+        "ProfileCard0042"
+      ],
+      "source_text": "设定中的育成赛马娘背景",
+      "source_fingerprint": "0260a0cb258f1bcb67f830b245fe63f0a3097fb7099facdc896c8a0138c24fec",
+      "source_batch": 50,
+      "uid": "zhcn:16e05d138cd19b15950a79ef",
+      "current_text": "Nền Trainee đang dùng",
+      "current_fingerprint": "ad35ceb089110f0c046505b0a09a61601df19e540a39b07f79ad1222656613d5",
+      "source_visual_width": 11.0,
+      "current_visual_width": 11.43,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "career.ui.trainee.text_data",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The repository already defines the full compound 育成赛马娘 / 育成ウマ娘 as the player-facing Trainee concept and explicitly excludes it from generic Umamusume matching. Extend that same full-compound identity to text_data descriptions. This does not map bare 育成 or bare 赛马娘 and therefore avoids the ambiguity that required the original localize_dict key scoping."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "ProfileCard0056",
+      "path": [
+        "ProfileCard0056"
+      ],
+      "source_text": "[赛马娘 Pretty Derby]",
+      "source_fingerprint": "89e38bf2c8f28e7b7b5c3d537eceac56c61716377276668e6b04dc6c09201add",
+      "source_batch": 50,
+      "uid": "zhcn:04d72f62852b191ed4560c41",
+      "current_text": "[Umamusume: Pretty Derby]",
+      "current_fingerprint": "5d89bc0081b3277be8fdfba415909eb724206e4eda00b0a1fc467ff526539fa9",
+      "source_visual_width": 10.8,
+      "current_visual_width": 13.4,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "ProfileCard024910",
+      "path": [
+        "ProfileCard024910"
+      ],
+      "source_text": "显示的育成赛马娘",
+      "source_fingerprint": "d58afe5acfa9e899c96dcfa2c85fe78b456224926bc89a9e01f0bf9fa6b6d702",
+      "source_batch": 50,
+      "uid": "zhcn:75c58dea195d9cc0f5771f85",
+      "current_text": "Trainee được hiển thị",
+      "current_fingerprint": "6b973e22fc8635c842415873df4d3a6f479a049d36fe4a83215298d7580be6d5",
+      "source_visual_width": 8.0,
+      "current_visual_width": 11.43,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "career.ui.trainee.text_data",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The repository already defines the full compound 育成赛马娘 / 育成ウマ娘 as the player-facing Trainee concept and explicitly excludes it from generic Umamusume matching. Extend that same full-compound identity to text_data descriptions. This does not map bare 育成 or bare 赛马娘 and therefore avoids the ambiguity that required the original localize_dict key scoping."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "ProfileCard024918",
+      "path": [
+        "ProfileCard024918"
+      ],
+      "source_text": "展示育成赛马娘",
+      "source_fingerprint": "1ea99e63348cfc2aaf3989700f7424cbc61b16df9391c25da655952f710ff679",
+      "source_batch": 50,
+      "uid": "zhcn:302afa8eab26e139981e8ca2",
+      "current_text": "Hiển thị Trainee",
+      "current_fingerprint": "096af4fb769882fd6b288d268af6c152c6b9dca915504d2545993b372cb4e1a5",
+      "source_visual_width": 7.0,
+      "current_visual_width": 8.78,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "career.ui.trainee.text_data",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The repository already defines the full compound 育成赛马娘 / 育成ウマ娘 as the player-facing Trainee concept and explicitly excludes it from generic Umamusume matching. Extend that same full-compound identity to text_data descriptions. This does not map bare 育成 or bare 赛马娘 and therefore avoids the ambiguity that required the original localize_dict key scoping."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "ProfileCard600008",
+      "path": [
+        "ProfileCard600008"
+      ],
+      "source_text": "代表赛马娘・支援卡",
+      "source_fingerprint": "93b7a763d4621215008c81f31752c89977a885e313189c0319c765c4670ef63c",
+      "source_batch": 50,
+      "uid": "zhcn:7a4c1bb63f57b2039ccb60e3",
+      "current_text": "Mã Nương đại diện・Support Card",
+      "current_fingerprint": "9d8b54f2ab5b6fa21fed3bafa075c9e7eb67d90c0edeb1fc1489180acf6432ca",
+      "source_visual_width": 9.0,
+      "current_visual_width": 16.82,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "ProfileCard600009",
+      "path": [
+        "ProfileCard600009"
+      ],
+      "source_text": "代表赛马娘・支援卡",
+      "source_fingerprint": "93b7a763d4621215008c81f31752c89977a885e313189c0319c765c4670ef63c",
+      "source_batch": 50,
+      "uid": "zhcn:41167ca5e37585a4a4799066",
+      "current_text": "Mã Nương đại diện・Support Card",
+      "current_fingerprint": "9d8b54f2ab5b6fa21fed3bafa075c9e7eb67d90c0edeb1fc1489180acf6432ca",
+      "source_visual_width": 9.0,
+      "current_visual_width": 16.82,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "Race0018",
+      "path": [
+        "Race0018"
+      ],
+      "source_text": "相同跑法中瞄准第一名",
+      "source_fingerprint": "1a291a1b0d8b30c149b09be1d5aefe383ec83dc7bd38d966547771679a5a2b8f",
+      "source_batch": 51,
+      "uid": "zhcn:52a1dc7ed67f89ae61d4075c",
+      "current_text": "Nhắm vị trí dẫn đầu trong cùng Style",
+      "current_fingerprint": "b9e54f2dadcfe51565e0cb1689ee12040c46b82bf276b2f11be579ee5ba93e38",
+      "source_visual_width": 10.0,
+      "current_visual_width": 19.13,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.style",
+          "preferred": "Style",
+          "accepted": [
+            "Style"
+          ],
+          "forbidden": [
+            "Lối chạy"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style category label. The zh-CN alias 跑法 is also ordinary narrative language meaning how someone runs; proven character-introduction sentences are excluded so the player-facing Style label is not forced into prose."
+        }
+      ]
+    },
+    {
+      "key": "Race0094",
+      "path": [
+        "Race0094"
+      ],
+      "source_text": "起跑时就处于最前方\n保持一路领放到最后",
+      "source_fingerprint": "edeaaf630048d966a29289a825735a8f3f6309485c2692acd356833416510a84",
+      "source_batch": 51,
+      "uid": "zhcn:e8be879ba3c09dd36ef9206a",
+      "current_text": "Dẫn đầu ngay từ lúc xuất phát\nduy trì lối chạy Front Runner đến cuối",
+      "current_fingerprint": "2b6616c48b1f0399fa11699f1fe4eabe2bcd12c0345bca1d1ce8561e1dad25af",
+      "source_visual_width": 9.0,
+      "current_visual_width": 20.29,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.style.front_runner",
+          "preferred": "Front Runner",
+          "accepted": [
+            "Front Runner",
+            "Front"
+          ],
+          "forbidden": [
+            "Nige"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; Front is acceptable in cramped UI."
+        }
+      ]
+    },
+    {
+      "key": "Race0095",
+      "path": [
+        "Race0095"
+      ],
+      "source_text": "作战策略交给赛马娘",
+      "source_fingerprint": "4683b9276d6174aeb2959898215904506b51e949c5f6857e22cddfeca2f0d2eb",
+      "source_batch": 51,
+      "uid": "zhcn:88a89b28d66491f5dce5f63e",
+      "current_text": "Để Mã Nương tự chọn chiến thuật",
+      "current_fingerprint": "23399eb6ce8c5d89cab0fbe0133bc5be16220fa2645110954126a7b79e369a52",
+      "source_visual_width": 9.0,
+      "current_visual_width": 16.48,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    },
+    {
+      "key": "Race0534",
+      "path": [
+        "Race0534"
+      ],
+      "source_text": "同策略马娘太多",
+      "source_fingerprint": "d7defd00f22627c6d4d9835ad77f68cef3478e08f27b3e141df0da7da5ed7fad",
+      "source_batch": 52,
+      "uid": "zhcn:62f76a71df5bf6e96c20dbac",
+      "current_text": "Quá nhiều Mã Nương cùng chiến thuật",
+      "current_fingerprint": "ad78dbe7de13ee1b6d41f9f4f4f177d1d5fb0ce3f02ee3af5b0ab3cfec77db65",
+      "source_visual_width": 7.0,
+      "current_visual_width": 18.8,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    }
+  ]
+}
