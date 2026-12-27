@@ -41,6 +41,15 @@ _VERIFIED_ITEM_ALIAS_SPANS = {
     ('143', '17'): ('1328f47ef30f3089a90d9c1ed04ff759e3b0408a85891bfef4e3bd89608856fb', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
     ('143', '18'): ('db7afb64a52c9dbcb779af8041c080cfc2265323d0c058c44c6ff5ca87245c1d', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
     ('143', '22'): ('3904790e8a2ab159f80e8d57e97323ab101b756899ac193c5cdd45854aae780c', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
+    ('48', '200521'): ('9e83b2c14bf734b3d865660158ad02f24ffdf17c990d41d15638a64762aa3494', '领跑过头', ('style.nige', 'common.style.front_runner')),
+    ('48', '200981'): ('85abe706d6164ffe9b2db52528225795e25f55a363d27c7c0e620bfef2d6279e', '大幅度领跑', ('style.nige', 'common.style.front_runner')),
+    ('48', '200982'): ('217a3adea08e68ae3d0a8f36575609ce5016543d71508d64a26f2a01bce5f4d0', '大幅度领跑', ('style.nige', 'common.style.front_runner')),
+    ('48', '202061'): ('e24339c3e9b15239501b5132f0c6302be81862ba8800df3592c3cca802ee185a', '背负期待的强烈感情转变为力量', ('stat.power', 'common.stat.power')),
+    ('48', '202181'): ('08068922a60a54c8ad8f10361c06db36f915ba53c4d866ae14f9d44658831fe0', '气势所压倒', ('reviewed.skill_name.587b8bd67ae6',)),
+    ('48', '210041'): ('7845745af34e66f3496e5798fc20636ff7bb5e8082cf05d35224c07d6e0424a4', '为脚部注入力量', ('stat.power', 'common.stat.power')),
+    ('48', '210042'): ('a771ce1837fa8fb6b3326c4f2a61fd592cf4dd3df6e903ab50c180e4dd8a6d8f', '为脚部注入力量', ('stat.power', 'common.stat.power')),
+    ('48', '300021'): ('f5e688099e81845bf8da72b403f55b1a0d26b5eb541e4ccefd922e806e78361d', '原先的跑法', ('style.generic', 'common.style')),
+    ('48', '300091'): ('38095beabdae8748731cbcb2410c40ccdfb3859d394868eab9daf3a214a24ae3', '独属于自己的跑法', ('style.generic', 'common.style')),
 }
 
 

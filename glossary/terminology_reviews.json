@@ -74595,11 +74595,40 @@
       ],
       "json_path_prefixes": [
         [
-          "172"
+          "47",
+          "110361"
+        ],
+        [
+          "47",
+          "910361"
+        ],
+        [
+          "147",
+          "10360201"
+        ],
+        [
+          "147",
+          "10360202"
+        ],
+        [
+          "147",
+          "10360203"
+        ],
+        [
+          "172",
+          "10360201"
+        ],
+        [
+          "172",
+          "10360202"
+        ],
+        [
+          "172",
+          "10360203"
         ]
       ],
       "match_mode": "contains",
-      "note": "Verified unique Skill 110361 for [Belphegor's Prime] Air Shakur. Its JP title is already '…found you.', so preserve that exact title and reject the historical Vietnamese calque."
+      "note": "Publisher lists both unique and inherited title ...found you. https://umamusume.jp/news/detail?id=3413; exact unique/inherited IDs https://umamusu.wiki/Game:Skills/110361 and https://umamusu.wiki/Game:Skills/910361. Preserve prior approved Unicode ellipsis typography …found you. across exactly two standalone titles, three factor titles and three corresponding inheritance descriptions; never arbitrary dialogue."
     },
     {
       "decision_id": "audit.finding.shunsuke-tanaka-credit",
@@ -80914,6 +80943,88 @@
         [
           "47",
           "201561"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.skill.sympathy-connect.201631",
+      "source_zh_cn": "同理心",
+      "ja": [
+        "シンパシー"
+      ],
+      "action": "lock",
+      "target_vi": "Đồng Cảm",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "Exact JP Skill ID 201631 シンパシー (Sympathy), condition same_skill_horse_count>=5: https://umamusu.wiki/Game:Skills/201631. Pinned category147 already uses Đồng cảm. The quoted base title in its own description, Connect, and 110502211 METI evolution https://umamusu.wiki/Game:Skills/110502211 refers to this same skill; don't collapse the distinct gold Connect.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201631"
+        ],
+        [
+          "48",
+          "201631"
+        ],
+        [
+          "48",
+          "201632"
+        ],
+        [
+          "48",
+          "110502211"
+        ],
+        [
+          "147",
+          "2016301"
+        ],
+        [
+          "147",
+          "2016302"
+        ],
+        [
+          "147",
+          "2016303"
+        ],
+        [
+          "172",
+          "2016301"
+        ],
+        [
+          "172",
+          "2016302"
+        ],
+        [
+          "172",
+          "2016303"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.skill.sympathy-connect.201632",
+      "source_zh_cn": "同调",
+      "ja": [
+        "コネクト"
+      ],
+      "action": "lock",
+      "target_vi": "Kết Nối",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "Exact JP Skill ID 201632 コネクト (Connect): https://umamusu.wiki/Game:Skills/201632; Turf skill triggers every runner's Sympathy without the normal condition. Preserve distinct Kết Nối; generic 同调 elsewhere, e.g. text_data_dict category260/1105, remains unscoped.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201632"
         ]
       ],
       "match_mode": "exact",
