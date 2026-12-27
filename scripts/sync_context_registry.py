@@ -169,6 +169,7 @@ def build_registry(
             "speech_traits",
             "aliases",
             "zh_tw",
+            "exclude_alias_occurrences_within",
         ):
             if manual_key in previous:
                 record[manual_key] = previous[manual_key]

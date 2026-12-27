@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-"""Keep full Kyoto Himba Stakes identity ahead of the shared Uma Musume Stakes component rule."""
+"""Keep full Kyoto Uma Musume Stakes identity ahead of the shared Uma Musume Stakes component rule."""
 
 import json
 from pathlib import Path
@@ -9,7 +9,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 FINDING_ID = "cf-528fb1894e2fccc1"
 SOURCE = "京都赛马娘锦标"
-TARGET = "Kyoto Himba Stakes"
+TARGET = "Kyoto Uma Musume Stakes"
 FULL_TERM_ID = "race.kyoto_himba_stakes"
 COMPONENT_TERM_ID = "race.uma_musume_stakes.component131"
 COMPONENT_DECISION_ID = "audit.finding.uma-musume-stakes-component"

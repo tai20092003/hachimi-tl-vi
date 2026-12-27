@@ -33,7 +33,11 @@
         "育成赛马娘",
         "育成\n赛马娘"
       ],
-      "note": "Generic world/species term. Use Mã Nương in Vietnamese prose/dialogue; preserve the product brand Umamusume: Pretty Derby when the full title is present."
+      "note": "Generic world/species term. Use Mã Nương in Vietnamese prose/dialogue; preserve the product brand Umamusume: Pretty Derby when the full title is present.",
+      "exclude_alias_occurrences_within": [
+        "赛马娘锦标",
+        "赛马娘，Pretty Derby"
+      ]
     },
     {
       "id": "world.tracen",
@@ -116,7 +120,8 @@
       ],
       "target_vi": "Speed",
       "locked": true,
-      "match_mode": "exact"
+      "match_mode": "exact",
+      "character_dialogue_stat_scope": "explicit_mechanic_only"
     },
     {
       "id": "stat.speed.context",
@@ -157,7 +162,8 @@
         "耐力"
       ],
       "target_vi": "Stamina",
-      "locked": true
+      "locked": true,
+      "character_dialogue_stat_scope": "explicit_mechanic_only"
     },
     {
       "id": "stat.power",
@@ -183,6 +189,17 @@
         "宿敌赋予了我们力量",
         "依靠尾巴来支撑自己的力量",
         "涌现力量"
+      ],
+      "character_dialogue_stat_scope": "explicit_mechanic_only",
+      "exclude_alias_occurrences_within": [
+        "把憧憬变成力量",
+        "那天的约定给我带来了力量",
+        "知识就是力量",
+        "用这份力量，抓住胜利。",
+        "精神力量"
+      ],
+      "exclude_source_exact": [
+        "力量的泉源"
       ]
     },
     {
@@ -195,7 +212,8 @@
         "毅力"
       ],
       "target_vi": "Guts",
-      "locked": true
+      "locked": true,
+      "character_dialogue_stat_scope": "explicit_mechanic_only"
     },
     {
       "id": "stat.wisdom",
@@ -207,7 +225,8 @@
         "智力"
       ],
       "target_vi": "Wit",
-      "locked": true
+      "locked": true,
+      "character_dialogue_stat_scope": "explicit_mechanic_only"
     },
     {
       "id": "resource.energy",
@@ -229,7 +248,13 @@
       ],
       "target_vi": "Mood",
       "locked": true,
-      "note": "Player-facing state term; やる気/干劲 maps to Mood."
+      "note": "Player-facing state term; やる気/干劲 maps to Mood.",
+      "character_dialogue_stat_scope": "explicit_mechanic_only",
+      "exclude_alias_occurrences_within": [
+        "太有干劲，被宠过头了",
+        "个个都充满了干劲呢",
+        "干劲十足"
+      ]
     },
     {
       "id": "skill.generic",
@@ -284,7 +309,10 @@
         "15种独特的比赛",
         "德比赛马娘"
       ],
-      "context_note": "Generic 比赛/レース maps to Cuộc đua, but must not fire when 比赛 denotes non-racing sports competitions; the U.A.F. scenario phrase 15种独特的比赛 refers to its fifteen sports disciplines."
+      "context_note": "Generic 比赛/レース maps to Cuộc đua, but must not fire when 比赛 denotes non-racing sports competitions; the U.A.F. scenario phrase 15种独特的比赛 refers to its fifteen sports disciplines.",
+      "exclude_source_exact": [
+        "目标比赛"
+      ]
     },
     {
       "id": "surface.turf",
@@ -296,7 +324,10 @@
         "草地"
       ],
       "target_vi": "Turf",
-      "locked": true
+      "locked": true,
+      "exclude_alias_occurrences_within": [
+        "伪装成草地"
+      ]
     },
     {
       "id": "surface.dirt",
@@ -614,7 +645,12 @@
       "ja": [
         "セントライト"
       ],
-      "note": "Official portal verifies Saint Lite / セントライト. All three assigned Chinese variants at character 9046 are aliases of the same proper name."
+      "note": "Official portal verifies Saint Lite / セントライト. All three assigned Chinese variants at character 9046 are aliases of the same proper name.",
+      "exclude_alias_occurrences_within": [
+        "圣列特纪念",
+        "圣烈特纪念"
+      ],
+      "invalidation_scope": "item"
     },
     {
       "id": "character.little_cocon",
@@ -2323,7 +2359,7 @@
       "zh_cn": [
         "中距离弯道○"
       ],
-      "target_vi": "Khúc cua Cự ly trung bình○",
+      "target_vi": "Khúc cua Medium○",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0012.02",
@@ -2332,7 +2368,7 @@
       "ja": [
         "中距離コーナー○"
       ],
-      "note": "Pinned skill 201112 is 中距離コーナー○. Reuse the project's established 'Khúc cua …○' pattern while applying the locked distance term Cự ly trung bình instead of the legacy shortened 'cự ly trung'.",
+      "note": "Pinned skill 201112 is 中距離コーナー○. Reuse the project's established 'Khúc cua …○' pattern while applying the locked distance term Cự ly trung bình instead of the legacy shortened 'cự ly trung'. Align only the player-facing Medium/Late Surger label; preserve the verified Skill stem and grade symbol.",
       "invalidation_scope": "item"
     },
     {
@@ -2341,7 +2377,7 @@
       "zh_cn": [
         "中距离弯道◎"
       ],
-      "target_vi": "Khúc cua Cự ly trung bình◎",
+      "target_vi": "Khúc cua Medium◎",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0012.03",
@@ -2350,7 +2386,7 @@
       "ja": [
         "中距離コーナー◎"
       ],
-      "note": "Pinned skill 201111 is 中距離コーナー◎. Keep the same title family as the ○ skill and the locked term Cự ly trung bình.",
+      "note": "Pinned skill 201111 is 中距離コーナー◎. Keep the same title family as the ○ skill and the locked term Cự ly trung bình. Align only the player-facing Medium/Late Surger label; preserve the verified Skill stem and grade symbol.",
       "invalidation_scope": "item"
     },
     {
@@ -2359,7 +2395,7 @@
       "zh_cn": [
         "中距离直线○"
       ],
-      "target_vi": "Đường thẳng Cự ly trung bình○",
+      "target_vi": "Đường thẳng Medium○",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0012.04",
@@ -2368,7 +2404,7 @@
       "ja": [
         "中距離直線○"
       ],
-      "note": "Pinned skill 201102 is 中距離直線○. Reuse the project's established 'Đường thẳng …○' pattern while normalizing the distance label to locked Cự ly trung bình.",
+      "note": "Pinned skill 201102 is 中距離直線○. Reuse the project's established 'Đường thẳng …○' pattern while normalizing the distance label to locked Cự ly trung bình. Align only the player-facing Medium/Late Surger label; preserve the verified Skill stem and grade symbol.",
       "invalidation_scope": "item"
     },
     {
@@ -2377,7 +2413,7 @@
       "zh_cn": [
         "中距离直线◎"
       ],
-      "target_vi": "Đường thẳng Cự ly trung bình◎",
+      "target_vi": "Đường thẳng Medium◎",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0012.05",
@@ -2386,7 +2422,7 @@
       "ja": [
         "中距離直線◎"
       ],
-      "note": "Pinned skill 201101 is 中距離直線◎. Keep the same title family as the ○ skill and the locked term Cự ly trung bình.",
+      "note": "Pinned skill 201101 is 中距離直線◎. Keep the same title family as the ○ skill and the locked term Cự ly trung bình. Align only the player-facing Medium/Late Surger label; preserve the verified Skill stem and grade symbol.",
       "invalidation_scope": "item"
     },
     {
@@ -5096,7 +5132,7 @@
       "zh_cn": [
         "居中弯道○"
       ],
-      "target_vi": "Khúc cua Sashi○",
+      "target_vi": "Khúc cua Late Surger○",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0034.09",
@@ -5105,7 +5141,7 @@
       "ja": [
         "差しコーナー○"
       ],
-      "note": "Verified 差しコーナー family; preserve Sashi and ○.",
+      "note": "Verified 差しコーナー family; preserve Sashi and ○. Align only the player-facing Medium/Late Surger label; preserve the verified Skill stem and grade symbol.",
       "invalidation_scope": "item"
     },
     {
@@ -5114,7 +5150,7 @@
       "zh_cn": [
         "居中弯道◎"
       ],
-      "target_vi": "Khúc cua Sashi◎",
+      "target_vi": "Khúc cua Late Surger◎",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0034.10",
@@ -5123,7 +5159,7 @@
       "ja": [
         "差しコーナー◎"
       ],
-      "note": "Verified 差しコーナー family; preserve Sashi and ◎.",
+      "note": "Verified 差しコーナー family; preserve Sashi and ◎. Align only the player-facing Medium/Late Surger label; preserve the verified Skill stem and grade symbol.",
       "invalidation_scope": "item"
     },
     {
@@ -5132,7 +5168,7 @@
       "zh_cn": [
         "居中直线○"
       ],
-      "target_vi": "Đường thẳng Sashi○",
+      "target_vi": "Đường thẳng Late Surger○",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0034.14",
@@ -5141,7 +5177,7 @@
       "ja": [
         "差し直線○"
       ],
-      "note": "Verified 差し直線 family; preserve Sashi and ○.",
+      "note": "Verified 差し直線 family; preserve Sashi and ○. Align only the player-facing Medium/Late Surger label; preserve the verified Skill stem and grade symbol.",
       "invalidation_scope": "item"
     },
     {
@@ -5150,7 +5186,7 @@
       "zh_cn": [
         "居中直线◎"
       ],
-      "target_vi": "Đường thẳng Sashi◎",
+      "target_vi": "Đường thẳng Late Surger◎",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0034.15",
@@ -5159,7 +5195,7 @@
       "ja": [
         "差し直線◎"
       ],
-      "note": "Verified 差し直線 family; preserve Sashi and ◎.",
+      "note": "Verified 差し直線 family; preserve Sashi and ◎. Align only the player-facing Medium/Late Surger label; preserve the verified Skill stem and grade symbol.",
       "invalidation_scope": "item"
     },
     {
@@ -5186,7 +5222,7 @@
       "zh_cn": [
         "居中诀窍◎"
       ],
-      "target_vi": "Mẹo Sashi◎",
+      "target_vi": "Mẹo Late Surger◎",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0034.17",
@@ -5195,7 +5231,7 @@
       "ja": [
         "差しのコツ◎"
       ],
-      "note": "Verified 差しのコツ family; preserve Sashi and ◎.",
+      "note": "Verified 差しのコツ family; preserve Sashi and ◎. Align only the player-facing Medium/Late Surger label; preserve the verified Skill stem and grade symbol.",
       "invalidation_scope": "item"
     },
     {
@@ -7316,7 +7352,10 @@
         "精神力"
       ],
       "note": "Public JP skill data maps ID 203812 to 精神力. ‘Nghị lực’ is concise natural Vietnamese for mental fortitude.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "exclude_alias_occurrences_within": [
+        "精神力量"
+      ]
     },
     {
       "id": "reviewed.skill_name.2d7d3e7cf994",
@@ -7514,7 +7553,10 @@
         "栄養補給"
       ],
       "note": "Pinned skill 201352 is Japanese 栄養補給, confirmed by current JP skill references. 'Bổ sung dinh dưỡng' is a direct, natural Vietnamese rendering with no proper-name or gameplay-term ambiguity.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "exclude_alias_occurrences_within": [
+        "心灵的营养补给"
+      ]
     },
     {
       "id": "reviewed.skill_name.d05b00980346",
@@ -8072,7 +8114,10 @@
         "追跡者"
       ],
       "note": "JP skill ID 203341 là 追跡者. 'Kẻ truy đuổi' là danh xưng Việt trực tiếp, tự nhiên và không phụ thuộc proper noun hay wordplay.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "exclude_alias_occurrences_within": [
+        "从追踪者：三，开始交流"
+      ]
     },
     {
       "id": "reviewed.skill_name.cf50c6b39b83",
@@ -11402,7 +11447,8 @@
       "id": "race.st_lite_kinen",
       "category": "race_name",
       "zh_cn": [
-        "圣列特纪念"
+        "圣列特纪念",
+        "圣烈特纪念"
       ],
       "target_vi": "St. Lite Kinen",
       "locked": true,
@@ -11413,12 +11459,19 @@
       "ja": [
         "セントライト記念"
       ],
-      "note": "Public Uma Musume data maps the source to セントライト記念, and JRA English usage identifies the race as St. Lite Kinen (currently sponsored as Asahi Hai St. Lite Kinen).",
+      "note": "Pinned queue e7776e4 contains 17 圣列特纪念 and 8 圣烈特纪念 race references; JRA https://japanracing.jp/en/racing/schedule/graded/list/2026/0913stlite-kinen.html identifies the race St. Lite Kinen, distinct from Cygames character Saint Lite https://umamusume.jp/character/saintlite/. Mask the two full race-name spans only when checking a nested character alias, never a separate character occurrence.",
       "invalidation_scope": "item",
       "source_paths": [
-        "text_data_dict.json"
+        "text_data_dict.json",
+        "hashed_dict.json"
       ],
       "json_path_prefixes": [
+        [
+          "28"
+        ],
+        [
+          "29"
+        ],
         [
           "32"
         ],
@@ -11426,7 +11479,28 @@
           "33"
         ],
         [
+          "36"
+        ],
+        [
+          "38"
+        ],
+        [
+          "67"
+        ],
+        [
           "111"
+        ],
+        [
+          "131"
+        ],
+        [
+          "181"
+        ],
+        [
+          "190"
+        ],
+        [
+          "10018063918181406584"
         ]
       ],
       "match_mode": "contains"
@@ -20514,13 +20588,13 @@
       "zh_cn": [
         "这就是我的赛马娘偶像道☆"
       ],
-      "target_vi": "Đây chính là con đường idol Uma Musume của tôi☆",
+      "target_vi": "Đây chính là con đường thần tượng Mã Nương của tôi☆",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0149.16",
         "source": "glossary/terminology_reviews.json"
       },
-      "note": "Unique conflict-free merged VI target in observed_terms; live queue marks it promotion_candidate, and the wording matches the zh-CN semantics."
+      "note": "Preserve the exact stylized title while aligning ordinary species and idol wording to the reviewed Mã Nương/thần tượng Mã Nương policy."
     },
     {
       "id": "reviewed.support_unique_effect_name.e4625423995c",
@@ -35295,17 +35369,23 @@
       "id": "race.kyoto_himba_stakes",
       "category": "race_name",
       "ja": [
-        "京都牝馬ステークス"
+        "京都ウマ娘ステークス"
       ],
       "zh_cn": [
         "京都赛马娘锦标"
       ],
-      "target_vi": "Kyoto Himba Stakes",
+      "target_vi": "Kyoto Uma Musume Stakes",
       "locked": true,
       "source_paths": [
         "text_data_dict.json"
       ],
       "json_path_prefixes": [
+        [
+          "28"
+        ],
+        [
+          "29"
+        ],
         [
           "32"
         ],
@@ -35313,28 +35393,41 @@
           "33"
         ],
         [
+          "36"
+        ],
+        [
+          "38"
+        ],
+        [
           "111"
         ]
       ],
       "match_mode": "contains",
       "invalidation_scope": "item",
-      "note": "Verified historical JRA/in-game identity."
+      "note": "Verified game-specific title, not the historical JRA Himba race name. Pinned queue e7776e4 (Hanshin category67 explicitly gives 阪神ウマ娘ステークス), and JP/Global game race data https://gametora.com/umamusume/races distinguish the in-game names. Preserve the existing project convention Uma Musume Stakes."
     },
     {
       "id": "race.hanshin_himba_stakes",
       "category": "race_name",
       "ja": [
-        "阪神牝馬ステークス"
+        "阪神ウマ娘ステークス"
       ],
       "zh_cn": [
         "阪神赛马娘锦标"
       ],
-      "target_vi": "Hanshin Himba Stakes",
+      "target_vi": "Hanshin Uma Musume Stakes",
       "locked": true,
       "source_paths": [
-        "text_data_dict.json"
+        "text_data_dict.json",
+        "hashed_dict.json"
       ],
       "json_path_prefixes": [
+        [
+          "28"
+        ],
+        [
+          "29"
+        ],
         [
           "32"
         ],
@@ -35342,12 +35435,24 @@
           "33"
         ],
         [
+          "36"
+        ],
+        [
+          "38"
+        ],
+        [
+          "67"
+        ],
+        [
           "111"
+        ],
+        [
+          "8600509123726769320"
         ]
       ],
       "match_mode": "contains",
       "invalidation_scope": "item",
-      "note": "Verified JRA/in-game identity."
+      "note": "Verified game-specific title, not the historical JRA Himba race name. Pinned queue e7776e4 (Hanshin category67 explicitly gives 阪神ウマ娘ステークス), and JP/Global game race data https://gametora.com/umamusume/races distinguish the in-game names. Preserve the existing project convention Uma Musume Stakes."
     },
     {
       "id": "race.keio_hai_nisai_stakes.zhcollapse_111_134",
@@ -37196,7 +37301,11 @@
         "source": "glossary/terminology_reviews.json"
       },
       "invalidation_scope": "item",
-      "note": "Verified family identity: 热血誓言 maps to JP 熱き誓い in Biko Pegasus's Career; full Sprint/Mile and Unyielding variants are separately exact-scoped."
+      "note": "Verified family identity: 热血誓言 maps to JP 熱き誓い in Biko Pegasus's Career; full Sprint/Mile and Unyielding variants are separately exact-scoped.",
+      "exclude_alias_occurrences_within": [
+        "不可动摇的热血誓言・短距离",
+        "不可动摇的热血誓言・英里"
+      ]
     },
     {
       "id": "reviewed.system_label.841121610784",
@@ -40920,6 +41029,43 @@
       ],
       "match_mode": "contains",
       "note": "JP locator 200931, https://xn--gck1f423k.xn--1bvt37a.tools/skills/200931; this is a skill-specific 焦り stamina debuff, not named 掛かり/Rushed race state. Align the verified 逃げ焦り/先行焦り Vietnamese title family."
+    },
+    {
+      "id": "reviewed.proper_name.366ceaf9b212",
+      "category": "proper_name",
+      "zh_cn": [
+        "光辉致意"
+      ],
+      "target_vi": "Light Hello",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.light-hello-verified-variant",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "120",
+          "14"
+        ],
+        [
+          "68",
+          "227"
+        ],
+        [
+          "68",
+          "9311"
+        ],
+        [
+          "88",
+          "30305"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Four exact recovered queue occurrences of 光辉致意 match Light Hello. Official Tracen-ken scenario https://umamusume.jp/contents/game/scenario/toresenken/ names 駿川たづな and ライトハロー; official character https://umamusume.jp/character/lighthello/ establishes Latin identity Light Hello. Existing 轻柔致意 identifies the same character; this alias is scoped to the four verified records only."
     }
   ]
 }

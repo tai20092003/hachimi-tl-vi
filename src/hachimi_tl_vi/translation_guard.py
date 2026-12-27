@@ -4,6 +4,8 @@ from collections import Counter
 
 from .bridge_credit import normalize_verified_bridge_credit
 from .term_alias_mask import mask_alias_occurrences
+from .dialogue_stat_scope import explicit_dialogue_stat_aliases
+from .numeric_unit_identity import is_verified_unit_scope, verified_unit_equivalence
 import json
 from pathlib import Path
 import re
@@ -142,14 +144,20 @@ class TranslationQualityGuard:
             if not isinstance(term, dict):
                 continue
             exclusions = _strings(term.get("exclude_source_contains"))
-            if exclusions and any(value in source for value in exclusions):
+            exact_exclusions = _strings(term.get("exclude_source_exact"))
+            if (
+                any(value in source for value in exclusions)
+                or any(source.strip() == value.strip() for value in exact_exclusions)
+            ):
                 continue
             if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
                 continue
             aliases = _strings(term.get("source_aliases"))
             mode = str(term.get("match_mode", "contains"))
             alias_source = mask_alias_occurrences(source, term)
-            matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
+            matched = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
+            if matched is None:
+                matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
             if matched:
                 matches.append({"term": term, "aliases": matched})
         return matches
@@ -206,7 +214,13 @@ class TranslationQualityGuard:
         ):
             numeric_view = target.replace("「Lucky Seven」", "「7」", 1)
         target_numbers = Counter(_NUMBER_RE.findall(numeric_view))
-        if source_numbers != target_numbers:
+        unit_scope = is_verified_unit_scope(
+            source, source_path=source_path, json_path=json_path,
+        )
+        numeric_matches = verified_unit_equivalence(
+            source, target, source_path=source_path, json_path=json_path,
+        ) if unit_scope else source_numbers == target_numbers
+        if not numeric_matches:
             errors.append("numeric_token_mismatch")
 
         community_matches = self._community_matches(source, key, source_path, json_path)
@@ -229,7 +243,11 @@ class TranslationQualityGuard:
             if not isinstance(term, dict) or not bool(term.get("locked")):
                 continue
             exclusions = _strings(term.get("exclude_source_contains"))
-            if exclusions and any(value in source for value in exclusions):
+            exact_exclusions = _strings(term.get("exclude_source_exact"))
+            if (
+                any(value in source for value in exclusions)
+                or any(source.strip() == value.strip() for value in exact_exclusions)
+            ):
                 continue
             if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
                 continue
@@ -239,7 +257,9 @@ class TranslationQualityGuard:
             aliases = _strings(term.get("zh_cn"))
             mode = str(term.get("match_mode", "contains"))
             alias_source = mask_alias_occurrences(source, term)
-            matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
+            matched = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
+            if matched is None:
+                matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
             if not matched:
                 continue
             # Documented precedence: player-facing community rules override an
@@ -251,11 +271,19 @@ class TranslationQualityGuard:
 
         bridge_term_matched = False
         for term in self.bridge.get("terms", []):
+            if (
+                any(value in source for value in _strings(term.get("exclude_source_contains")))
+                or any(source.strip() == value.strip() for value in _strings(term.get("exclude_source_exact")))
+            ):
+                continue
             if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
                 continue
             aliases = _strings(term.get("zh_cn"))
             mode = str(term.get("match_mode", "contains"))
-            if not any(_alias_matches(source, alias, mode) for alias in aliases):
+            matched = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
+            if matched is None:
+                matched = [alias for alias in aliases if _alias_matches(mask_alias_occurrences(source, term), alias, mode)]
+            if not matched:
                 continue
             bridge_term_matched = True
             term_id = str(term.get("id", "unknown"))
@@ -292,7 +320,7 @@ class TranslationQualityGuard:
                 if not canonical:
                     continue
                 aliases = _strings(raw.get("zh_cn"))
-                if not any(_alias_matches(source, alias) for alias in aliases):
+                if not any(_alias_matches(mask_alias_occurrences(source, raw), alias) for alias in aliases):
                     continue
                 if not _contains_any(target, [canonical]):
                     errors.append(f"character_name_required:{char_id}")

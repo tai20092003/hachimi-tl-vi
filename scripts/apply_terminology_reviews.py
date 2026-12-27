@@ -21,6 +21,7 @@ SCOPE_FIELDS = (
     "json_path_prefixes",
     "match_mode",
     "exclude_source_contains",
+    "exclude_alias_occurrences_within",
 )
 
 
@@ -157,7 +158,7 @@ def _copy_scope_metadata(decision: dict[str, Any], term: dict[str, Any]) -> None
             raise ValueError(f"invalid invalidation_scope: {scope!r}")
         term["invalidation_scope"] = scope
 
-    for field in ("source_paths", "key_exact", "key_prefixes", "exclude_source_contains"):
+    for field in ("source_paths", "key_exact", "key_prefixes", "exclude_source_contains", "exclude_alias_occurrences_within"):
         values = clean_list(decision.get(field))
         if values:
             term[field] = values

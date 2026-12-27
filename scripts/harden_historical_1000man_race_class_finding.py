@@ -19,7 +19,9 @@ TERM = {
     "preferred": TARGET,
     "compact": [],
     "accepted": [TARGET],
-    "forbidden": ["Dưới 10 triệu"],
+    # The accepted text necessarily contains the old incomplete substring.
+    # Require the full class and yen label instead of banning its own substring.
+    "forbidden": [],
     "require_accepted": True,
     "invalidation_scope": "source_path",
     "source_paths": ["localize_dict.json"],

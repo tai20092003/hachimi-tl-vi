@@ -5,6 +5,7 @@ from collections.abc import Iterable, Sequence
 from typing import Any
 
 from .model import SourceEntry
+from .term_alias_mask import mask_alias_occurrences
 
 # Small concepts that are cheap and important enough to include in every batch.
 CORE_TERM_IDS = {
@@ -89,7 +90,7 @@ def select_relevant_terms(
             continue
         term_id = str(term.get("id", ""))
         aliases = _aliases(term, ("ja", "zh_cn", "zh_tw", "source_aliases"))
-        if (include_core and term_id in CORE_TERM_IDS) or _mentioned(haystack, aliases):
+        if (include_core and term_id in CORE_TERM_IDS) or _mentioned(mask_alias_occurrences(haystack, term), aliases):
             marker = term_id or json.dumps(term, ensure_ascii=False, sort_keys=True)
             if marker not in seen:
                 selected.append(term)
@@ -116,7 +117,7 @@ def select_relevant_characters(
         canonical = record.get("canonical")
         if canonical:
             aliases.append(str(canonical))
-        if _mentioned(haystack, aliases):
+        if _mentioned(mask_alias_occurrences(haystack, record), aliases):
             selected[key] = record
     return selected
 
