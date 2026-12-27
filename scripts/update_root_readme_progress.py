@@ -134,6 +134,7 @@ def build_block(progress: dict[str, Any], state: dict[str, Any]) -> str:
             f"| Canonical parallelism | {canonical_parallel_summary(state)} |",
             f"| Pinned source coverage | **{translated:,} / {total:,} ({pct(translated, total):.2f}%)** — {remaining_total:,} remaining |",
             f"| Current translation wave | **{translated:,} / {queued:,} ({pct(translated, queued):.2f}%)** — {remaining_queue:,} queued remaining |",
+            f"| Held translation candidates | **{int(t.get('parallel_entries_held') or 0):,} entries / {int(t.get('parallel_tasks_held') or 0):,} shards** — not counted as worker-complete or merged |",
             f"| Deferred pinned entries | **{deferred:,}** — these must be promoted in later deterministic waves, not ignored |",
             f"| Translation Audit Round 1 | **{review_ledger:,} / {review_total:,} entries reviewed at least once ({review_ledger_percent:.2f}%)** — ledger keep/revise/defer **{ledger_keep:,}/{ledger_revise:,}/{ledger_defer:,}**; {review_resolved:,} / {review_total:,} currently resolved ({pct(review_resolved, review_total):.2f}%); current generation **{review_batches_done:,} / {review_batches_total:,} batches ({review_worker_percent:.2f}%)**, {review_item_decisions:,} merged decisions; {review_unresolved:,} unresolved; gate **{gate}** |",
             f"| Audit merge backlog | **{review_pending_merge} completed batch** awaiting bounded reconciliation (normally ≤5 min) |",

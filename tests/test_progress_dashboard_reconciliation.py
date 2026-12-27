@@ -32,6 +32,7 @@ def test_translation_progress_is_derived_from_artifacts(tmp_path: Path) -> None:
         "source_commit": source_commit,
         "task_size": 20,
         "legacy_completed_batches": [1],
+        "source_queue_git_commit": "queue",
     })
 
     _write(tmp_path / "work/merged/batch-00001.json", {
@@ -58,10 +59,39 @@ def test_translation_progress_is_derived_from_artifacts(tmp_path: Path) -> None:
         "source_commit": source_commit,
         "entry_count": 20,
     })
-    _write(tmp_path / "work/parallel/e1/completed/b0000/batch-00003-s01.json", {
-        "task_id": "batch-00003-s01",
-        "source_commit": source_commit,
-        "entry_count": 20,
+    t = "batch-00003-s01"
+    common = {"epoch": "e1", "task_id": t, "batch": 3, "shard": 1,
+              "source_commit": source_commit, "source_queue_git_commit": "queue"}
+    _write(tmp_path / f"work/parallel/e1/completed/b0000/{t}.json", {
+        **common, "entry_count": 20, "worker_id": "owner",
+        "completed_at": "2026-12-27T01:02:00Z",
+    })
+    _write(tmp_path / f"work/parallel/e1/results/b0000/{t}.json", {**common, "worker_id": "owner"})
+    _write(tmp_path / f"work/parallel/e1/claims/b0000/{t}.json", {
+        **common, "worker_id": "owner", "status": "released",
+        "claimed_at": "2026-12-27T01:00:00Z", "lease_expires_at": "2026-12-27T01:06:00Z",
+    })
+
+    # Unclaimed candidate must not count as verified worker progress.
+    unowned = "batch-00003-s02"
+    _write(tmp_path / f"work/parallel/e1/completed/b0000/{unowned}.json", {
+        **common, "task_id": unowned, "shard": 2, "entry_count": 20, "worker_id": "external",
+    })
+    _write(tmp_path / f"work/parallel/e1/results/b0000/{unowned}.json", {
+        **common, "task_id": unowned, "shard": 2, "worker_id": "external",
+    })
+    # Legacy duplicate is separately held and must not double count even if it
+    # carries an otherwise well-shaped claim.
+    duplicate = "batch-00001-s00"
+    duplicate_common = {**common, "task_id": duplicate, "batch": 1, "shard": 0}
+    _write(tmp_path / f"work/parallel/e1/completed/b0000/{duplicate}.json", {
+        **duplicate_common, "entry_count": 20, "worker_id": "owner",
+        "completed_at": "2026-12-27T01:02:00Z",
+    })
+    _write(tmp_path / f"work/parallel/e1/results/b0000/{duplicate}.json", {**duplicate_common})
+    _write(tmp_path / f"work/parallel/e1/claims/b0000/{duplicate}.json", {
+        **duplicate_common, "worker_id": "owner", "status": "released",
+        "claimed_at": "2026-12-27T01:00:00Z", "lease_expires_at": "2026-12-27T01:06:00Z",
     })
 
     state = translation(tmp_path, datetime.now(timezone.utc))
@@ -72,6 +102,9 @@ def test_translation_progress_is_derived_from_artifacts(tmp_path: Path) -> None:
     assert state["parallel_tasks_aggregated"] == 1
     assert state["parallel_tasks_completed"] == 2
     assert state["parallel_tasks_pending_merge"] == 1
+    assert state["parallel_tasks_held"] == 2
+    assert state["parallel_entries_held"] == 40
+    assert state["parallel_held_legacy_entries"] == 20
     assert state["legacy_completed_unmerged_batches"] == 1
     assert state["progress_source"] == "artifact_reconciliation_v2"
     assert state["warnings"]
