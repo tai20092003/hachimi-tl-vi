@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "status": "partial",
+  "plan_id": "tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5",
+  "batch_id": "tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5-b0064",
+  "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227055708200",
+  "worker_id": "dot-sol-review-2-20261227054945275",
+  "reviewed_at": "2026-12-27T05:57:25.870Z",
+  "completed_count": 5,
+  "decisions": [
+    {
+      "uid": "zhcn:ccf556509d8f69f7c9420963",
+      "current_fingerprint": "29827e4bf211e7dfec3f970ecd730a08b57302f87a27b99f989f4823faee18cb",
+      "action": "defer",
+      "reason": "Canonical finding đang mở, chờ bảo trì trước khi chốt tên.",
+      "terminology_basis": "Canonical finding chưa giải quyết.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:2362929cc17e0457f3d4d800",
+      "current_fingerprint": "29827e4bf211e7dfec3f970ecd730a08b57302f87a27b99f989f4823faee18cb",
+      "action": "defer",
+      "reason": "Canonical finding đang mở, chờ bảo trì trước khi chốt tên.",
+      "terminology_basis": "Canonical finding chưa giải quyết.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:debc936d890febdaa9f8158c",
+      "current_fingerprint": "29827e4bf211e7dfec3f970ecd730a08b57302f87a27b99f989f4823faee18cb",
+      "action": "defer",
+      "reason": "Canonical finding đang mở, chờ bảo trì trước khi chốt tên.",
+      "terminology_basis": "Canonical finding chưa giải quyết.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:03a1c7d1e9587eef04d22c44",
+      "current_fingerprint": "d3b5f3bcdfcab0a93538d3450da5ef09da771899aefda3d0a40041974febb38c",
+      "action": "defer",
+      "reason": "Hai canonical rule bắt buộc cả tên Việt và tên Nhật cho cùng một Skill.",
+      "terminology_basis": "skill.wonder_acute.yumori_washin: Tấm Lòng Người Giữ Suối Nóng; skill.wonder_acute.yumori_no_wagokoro: 湯守の和心",
+      "confidence": "high",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "汤守和心",
+        "suggested_target_vi": "Tấm Lòng Người Giữ Suối Nóng",
+        "concept": "Wonder Acute Skill conflicting name rules",
+        "match_mode": "exact",
+        "scope": "source_path",
+        "reason": "Hai canonical rule bắt buộc cả tên Việt và tên Nhật cho cùng một Skill.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:7f120fbd6259fc3a49dcb87e",
+      "current_fingerprint": "d3b5f3bcdfcab0a93538d3450da5ef09da771899aefda3d0a40041974febb38c",
+      "action": "defer",
+      "reason": "Hai canonical rule bắt buộc cả tên Việt và tên Nhật cho cùng một Skill.",
+      "terminology_basis": "skill.wonder_acute.yumori_washin: Tấm Lòng Người Giữ Suối Nóng; skill.wonder_acute.yumori_no_wagokoro: 湯守の和心",
+      "confidence": "high"
+    }
+  ]
+}
