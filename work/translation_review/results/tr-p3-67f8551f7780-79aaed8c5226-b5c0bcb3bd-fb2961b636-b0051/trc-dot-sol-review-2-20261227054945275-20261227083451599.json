@@ -5,8 +5,8 @@
   "batch_id": "tr-p3-67f8551f7780-79aaed8c5226-b5c0bcb3bd-fb2961b636-b0051",
   "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227083451599",
   "worker_id": "dot-sol-review-2-20261227054945275",
-  "reviewed_at": "2026-12-27T08:35:11.443Z",
-  "completed_count": 5,
+  "reviewed_at": "2026-12-27T08:35:32.035Z",
+  "completed_count": 10,
   "decisions": [
     {
       "uid": "zhcn:c4808cce8e3a2eedaa3ed725",
@@ -51,6 +51,50 @@
       "reason": "Đúng nguyên văn và glossary, không cần sửa.",
       "terminology_basis": "Nguyên văn zh-CN và thuật ngữ game.",
       "confidence": "high"
+    },
+    {
+      "uid": "zhcn:249003c9f8da33242e673ca7",
+      "current_fingerprint": "27c031e30dde0e81554f02e97af5db72c8c2ad55676a9925304ab53fe61cd2cc",
+      "action": "keep",
+      "reason": "Đúng nguyên văn và glossary, không cần sửa.",
+      "terminology_basis": "career.ui.mode",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:96455b7602d1add2fcc9246c",
+      "current_fingerprint": "8c609f5b747c495243e56983bcd9232876a12bdcc93cc0067da37c4913d2d493",
+      "action": "revise",
+      "reason": "Đối chiếu nguyên văn/context mới; sửa theo giọng tự nhiên, giữ điều kiện, số, tên riêng và thuật ngữ.",
+      "terminology_basis": "race.generic",
+      "confidence": "high",
+      "proposed_text": "Thực lực đối thủ trong Cuộc đua là <color=#FF911c>{0} lần</color>"
+    },
+    {
+      "uid": "zhcn:b0479e97708934d3e6222159",
+      "current_fingerprint": "57d768186fdb540913ddf0680b9e040ddbfe6ea950477ceaa12bed5646dfee2a",
+      "action": "revise",
+      "reason": "Đối chiếu nguyên văn/context mới; sửa theo giọng tự nhiên, giữ điều kiện, số, tên riêng và thuật ngữ.",
+      "terminology_basis": "common.state.mood, race.generic",
+      "confidence": "high",
+      "proposed_text": "Mood của đối thủ trong Cuộc đua chuyển thành <color=#FF911c>Great</color>"
+    },
+    {
+      "uid": "zhcn:33be87794807b8a8580a4dfa",
+      "current_fingerprint": "52cfdd6ed7bdb968bf7bce9ff7aea17dca34cdad93de71421d43873aeb5e797f",
+      "action": "revise",
+      "reason": "Dùng đúng Trainee, bảo toàn biến và xuống dòng.",
+      "terminology_basis": "career.ui.trainee.localize",
+      "confidence": "high",
+      "proposed_text": "Ở độ khó {0}, xem kết thúc tốt\ncủa Trainee"
+    },
+    {
+      "uid": "zhcn:f7917ef02e299eea17c6795b",
+      "current_fingerprint": "89d7eaae8c81182820471023af71ad5ee5605dbc811b2e0ca4ad9923f7a86a06",
+      "action": "revise",
+      "reason": "Dùng đúng nhãn Trainee, giữ ý giới hạn trùng nhân vật.",
+      "terminology_basis": "common.support_card, career.ui.trainee.localize",
+      "confidence": "high",
+      "proposed_text": "Không thể chọn Support Card nhóm có nhân vật trùng với Trainee"
     }
   ]
 }
