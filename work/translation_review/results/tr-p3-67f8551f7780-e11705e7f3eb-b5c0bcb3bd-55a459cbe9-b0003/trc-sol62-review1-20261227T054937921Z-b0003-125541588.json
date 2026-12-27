@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
   "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0003",
   "claim_id": "trc-sol62-review1-20261227T054937921Z-b0003-125541588",
   "worker_id": "sol62-review1-20261227T054937921Z",
-  "reviewed_at": "2026-12-27T12:56:26.302Z",
-  "completed_count": 15,
+  "reviewed_at": "2026-12-27T12:56:38.277Z",
+  "completed_count": 20,
   "decisions": [
     {
       "uid": "zhcn:2ee6a37d968e2370ffb13720",
@@ -164,6 +164,59 @@
       "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3",
       "action": "keep",
       "reason": "Tiếng Việt đúng nguồn, thuật ngữ và định dạng đã hợp ngữ cảnh; giữ nguyên.",
+      "terminology_basis": "Nguồn CN và quy tắc UI/giọng thoại; khóa/term cộng đồng hiện tại, tags và placeholder theo nguồn.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:688112f0f3e7ef4a32a0b466",
+      "source_fingerprint": "23431f91153d2a0ae18a64f5eb466f485cf25c01a206e3713602f5c9f71ba9a7",
+      "current_fingerprint": "30d0500906fcf1adc5b234b295adf3638fc49a80b16537a57c4fbc48b2458165",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Bản hiện tại đúng nguồn, thuật ngữ và trình bày UI; giữ nguyên.",
+      "terminology_basis": "Nguồn CN, active W9 lock/community, previous valid draft manually rechecked.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1d8b08cbd60ea8a9ce99e1c8",
+      "source_fingerprint": "96e0940f7f1c0fa6ed7883de29cfd2ecc0c2e91b7f021225446dc64594875ffc",
+      "current_fingerprint": "38f773a92dc704fe64f183a2b0f6739ec367d953eab55fdd3d469e3e67f24a37",
+      "item_context_sha256": "6f27d2bd1ec472305aab84bbac8a02338b8ee5afa3fb8b70d96c8cac1f223947",
+      "action": "revise",
+      "proposed_text": "Nếu đặt OFF trong thời gian thống kê xếp hạng vào Main Stage,\nthì dù lọt TOP96,\nbạn cũng sẽ không tham gia cuộc đua Extra Stage.\nNgoài ra, bạn sẽ không xuất hiện trên bảng xếp hạng\nkể từ thời gian công bố xếp hạng.",
+      "reason": "Đối chiếu lại source/current và khóa W9; chỉnh câu UI ngắn tự nhiên, thống nhất thuật ngữ và đúng thao tác, bảo toàn số/tag/ngắt dòng.",
+      "terminology_basis": "Nguồn CN, active W9 lock/community, previous valid draft manually rechecked.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:107d05830d3b94cb7e573993",
+      "source_fingerprint": "de9c37c8ab6928eac27da78c53dbf819fc3ae331ba15f8ea67c706cfb88ffac3",
+      "current_fingerprint": "6b5cecd7d33d34908229481af6c807f6459e6bb33ffb6b09c510487543e2d854",
+      "item_context_sha256": "b4af5a73796908637d394f420d8fabe229d4ff7090e6bc0262f415425d502f58",
+      "action": "keep",
+      "reason": "Bản hiện tại đúng nguồn, thuật ngữ và trình bày UI; giữ nguyên.",
+      "terminology_basis": "Nguồn CN, active W9 lock/community, previous valid draft manually rechecked.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:7df1e6b450e4a65c50699342",
+      "source_fingerprint": "65d627c49b28d83fdb23737732fabf14b175a02ad8bf2ce1fc4796e0a003bd84",
+      "current_fingerprint": "6222ff5b7a9e1844d9f89dbffb3551eb4cdddfa647d042ee221d9dfb717d4e55",
+      "item_context_sha256": "fe8fb01a3553db083cb8df64c6bbf25d7f47dc1c038fcaf44d2915f318c4f32b",
+      "action": "revise",
+      "proposed_text": "・Cả 3 Mã Nương tham gia mỗi cuộc đua đều nhận League Score riêng",
+      "reason": "Đối chiếu lại source/current và khóa W9; chỉnh câu UI ngắn tự nhiên, thống nhất thuật ngữ và đúng thao tác, bảo toàn số/tag/ngắt dòng.",
+      "terminology_basis": "Nguồn CN, active W9 lock/community, previous valid draft manually rechecked.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:bf7aa4e4ecf96e698854d9bf",
+      "source_fingerprint": "7730306bc40a26cd561e810408df2392b5590f7441eab67a1559e58eb772c38b",
+      "current_fingerprint": "5df2611bfb3a5eb2d786c60c4949789ffec387f762e3576107a93e32d33bc7f4",
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3",
+      "action": "revise",
+      "proposed_text": "Khi Hạng Liên đoàn đạt PLATINUM1, bạn có thể nhận\ndanh hiệu sự kiện giới hạn có tên Mã Nương cụ thể!",
+      "reason": "Giữ nghĩa, thông tin cơ chế/giọng người nói; chỉnh câu tự nhiên, rõ ràng và nhất quán thuật ngữ, bố cục nguồn.",
       "terminology_basis": "Nguồn CN và quy tắc UI/giọng thoại; khóa/term cộng đồng hiện tại, tags và placeholder theo nguồn.",
       "confidence": "high"
     }
