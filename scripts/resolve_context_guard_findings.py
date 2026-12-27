@@ -287,6 +287,14 @@ GUARDS.update({
 # by the named live term. Canonical refresh resets resolutions before this pass,
 # so any future evidence outside the proven scope automatically reopens the finding.
 POSITIVE_EVIDENCE_GUARDS = {
+    # Standalone Spark modifier no longer applies to the compound gameplay
+    # category Unique Skill. Every report must still match the established
+    # complete compound, so unrelated future evidence remains open.
+    "cf-a7be9f83900b3af8": {
+        "layer": "locked",
+        "term_id": "skill.unique",
+        "target_vi": "Unique Skill",
+    },
     # Source-path-wide Fuchu race finding. The locked full-race rule is intentionally
     # scoped to known race-name categories, so canonical refresh cannot cover a
     # scope-wide finding directly. Prove every durable evidence row against the
@@ -384,6 +392,14 @@ def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> 
                 continue
             if not all(
                 _guard_matches_item(item, positive_guard, community_terms, locked_terms)
+                for item in evidence
+            ):
+                continue
+            if finding_id == "cf-a7be9f83900b3af8" and any(
+                _guard_matches_item(
+                    item, {"layer": "locked", "term_id": "reviewed.system_label.79ccba4482c3"},
+                    community_terms, locked_terms,
+                )
                 for item in evidence
             ):
                 continue

@@ -79,3 +79,23 @@ def test_other_source_path_and_other_text_are_not_canonicalized(tmp_path: Path) 
             {"schema_version": 1, "policy": {"canonical": False}, "findings": [finding]},
         )["findings"][0]
         assert resolved["canonical_resolution"] is None
+
+def test_live_skill_compound_and_standalone_spark_label_use_separate_rules() -> None:
+    from hachimi_tl_vi.translation_guard import TranslationQualityGuard
+    from scripts.review_finding_resolution import refresh_review_resolutions
+    root = Path(__file__).resolve().parents[1]
+    guard = TranslationQualityGuard(root / "glossary")
+    source, target = "固有技能Lv4发动[★★★～]", "Kích hoạt Unique Skill Lv4 [★★★～]"
+    context = dict(source_path="text_data_dict.json", json_path=["140", "42"])
+    assert not guard.validate(source, target, **context)
+    assert guard.validate(source, "Kích hoạt Lv4 [★★★～]", **context)
+    assert not guard.validate("固有", "Độc nhất", source_path="localize_dict.json", key="Character701065")
+    assert guard.validate("固有", "Unique Skill", source_path="localize_dict.json", key="Character701065")
+    ledger = json.loads((root / "glossary/canonical_findings.json").read_text(encoding="utf-8"))
+    row = next(f for f in ledger["findings"] if f["finding_id"] == "cf-a7be9f83900b3af8")
+    tiny = {"schema_version": 1, "findings": [row]}
+    assert refresh_review_resolutions(root, tiny)["findings"][0]["canonical_resolution"] == {
+        "layer": "locked", "term_id": "skill.unique", "target_vi": "Unique Skill",
+    }
+    row["evidence"].append(dict(row["evidence"][0], source_text="固有", current_text="Độc nhất"))
+    assert not refresh_review_resolutions(root, tiny)["findings"][0]["canonical_resolution"]
