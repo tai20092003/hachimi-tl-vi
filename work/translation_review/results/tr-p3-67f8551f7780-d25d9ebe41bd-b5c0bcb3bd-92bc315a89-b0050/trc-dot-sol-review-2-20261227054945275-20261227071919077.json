@@ -5,8 +5,8 @@
   "batch_id": "tr-p3-67f8551f7780-d25d9ebe41bd-b5c0bcb3bd-92bc315a89-b0050",
   "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227071919077",
   "worker_id": "dot-sol-review-2-20261227054945275",
-  "reviewed_at": "2026-12-27T07:19:34.228Z",
-  "completed_count": 5,
+  "reviewed_at": "2026-12-27T07:19:44.065Z",
+  "completed_count": 10,
   "decisions": [
     {
       "uid": "zhcn:03be75371b9a5967d4228e7a",
@@ -49,6 +49,48 @@
       "terminology_basis": "career.ui.trainee.localize",
       "confidence": "high",
       "proposed_text": "Ở độ khó {0}, xem kết thúc tốt\ncủa Trainee"
+    },
+    {
+      "uid": "zhcn:f7917ef02e299eea17c6795b",
+      "current_fingerprint": "89d7eaae8c81182820471023af71ad5ee5605dbc811b2e0ca4ad9923f7a86a06",
+      "action": "revise",
+      "reason": "Dùng đúng nhãn Trainee, giữ ý giới hạn trùng nhân vật.",
+      "terminology_basis": "common.support_card, career.ui.trainee.localize",
+      "confidence": "high",
+      "proposed_text": "Không thể chọn Support Card nhóm có nhân vật trùng với Trainee"
+    },
+    {
+      "uid": "zhcn:6fdc1c11d53bc8ac375fc66f",
+      "current_fingerprint": "2a4102340903f2566760aabfa233b1c4e48df9450b1714c574c1a177e04217e4",
+      "action": "keep",
+      "reason": "Đúng nguyên văn và glossary, không cần sửa.",
+      "terminology_basis": "common.support_card, common.world.umamusume",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:f427f1d2796bf54283bd8e63",
+      "current_fingerprint": "d177a3563ae2ea12f029b2fb7b2c037a6845da1c226d07bb37f5c562383eaeee",
+      "action": "keep",
+      "reason": "Đúng nghĩa không thể đưa thẻ vào kịch bản đang chọn.",
+      "terminology_basis": "common.support_card",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:8fd68200d7c0c5144acc4eda",
+      "current_fingerprint": "d3177f9eb27634a4ff5affc8ef4287212e72bc4118f5710d4d25f9ddbe8316bf",
+      "action": "keep",
+      "reason": "Giữ ý nghĩa UI và tên gameplay đúng nguồn.",
+      "terminology_basis": "common.support_card: Support Card",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:31b549df369a44e07b298ae4",
+      "current_fingerprint": "8d41d697b4b41f97d05f7b99598c769290b9542fbd1f4aae81d2b1c656116ca1",
+      "action": "revise",
+      "reason": "Đối chiếu nguyên văn, sửa lời văn/UI và dùng thuật ngữ khóa nhất quán; giữ nguyên số, biến, tag và xuống dòng.",
+      "terminology_basis": "common.world.umamusume",
+      "confidence": "high",
+      "proposed_text": "Mở khóa khi hoàn thành sự kiện của tất cả Mã Nương trong nhóm"
     }
   ]
 }
