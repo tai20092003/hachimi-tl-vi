@@ -1,0 +1,925 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f818697b42cd-b5c0bcb3bd-467b27d429",
+  "batch_id": "tr-p3-67f8551f7780-f818697b42cd-b5c0bcb3bd-467b27d429-b0107",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:f50e62a6b230db52d2c16064",
+      "source_batch": 159,
+      "entry_index": 33,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "144",
+        "1102"
+      ],
+      "key": null,
+      "source_text": "比赛就是一场合奏！\\n热爱音乐的艺术家赛马娘",
+      "source_fingerprint": "e1f3ce2b32632d4a372f15a78d0d986394b8026a1d39aaa765a527259a5a8292",
+      "current_text": "Cuộc đua là một bản hòa tấu!\\nMã Nương nghệ sĩ yêu âm nhạc",
+      "current_fingerprint": "05a6a1a04f19d27a4c2e511d8ede304740569b44c9b4fe92421c763074265a1c",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fd9d31574b6c08b6134db26063eeaeaf3c1d6cc2e73d20a83fbf364e24477773"
+    },
+    {
+      "uid": "zhcn:701e7856fbad101ea83e59fc",
+      "source_batch": 159,
+      "entry_index": 46,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "144",
+        "1115"
+      ],
+      "key": null,
+      "source_text": "天上天下唯我独尊，\\n自称为草地之王的暴君",
+      "source_fingerprint": "e696ab8011c5e65bfc5bb22979d672db899b8330283dfd14b3db76d15e17aa65",
+      "current_text": "Thiên thượng thiên hạ, duy ngã độc tôn,\\nBạo quân tự xưng Vua Turf",
+      "current_fingerprint": "37a68f37bfb6ee1b4ee2eca6d49686d5748c107368f128834d1dc4d3b4df515b",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "surface.turf",
+          "target_vi": "Turf",
+          "matched_aliases": [
+            "草地"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "c08d6bc4c0c6af2b430cbc16c05ca2e395fb260b6885936e06f7cecf59ab6993"
+    },
+    {
+      "uid": "zhcn:a219c7521ae6fcd50d9a74f7",
+      "source_batch": 159,
+      "entry_index": 51,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "144",
+        "1120"
+      ],
+      "key": null,
+      "source_text": "向光明的彼方前进！\\n冲向最速的直线组长",
+      "source_fingerprint": "ec2250e27beed5ea0fc051816bda46e9fee908ecc9eec8738725b20a763f96a9",
+      "current_text": "Tiến về phía bên kia ánh sáng!\\nĐội trưởng đường thẳng lao tới tốc độ tối đa",
+      "current_fingerprint": "81bc0c72b62dc14f04df8426a62cf06c9e35b800a9ed63fe2ea95b05af48bc94",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:cdca759639f706f5866898a8",
+      "source_batch": 159,
+      "entry_index": 59,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "144",
+        "1131"
+      ],
+      "key": null,
+      "source_text": "可能性无限英里！\\n最强英里马娘",
+      "source_fingerprint": "219e14dd363ec90dbdd1f776ca8330c9222fe263e6687b7a4739d983991ae930",
+      "current_text": "Khả năng vô hạn trên đường Mile!\\nMã Nương Mile mạnh nhất",
+      "current_fingerprint": "54a159dcc1679ccb6afbf9f4ff3b35cc7403f7857dd295ad13e9ad1a343f5904",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a8045013f0ddf127aed8041adab0bfd7e6c025d169b77d71dce113ff00d74ad0"
+    },
+    {
+      "uid": "zhcn:1cd7c6fdd48501ac842e8655",
+      "source_batch": 160,
+      "entry_index": 26,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1000701"
+      ],
+      "key": null,
+      "source_text": "NHK英里杯",
+      "source_fingerprint": "b043609c9a8916b2e73230721501e4975506dee2049d909fd6240e35ca32b987",
+      "current_text": "NHK Mile Cup",
+      "current_fingerprint": "36f05569358e27eb06bba9a8bb9642a2acc2cb15be685513d9c660bcfd1608d8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:3ec11716ae3ccaa3b472d282",
+      "source_batch": 160,
+      "entry_index": 27,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1000702"
+      ],
+      "key": null,
+      "source_text": "NHK英里杯",
+      "source_fingerprint": "b043609c9a8916b2e73230721501e4975506dee2049d909fd6240e35ca32b987",
+      "current_text": "NHK Mile Cup",
+      "current_fingerprint": "36f05569358e27eb06bba9a8bb9642a2acc2cb15be685513d9c660bcfd1608d8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:8f5278037efa3c4a08a9627d",
+      "source_batch": 160,
+      "entry_index": 28,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1000703"
+      ],
+      "key": null,
+      "source_text": "NHK英里杯",
+      "source_fingerprint": "b043609c9a8916b2e73230721501e4975506dee2049d909fd6240e35ca32b987",
+      "current_text": "NHK Mile Cup",
+      "current_fingerprint": "36f05569358e27eb06bba9a8bb9642a2acc2cb15be685513d9c660bcfd1608d8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:87b948da18788bf9956f6c21",
+      "source_batch": 160,
+      "entry_index": 29,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1000801"
+      ],
+      "key": null,
+      "source_text": "维多利亚英里赛",
+      "source_fingerprint": "c7134e85dab14af1a54b5baf35577b3ca8482c20dd4ce202d61236a3ee5212aa",
+      "current_text": "Victoria Mile",
+      "current_fingerprint": "9b326599e736825fe0aaa5b6e3561680ff0961c4047ad85cbcb696aae11f104b",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:cb345d17d7ccbb92a7133569",
+      "source_batch": 160,
+      "entry_index": 30,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1000802"
+      ],
+      "key": null,
+      "source_text": "维多利亚英里赛",
+      "source_fingerprint": "c7134e85dab14af1a54b5baf35577b3ca8482c20dd4ce202d61236a3ee5212aa",
+      "current_text": "Victoria Mile",
+      "current_fingerprint": "9b326599e736825fe0aaa5b6e3561680ff0961c4047ad85cbcb696aae11f104b",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:75f831ff47b183b4c103d230",
+      "source_batch": 160,
+      "entry_index": 31,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1000803"
+      ],
+      "key": null,
+      "source_text": "维多利亚英里赛",
+      "source_fingerprint": "c7134e85dab14af1a54b5baf35577b3ca8482c20dd4ce202d61236a3ee5212aa",
+      "current_text": "Victoria Mile",
+      "current_fingerprint": "9b326599e736825fe0aaa5b6e3561680ff0961c4047ad85cbcb696aae11f104b",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:219b75ba2a8c8ca6051061ff",
+      "source_batch": 160,
+      "entry_index": 68,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1001801"
+      ],
+      "key": null,
+      "source_text": "英里冠军赛",
+      "source_fingerprint": "a7a8c19d4cd230ae1067fed044f7e52896b99b8ba1b5e037342771c40ab3edb0",
+      "current_text": "Mile Championship",
+      "current_fingerprint": "474d181918953c7b549eab17b594f70bc9e5f203b86d07fcbc55580b514163b3",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:7c506a9adbf89086bab0cc42",
+      "source_batch": 160,
+      "entry_index": 69,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1001802"
+      ],
+      "key": null,
+      "source_text": "英里冠军赛",
+      "source_fingerprint": "a7a8c19d4cd230ae1067fed044f7e52896b99b8ba1b5e037342771c40ab3edb0",
+      "current_text": "Mile Championship",
+      "current_fingerprint": "474d181918953c7b549eab17b594f70bc9e5f203b86d07fcbc55580b514163b3",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:ed6571390c83f3f78463711f",
+      "source_batch": 160,
+      "entry_index": 70,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1001803"
+      ],
+      "key": null,
+      "source_text": "英里冠军赛",
+      "source_fingerprint": "a7a8c19d4cd230ae1067fed044f7e52896b99b8ba1b5e037342771c40ab3edb0",
+      "current_text": "Mile Championship",
+      "current_fingerprint": "474d181918953c7b549eab17b594f70bc9e5f203b86d07fcbc55580b514163b3",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:0c02b30975558bc67ed055cc",
+      "source_batch": 161,
+      "entry_index": 18,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1002601"
+      ],
+      "key": null,
+      "source_text": "日本沙土德比",
+      "source_fingerprint": "9230490616d6ca61aa1e3e71a7bd01fbae39bf1c4b260c4725680a442552dafe",
+      "current_text": "Japan Dirt Derby",
+      "current_fingerprint": "9272d6af19b34de928f5cc30f17eaf5e29c4e4cb1319245f84f4ae9b1ab0f54f",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.dirt",
+          "preferred": "Dirt",
+          "accepted": [
+            "Dirt"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "沙土"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "cc5571343938fc85118b9f02882a86e5efeb1a524240f23403d7087a0a328302"
+    },
+    {
+      "uid": "zhcn:88b05afeabaa554d771c6d6f",
+      "source_batch": 161,
+      "entry_index": 19,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1002602"
+      ],
+      "key": null,
+      "source_text": "日本沙土德比",
+      "source_fingerprint": "9230490616d6ca61aa1e3e71a7bd01fbae39bf1c4b260c4725680a442552dafe",
+      "current_text": "Japan Dirt Derby",
+      "current_fingerprint": "9272d6af19b34de928f5cc30f17eaf5e29c4e4cb1319245f84f4ae9b1ab0f54f",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.dirt",
+          "preferred": "Dirt",
+          "accepted": [
+            "Dirt"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "沙土"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "cc5571343938fc85118b9f02882a86e5efeb1a524240f23403d7087a0a328302"
+    },
+    {
+      "uid": "zhcn:1bb337eb4a6a1f349c4d8d06",
+      "source_batch": 161,
+      "entry_index": 20,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1002603"
+      ],
+      "key": null,
+      "source_text": "日本沙土德比",
+      "source_fingerprint": "9230490616d6ca61aa1e3e71a7bd01fbae39bf1c4b260c4725680a442552dafe",
+      "current_text": "Japan Dirt Derby",
+      "current_fingerprint": "9272d6af19b34de928f5cc30f17eaf5e29c4e4cb1319245f84f4ae9b1ab0f54f",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.dirt",
+          "preferred": "Dirt",
+          "accepted": [
+            "Dirt"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "沙土"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "cc5571343938fc85118b9f02882a86e5efeb1a524240f23403d7087a0a328302"
+    },
+    {
+      "uid": "zhcn:8b4769ae7233941eea2562d7",
+      "source_batch": 161,
+      "entry_index": 42,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1003101"
+      ],
+      "key": null,
+      "source_text": "英里冠军赛南部杯",
+      "source_fingerprint": "77f6fe4124ad29a29456610ff3dc576b1453da2253641d7ed662cbf2e07241f1",
+      "current_text": "Mile Championship Nambu Hai",
+      "current_fingerprint": "8e1dc266ca3956fe22a882d9e8917dab5e092d043ee42ee324ce59fc63a4d542",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:1dfd58e505c122358e08ae08",
+      "source_batch": 161,
+      "entry_index": 43,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1003102"
+      ],
+      "key": null,
+      "source_text": "英里冠军赛南部杯",
+      "source_fingerprint": "77f6fe4124ad29a29456610ff3dc576b1453da2253641d7ed662cbf2e07241f1",
+      "current_text": "Mile Championship Nambu Hai",
+      "current_fingerprint": "8e1dc266ca3956fe22a882d9e8917dab5e092d043ee42ee324ce59fc63a4d542",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:e22b02c5a0459dd69a817fdc",
+      "source_batch": 161,
+      "entry_index": 44,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "1003103"
+      ],
+      "key": null,
+      "source_text": "英里冠军赛南部杯",
+      "source_fingerprint": "77f6fe4124ad29a29456610ff3dc576b1453da2253641d7ed662cbf2e07241f1",
+      "current_text": "Mile Championship Nambu Hai",
+      "current_fingerprint": "8e1dc266ca3956fe22a882d9e8917dab5e092d043ee42ee324ce59fc63a4d542",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0a00b98039125988dd0fe086efede50a90fda378a106695588c6c672c9dab6c"
+    },
+    {
+      "uid": "zhcn:bb7eab754c4017703125e4e8",
+      "source_batch": 166,
+      "entry_index": 50,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "10570201"
+      ],
+      "key": null,
+      "source_text": "灿然阔步",
+      "source_fingerprint": "df479751559c90e31a897321336524044631de04430d5b7b2e454c19fa146e78",
+      "current_text": "爛然闊歩",
+      "current_fingerprint": "564377a8ba6c526f7bf1007961ce6881d99770e36a5b41086d219a0cdd599913",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "skill.ranzen_kappo.preserve_japanese_title",
+          "preferred": "爛然闊歩",
+          "accepted": [
+            "爛然闊歩"
+          ],
+          "forbidden": [
+            "Sải bước rạng ngời"
+          ],
+          "matched_aliases": [
+            "灿然阔步"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified identity: zh-CN 灿然阔步 at Skill title/factor ID 10570203 maps to JP 爛然闊歩, the unique Skill of New Year Mr. C.B. Public JP references consistently display the exact title 爛然闊歩 and matching long-spurt description. No official Global title is verified, so preserve the exact Japanese player-facing title rather than retaining the historical zh-CN-derived Vietnamese calque. The source-path scope is safe because matching is exact."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "3b566f427bd83c1ec7025318adcb552a3b778e304f19d96a436a1b99ae652517"
+    }
+  ]
+}
