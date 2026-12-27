@@ -206,7 +206,9 @@
         "知识就是力量",
         "用这份力量，抓住胜利。",
         "精神力量",
-        "辉煌力量"
+        "辉煌力量",
+        "也提供了力量",
+        "化逆境为力量"
       ],
       "exclude_source_exact": [
         "力量的泉源"
@@ -233,7 +235,8 @@
       "character_dialogue_stat_scope": "explicit_mechanic_only",
       "exclude_alias_occurrences_within": [
         "不轻言放弃的毅力",
-        "充满毅力"
+        "充满毅力",
+        "展现出毅力的大阪少女"
       ]
     },
     {
@@ -414,7 +417,11 @@
       ],
       "forbidden": [],
       "require_accepted": true,
-      "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát."
+      "basis": "Common player-facing race-surface terminology. zh-CN 沙土 denotes the Dirt surface and must use Dirt, not literal Vietnamese forms such as sân cát.",
+      "exclude_alias_occurrences_within": [
+        "流沙土狱",
+        "沙沙土为我鼓掌"
+      ]
     },
     {
       "id": "common.distance",
@@ -465,7 +472,10 @@
       ],
       "forbidden": [],
       "require_accepted": true,
-      "basis": "Common EN-version distance class."
+      "basis": "Common EN-version distance class.",
+      "exclude_alias_occurrences_within": [
+        "パールスマイル"
+      ]
     },
     {
       "id": "common.distance.medium",
@@ -619,7 +629,10 @@
         "Sashi"
       ],
       "require_accepted": true,
-      "basis": "Common EN-version running-style label; Late is acceptable in cramped UI."
+      "basis": "Common EN-version running-style label; Late is acceptable in cramped UI.",
+      "exclude_alias_occurrences_within": [
+        "差し上げる"
+      ]
     },
     {
       "id": "common.style.end_closer",
@@ -7112,7 +7125,10 @@
       ],
       "require_accepted": true,
       "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term.",
-      "match_mode": "exact"
+      "match_mode": "exact",
+      "exclude_alias_occurrences_within": [
+        "躺在草地上"
+      ]
     },
     {
       "id": "common.surface.turf.aptitude",
@@ -9692,8 +9708,42 @@
       "source_paths": [
         "text_data_dict.json"
       ],
-      "match_mode": "exact",
-      "basis": "Verified identity: zh-CN 灿然阔步 at Skill title/factor ID 10570203 maps to JP 爛然闊歩, the unique Skill of New Year Mr. C.B. Public JP references consistently display the exact title 爛然闊歩 and matching long-spurt description. No official Global title is verified, so preserve the exact Japanese player-facing title rather than retaining the historical zh-CN-derived Vietnamese calque. The source-path scope is safe because matching is exact."
+      "match_mode": "contains",
+      "basis": "Verified identity: zh-CN 灿然阔步 at Skill title/factor ID 10570203 maps to JP 爛然闊歩, the unique Skill of New Year Mr. C.B. Public JP references consistently display the exact title 爛然闊歩 and matching long-spurt description. No official Global title is verified, so preserve the exact Japanese player-facing title rather than retaining the historical zh-CN-derived Vietnamese calque. The source-path scope is safe because matching is exact.",
+      "json_path_prefixes": [
+        [
+          "47",
+          "110571"
+        ],
+        [
+          "47",
+          "910571"
+        ],
+        [
+          "147",
+          "10570201"
+        ],
+        [
+          "147",
+          "10570202"
+        ],
+        [
+          "147",
+          "10570203"
+        ],
+        [
+          "172",
+          "10570201"
+        ],
+        [
+          "172",
+          "10570202"
+        ],
+        [
+          "172",
+          "10570203"
+        ]
+      ]
     },
     {
       "id": "support.unique_effect.label",
@@ -13486,6 +13536,220 @@
         ]
       ],
       "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "character.mejiro_bright.nickname_contexts",
+      "category": "proper_name",
+      "source_aliases": [
+        "光明"
+      ],
+      "preferred": "Mejiro Bright",
+      "compact": [
+        "Bright"
+      ],
+      "accepted": [
+        "Mejiro Bright",
+        "Bright"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "text_data_dict.json",
+        "character_system_text_dict.json",
+        "race_jikkyo_message_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "1020",
+          "90018"
+        ],
+        [
+          "1022",
+          "91019"
+        ],
+        [
+          "1027",
+          "91021"
+        ],
+        [
+          "1030",
+          "91219"
+        ],
+        [
+          "1042",
+          "91001"
+        ],
+        [
+          "1059",
+          "91029"
+        ],
+        [
+          "1064",
+          "90001"
+        ],
+        [
+          "1073",
+          "91011"
+        ],
+        [
+          "181",
+          "501074514"
+        ],
+        [
+          "181",
+          "501074702"
+        ],
+        [
+          "181",
+          "501074703"
+        ],
+        [
+          "181",
+          "501074704"
+        ],
+        [
+          "259",
+          "1027"
+        ],
+        [
+          "290",
+          "10270103"
+        ],
+        [
+          "88",
+          "20052"
+        ],
+        [
+          "88",
+          "20057"
+        ],
+        [
+          "88",
+          "30087"
+        ],
+        [
+          "88",
+          "30244"
+        ],
+        [
+          "88",
+          "30308"
+        ],
+        [
+          "4113"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item",
+      "basis": "Official Cygames Mejiro Bright identity https://umamusume.jp/character/mejirobright/; 20 exact pinned character/event/profile/commentary keys where shortened 光明 unequivocally names her (Mejiro family, Dober, speech and named events). Bright or full Mejiro Bright is accepted; generic light, unrelated people and Skill 203642 stay distinct."
+    },
+    {
+      "id": "team_building.team_history",
+      "category": "system",
+      "source_aliases": [
+        "队伍轨迹"
+      ],
+      "preferred": "Team History",
+      "compact": [],
+      "accepted": [
+        "Team History"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact Global in-game UI screenshots https://uma.guide/img/guides/article/dreamrecord.webp and https://uma.guide/img/guides/article/dreamwin.webp in https://uma.guide/guides/dream-team establish Team History and Team History Record Bonus. This overrides older fan EN Team Status/Roster wording. Only the two exact pinned e7776e4 localize keys, not generic roster.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "TeamBuilding400100"
+        ],
+        [
+          "TeamBuilding408045"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "team_building.team_history_record_bonus",
+      "category": "system",
+      "source_aliases": [
+        "队伍轨迹 名册加成"
+      ],
+      "preferred": "Team History Record Bonus",
+      "compact": [],
+      "accepted": [
+        "Team History Record Bonus"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact Global in-game UI screenshots https://uma.guide/img/guides/article/dreamrecord.webp and https://uma.guide/img/guides/article/dreamwin.webp in https://uma.guide/guides/dream-team establish Team History and Team History Record Bonus. This overrides older fan EN Team Status/Roster wording. Only the two exact pinned e7776e4 localize keys, not generic roster.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "TeamBuilding408045"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "scenario.mecha.research_progress_s",
+      "category": "system",
+      "source_aliases": [
+        "反应可靠"
+      ],
+      "preferred": "Tiến triển vững chắc",
+      "compact": [],
+      "accepted": [
+        "Tiến triển vững chắc"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Cygames JP scenario https://umamusume.jp/contents/game/scenario/mechaumamusume/ and primary screenshot https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/40ffc72248434c2db5f3ea2f5fb8f01f/5-1-1.png show research progress status 確かな手応え. Hands-on game evidence https://www.4gamer.net/games/414/G041434/20241008046/ confirms remaining Research Lv to reach S-evaluation. Exact pinned tutorial 63/264 independently says 反应可靠 guarantees S evaluation in UGE; exact localize keys 194009 (status) and 194077 (remaining to threshold). Natural Vietnamese localization, not claim official Global label or literal machine reaction/race distance.",
+      "source_paths": [
+        "localize_dict.json",
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "SingleModeScenarioMecha194009"
+        ],
+        [
+          "63",
+          "264"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "scenario.mecha.research_progress_s_threshold",
+      "category": "system",
+      "source_aliases": [
+        "距反应可靠"
+      ],
+      "preferred": "Còn tới mốc Tiến triển vững chắc",
+      "compact": [],
+      "accepted": [
+        "Còn tới mốc Tiến triển vững chắc"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Cygames JP scenario https://umamusume.jp/contents/game/scenario/mechaumamusume/ and primary screenshot https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/40ffc72248434c2db5f3ea2f5fb8f01f/5-1-1.png show research progress status 確かな手応え. Hands-on game evidence https://www.4gamer.net/games/414/G041434/20241008046/ confirms remaining Research Lv to reach S-evaluation. Exact pinned tutorial 63/264 independently says 反应可靠 guarantees S evaluation in UGE; exact localize keys 194009 (status) and 194077 (remaining to threshold). Natural Vietnamese localization, not claim official Global label or literal machine reaction/race distance.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "SingleModeScenarioMecha194077"
+        ]
+      ],
+      "match_mode": "exact",
       "invalidation_scope": "item"
     }
   ]

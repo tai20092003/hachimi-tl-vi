@@ -2799,7 +2799,18 @@
       "category": "skill",
       "ja": [
         "きっと飛べる！"
-      ]
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "103502211"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
     },
     {
       "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0008.20",
@@ -3777,7 +3788,42 @@
       "target_vi": "Ánh sáng",
       "ja": [
         "光明"
-      ]
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203642"
+        ],
+        [
+          "147",
+          "2036401"
+        ],
+        [
+          "147",
+          "2036402"
+        ],
+        [
+          "147",
+          "2036403"
+        ],
+        [
+          "172",
+          "2036401"
+        ],
+        [
+          "172",
+          "2036402"
+        ],
+        [
+          "172",
+          "2036403"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
     },
     {
       "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0017.02",
@@ -11233,7 +11279,42 @@
       "target_vi": "Prelude",
       "ja": [
         "プレリュード"
-      ]
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203922"
+        ],
+        [
+          "147",
+          "2039201"
+        ],
+        [
+          "147",
+          "2039202"
+        ],
+        [
+          "147",
+          "2039203"
+        ],
+        [
+          "172",
+          "2039201"
+        ],
+        [
+          "172",
+          "2039202"
+        ],
+        [
+          "172",
+          "2039203"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
     },
     {
       "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0036.06",
@@ -21607,7 +21688,42 @@
       "target_vi": "Vươn tới tầm cao mới",
       "ja": [
         "さらなる高みへ"
-      ]
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203122"
+        ],
+        [
+          "147",
+          "2031201"
+        ],
+        [
+          "147",
+          "2031202"
+        ],
+        [
+          "147",
+          "2031203"
+        ],
+        [
+          "172",
+          "2031201"
+        ],
+        [
+          "172",
+          "2031202"
+        ],
+        [
+          "172",
+          "2031203"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
     },
     {
       "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0071.14",
@@ -72245,7 +72361,10 @@
       "kind": "context_rule",
       "category": "race_surface",
       "match_mode": "exact",
-      "note": "Lock standalone 草地 to Turf while rejecting substring matches in ordinary grass/grassland prose. The JP 芝 alias remains on the established base rule, and SingleMode0078 gets a separate scoped composition rule for 草地适性."
+      "note": "Lock standalone 草地 to Turf while rejecting substring matches in ordinary grass/grassland prose. The JP 芝 alias remains on the established base rule, and SingleMode0078 gets a separate scoped composition rule for 草地适性.",
+      "exclude_alias_occurrences_within": [
+        "躺在草地上"
+      ]
     },
     {
       "decision_id": "audit.finding.skill-kashinmei",
@@ -74857,8 +74976,42 @@
       "source_paths": [
         "text_data_dict.json"
       ],
-      "match_mode": "exact",
-      "note": "Skill/factor ID 10570203 bridges zh-CN 灿然阔步 to JP 爛然闊歩 for New Year Mr. C.B. The exact JP display title is independently corroborated while no official Global title is verified, so preserve Japanese instead of inventing English/Vietnamese naming."
+      "match_mode": "contains",
+      "note": "Skill/factor ID 10570203 bridges zh-CN 灿然阔步 to JP 爛然闊歩 for New Year Mr. C.B. The exact JP display title is independently corroborated while no official Global title is verified, so preserve Japanese instead of inventing English/Vietnamese naming.",
+      "json_path_prefixes": [
+        [
+          "47",
+          "110571"
+        ],
+        [
+          "47",
+          "910571"
+        ],
+        [
+          "147",
+          "10570201"
+        ],
+        [
+          "147",
+          "10570202"
+        ],
+        [
+          "147",
+          "10570203"
+        ],
+        [
+          "172",
+          "10570201"
+        ],
+        [
+          "172",
+          "10570202"
+        ],
+        [
+          "172",
+          "10570203"
+        ]
+      ]
     },
     {
       "decision_id": "audit.finding.support-unique-effect-label",
@@ -75909,6 +76062,11 @@
       "category": "currency",
       "ja": [
         "ジュエル"
+      ],
+      "exclude_alias_occurrences_within": [
+        "世上的各种\r\n宝石",
+        "任何一种宝石",
+        "最顶级宝石"
       ]
     },
     {
@@ -76061,6 +76219,16 @@
       "category": "stat",
       "ja": [
         "パワー"
+      ],
+      "exclude_alias_occurrences_within": [
+        "把憧憬变成力量",
+        "那天的约定给我带来了力量",
+        "知识就是力量",
+        "用这份力量，抓住胜利。",
+        "精神力量",
+        "辉煌力量",
+        "也提供了力量",
+        "化逆境为力量"
       ]
     },
     {
@@ -79326,6 +79494,90 @@
         [
           "142",
           "24"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.team-history-verified",
+      "source_zh_cn": "队伍轨迹",
+      "action": "lock",
+      "target_vi": "Team History",
+      "kind": "system_label",
+      "category": "system",
+      "note": "Exact Global in-game UI screenshots https://uma.guide/img/guides/article/dreamrecord.webp and https://uma.guide/img/guides/article/dreamwin.webp in https://uma.guide/guides/dream-team establish Team History and Team History Record Bonus. This overrides older fan EN Team Status/Roster wording. Only the two exact pinned e7776e4 localize keys, not generic roster.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "TeamBuilding400100"
+        ],
+        [
+          "TeamBuilding408045"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.team-history-record-bonus-verified",
+      "source_zh_cn": "队伍轨迹 名册加成",
+      "action": "lock",
+      "target_vi": "Team History Record Bonus",
+      "kind": "system_label",
+      "category": "system",
+      "note": "Exact Global in-game UI screenshots https://uma.guide/img/guides/article/dreamrecord.webp and https://uma.guide/img/guides/article/dreamwin.webp in https://uma.guide/guides/dream-team establish Team History and Team History Record Bonus. This overrides older fan EN Team Status/Roster wording. Only the two exact pinned e7776e4 localize keys, not generic roster.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "TeamBuilding408045"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.mecha-research-progress-s-verified",
+      "source_zh_cn": "反应可靠",
+      "action": "lock",
+      "target_vi": "Tiến triển vững chắc",
+      "kind": "system_label",
+      "category": "system",
+      "note": "Cygames JP scenario https://umamusume.jp/contents/game/scenario/mechaumamusume/ and primary screenshot https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/40ffc72248434c2db5f3ea2f5fb8f01f/5-1-1.png show research progress status 確かな手応え. Hands-on game evidence https://www.4gamer.net/games/414/G041434/20241008046/ confirms remaining Research Lv to reach S-evaluation. Exact pinned tutorial 63/264 independently says 反应可靠 guarantees S evaluation in UGE; exact localize keys 194009 (status) and 194077 (remaining to threshold). Natural Vietnamese localization, not claim official Global label or literal machine reaction/race distance.",
+      "source_paths": [
+        "localize_dict.json",
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "SingleModeScenarioMecha194009"
+        ],
+        [
+          "63",
+          "264"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.mecha-research-progress-s-threshold-verified",
+      "source_zh_cn": "距反应可靠",
+      "action": "lock",
+      "target_vi": "Còn tới mốc Tiến triển vững chắc",
+      "kind": "system_label",
+      "category": "system",
+      "note": "Cygames JP scenario https://umamusume.jp/contents/game/scenario/mechaumamusume/ and primary screenshot https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/40ffc72248434c2db5f3ea2f5fb8f01f/5-1-1.png show research progress status 確かな手応え. Hands-on game evidence https://www.4gamer.net/games/414/G041434/20241008046/ confirms remaining Research Lv to reach S-evaluation. Exact pinned tutorial 63/264 independently says 反应可靠 guarantees S evaluation in UGE; exact localize keys 194009 (status) and 194077 (remaining to threshold). Natural Vietnamese localization, not claim official Global label or literal machine reaction/race distance.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "SingleModeScenarioMecha194077"
         ]
       ],
       "match_mode": "exact",
