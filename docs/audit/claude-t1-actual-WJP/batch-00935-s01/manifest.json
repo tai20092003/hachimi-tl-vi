@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "draft_pending_exact_serial_revalidation",
+  "import_allowed": false,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00935-s01",
+  "snapshot": "06365b9a2c194e6109abf10bf797a57274dac216",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0009/batch-00935-s01.json",
+    "git_blob": "4c2f0291b444bd819b4dbaa4e7f57d02fcf7714f"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00935-s01.json",
+    "git_blob": "24ec437a72fc6edfae82241b44384e81378b85ed"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00935.json",
+    "git_blob": "504a86da5f947ba154addabe387b8fdaadd9be52"
+  },
+  "policy_snapshot": "1d2dd947f22a5efafe374686f8c416f2b2588d1c",
+  "glossary_tree": "49aff0e10e7ba2f94686f4bf321e16fcceecfe50",
+  "guard_source_tree": "fd3661f2f0a28a9dc6682280aa9f41c05e8affa1",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "0c3ca967b44d45f87b5770fdeef24e87a2ee06695587163c6deb67f326f0d898",
+  "reviewer_id": "sol-translate1-independent-skill-effect-qa-W14-hold",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:37d7a3103b26caed74244217",
+      "entry_index": 20,
+      "source_fingerprint": "87fb565bc474de4cc4f5bcdb346d12d380c17775a25f6cecfa09142c8efbaaff",
+      "original_target_sha256": "27658de3367628cea35d01b2d96a5aa6f8157dc0c3772f6fd51d66cd814a5695",
+      "candidate_target_sha256": "48601270b27ecc449883e680631b7004cd9d98732a12bee690581d0fee5072b7",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve early skill count trigger and very slight acceleration grade."
+    },
+    {
+      "uid": "zhcn:4b6692845f4b32cbf187a452",
+      "entry_index": 21,
+      "source_fingerprint": "5303764db17e38e58f5444ab91e9514d4f46c15f25ee6efdedaef269f93cc2b1",
+      "original_target_sha256": "0f4781672a0a964ae11c8b5ae9b8bae12b1a22aa2cf6d00346063fb797ea1cc9",
+      "candidate_target_sha256": "e1c5233f157310907ee8147498795019bae2d7c796597a1643f06d7311b9dfc7",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural higher acceleration with same early trigger."
+    },
+    {
+      "uid": "zhcn:f2875fbaa769076fe9cfa0a7",
+      "entry_index": 22,
+      "source_fingerprint": "b706129840d3d4e8dad936e943d0be33f9e864799463396d23129419970bfe7d",
+      "original_target_sha256": "cbc01d9843b9a20bdc6a5ef208190d71afb06dd5a9d0702190908c95f893f95c",
+      "candidate_target_sha256": "6df42bc77c4527e77c48d55f9c140f5bc9310d0c9c1c1db0b052aed6452ac5e6",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural very slight midrace speed given multiple skill activations."
+    },
+    {
+      "uid": "zhcn:bcc1efdc0e144ba5abfe90f5",
+      "entry_index": 23,
+      "source_fingerprint": "cbc29f90236016ef66fec6942a268a2aee88e0ae2f39d62326295f08c4a0058c",
+      "original_target_sha256": "b6e731d1585e875636d1252d72e562a992f1262c7f4a879b59b479b4e42f073c",
+      "candidate_target_sha256": "a9b6a50c836a36ecbe1f45588f018dc5ea97ac654bfd9c4a4e46a8f0897baf0e",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural stronger midrace speed given multiple skills."
+    },
+    {
+      "uid": "zhcn:365341ac16b256cee60168bb",
+      "entry_index": 24,
+      "source_fingerprint": "5827c9dd92ce82909b1e8e5fe80789ff865c13c7cda68fa6e5673bf7f2647338",
+      "original_target_sha256": "213f938e73ca055afcd586ab655a2eea7079d8ab9dad6fb85e338a58c481f12e",
+      "candidate_target_sha256": "ecbddef58c8357cf0ff77b761738507f403e132caf0283acd57684b1316bd1aa",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural minor late recovery after several skills."
+    },
+    {
+      "uid": "zhcn:07897bb131e1f20d1016115e",
+      "entry_index": 25,
+      "source_fingerprint": "87b535dfb87678ddd89794a3a2eb5ee46ebaec51cb06cb65497035f61714d070",
+      "original_target_sha256": "9eec82387fc6737b03a6fbe5857e9bce299738e18332291ef95ebeba04cadaa1",
+      "candidate_target_sha256": "065f86dc2446619b60d6d42dfeb5b413b94069423bd5c60fcf6a97ed587c7304",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Quote exact accepted cat47 201631 Đồng cảm and planned W14 case spelling Đồng Cảm. Distinguish stronger presence-of-many condition, no count invented."
+    },
+    {
+      "uid": "zhcn:a86eb44204c153d60323b1c4",
+      "entry_index": 26,
+      "source_fingerprint": "fc3adb9e129b39555986b62fc062c8a8e1aacdfe2ed746fc1d969aad78166cdc",
+      "original_target_sha256": "1b7c6425cc0e639bd83deb4acba28560ed3bc3f108cd1d0aea464e9dd87b5485",
+      "candidate_target_sha256": "3d4bb8ee4b46f80112b7a7a6b31e191776c433436e7e1b21628525f5dbf6aa40",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact same Skill name and activation bypass for every holder; maintain Turf and explicit shared activation. W14 canonical scope pending."
+    },
+    {
+      "uid": "zhcn:47a1414099cf4d686e000a00",
+      "entry_index": 27,
+      "source_fingerprint": "90fdca2f0bfc53c4eaaebf974c9759dd269bab021f33777ae1b05e74cf34f09a",
+      "original_target_sha256": "7167f58f7d73c3492dc5610a93da98496d667374641ca65e6bd7952e8dcc4bda",
+      "candidate_target_sha256": "eb33061f6c5c58228fef7e9e8b8e5ef83849994645aaaf869fd9145dff85b193",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Quote exact actual cat47 201641 Sói cô độc; distinguish sole holder condition."
+    },
+    {
+      "uid": "zhcn:c7689a576b88ad713016d01f",
+      "entry_index": 28,
+      "source_fingerprint": "3977057a259e6683a30cbeb35b05a5f9a3749799dd9011592b58d6bac65f78d7",
+      "original_target_sha256": "aadb4a47028688d807b7a6f4b1062e213d8d009028ce8616f8816536f3c5b1e5",
+      "candidate_target_sha256": "2b9c94fa1a3a20d7e3f3c43bbcb1a60f9997ba1a2f380a30ac42610d7faf3ad9",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural close-following aerodynamic drag reduction, minor grade."
+    },
+    {
+      "uid": "zhcn:46897a3386befd23f3752244",
+      "entry_index": 29,
+      "source_fingerprint": "57ee74d5158490a121602ababc7edae53e6e72ae712314dddfe2671af6862787",
+      "original_target_sha256": "074c0a6a15ba2496e7236e59d8d2f538db501b09a580ffa9fc94b096bbab8742",
+      "candidate_target_sha256": "f9e1e3684cc2e6aa23e35444f7abfeb981e7adaa33c8071d6726a9808631e161",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural same close-following trigger with stronger resistance reduction."
+    },
+    {
+      "uid": "zhcn:9783f921e172db81ce19a1dd",
+      "entry_index": 30,
+      "source_fingerprint": "1391cf3a99a71656103c841589eedf89ced36378a26a5d10ff900efa8bbf8427",
+      "original_target_sha256": "5a4573528e1f90ffecc70b012183777f71265b897f7f3146de4c39f6fce97aa7",
+      "candidate_target_sha256": "4b9c006180cf88e390d48fb51e916529747e6315f6a2e3ba76ecac3000ba364e",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Explicit behind-quick follower for extended period, no ambiguous in-front direction."
+    },
+    {
+      "uid": "zhcn:7fe7640d432f4ced4791ed1d",
+      "entry_index": 31,
+      "source_fingerprint": "acb6018f9b6e30f6fe09dffb6d8f9e3a1a0fa3e9836a95add12a5eb313d93cee",
+      "original_target_sha256": "119a3042dbd94fa26619bb3081863d97774adffbf2b171ec117f8ec4524f12df",
+      "candidate_target_sha256": "bf902e192580d22096e56bf4af0d8cdf815607b8135bdafe61d62ca4bb763161",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural higher-speed counterpart and exact rear follower trigger."
+    },
+    {
+      "uid": "zhcn:08c0ef4e58b62283bad6bcf2",
+      "entry_index": 32,
+      "source_fingerprint": "7b5d33595db7048ed8cbbdc90293fc6f2b9e9a6fda5282544086e63404b6ea6a",
+      "original_target_sha256": "b090e5205671ccce5d87410594c8a3ac6f34c324de53ba7dfc2a602706215b63",
+      "candidate_target_sha256": "b5d04866fedfa9558865aa5883c19125a91fe3d281742af3a18a74a983cb3d8f",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural positional contest midrace speed boost and Dirt."
+    },
+    {
+      "uid": "zhcn:dd9bc15400d3603ba07e3313",
+      "entry_index": 33,
+      "source_fingerprint": "7109e8a5db488eb023379f8f94f0449b7c39041a6e35764c6ae85ce7f96278c7",
+      "original_target_sha256": "edf9431f9777dd52d641a4376a85ce31de59b612eaa056f45b21e0b7b3518456",
+      "candidate_target_sha256": "eebe4f527e1eb8f1a71db18abfa737adcf72c8c3d94fa6f5a4fa18af105b6483",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural smaller magnitude with same contest."
+    },
+    {
+      "uid": "zhcn:82bbb0074978cc797e1d6222",
+      "entry_index": 34,
+      "source_fingerprint": "d602773786ed8735d0ce52c6b5572e4326583eda53e73b1c7c113eef2b3c4451",
+      "original_target_sha256": "69e147630c17526226d85c5ddb4af2c8f7aee0fe57a7eb85de61752382396dc0",
+      "candidate_target_sha256": "d7d8f9697bc37333041ebfa1dbdc11ace46ec01d96efc70f9e2ead9bfc5bd58b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural end-phase forward sprint posture and Dirt without inventing stat."
+    },
+    {
+      "uid": "zhcn:bc8650b72fd378394e013105",
+      "entry_index": 35,
+      "source_fingerprint": "cf0e9dab07ee44da15a6d39d30f059d562283a62a920d4282c288c4d1ac0fd24",
+      "original_target_sha256": "b7707882fcb60e1f928db9b2b13635af677cc0c0988e8be47ab1bfdc5c22b3d8",
+      "candidate_target_sha256": "ab3094f05f12bbbcfee3f487c6bf75398c6e9b15624448985853e0f6dfc971c5",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural smaller adjustment of sprinting posture in late phase."
+    },
+    {
+      "uid": "zhcn:23762200146d3fd84e06b637",
+      "entry_index": 36,
+      "source_fingerprint": "ee2463e03c42f8b78776d2f23989649aa137c089343a6aa403c5b8da31319f99",
+      "original_target_sha256": "bc0cd9aad52fb8e3540dccb78740a04df62b2c23fed70b600bc4c89bdc563de1",
+      "candidate_target_sha256": "17061ba083b2eb911e1d95ef0dce18238202a24cacc941d7d169f87539118654",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural midpack-or-behind approaching midrace, stamina recovery and exact Style."
+    },
+    {
+      "uid": "zhcn:722f515332c2ecb44da34c07",
+      "entry_index": 37,
+      "source_fingerprint": "bf85ccf5b82c505056b6447d9a78ac0d28941df0ef31d3f6b07b6babcf5ebf98",
+      "original_target_sha256": "80da560fbf51531d08eabf139bc280aa07af4b2c40300c5d8d4cda401eb09478",
+      "candidate_target_sha256": "e99890f016092a0c99390256cd1f65093abc5c48354fa84b3888dda79d6bf776",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Retain smaller-grade recovery with same trigger."
+    },
+    {
+      "uid": "zhcn:2c22d739aa313504867ffca3",
+      "entry_index": 38,
+      "source_fingerprint": "7096734fddbe8aaeb0f1cc07a295caa41d0bff50fbb65bd0e556a7c17016f83d",
+      "original_target_sha256": "82f41f9e27299564f963981bb12ce1d2b0415645fa9a8583eccfcd289ed15034",
+      "candidate_target_sha256": "daaac3126960aac7844937ea6e1ea74130111296d5003957bd0e4c211c0e65e2",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Natural favorable final straight position and normal speed, Medium."
+    },
+    {
+      "uid": "zhcn:3cdb2bf3420a4e5163ec1d43",
+      "entry_index": 39,
+      "source_fingerprint": "a0b944b775f187f72ca4a9ccda50daa7032028c22441e8ae7167671ebf7cdbfa",
+      "original_target_sha256": "087b371f0e452d4ff0b0edf2c30be7c1ca997fb2f8a5465b3d68046b50493822",
+      "candidate_target_sha256": "4eafc07d8c64dc3a482091d282cd613d60f83538faebafc8bbd8d654a8fe2409",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Retain lower Speed effect and exact condition."
+    }
+  ],
+  "deterministic_qa": {
+    "operations": 20,
+    "errors": [],
+    "passed": true
+  },
+  "approver": null,
+  "approval_ref": null
+}
