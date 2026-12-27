@@ -24,6 +24,15 @@ on:
       - "scripts/harden_skill_inheritance_canon.py"
       - "scripts/harden_race_canon.py"
       - "scripts/harden_*_finding.py"
+      - "scripts/replay_verified_hardeners.py"
+      - "scripts/harden_verified_*.py"
+      - "scripts/harden_ikigomi_jubun_skill_title_scope.py"
+      - "scripts/harden_resolved_frontline_target_bridge.py"
+      - "scripts/harden_energetic_skill_title_scope.py"
+      - "scripts/apply_terminology_reviews.py"
+      - "scripts/build_source_bridge_risk_registry.py"
+      - "glossary/source_bridge_risks.generated.json"
+      - "tests/test_replay_verified_hardeners.py"
       - "scripts/build_translation_review_plan.py"
       - "scripts/review_alias_prefilter.py"
       - "scripts/translation_review_common.py"
@@ -104,6 +113,8 @@ jobs:
               echo "Running $script"
               python "$script"
             done
+            python scripts/replay_verified_hardeners.py
+            python scripts/build_source_bridge_risk_registry.py
             python scripts/canonical_findings.py --repo-root . --refresh
             # Direct canonical refresh deliberately clears derived resolutions.
             # Restore the same post-refresh resolver surface used by production
@@ -152,6 +163,7 @@ jobs:
               glossary/term_registry.json \
               glossary/ui_community_terms.json \
               glossary/source_bridge_terms.json \
+              glossary/source_bridge_risks.generated.json \
               glossary/translation_audit_policy.json \
               glossary/canonical_findings.json \
               glossary/terminology_reviews.json \
@@ -190,6 +202,22 @@ jobs:
             for push_attempt in 1 2 3 4 5 6 7 8; do
               git fetch origin main
               if ! git diff --quiet "$generated_base" origin/main -- \
+                localized_data \
+                work/merged \
+                work/translation_review/reviewed_index.json \
+                work/translation_review/active_plan.json \
+                work/translation_review/merged \
+                work/parallel_state.json \
+                TRANSLATION_REVIEW.md \
+                GAME_CONTEXT.md \
+                glossary \
+                scripts/replay_verified_hardeners.py \
+                ':(glob)scripts/harden_verified_*.py' \
+                scripts/harden_ikigomi_jubun_skill_title_scope.py \
+                scripts/harden_resolved_frontline_target_bridge.py \
+                scripts/harden_energetic_skill_title_scope.py \
+                scripts/apply_terminology_reviews.py \
+                scripts/build_source_bridge_risk_registry.py \
                 glossary/term_registry.json \
                 glossary/ui_community_terms.json \
                 glossary/source_bridge_terms.json \

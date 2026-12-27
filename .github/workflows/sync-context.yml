@@ -25,6 +25,12 @@ on:
       - "scripts/apply_terminology_reviews.py"
       - "scripts/harden_audit_findings.py"
       - "scripts/harden_*_finding.py"
+      - "scripts/replay_verified_hardeners.py"
+      - "scripts/harden_verified_*.py"
+      - "scripts/harden_ikigomi_jubun_skill_title_scope.py"
+      - "scripts/harden_resolved_frontline_target_bridge.py"
+      - "scripts/harden_energetic_skill_title_scope.py"
+      - "tests/test_replay_verified_hardeners.py"
       - "src/hachimi_tl_vi/context_categories.py"
       - "src/hachimi_tl_vi/context_registry.py"
       - "src/hachimi_tl_vi/translators/prompt.py"
@@ -96,6 +102,7 @@ jobs:
             echo "Running pre-apply $script"
             python "$script"
           done
+          python scripts/replay_verified_hardeners.py
 
       - name: Apply explicit reviewed terminology locks
         shell: bash
@@ -126,6 +133,7 @@ jobs:
             echo "Running $script"
             python "$script"
           done
+          python scripts/replay_verified_hardeners.py
 
       - name: Build source-bridge risk registry
         run: python scripts/build_source_bridge_risk_registry.py
@@ -188,6 +196,10 @@ jobs:
           git reset --hard HEAD
           for attempt in 1 2 3 4 5; do
             git fetch origin main
+            if ! git diff --quiet HEAD^ origin/main -- glossary scripts src/hachimi_tl_vi GAME_CONTEXT.md .github/workflows/sync-context.yml; then
+              echo "Context generation inputs changed; retry with a new workflow snapshot." >&2
+              exit 1
+            fi
             if git rebase origin/main; then
               if git push origin HEAD:main; then
                 exit 0

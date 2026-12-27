@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 from pathlib import Path
+import hashlib
+import json
 import sys
 
 
@@ -20,7 +22,51 @@ def _replace_once(path: Path, old: str, new: str) -> bool:
     return True
 
 
+def _verified_completed_marker(repo_root: Path, marker: Path) -> dict[str, object]:
+    """The one-time source rewrite must not re-run over evolved v2 code.
+
+    Only skip when the explicit completed marker is valid AND the current
+    executable hash semantics independently match the intended migration.
+    A missing/corrupt marker or regressed hash policy is still a hard failure.
+    """
+    from scripts.translation_review_common import (
+        CONTEXT_PATHS, context_snapshot_hash, item_scoped_policy_hash, item_scoped_context_hash,
+    )
+    record = json.loads(marker.read_text(encoding="utf8"))
+    if (not isinstance(record, dict) or record.get("schema_version") != 1
+            or record.get("migration") != "global-context-v2-item-effective-terminology"
+            or not isinstance(record.get("context_snapshot_sha256"), str)
+            or len(record["context_snapshot_sha256"]) != 64
+            or any(c not in "0123456789abcdef" for c in record["context_snapshot_sha256"])
+            or type(record.get("migrated_resolved_entries")) is not int
+            or record["migrated_resolved_entries"] < 0):
+        raise RuntimeError(f"invalid completed review-context migration marker: {marker}")
+    if tuple(CONTEXT_PATHS) != ("GAME_CONTEXT.md", "glossary/translation_audit_policy.json",
+                                "glossary/skill_name_style.json", "glossary/style_rules.json"):
+        raise RuntimeError("completed migration has regressed global context paths")
+    semantic = {}
+    for rel in ("glossary/term_registry.json", "glossary/ui_community_terms.json"):
+        path = repo_root / rel
+        values = json.loads(path.read_text(encoding="utf8")) if path.exists() else {}
+        terms = values.get("terms", []) if isinstance(values, dict) else []
+        semantic[rel] = sorted((x for x in terms if isinstance(x, dict)), key=lambda x: str(x.get("id", "")))
+    expected = hashlib.sha256(json.dumps(semantic,ensure_ascii=False,sort_keys=True,separators=(",", ":")).encode()).hexdigest()
+    if item_scoped_policy_hash(repo_root) != expected:
+        raise RuntimeError("completed migration has regressed effective term hash")
+    probe = item_scoped_context_hash(key="migration-probe",source="migration probe",source_path="localize_dict.json",
+        json_path=["migration-probe"],locked_terms=[{"id":"migration.probe","zh_cn":["migration probe"],"target_vi":"probe","match_mode":"exact","locked":True}],community_terms=[])
+    if not probe:
+        raise RuntimeError("completed migration again ignores unscoped effective terms")
+    return {"source_changed":False,"context_snapshot_sha256":context_snapshot_hash(repo_root),
+            "migrated_resolved_entries":0,"marker_exists":True,"marker_verified":True}
+
+
 def migrate(repo_root: Path = ROOT) -> dict[str, object]:
+    marker = repo_root / "work/translation_review/context_hash_semantics_v2.json"
+    if marker.exists():
+        result = _verified_completed_marker(repo_root, marker)
+        print(result)
+        return result
     common = repo_root / "scripts/translation_review_common.py"
     source_changed = False
 
@@ -107,7 +153,7 @@ def migrate(repo_root: Path = ROOT) -> dict[str, object]:
     entries = reviewed.setdefault("entries", {})
     migrated = 0
 
-    if not MARKER.exists():
+    if not marker.exists():
         for row in entries.values():
             if not isinstance(row, dict):
                 continue
@@ -118,7 +164,7 @@ def migrate(repo_root: Path = ROOT) -> dict[str, object]:
             row["context_snapshot_sha256"] = current_hash
             migrated += 1
         write_json(reviewed_path, reviewed)
-        write_json(MARKER, {
+        write_json(marker, {
             "schema_version": 1,
             "migration": "global-context-v2-item-effective-terminology",
             "context_snapshot_sha256": current_hash,
@@ -129,7 +175,7 @@ def migrate(repo_root: Path = ROOT) -> dict[str, object]:
         "source_changed": source_changed,
         "context_snapshot_sha256": current_hash,
         "migrated_resolved_entries": migrated,
-        "marker_exists": MARKER.exists(),
+        "marker_exists": marker.exists(),
     }
     print(result)
     return result
