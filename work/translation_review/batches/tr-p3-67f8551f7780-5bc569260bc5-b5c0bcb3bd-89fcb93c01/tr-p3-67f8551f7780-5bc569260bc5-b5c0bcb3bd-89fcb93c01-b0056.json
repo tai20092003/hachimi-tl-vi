@@ -1,0 +1,921 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-5bc569260bc5-b5c0bcb3bd-89fcb93c01",
+  "batch_id": "tr-p3-67f8551f7780-5bc569260bc5-b5c0bcb3bd-89fcb93c01-b0056",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:0a38dc82140f5097fd5633f9",
+      "source_batch": 76,
+      "entry_index": 62,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode699010"
+      ],
+      "key": "SingleMode699010",
+      "source_text": "同名育成赛马娘的作战设定",
+      "source_fingerprint": "2ebc132603e1987a158f3ea236291d4ff2197c50e44ecbe05ab56905877f85c7",
+      "current_text": "Thiết lập chiến thuật cho Trainee cùng tên",
+      "current_fingerprint": "0280d35e7679ddd909ddee1323371ddb1b55b43c19cacc0f68985870ca4d4142",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "matched_aliases": [
+            "育成赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "4a46f58513e575ce268d90c1f05779dca1304867f3c97fa5b0e96e00d2cdede0"
+    },
+    {
+      "uid": "zhcn:3c69393c51e0c62816dcac5f",
+      "source_batch": 76,
+      "entry_index": 64,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode699012"
+      ],
+      "key": "SingleMode699012",
+      "source_text": "开启此项后，在进行同名赛马娘的育成时，将默认沿用上次育成完成时的作战设定",
+      "source_fingerprint": "17cbf2d37158412c81fcc05c3c76d930da49f4062eca5715d2315422c90c4649",
+      "current_text": "Khi bật mục này, lúc huấn luyện Mã Nương cùng tên sẽ mặc định dùng lại thiết lập chiến thuật khi hoàn tất lần huấn luyện trước",
+      "current_fingerprint": "9afa2bb4f7ed5ca302b0932c526ab8ece0c26a2ab82606462d43968afae9b5ce",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "060adc3bda6e59e88f460b79219b60cf73a602f66a197823755b8e8b8e919042"
+    },
+    {
+      "uid": "zhcn:f4650f8879c6cf7346de9435",
+      "source_batch": 77,
+      "entry_index": 12,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode701028"
+      ],
+      "key": "SingleMode701028",
+      "source_text": "由于要出战资质较低的比赛，\n可能会消耗大量闹钟。\n是否直接开始？",
+      "source_fingerprint": "a83ce5bac72c3b600eee83e4ca6b06af43aff6006f1aa08f2c2024540ba5f473",
+      "current_text": "Vì sẽ tham gia Cuộc đua có Aptitude thấp,\ncó thể tiêu tốn nhiều Đồng hồ báo thức.\nBạn có muốn bắt đầu ngay không?",
+      "current_fingerprint": "13324a25b5cfea34802433c829edb1ada842d6f4cc3c5fb7219c9bc238f927be",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.aptitude.zhcn_variant",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [
+            "Độ thích nghi",
+            "độ thích nghi",
+            "Thích nghi",
+            "thích nghi"
+          ],
+          "matched_aliases": [
+            "资质"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN localize UI uses 适应性 and 资质 as variants for the player-facing Aptitude system. Scope is restricted to localize_dict so generic adaptability prose elsewhere is not captured."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "00f30453d44e9c2634ce24004fd05c4b0264ef9eef1a5442b73499da552956ad"
+    },
+    {
+      "uid": "zhcn:9ad50fbef8f404bcaa322836",
+      "source_batch": 77,
+      "entry_index": 13,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode701029"
+      ],
+      "key": "SingleMode701029",
+      "source_text": "可以在“闹钟设置”中，\n设置为不在资质较低的比赛中使用闹钟",
+      "source_fingerprint": "0f89f61b1e152ce550267159ed9843e0ef3e1bd513c93f06f42fe40377209771",
+      "current_text": "Trong “Cài đặt Đồng hồ báo thức”,\ncó thể thiết lập không sử dụng Đồng hồ báo thức ở các Cuộc đua có Aptitude thấp",
+      "current_fingerprint": "711f87dbfebb12bff2cf6c795645e234e61d9b1d8d52ef9e9ece3c959831acee",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.aptitude.zhcn_variant",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [
+            "Độ thích nghi",
+            "độ thích nghi",
+            "Thích nghi",
+            "thích nghi"
+          ],
+          "matched_aliases": [
+            "资质"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN localize UI uses 适应性 and 资质 as variants for the player-facing Aptitude system. Scope is restricted to localize_dict so generic adaptability prose elsewhere is not captured."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "00f30453d44e9c2634ce24004fd05c4b0264ef9eef1a5442b73499da552956ad"
+    },
+    {
+      "uid": "zhcn:6e2e658fbc8e37c981c17d12",
+      "source_batch": 77,
+      "entry_index": 14,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode701030"
+      ],
+      "key": "SingleMode701030",
+      "source_text": "在自主训练育成中出战资质较低的比赛时",
+      "source_fingerprint": "49fd6202afe55197dfd5c0aff6787fc8a2f248b24ec7822c42399dc9e411ee49",
+      "current_text": "Khi tham gia Cuộc đua có Aptitude thấp trong Huấn luyện tự chủ",
+      "current_fingerprint": "2587ae5aef4c505184f7862d07a977a490d6da1db156ea68ab61b98c18c225ae",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.aptitude.zhcn_variant",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [
+            "Độ thích nghi",
+            "độ thích nghi",
+            "Thích nghi",
+            "thích nghi"
+          ],
+          "matched_aliases": [
+            "资质"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN localize UI uses 适应性 and 资质 as variants for the player-facing Aptitude system. Scope is restricted to localize_dict so generic adaptability prose elsewhere is not captured."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "00f30453d44e9c2634ce24004fd05c4b0264ef9eef1a5442b73499da552956ad"
+    },
+    {
+      "uid": "zhcn:dc7fb95e1545765d3b2de422",
+      "source_batch": 77,
+      "entry_index": 15,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode701031"
+      ],
+      "key": "SingleMode701031",
+      "source_text": "关闭此选项后，在自主训练育成中出战资质较低的比赛时，将不再显示确认弹窗",
+      "source_fingerprint": "be8225d6402a751dadade17966e5c85ec9f01dea4a37540b1901b133a27a5237",
+      "current_text": "Khi tắt tùy chọn này, cửa sổ xác nhận sẽ không còn hiển thị khi tham gia Cuộc đua có Aptitude thấp trong Huấn luyện tự chủ",
+      "current_fingerprint": "719f8acbdea0eb4e576cb1279b38d46b91118e1e744001fea2e6956466e7be23",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.aptitude.zhcn_variant",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [
+            "Độ thích nghi",
+            "độ thích nghi",
+            "Thích nghi",
+            "thích nghi"
+          ],
+          "matched_aliases": [
+            "资质"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN localize UI uses 适应性 and 资质 as variants for the player-facing Aptitude system. Scope is restricted to localize_dict so generic adaptability prose elsewhere is not captured."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "00f30453d44e9c2634ce24004fd05c4b0264ef9eef1a5442b73499da552956ad"
+    },
+    {
+      "uid": "zhcn:6d6b36c4d024636d2223dcab",
+      "source_batch": 77,
+      "entry_index": 18,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode718002"
+      ],
+      "key": "SingleMode718002",
+      "source_text": "请输入想要筛选的赛马娘名称",
+      "source_fingerprint": "d1e0baf2f18815888296aca5c430ef1b166d895f4f5ddc83c561650c3bfe97c3",
+      "current_text": "Hãy nhập tên Mã Nương muốn lọc",
+      "current_fingerprint": "526432bf25cfa7a81316a9f2038d4290890c678cdf8d5a65acac4c8de6f38add",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "060adc3bda6e59e88f460b79219b60cf73a602f66a197823755b8e8b8e919042"
+    },
+    {
+      "uid": "zhcn:d95d0465435f2757ac3da1e8",
+      "source_batch": 77,
+      "entry_index": 23,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode718007"
+      ],
+      "key": "SingleMode718007",
+      "source_text": "没有符合筛选条件的赛马娘\n请尝试刷新、更改筛选条件\n或重新搜索",
+      "source_fingerprint": "c01f8b0081145cd564b02193cd0d50349cc3ca26d55dcfd15fabb56ce9a4ff23",
+      "current_text": "Không có Mã Nương phù hợp với điều kiện lọc\nHãy thử làm mới, thay đổi điều kiện lọc\nhoặc tìm kiếm lại",
+      "current_fingerprint": "fc2be153e1a343d80ea0999310123557c9e3e812dc030e97ae14fe2e313bbe53",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "060adc3bda6e59e88f460b79219b60cf73a602f66a197823755b8e8b8e919042"
+    },
+    {
+      "uid": "zhcn:d3af0ccd52fb8857aebe2121",
+      "source_batch": 77,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeAutoPlay425025"
+      ],
+      "key": "SingleModeAutoPlay425025",
+      "source_text": "重视GⅠ比赛",
+      "source_fingerprint": "65926677c6988f4bc19c5b31ef181b2dece7db9459410ae88878a5a4f00a2f23",
+      "current_text": "Ưu tiên Cuộc đua G1",
+      "current_fingerprint": "a5facfe809bf18a058b7a84a960f9da18dfdbe05a0433b5471fad71b3abf88b0",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.race_grade.g1",
+          "preferred": "G1",
+          "accepted": [
+            "G1"
+          ],
+          "forbidden": [
+            "GⅠ"
+          ],
+          "matched_aliases": [
+            "GⅠ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fc149da64f7f3ebcea391345df9dd3cceaf0a7f95e03d0bf514bec1d64c4be5b"
+    },
+    {
+      "uid": "zhcn:55809a6a168986d4782ec84b",
+      "source_batch": 77,
+      "entry_index": 53,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeAutoPlay425026"
+      ],
+      "key": "SingleModeAutoPlay425026",
+      "source_text": "第{0}张支援卡活动",
+      "source_fingerprint": "99eea0dd19e6d515d61c6b56d07054b54fbad739d5aac5877a1cb4919725f3c3",
+      "current_text": "Sự kiện Support Card thứ {0}",
+      "current_fingerprint": "dd4b4734ff1bdeceee531534b6cf53f4b4f9ffbb17ac01e0b0826adafe89804b",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "86f10fcae433e7a95966a1e4c9e750ca1b8e3591db7887000bd6b08133520724",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:ee77f9d02ffceb227ad31f36",
+      "source_batch": 77,
+      "entry_index": 61,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeAutoPlay425034"
+      ],
+      "key": "SingleModeAutoPlay425034",
+      "source_text": "预约比赛正在举办",
+      "source_fingerprint": "53e07771d1f57b4304a374298d75f8c42ba10c288c0f91224e2f87e9670bc024",
+      "current_text": "Cuộc đua đã đặt lịch đang diễn ra",
+      "current_fingerprint": "f18720a1d58acb8c530a10a7a48c87fac0baad7ebb7ad77db095fa2be7dd4408",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:055184b4c62239142b771063",
+      "source_batch": 77,
+      "entry_index": 71,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeAutoPlay508001"
+      ],
+      "key": "SingleModeAutoPlay508001",
+      "source_text": "使用此功能后，可以使用闹钟来继续比赛",
+      "source_fingerprint": "522a64d2680a8e378b6c47676b27e1df7fb40f01b375172fb4aea722fdbd7cab",
+      "current_text": "Khi dùng chức năng này, có thể sử dụng Đồng hồ báo thức để tiếp tục cuộc đua",
+      "current_fingerprint": "bcc8a9cc5c5b8bd11dd6ffa416025f0e2b1f6f149f927022c5ecd53dcbe0f447",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:40471492ec11a1319ae46ca6",
+      "source_batch": 77,
+      "entry_index": 72,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeAutoPlay508002"
+      ],
+      "key": "SingleModeAutoPlay508002",
+      "source_text": "如果无法继续比赛，或者闹钟数量不足，则无法继续比赛",
+      "source_fingerprint": "e2cd24e728f1a4f519efc581187229494d577361fcf5be3ffac7cf6702a10af6",
+      "current_text": "Nếu không thể tiếp tục cuộc đua hoặc không đủ Đồng hồ báo thức thì sẽ không thể tiếp tục",
+      "current_fingerprint": "10cb5bfac94992ad3194ad62a2098b18abd7795173e649c8e0bccf2db42c503e",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:e350cb93a3ab547680ea8f16",
+      "source_batch": 78,
+      "entry_index": 1,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeAutoPlay619008"
+      ],
+      "key": "SingleModeAutoPlay619008",
+      "source_text": "可在比赛中继续时暂停，\n选择是否继续或手动选择",
+      "source_fingerprint": "33981c4ce1771edb556602028c0120d04b7589ef0facfada7d552d9b663f1426",
+      "current_text": "Có thể tạm dừng khi có thể tiếp tục trong Cuộc đua,\nrồi chọn tiếp tục hoặc chọn thủ công",
+      "current_fingerprint": "dced1af94d1e7cac97394d32718925332d498fa8d4a723bc82019295316a1690",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:1da1b5ba81b12058725fe724",
+      "source_batch": 78,
+      "entry_index": 8,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc0005"
+      ],
+      "key": "SingleModeScenarioArc0005",
+      "source_text": "从SS竞赛和比赛中获得支援者Pt吧\nSS竞赛中可以获得大量支援者Pt哦",
+      "source_fingerprint": "ab2997c4a70b0794485de3855bf4177db5ee6b3be8d76912a008162f23083a86",
+      "current_text": "Hãy nhận Pt Người ủng hộ từ SS Match và các cuộc đua\nTrong SS Match có thể nhận rất nhiều Pt Người ủng hộ",
+      "current_fingerprint": "7fc390ab89aef51eb2d604cefd38e6321e658e3eae3b765fd3473923ceae7133",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:6fec32ce775f6116f51dc4f4",
+      "source_batch": 78,
+      "entry_index": 18,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc0015"
+      ],
+      "key": "SingleModeScenarioArc0015",
+      "source_text": "没有可参加SS竞赛的赛马娘",
+      "source_fingerprint": "36d6a6fa6378e3e5d7847034c0370f11e74428b71c26308f393bc7f5f4644b3f",
+      "current_text": "Không có Mã Nương nào có thể tham gia SS Match",
+      "current_fingerprint": "8f11e764c4f7ac5e54a9c09c70bd9493b74936e5570836066ca82f902afa268e",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "060adc3bda6e59e88f460b79219b60cf73a602f66a197823755b8e8b8e919042"
+    },
+    {
+      "uid": "zhcn:57ce0e2b2686dc0f183406c5",
+      "source_batch": 78,
+      "entry_index": 29,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc0030"
+      ],
+      "key": "SingleModeScenarioArc0030",
+      "source_text": "比赛效果",
+      "source_fingerprint": "84938da053a749593598abacf866f322a1a8f5eab72c9c23cb305f0be918d097",
+      "current_text": "Hiệu ứng cuộc đua",
+      "current_fingerprint": "d2b0df3213802d835899719ed297fe6ee8be48ccc5627355bf8c5a2dd025af6b",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:e7d8b0315020c77670a29a1b",
+      "source_batch": 78,
+      "entry_index": 36,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc0038"
+      ],
+      "key": "SingleModeScenarioArc0038",
+      "source_text": "未出现比赛效果",
+      "source_fingerprint": "8bde098d3c0203387280fb80a5cc61a30b13f98d068b19b95097c6cd91ee3d17",
+      "current_text": "Chưa có hiệu ứng Cuộc đua",
+      "current_fingerprint": "f67483debe9250d501d4a5b104f47be6533c2236b6ae8c46b07af8b1cc21d13c",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:d1d55035306343f425301425",
+      "source_batch": 78,
+      "entry_index": 39,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc0041"
+      ],
+      "key": "SingleModeScenarioArc0041",
+      "source_text": "相应比赛",
+      "source_fingerprint": "12ed2627fddd2e31ade1171f22c9810c7f3e2d1591ca5cad6fe335a970843dee",
+      "current_text": "Cuộc đua tương ứng",
+      "current_fingerprint": "0d48d73451bef5f54b03ce44a33cbd48af5e55977e8be3abf308c5eba6161b24",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    },
+    {
+      "uid": "zhcn:61a88751e2d675f856334ef5",
+      "source_batch": 78,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc0048"
+      ],
+      "key": "SingleModeScenarioArc0048",
+      "source_text": "比赛课题・预测",
+      "source_fingerprint": "80539616d910edcf7367ac77fd0d5dafc1b52110a8b4c6b149809a395eb44383",
+      "current_text": "Thử thách cuộc đua・Dự đoán",
+      "current_fingerprint": "93acc31598584bc236da5e8dd6ca0392bccb69e7f5234d7f32e165ec2e131968",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ba0ad26d20674e2223fa55f215b4a00c5626f58fe321024a0314ddfdf47fde31"
+    }
+  ]
+}

@@ -9,8 +9,12 @@ from pathlib import Path
 
 try:
     import build_progress_dashboard as legacy
+    from source_queue_recovery import accepted_recovered_queue_refs
+    from parallel_completion_admission import completion_hold_reasons
 except ModuleNotFoundError:
     from scripts import build_progress_dashboard as legacy
+    from scripts.source_queue_recovery import accepted_recovered_queue_refs
+    from scripts.parallel_completion_admission import completion_hold_reasons
 
 
 _legacy_markdown = legacy.markdown
@@ -74,7 +78,7 @@ def _legacy_completed(root: Path, source_commit: str) -> set[int]:
     return found
 
 
-def _parallel_markers(root: Path, kind: str, source_commit: str) -> dict[tuple[int, int], int]:
+def _parallel_markers(root: Path, kind: str, source_commit: str, *, held: dict[tuple[int, int], int] | None = None) -> dict[tuple[int, int], int]:
     found: dict[tuple[int, int], int] = {}
     parallel_root = root / "work/parallel"
     if not parallel_root.exists():
@@ -89,6 +93,7 @@ def _parallel_markers(root: Path, kind: str, source_commit: str) -> dict[tuple[i
         marker_root = epoch_dir / kind
         if not marker_root.exists():
             continue
+        recovered_refs = accepted_recovered_queue_refs(root, str(epoch.get("source_queue_git_commit") or ""), str(epoch.get("source_commit") or ""))
         for path in marker_root.rglob("*.json"):
             marker = _load(path)
             if source_commit and marker.get("source_commit") not in (None, source_commit):
@@ -102,8 +107,21 @@ def _parallel_markers(root: Path, kind: str, source_commit: str) -> dict[tuple[i
                 count = int(marker.get("entry_count") or task_size)
             except (TypeError, ValueError):
                 count = task_size
-            if count > 0:
-                found[(batch, shard)] = count
+            if count <= 0:
+                continue
+            if kind == "completed" and held is not None:
+                relative = path.relative_to(marker_root)
+                if not (epoch_dir / "aggregated" / relative).exists():
+                    result = _load(epoch_dir / "results" / relative)
+                    claim = _load(epoch_dir / "claims" / relative)
+                    if not isinstance(result, dict) or not result or completion_hold_reasons(
+                        epoch=epoch, marker=marker, result=result,
+                        claim=claim if isinstance(claim, dict) and claim else None,
+                        recovered_source_refs=recovered_refs,
+                    ):
+                        held[(batch, shard)] = count
+                        continue
+            found[(batch, shard)] = count
     return found
 
 
@@ -148,9 +166,14 @@ def translation(root: Path, now: datetime):
     merged_batches = set(merged)
     legacy_worker_batches = merged_batches | legacy_completed
 
-    parallel_completed = _parallel_markers(root, "completed", source_commit)
+    held_tasks: dict[tuple[int, int], int] = {}
+    parallel_completed = _parallel_markers(root, "completed", source_commit, held=held_tasks)
     parallel_aggregated = _parallel_markers(root, "aggregated", source_commit)
     completed_tasks = {**parallel_completed, **parallel_aggregated}
+    # A previously aggregated or validly admitted task beats an older held
+    # completion for the same source shard across epochs.
+    held_tasks = {key: count for key, count in held_tasks.items() if key not in completed_tasks}
+    held_legacy_entries = sum(count for key, count in held_tasks.items() if key[0] in merged_batches)
 
     # A full legacy merge wins over any old/stale shard for that batch. This
     # prevents double-counting if an epoch's legacy baseline was not reconciled.
@@ -227,13 +250,19 @@ def translation(root: Path, now: datetime):
         "parallel_tasks_completed": len(parallel_completed),
         "parallel_tasks_aggregated": len(parallel_aggregated),
         "parallel_tasks_pending_merge": len(set(parallel_completed) - set(parallel_aggregated)),
+        "parallel_tasks_held": len(held_tasks),
+        "parallel_entries_held": sum(held_tasks.values()),
+        "parallel_held_legacy_entries": held_legacy_entries,
         "warnings": warnings,
     }
 
 
 def markdown(data):
     text = _legacy_markdown(data)
-    warnings = data.get("translation", {}).get("warnings") or []
+    translation_data = data.get("translation", {})
+    warnings = list(translation_data.get("warnings") or [])
+    if translation_data.get("parallel_tasks_held"):
+        warnings.append(f"{translation_data['parallel_tasks_held']:,} unadmitted shards ({translation_data['parallel_entries_held']:,} candidate entries) held outside worker/canonical progress")
     if not warnings:
         return text
     block = "\n> ⚠️ Progress reconciliation: " + " | ".join(warnings) + "\n"
