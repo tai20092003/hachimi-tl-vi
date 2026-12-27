@@ -46,6 +46,13 @@ POWER_CONTEXT_GUARD_IDS = {
 
 
 GUARDS = {
+    # Legacy registry lock used to overmatch despite the scoped community rule.
+    "cf-686ddf1a179a5f1b": {
+        "layer": "locked", "term_id": "reviewed.system_label.841121610784", "target_vi": "Rushed",
+    },
+    "cf-c4a76ea44ed6e8ed": {
+        "layer": "locked", "term_id": "reviewed.system_label.841121610784", "target_vi": "Rushed",
+    },
     "cf-0477e3b1d68a9798": {
         "layer": "locked",
         "term_id": "reviewed.skill_name.0be1f248cf96",
@@ -377,6 +384,33 @@ def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> 
 
         finding_id = str(finding.get("finding_id") or "")
         evidence = [item for item in finding.get("evidence", []) if isinstance(item, dict)]
+
+        if finding_id == "cf-9c092ac1de779e91":
+            # This historical aggregate deliberately mixed the race state with
+            # an exact character Condition and a prose profile phrase. Recheck
+            # the *actual* evidence contexts rather than closing on alias alone.
+            race = {"layer": "community", "term_id": "race_state.rushed.text131"}
+            legacy = {"layer": "locked", "term_id": "reviewed.system_label.841121610784"}
+            condition = {"layer": "community", "term_id": "condition.epiphaneia.no_holding_back"}
+            def covered(item):
+                if item.get("source_path") != "text_data_dict.json":
+                    return False
+                path = list(map(str, item.get("json_path") or []))
+                source = str(item.get("source_text") or "")
+                community = _guard_matches_item(item, race, community_terms, locked_terms)
+                locked = _guard_matches_item(item, legacy, community_terms, locked_terms)
+                if path[:1] == ["131"]:
+                    return community and locked
+                if community or locked:
+                    return False
+                if path == ["142", "44"] and source == "传至双腿的焦躁":
+                    return _guard_matches_item(item, condition, community_terms, locked_terms)
+                return path == ["167", "1070"] and source == "有焦躁时就会缩起来的习惯"
+            if evidence and all(covered(item) for item in evidence):
+                finding["canonical_resolution"] = {
+                    "layer": "context_guard", "term_id": race["term_id"], "target_vi": "Rushed",
+                }
+            continue
 
         positive_guard = POSITIVE_EVIDENCE_GUARDS.get(finding_id)
         if positive_guard is not None:

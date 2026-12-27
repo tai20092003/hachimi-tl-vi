@@ -7991,7 +7991,7 @@
         "text_data_dict.json"
       ],
       "match_mode": "contains",
-      "basis": "Repository source data uses both zh-CN aliases 汤守的和心 and 汤守和心 for Wonder Acute's JP-only unique Skill 湯守の和心. Current JP game references independently identify the exact title, owner, and effect. Following the repository's established JP-only Skill policy for this concept, use the compact Vietnamese game title Tấm Lòng Người Giữ Suối Nóng. Keeping both source aliases on one canonical term prevents duplicate findings from creating conflicting project-wide locks."
+      "basis": "The zh-CN aliases 汤守的和心 and 汤守和心 identify the same Wonder Acute unique Skill 湯守の和心. The project already accepted the compact Vietnamese title Tấm Lòng Người Giữ Suối Nóng for this exact JP identity. Reuse that canonical term instead of creating a second conflicting lock."
     },
     {
       "id": "skill.sirius_symboli.seirios",
@@ -9260,28 +9260,6 @@
       "basis": "Neo Universe's JP unique Skill title is アド・アストラ (Ad Astra). The zh-CN title 终达群星 is a localized semantic rendering, while the historical Vietnamese 'Cuối cùng chạm tới muôn sao' calques that bridge instead of preserving the in-game Skill identity. Lock the Latin title 'Ad Astra'. The exact source alias and text_data_dict.json scope resolve the inheritance-factor finding without overmatching unrelated prose."
     },
     {
-      "id": "skill.wonder_acute.yumori_no_wagokoro",
-      "category": "skill_name",
-      "source_aliases": [
-        "汤守和心"
-      ],
-      "preferred": "湯守の和心",
-      "compact": [],
-      "accepted": [
-        "湯守の和心"
-      ],
-      "forbidden": [
-        "Giữ suối, hòa lòng"
-      ],
-      "require_accepted": true,
-      "invalidation_scope": "item",
-      "source_paths": [
-        "text_data_dict.json"
-      ],
-      "match_mode": "exact",
-      "basis": "The source entry 汤守和心 maps to Wonder Acute (Onsen)'s JP-only unique Skill 湯守の和心. Current JP references consistently identify the same title and character, while no official Global localization is available. Preserve the exact Japanese Skill identity instead of deriving another Vietnamese title from the zh-CN semantic bridge. The exact source alias and text_data_dict.json scope keep this lock item-local."
-    },
-    {
       "id": "skill.matikanetannhauser.tumbly_power_drive",
       "category": "skill_name",
       "source_aliases": [
@@ -10339,6 +10317,62 @@
       ],
       "match_mode": "contains",
       "invalidation_scope": "item"
+    },
+    {
+      "id": "skill.debuff.late_surger.flustered",
+      "category": "skill_name",
+      "source_aliases": [
+        "居中焦躁"
+      ],
+      "preferred": "Nôn nóng Late Surger",
+      "accepted": [
+        "Nôn nóng Late Surger"
+      ],
+      "compact": [],
+      "forbidden": [],
+      "require_accepted": true,
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "147"
+        ],
+        [
+          "172"
+        ]
+      ],
+      "match_mode": "contains",
+      "basis": "JP locator 200901, https://xn--gck1f423k.xn--1bvt37a.tools/skills/200901; this is a skill-specific 焦り stamina debuff, not named 掛かり/Rushed race state. Align the verified 逃げ焦り/先行焦り Vietnamese title family."
+    },
+    {
+      "id": "skill.debuff.end_closer.flustered",
+      "category": "skill_name",
+      "source_aliases": [
+        "追赶焦躁"
+      ],
+      "preferred": "Nôn nóng End Closer",
+      "accepted": [
+        "Nôn nóng End Closer"
+      ],
+      "compact": [],
+      "forbidden": [],
+      "require_accepted": true,
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "147"
+        ],
+        [
+          "172"
+        ]
+      ],
+      "match_mode": "contains",
+      "basis": "JP locator 200931, https://xn--gck1f423k.xn--1bvt37a.tools/skills/200931; this is a skill-specific 焦り stamina debuff, not named 掛かり/Rushed race state. Align the verified 逃げ焦り/先行焦り Vietnamese title family."
     }
   ]
 }
