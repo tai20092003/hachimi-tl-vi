@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from scripts.canonical_findings import refresh_canonical_resolutions
+from scripts.owner_jp_skill_titles import BY_SOURCE
 from scripts.harden_daitaku_helios_mashup_finding import DECISION, PREFERRED, SOURCE_JA, SOURCE_ZH, TERM_ID, harden
 
 FINDING_ID = "cf-1c74738dc57289c2"
@@ -20,7 +21,7 @@ def _seed(tmp_path: Path) -> None:
 
 
 def _finding(*, source_path: str = "text_data_dict.json") -> dict[str, object]:
-    return {"finding_id": FINDING_ID, "status": "open", "source_zh_cn": SOURCE_ZH, "match_mode": "contains", "source_paths": [source_path], "key_exact": [], "json_path_prefixes": [], "suggested_targets_vi": [], "canonical_resolution": None, "review_resolution": None, "evidence": [{"source_path": source_path, "json_path": ["172", "10650201"], "source_text": "能获得「跟上我的Mashup！」技能折扣的因子", "current_text": "Spark"}]}
+    return {"finding_id": FINDING_ID, "status": "open", "source_zh_cn": SOURCE_ZH, "match_mode": "contains", "source_paths": [source_path], "key_exact": [], "json_path_prefixes": [["172", "10650201"]], "suggested_targets_vi": [], "canonical_resolution": None, "review_resolution": None, "evidence": [{"source_path": source_path, "json_path": ["172", "10650201"], "source_text": "能获得「跟上我的Mashup！」技能折扣的因子", "current_text": "Spark"}]}
 
 
 def test_daitaku_helios_mashup_resolves_live_skill_finding(tmp_path: Path) -> None:
@@ -31,7 +32,7 @@ def test_daitaku_helios_mashup_resolves_live_skill_finding(tmp_path: Path) -> No
     rule = next(item for item in community["terms"] if item["id"] == TERM_ID)
     assert rule["preferred"] == PREFERRED
     assert rule["source_paths"] == ["text_data_dict.json"]
-    assert rule["json_path_prefixes"] == []
+    assert rule["json_path_prefixes"] == BY_SOURCE[SOURCE_ZH].keys
     assert rule["match_mode"] == "contains"
     reviews = json.loads((tmp_path / "glossary" / "terminology_reviews.json").read_text(encoding="utf-8"))
     decision = next(item for item in reviews["decisions"] if item["decision_id"] == DECISION["decision_id"])

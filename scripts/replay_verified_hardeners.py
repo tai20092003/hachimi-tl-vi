@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 ORDER = (
+    "harden_verified_owner_jp_skill_titles",
     "harden_verified_title_metadata",
     "harden_verified_individual_skill_titles",
     "harden_verified_narrative_and_achievement_context",
