@@ -354,9 +354,9 @@ def _guard_matches_item(
     return any(str(match.get("id") or "") == term_id for match in matches)
 
 
-def resolve(repo_root: Path = ROOT) -> bool:
+def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> bool:
     path = repo_root / "glossary" / "canonical_findings.json"
-    payload = _load(path)
+    payload = _load(path) if ledger is None else ledger
     community_terms = load_community_terms(repo_root)
     locked_terms = load_locked_terms(repo_root)
     before = json.dumps(payload, ensure_ascii=False, sort_keys=True)
@@ -415,7 +415,7 @@ def resolve(repo_root: Path = ROOT) -> bool:
         }
 
     changed = before != json.dumps(payload, ensure_ascii=False, sort_keys=True)
-    if changed:
+    if changed and ledger is None:
         _write(path, payload)
     return changed
 

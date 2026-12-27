@@ -9,9 +9,11 @@ from typing import Any
 from hachimi_tl_vi.parallel import set_json_path, structural_qa
 
 try:
-    from scripts.canonical_findings import active_findings, finding_matches_item, merge_worker_findings, normalize_worker_finding, refresh_canonical_resolutions
+    from scripts.review_finding_resolution import refresh_review_resolutions
+    from scripts.canonical_findings import active_findings, finding_matches_item, merge_worker_findings, normalize_worker_finding
 except ModuleNotFoundError:
-    from canonical_findings import active_findings, finding_matches_item, merge_worker_findings, normalize_worker_finding, refresh_canonical_resolutions  # type: ignore[no-redef]
+    from review_finding_resolution import refresh_review_resolutions
+    from canonical_findings import active_findings, finding_matches_item, merge_worker_findings, normalize_worker_finding  # type: ignore[no-redef]
 
 try:
     from scripts.translation_review_common import (
@@ -360,7 +362,7 @@ def merge(repo_root: Path) -> dict[str, Any]:
     dirty_docs: set[str] = set()
     findings_path = repo_root / "glossary/canonical_findings.json"
     findings_ledger = load_json(findings_path, {"schema_version": 1, "findings": []}) or {"schema_version": 1, "findings": []}
-    findings_ledger = refresh_canonical_resolutions(repo_root, findings_ledger)
+    findings_ledger = refresh_review_resolutions(repo_root, findings_ledger)
     runtime_findings = active_findings(findings_ledger)
 
     report: dict[str, Any] = {
@@ -455,7 +457,7 @@ def merge(repo_root: Path) -> dict[str, Any]:
             })
         if batch_finding_reports:
             findings_ledger = merge_worker_findings(findings_ledger, batch_finding_reports)
-            findings_ledger = refresh_canonical_resolutions(repo_root, findings_ledger)
+            findings_ledger = refresh_review_resolutions(repo_root, findings_ledger)
             runtime_findings = active_findings(findings_ledger)
             report["canonical_findings_reported"].extend(sorted({str(row["finding"].get("finding_id") or "") for row in batch_finding_reports}))
         _defer_for_open_findings(decisions, runtime_findings)
@@ -547,7 +549,7 @@ def merge(repo_root: Path) -> dict[str, Any]:
 
     for source_path in sorted(dirty_docs):
         write_json(repo_root / "localized_data" / source_path, docs[source_path])
-    findings_ledger = refresh_canonical_resolutions(repo_root, findings_ledger)
+    findings_ledger = refresh_review_resolutions(repo_root, findings_ledger)
     write_json(findings_path, findings_ledger)
     write_json(reviewed_path, reviewed)
     write_json(review_root / "merge_report.json", report)

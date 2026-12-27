@@ -49,9 +49,9 @@ def _matches(item: dict[str, Any], terms: list[dict[str, Any]], term_id: str) ->
     )
 
 
-def resolve(repo_root: Path = ROOT) -> bool:
+def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> bool:
     path = repo_root / "glossary" / "canonical_findings.json"
-    payload = _load(path)
+    payload = _load(path) if ledger is None else ledger
     terms = load_community_terms(repo_root)
     before = json.dumps(payload, ensure_ascii=False, sort_keys=True)
 
@@ -104,7 +104,7 @@ def resolve(repo_root: Path = ROOT) -> bool:
             }
 
     changed = before != json.dumps(payload, ensure_ascii=False, sort_keys=True)
-    if changed:
+    if changed and ledger is None:
         _write(path, payload)
     return changed
 
