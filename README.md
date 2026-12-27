@@ -5,7 +5,7 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 <!-- AUTO_PROGRESS_START -->
 ## Live project control
 
-**Verified manual-integration snapshot (2026-12-27 05:13 UTC):** source queue restored from its exact upstream pin, two requested worker waves integrated. GitHub Actions remain disabled; this snapshot does not auto-refresh. No new workers are started after this handoff.
+**Verified manual-integration snapshot (2026-12-27 05:13 UTC):** source queue restored from its exact upstream pin, two requested worker waves integrated. GitHub Actions were enabled by the owner during this integration; this is a manually verified snapshot until an authorized scheduled workflow refreshes it. No new workers are started after this handoff.
 
 **Spawn worker (the only prompt you need):** `Run tai20092003/hachimi-tl-vi/WORKER_START.md from main.`
 

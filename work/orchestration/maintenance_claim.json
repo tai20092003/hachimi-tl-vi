@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "task_id": "canonical-findings-maintenance",
-  "stage": "finalizing",
-  "status": "active",
+  "stage": "domain_work",
+  "status": "released",
   "claim_id": "canonical-astra62-integration-wave2-20261227045942756",
   "worker_id": "astra62-serial-integrator-wave2-20261227",
   "claimed_at": "2026-12-27T04:59:42.756Z",
@@ -10,11 +10,12 @@
   "lease_expires_at": "2026-12-27T05:18:18.206Z",
   "branch": "main",
   "handoff_from_claim_id": "canonical-astra62-maint-20261227-wave2-20261227045242215",
-  "progress_token": "ca15afeeefd49b1c91cef2530a8b2ed998a67bc6",
-  "progress_kind": "task_checkpoint",
-  "progress_ref": "work/orchestration/checkpoints/wave2-integration-20261227T0502Z.md@ca15afeeefd49b1c91cef2530a8b2ed998a67bc6",
-  "last_progress_at": "2026-12-27T05:12:18.206Z",
+  "progress_token": "c6afecf5e0737c2d11ab0722af2593ba6bd1134e",
+  "progress_kind": "serial_integration_commit",
+  "progress_ref": "main@c6afecf5e0737c2d11ab0722af2593ba6bd1134e",
+  "last_progress_at": "2026-12-27T05:16:00.049678+00:00",
   "completed_count": 221,
   "partial_result_path": "src/hachimi_tl_vi/bridge_credit.py",
-  "continuation": "Verified 306 independently published exact owner checkpoint branch; Actions enabled by owner, no jobs at readback. Final candidate already manually validated, plan build pending; recheck run list and main before final skip-CI safe push."
+  "continuation": "Final requested wave serial integration complete with atomic release. 82 active findings remain. Current plan tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5 2351 unresolved, 118 batches; all 40 old superseded Unique Skill defer UIDs remain candidates. 80 new translations and 160 review resolutions accepted from last wave; owner 306 transaction recovered after exact expired claim recheck; old 233 invalid completion archived/requeued, no incorrect credit accepted. Next review priority b0085/b0069 if owner requests another wave. Do not start new workers without owner request. Owner enabled Actions; no dispatch/Pages/settings change by integrator. Final manually validated publication skip-CI to avoid redundant push-triggered jobs; scheduled jobs remain user-enabled.",
+  "released_at": "2026-12-27T05:16:00.049678+00:00"
 }
