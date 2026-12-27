@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 from typing import Any
 
+from hachimi_tl_vi.verified_named_label_semantics import verified_named_label_semantic_source
 from hachimi_tl_vi.term_alias_mask import mask_alias_occurrences
 from hachimi_tl_vi.dialogue_stat_scope import explicit_dialogue_stat_aliases, item_term_policy_view
 from hachimi_tl_vi.numeric_unit_identity import (
@@ -591,6 +592,9 @@ def semantic_guard_flags(
         flags.append("numeric_token_mismatch")
 
     normalized_target = normalize(target)
+    semantic_source = verified_named_label_semantic_source(
+        source, target, source_path=source_path, json_path=json_path,
+    )
     semantic_pairs = (
         (("不能", "无法", "不可", "不可以"), ("không thể", "không được"), "negation_capability_risk"),
         (("还未", "尚未", "未"), ("chưa",), "not_yet_risk"),
@@ -603,7 +607,7 @@ def semantic_guard_flags(
         (("减少", "降低", "下降"), ("giảm",), "decrease_direction_risk"),
     )
     for source_markers, target_markers, flag in semantic_pairs:
-        if any(marker in source for marker in source_markers) and not any(marker in normalized_target for marker in target_markers):
+        if any(marker in semantic_source for marker in source_markers) and not any(marker in normalized_target for marker in target_markers):
             flags.append(flag)
     return flags
 
