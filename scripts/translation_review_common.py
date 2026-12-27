@@ -9,6 +9,8 @@ import re
 from typing import Any
 
 from hachimi_tl_vi.term_alias_mask import mask_alias_occurrences
+from hachimi_tl_vi.dialogue_stat_scope import explicit_dialogue_stat_aliases, item_term_policy_view
+from hachimi_tl_vi.numeric_unit_identity import is_verified_unit_scope, verified_unit_equivalence
 
 try:
     from scripts.canonical_findings import active_findings, finding_matches_item, finding_semantic_view
@@ -232,7 +234,10 @@ def _context_matches(
     return True
 
 
-def _matched_aliases(source: str, aliases: list[str], term: dict[str, Any]) -> list[str]:
+def _matched_aliases(source: str, aliases: list[str], term: dict[str, Any], source_path: str | None = None) -> list[str]:
+    qualified = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
+    if qualified is not None:
+        return qualified
     mode = str(term.get("match_mode", "contains"))
     return [alias for alias in aliases if _alias_matches(mask_alias_occurrences(source, term), alias, mode)]
 
@@ -267,9 +272,9 @@ def item_scoped_context_hash(
             if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
                 continue
             aliases = _strings(term.get(alias_field))
-            if not _matched_aliases(source, aliases, term):
+            if not _matched_aliases(source, aliases, term, source_path):
                 continue
-            matched.append({"layer": layer, "term": term})
+            matched.append({"layer": layer, "term": item_term_policy_view(term, source_path)})
     for finding in canonical_findings or []:
         matched.append({"layer": "canonical_finding", "term": finding_semantic_view(finding)})
     if not matched:
@@ -303,7 +308,7 @@ def locked_term_matches(
         if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
             continue
         aliases = [str(v) for v in term.get("zh_cn", []) if str(v)]
-        matched_aliases = _matched_aliases(source, aliases, term)
+        matched_aliases = _matched_aliases(source, aliases, term, source_path)
         if not matched_aliases:
             continue
         expected = str(term["target_vi"])
@@ -337,7 +342,7 @@ def community_term_matches(
         if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
             continue
         aliases = [str(v) for v in term.get("source_aliases", []) if str(v)]
-        matched_aliases = _matched_aliases(source, aliases, term)
+        matched_aliases = _matched_aliases(source, aliases, term, source_path)
         if not matched_aliases:
             continue
         accepted = list(dict.fromkeys(
@@ -457,10 +462,12 @@ def source_bridge_term_matches(
     for term in terms:
         if not isinstance(term, dict):
             continue
+        if _source_is_excluded(source, term):
+            continue
         if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
             continue
         aliases = [str(v) for v in term.get("zh_cn", []) if str(v)]
-        matched_aliases = _matched_aliases(source, aliases, term)
+        matched_aliases = _matched_aliases(source, aliases, term, source_path)
         if not matched_aliases:
             continue
         accepted = [str(v) for v in term.get("accepted", []) if str(v)]
@@ -542,12 +549,21 @@ def load_skill_examples(repo_root: Path) -> dict[str, dict[str, Any]]:
     return result
 
 
-def semantic_guard_flags(source: str, target: str) -> list[str]:
+def semantic_guard_flags(
+    source: str, target: str, *,
+    source_path: str | None = None, json_path: list[Any] | None = None,
+) -> list[str]:
     """Conservative semantic tripwires that only prioritize review; they never auto-rewrite text."""
     flags: list[str] = []
     source_numbers = Counter(_NUMBER_RE.findall(source))
     target_numbers = Counter(_NUMBER_RE.findall(target))
-    if source_numbers != target_numbers:
+    unit_scope = is_verified_unit_scope(
+        source, source_path=source_path, json_path=json_path,
+    )
+    numeric_matches = verified_unit_equivalence(
+        source, target, source_path=source_path, json_path=json_path,
+    ) if unit_scope else source_numbers == target_numbers
+    if not numeric_matches:
         flags.append("numeric_token_mismatch")
 
     normalized_target = normalize(target)
@@ -576,6 +592,9 @@ def risk_metadata(
     skill_example: dict[str, Any] | None,
     source_bridge_terms: list[dict[str, Any]] | None = None,
     source_bridge_risks: list[dict[str, Any]] | None = None,
+    *,
+    source_path: str | None = None,
+    json_path: list[Any] | None = None,
 ) -> tuple[list[str], int]:
     flags: list[str] = []
     score = 0
@@ -624,7 +643,7 @@ def risk_metadata(
         flags.append("source_bridge_untrusted")
         score += 14
 
-    semantic_flags = semantic_guard_flags(source, target)
+    semantic_flags = semantic_guard_flags(source, target, source_path=source_path, json_path=json_path)
     flags.extend(flag for flag in semantic_flags if flag not in flags)
     score += 5 * len(semantic_flags)
     return flags, score

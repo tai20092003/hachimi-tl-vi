@@ -317,7 +317,7 @@ POSITIVE_EVIDENCE_GUARDS = {
     "cf-0993bf93e2686eab": {
         "layer": "locked",
         "term_id": "race.kyoto_himba_stakes",
-        "target_vi": "Kyoto Himba Stakes",
+        "target_vi": "Kyoto Uma Musume Stakes",
     },
     "cf-55673a272df0aaae": {
         "layer": "community",
@@ -379,11 +379,26 @@ def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> 
     for finding in payload.get("findings", []):
         if not isinstance(finding, dict):
             continue
-        if isinstance(finding.get("canonical_resolution"), dict):
-            continue
-
         finding_id = str(finding.get("finding_id") or "")
         evidence = [item for item in finding.get("evidence", []) if isinstance(item, dict)]
+        if finding_id == "cf-f5747cdfbd135ea9":
+            # This historical alias-level finding was incorrectly resolved to the
+            # character on source alias alone. The concrete evidence is the race.
+            race = {"layer":"community", "term_id":"race.st_lite_kinen.name"}
+            character = {"layer":"locked", "term_id":"character.saint_lite"}
+            if evidence and all(
+                _guard_matches_item(item, race, community_terms, locked_terms)
+                and not _guard_matches_item(item, character, community_terms, locked_terms)
+                for item in evidence
+            ):
+                finding["canonical_resolution"] = {
+                    "layer":"context_guard", "term_id":race["term_id"], "target_vi":"St. Lite Kinen",
+                }
+            else:
+                finding["canonical_resolution"] = None
+            continue
+        if isinstance(finding.get("canonical_resolution"), dict):
+            continue
 
         if finding_id == "cf-9c092ac1de779e91":
             # This historical aggregate deliberately mixed the race state with

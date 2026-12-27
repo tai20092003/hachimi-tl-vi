@@ -87,8 +87,8 @@ RACES: dict[str, dict[str, Any]] = {
     "race.hakodate_nisai_stakes": {"zh_cn": ["函馆新马锦标"], "ja": ["函館2歳ステークス"], "target_vi": "Hakodate Nisai Stakes", "note": "Verified JRA/in-game identity."},
     "race.sapporo_nisai_stakes": {"zh_cn": ["札幌新马锦标"], "ja": ["札幌2歳ステークス"], "target_vi": "Sapporo Nisai Stakes", "note": "Verified JRA/in-game identity."},
     "race.nakayama_himba_stakes": {"zh_cn": ["中山赛马娘锦标"], "ja": ["中山牝馬ステークス"], "target_vi": "Nakayama Himba Stakes", "note": "Verified JRA/in-game identity; zh-CN semantic wording is not spelling authority."},
-    "race.kyoto_himba_stakes": {"zh_cn": ["京都赛马娘锦标"], "ja": ["京都牝馬ステークス"], "target_vi": "Kyoto Himba Stakes", "note": "Verified historical JRA/in-game identity."},
-    "race.hanshin_himba_stakes": {"zh_cn": ["阪神赛马娘锦标"], "ja": ["阪神牝馬ステークス"], "target_vi": "Hanshin Himba Stakes", "note": "Verified JRA/in-game identity."},
+    "race.kyoto_himba_stakes": {"zh_cn": ["京都赛马娘锦标"], "ja": ["京都ウマ娘ステークス"], "target_vi": "Kyoto Uma Musume Stakes", "note": "Verified fictional game race identity; not historical JRA Himba Stakes."},
+    "race.hanshin_himba_stakes": {"zh_cn": ["阪神赛马娘锦标"], "ja": ["阪神ウマ娘ステークス"], "target_vi": "Hanshin Uma Musume Stakes", "note": "Verified fictional game race identity; pinned mission includes the exact Japanese name."},
 }
 
 BRIDGE_RACES = {

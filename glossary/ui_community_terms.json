@@ -78,6 +78,12 @@
       "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring.",
       "exclude_source_contains": [
         "干劲十足"
+      ],
+      "character_dialogue_stat_scope": "explicit_mechanic_only",
+      "exclude_alias_occurrences_within": [
+        "太有干劲，被宠过头了",
+        "个个都充满了干劲呢",
+        "干劲十足"
       ]
     },
     {
@@ -102,7 +108,8 @@
         "融会贯通的速度",
         "跳过速度",
         "成长速度"
-      ]
+      ],
+      "character_dialogue_stat_scope": "explicit_mechanic_only"
     },
     {
       "id": "common.stat.speed.context",
@@ -153,7 +160,8 @@
         "Thể lực"
       ],
       "require_accepted": true,
-      "basis": "Common EN-version stat label; distinct from the training energy gauge."
+      "basis": "Common EN-version stat label; distinct from the training energy gauge.",
+      "character_dialogue_stat_scope": "explicit_mechanic_only"
     },
     {
       "id": "common.stat.power",
@@ -189,6 +197,17 @@
         "强大力量",
         "精神力量",
         "涌现力量"
+      ],
+      "character_dialogue_stat_scope": "explicit_mechanic_only",
+      "exclude_alias_occurrences_within": [
+        "把憧憬变成力量",
+        "那天的约定给我带来了力量",
+        "知识就是力量",
+        "用这份力量，抓住胜利。",
+        "精神力量"
+      ],
+      "exclude_source_exact": [
+        "力量的泉源"
       ]
     },
     {
@@ -210,7 +229,8 @@
       "basis": "Common EN-version stat label.",
       "exclude_source_contains": [
         "充满毅力"
-      ]
+      ],
+      "character_dialogue_stat_scope": "explicit_mechanic_only"
     },
     {
       "id": "common.stat.wit",
@@ -231,7 +251,8 @@
       "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy).",
       "exclude_source_contains": [
         "智力扣"
-      ]
+      ],
+      "character_dialogue_stat_scope": "explicit_mechanic_only"
     },
     {
       "id": "common.aptitude",
@@ -813,6 +834,10 @@
         "府中赛马娘锦标",
         "机械赛马娘第三阶段",
         "赛马娘锦标"
+      ],
+      "exclude_alias_occurrences_within": [
+        "赛马娘锦标",
+        "赛马娘，Pretty Derby"
       ]
     },
     {
@@ -8141,9 +8166,7 @@
       "accepted": [
         "Hạng dưới 10 triệu yên"
       ],
-      "forbidden": [
-        "Dưới 10 triệu"
-      ],
+      "forbidden": [],
       "require_accepted": true,
       "invalidation_scope": "source_path",
       "source_paths": [
@@ -9152,9 +9175,7 @@
       "accepted": [
         "Hạng dưới 16 triệu yên"
       ],
-      "forbidden": [
-        "Dưới 16 triệu"
-      ],
+      "forbidden": [],
       "require_accepted": true,
       "invalidation_scope": "source_path",
       "source_paths": [
@@ -10373,6 +10394,104 @@
       ],
       "match_mode": "contains",
       "basis": "JP locator 200931, https://xn--gck1f423k.xn--1bvt37a.tools/skills/200931; this is a skill-specific 焦り stamina debuff, not named 掛かり/Rushed race state. Align the verified 逃げ焦り/先行焦り Vietnamese title family."
+    },
+    {
+      "id": "race.st_lite_kinen.name",
+      "category": "race_name",
+      "source_aliases": [
+        "圣列特纪念",
+        "圣烈特纪念"
+      ],
+      "preferred": "St. Lite Kinen",
+      "accepted": [
+        "St. Lite Kinen"
+      ],
+      "compact": [],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Pinned queue e7776e4 contains 17 圣列特纪念 and 8 圣烈特纪念 race references; JRA https://japanracing.jp/en/racing/schedule/graded/list/2026/0913stlite-kinen.html identifies the race St. Lite Kinen, distinct from Cygames character Saint Lite https://umamusume.jp/character/saintlite/. Mask the two full race-name spans only when checking a nested character alias, never a separate character occurrence.",
+      "source_paths": [
+        "text_data_dict.json",
+        "hashed_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "28"
+        ],
+        [
+          "29"
+        ],
+        [
+          "32"
+        ],
+        [
+          "33"
+        ],
+        [
+          "36"
+        ],
+        [
+          "38"
+        ],
+        [
+          "67"
+        ],
+        [
+          "111"
+        ],
+        [
+          "131"
+        ],
+        [
+          "181"
+        ],
+        [
+          "190"
+        ],
+        [
+          "10018063918181406584"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "proper_name.light_hello.verified_variant",
+      "category": "proper_name",
+      "source_aliases": [
+        "光辉致意"
+      ],
+      "preferred": "Light Hello",
+      "compact": [],
+      "accepted": [
+        "Light Hello"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Four exact recovered queue occurrences of 光辉致意 match Light Hello. Official Tracen-ken scenario https://umamusume.jp/contents/game/scenario/toresenken/ names 駿川たづな and ライトハロー; official character https://umamusume.jp/character/lighthello/ establishes Latin identity Light Hello. Existing 轻柔致意 identifies the same character; this alias is scoped to the four verified records only.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "120",
+          "14"
+        ],
+        [
+          "68",
+          "227"
+        ],
+        [
+          "68",
+          "9311"
+        ],
+        [
+          "88",
+          "30305"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
     }
   ]
 }

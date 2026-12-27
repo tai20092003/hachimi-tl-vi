@@ -405,7 +405,7 @@ def build_plan(repo_root: Path, batch_size: int) -> dict[str, Any]:
                 community,
                 skill,
                 bridge_terms,
-                bridge_risks,
+                bridge_risks, source_path=source_file, json_path=json_path,
             )
             if finding_matches:
                 flags = list(dict.fromkeys([*flags, "canonical_finding"]))
