@@ -55,6 +55,7 @@ ORDER = (
     "harden_verified_skill_pair_consistency",
     "harden_verified_tutorial_veteran_manga",
     "harden_verified_promo_brand_spark_scope",
+    "harden_verified_linked_skill_titles",
 )
 COMPILE_AFTER: frozenset[str] = frozenset({
     "harden_verified_jp_skill_identity",
@@ -68,6 +69,7 @@ COMPILE_AFTER: frozenset[str] = frozenset({
     "harden_verified_skill_pair_consistency",
     "harden_verified_tutorial_veteran_manga",
     "harden_verified_promo_brand_spark_scope",
+    "harden_verified_linked_skill_titles",
 })
 REVIEW_PATH = Path("glossary/terminology_reviews.json")
 
