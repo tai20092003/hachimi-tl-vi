@@ -1,0 +1,1076 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36",
+  "batch_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36-b0085",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:08747da8e872a66bacdfd859",
+      "source_batch": 210,
+      "entry_index": 43,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30310"
+      ],
+      "key": null,
+      "source_text": "牵绊值在80以上时，训练\\n效果提升与智力加成",
+      "source_fingerprint": "f4034c0113877d6130b559303823be760b4b7240d3222d57e6d561afd1fe43a5",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nTraining Effectiveness & Wit Bonus",
+      "current_fingerprint": "659e3a49f843b5c244f1fda715e4cffd24520411d6c88267cc73238fa86749f1",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.wit_bonus.effect155",
+          "preferred": "Wit Bonus",
+          "accepted": [
+            "Wit Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Trí tuệ",
+            "Thưởng trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "70acb2806bfae38c43aad62f07fb1c71038c816edfe975c089cf466143e429cf"
+    },
+    {
+      "uid": "zhcn:f886ac77e21788b78ee593aa",
+      "source_batch": 210,
+      "entry_index": 44,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30311"
+      ],
+      "key": null,
+      "source_text": "牵绊值在80以上时，训练\\n效果提升与力量加成",
+      "source_fingerprint": "e5e9ebb2edde0494a667f3b7b1863fe4de8d15a5de33247bef357ab520db2054",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nTraining Effectiveness & Power Bonus",
+      "current_fingerprint": "5a47318424e436bbac1e209479e61bfce624f0add6a755246402455b407f3a13",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a0d633f5bc258c369d0a086956837caa7b58cb3f7e8fbc9c1dbde94f21b7b280"
+    },
+    {
+      "uid": "zhcn:0600b78dbd71d1287818665c",
+      "source_batch": 210,
+      "entry_index": 45,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30312"
+      ],
+      "key": null,
+      "source_text": "牵绊值在80以上时，力量\\n加成与灵感获得数提升",
+      "source_fingerprint": "e1228eab21d08d6b85a7dd7677ac196a95e6222454e1e19ef913bc47d725bfcb",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nPower Bonus & tăng số Gợi ý nhận được",
+      "current_fingerprint": "38660d1ecdaaaa43076c9ce5bcc554d669e330e80bebb71c201d6fb481dc690f",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "3530c9c4013e6d3f696e362e05072064b53d0bbb07cdd9297adf1b57d7c03503"
+    },
+    {
+      "uid": "zhcn:4ee30025f24df2d96f83f9e5",
+      "source_batch": 210,
+      "entry_index": 46,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30313"
+      ],
+      "key": null,
+      "source_text": "牵绊值在80以上时，\\n耐力加成与毅力加成",
+      "source_fingerprint": "e566fabd022bf5b2e2301b9611dff8f8fd1e9ed63c486adf0743f7dff690fe0b",
+      "current_text": "Khi Friendship Gauge đạt 80 trở lên,\\nStamina Bonus & Guts Bonus",
+      "current_fingerprint": "ab01c3d99fa66295e009bb681e58f19f0330f9f740611801a8a05d0472a8b834",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "毅力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.friendship_gauge.support_effects",
+          "preferred": "Friendship Gauge",
+          "accepted": [
+            "Friendship Gauge"
+          ],
+          "forbidden": [
+            "Gắn kết",
+            "gắn kết",
+            "Giá trị liên kết",
+            "giá trị liên kết",
+            "Điểm liên kết",
+            "điểm liên kết"
+          ],
+          "matched_aliases": [
+            "牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 155 support-effect descriptions use 羁绊值/牵绊值 for the Support Card Friendship Gauge. The category guard prevents ordinary friendship/bond prose from being normalized to this mechanic, and narrower Initial Friendship compounds are explicitly excluded to avoid substring overmatching."
+        },
+        {
+          "id": "support.stamina_bonus.effect155",
+          "preferred": "Stamina Bonus",
+          "accepted": [
+            "Stamina Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Thể lực",
+            "Thưởng thể lực"
+          ],
+          "matched_aliases": [
+            "耐力加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ce0693614330517ec445ab40024d03c5fb378a11e09213951288eaeb4788235e"
+    },
+    {
+      "uid": "zhcn:0627a7058ad3b19b57416f62",
+      "source_batch": 215,
+      "entry_index": 22,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "16",
+        "1071"
+      ],
+      "key": null,
+      "source_text": "ときめきスクランブル",
+      "source_fingerprint": "ad76c2d5574438e5b66d3cde4e82230d2c381bb73c7dec11bc097e7d0b034849",
+      "current_text": "Cuộc hỗn chiến rung động",
+      "current_fingerprint": "3ce1de28f06bc2275ffcf75396cb74c68e314e88672c7b06f54dcc0c2d232609",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "song.tokimeki_scramble",
+          "preferred": "Tokimeki Scramble",
+          "accepted": [
+            "Tokimeki Scramble"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "ときめきスクランブル"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Official catalog title metadata ときめきスクランブル at https://umamusume.jp/goods/detail?id=86ruvs4utvb; stable Latin romanization of title identity, not asserted official Global EN. Pinned e7776e4 exact category16/1071 only."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "e59d392e6ed1b79d1827f0d956e0e82e1f0ecbc1006f2e30119e8c13b812b900"
+    },
+    {
+      "uid": "zhcn:1baa3e5afff052e0c8fb044c",
+      "source_batch": 215,
+      "entry_index": 41,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "16",
+        "1091"
+      ],
+      "key": null,
+      "source_text": "ドロワダンスパート2024",
+      "source_fingerprint": "8f999278bc8703c2978c52b5a08d9bc65e2694ab525f1c2d6945a648bb29b704",
+      "current_text": "Phần khiêu vũ Drowa 2024",
+      "current_fingerprint": "b0747ebf60a2763486c664e59fb9e75fac4329b350d62a2e00d218f9677d85f2",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:5c7bbe5f3bdb86a7a3b894d8",
+      "source_batch": 217,
+      "entry_index": 6,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1001"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:2f508ddf6faeb7d4c74f7f9e",
+      "source_batch": 217,
+      "entry_index": 7,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1002"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:0f7f4a958a948289a0120dde",
+      "source_batch": 217,
+      "entry_index": 8,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1003"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:744a7fcfa23b2ee18aa53df9",
+      "source_batch": 217,
+      "entry_index": 9,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1004"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:4028ef059c591902f2c67e57",
+      "source_batch": 217,
+      "entry_index": 10,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1005"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:6049bac00c5141d53bbf681b",
+      "source_batch": 217,
+      "entry_index": 12,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1007"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:41635dd2d994247525851957",
+      "source_batch": 217,
+      "entry_index": 13,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1008"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:7e84a3103f53b5b6d28b45a8",
+      "source_batch": 217,
+      "entry_index": 14,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1009"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:aa585f84edbcc64f0aca1d33",
+      "source_batch": 217,
+      "entry_index": 16,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1011"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:4489b4b62342d31af115cbbd",
+      "source_batch": 217,
+      "entry_index": 17,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1012"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:bd82a14bb59b632435f4c6f9",
+      "source_batch": 217,
+      "entry_index": 18,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1013"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:385e44216ac164fc2f47ff1a",
+      "source_batch": 217,
+      "entry_index": 20,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1015"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:63df72e90ca804e887339f9d",
+      "source_batch": 217,
+      "entry_index": 21,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1017"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    },
+    {
+      "uid": "zhcn:7ffa97b4fe8cef653ba9f3eb",
+      "source_batch": 217,
+      "entry_index": 22,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "160",
+        "1018"
+      ],
+      "key": null,
+      "source_text": "草地",
+      "source_fingerprint": "cca5bb81dd0436e7efb9bfa90670468f57fb80f1d6839b03ae117bff14a81a28",
+      "current_text": "Turf",
+      "current_fingerprint": "3e2af9e6812e96d30851dea843fefc5f6b957f351ba9d37715409609920f38bb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.surface.turf.zhcn",
+          "preferred": "Turf",
+          "accepted": [
+            "Turf"
+          ],
+          "forbidden": [
+            "Sân cỏ"
+          ],
+          "matched_aliases": [
+            "草地"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN 草地 is the player-facing Turf surface label when it is itself the label. Exact matching prevents ordinary narrative grass/grassland prose from being normalized to the racing-surface term."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "95ffc51dc0c24295ecea5ce60c773f4bffe608bcb1b7f7107bce47a50599a113"
+    }
+  ]
+}

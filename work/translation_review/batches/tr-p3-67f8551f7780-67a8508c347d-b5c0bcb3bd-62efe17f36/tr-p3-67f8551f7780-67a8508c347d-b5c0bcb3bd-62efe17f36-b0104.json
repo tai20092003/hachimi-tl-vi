@@ -1,0 +1,591 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36",
+  "batch_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36-b0104",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:5cee1db98c22377e99601541",
+      "source_batch": 247,
+      "entry_index": 67,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11070203"
+      ],
+      "key": null,
+      "source_text": "速度上限和根性上限提升 ,\\n能获得「Romantic Horizon」技能折扣的因子",
+      "source_fingerprint": "d33d64d2207b07ef3189b32cb72570c26c943358b3cb6d27879d2957648c7bc1",
+      "current_text": "Tăng giới hạn Speed và Guts,\\nSpark giúp giảm chi phí học Skill 「Romantic Horizon」",
+      "current_fingerprint": "e0e50ad15c10d77037ac9832e553c459c0ea01ada7bd2a8bd59d88e66cb9d4ce",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.skill_name.cc1a6c792bc0",
+          "target_vi": "Romantic Horizon",
+          "matched_aliases": [
+            "Romantic Horizon"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "210547256433300072d27bad70749565abf3ea01ca0f5661e78e238fff93470c"
+    },
+    {
+      "uid": "zhcn:3364747ceea44f8fc2178098",
+      "source_batch": 247,
+      "entry_index": 68,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11080101"
+      ],
+      "key": null,
+      "source_text": "速度上限和力量上限提升 ,\\n能获得「赤翼罗刹越九天」技能折扣的因子",
+      "source_fingerprint": "f8095343aa0d17df1422f4d8c3a42c232d33a71d32ceeb577822acb2a97560ad",
+      "current_text": "Tăng giới hạn Speed và Power,\\nSpark giúp giảm chi phí học Skill 「Xích Dực La Sát Vượt Cửu Thiên」",
+      "current_fingerprint": "92070256baf2e56677e0ea305fe6ba11c58491e6429c8420551d09d351151ef8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.duramente.rasetsu_red_wing",
+          "preferred": "Xích Dực La Sát Vượt Cửu Thiên",
+          "accepted": [
+            "Xích Dực La Sát Vượt Cửu Thiên"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "赤翼罗刹越九天"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Game ID 1108 is Duramente / ドゥラメンテ. Current JP gameplay references identify her unique Skill as 羅刹、赤翼にて天上へ至らん. The zh-CN bridge deliberately compresses the archaic image to 赤翼罗刹越九天; preserve that compact motif in Vietnamese and normalize commercial-game title capitalization. Contains matching also covers inheritance text."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fc6d15604d1737ab06f2afc1c50f86aad767545b50ab1aa1cc7ee6cb52031b81"
+    },
+    {
+      "uid": "zhcn:bf73bf3908b6fd940c24b284",
+      "source_batch": 248,
+      "entry_index": 48,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11270101"
+      ],
+      "key": null,
+      "source_text": "耐力上限和根性上限提升 ,\\n能获得「捕捉目标！正义执行！」技能折扣的因子",
+      "source_fingerprint": "0cf1f72291fc646d9a8d9e1186354f8038c9457abee5ee57e2936e7fbcfc3c5f",
+      "current_text": "Tăng giới hạn Stamina và Guts,\\nSpark giúp giảm giá Skill 「対象捕捉！正義遂行！」",
+      "current_fingerprint": "c2a54050ebeaf14dc7f350c5ed9fd98206c75aef98ca5e7dc0c1a0b13bac221b",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.fenomeno.target_capture_justice.preserve_japanese_title",
+          "preferred": "対象捕捉！正義遂行！",
+          "accepted": [
+            "対象捕捉！正義遂行！"
+          ],
+          "forbidden": [
+            "Bắt giữ mục tiêu! Thực thi chính nghĩa!"
+          ],
+          "matched_aliases": [
+            "捕捉目标！正义执行！"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified identity: zh-CN 捕捉目标！正义执行！ in Fenomeno Skill/inheritance IDs 11270101-11270103 maps to JP 対象捕捉！正義遂行！, the JP-only unique Skill of [義心の黒焔] Fenomeno. Preserve the exact Japanese display title until an official Global title exists instead of retaining the historical zh-CN-derived Vietnamese calque."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "da9be92a8683d69858ed2a622ae4f66a1fb7733666a1c33ce77f1b4b4fbd757f"
+    },
+    {
+      "uid": "zhcn:3fc4f571ce61c9284df51479",
+      "source_batch": 248,
+      "entry_index": 49,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11270102"
+      ],
+      "key": null,
+      "source_text": "耐力上限和根性上限提升 ,\\n能获得「捕捉目标！正义执行！」技能折扣的因子",
+      "source_fingerprint": "0cf1f72291fc646d9a8d9e1186354f8038c9457abee5ee57e2936e7fbcfc3c5f",
+      "current_text": "Tăng giới hạn Stamina và Guts,\\nSpark giúp giảm giá Skill 「対象捕捉！正義遂行！」",
+      "current_fingerprint": "c2a54050ebeaf14dc7f350c5ed9fd98206c75aef98ca5e7dc0c1a0b13bac221b",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.fenomeno.target_capture_justice.preserve_japanese_title",
+          "preferred": "対象捕捉！正義遂行！",
+          "accepted": [
+            "対象捕捉！正義遂行！"
+          ],
+          "forbidden": [
+            "Bắt giữ mục tiêu! Thực thi chính nghĩa!"
+          ],
+          "matched_aliases": [
+            "捕捉目标！正义执行！"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified identity: zh-CN 捕捉目标！正义执行！ in Fenomeno Skill/inheritance IDs 11270101-11270103 maps to JP 対象捕捉！正義遂行！, the JP-only unique Skill of [義心の黒焔] Fenomeno. Preserve the exact Japanese display title until an official Global title exists instead of retaining the historical zh-CN-derived Vietnamese calque."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "da9be92a8683d69858ed2a622ae4f66a1fb7733666a1c33ce77f1b4b4fbd757f"
+    },
+    {
+      "uid": "zhcn:a2a395585ae952029baf1f51",
+      "source_batch": 248,
+      "entry_index": 50,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "11270103"
+      ],
+      "key": null,
+      "source_text": "耐力上限和根性上限提升 ,\\n能获得「捕捉目标！正义执行！」技能折扣的因子",
+      "source_fingerprint": "0cf1f72291fc646d9a8d9e1186354f8038c9457abee5ee57e2936e7fbcfc3c5f",
+      "current_text": "Tăng giới hạn Stamina và Guts,\\nSpark giúp giảm giá Skill 「対象捕捉！正義遂行！」",
+      "current_fingerprint": "c2a54050ebeaf14dc7f350c5ed9fd98206c75aef98ca5e7dc0c1a0b13bac221b",
+      "risk_flags": [
+        "cjk_in_target",
+        "community_term"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.fenomeno.target_capture_justice.preserve_japanese_title",
+          "preferred": "対象捕捉！正義遂行！",
+          "accepted": [
+            "対象捕捉！正義遂行！"
+          ],
+          "forbidden": [
+            "Bắt giữ mục tiêu! Thực thi chính nghĩa!"
+          ],
+          "matched_aliases": [
+            "捕捉目标！正义执行！"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified identity: zh-CN 捕捉目标！正义执行！ in Fenomeno Skill/inheritance IDs 11270101-11270103 maps to JP 対象捕捉！正義遂行！, the JP-only unique Skill of [義心の黒焔] Fenomeno. Preserve the exact Japanese display title until an official Global title exists instead of retaining the historical zh-CN-derived Vietnamese calque."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "da9be92a8683d69858ed2a622ae4f66a1fb7733666a1c33ce77f1b4b4fbd757f"
+    }
+  ]
+}

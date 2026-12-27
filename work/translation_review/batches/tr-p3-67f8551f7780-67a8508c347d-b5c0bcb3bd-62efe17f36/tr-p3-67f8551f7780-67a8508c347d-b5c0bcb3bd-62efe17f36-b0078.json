@@ -1,0 +1,1698 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36",
+  "batch_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36-b0078",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:fe01d1d30a959c2308e8f644",
+      "source_batch": 206,
+      "entry_index": 21,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20063"
+      ],
+      "key": null,
+      "source_text": "干劲效果提升&初始牵绊值提升",
+      "source_fingerprint": "8f1440c1b47a3f3321037427a0d43dd9c6a6397f7bca3bba99a3f0284c7679ba",
+      "current_text": "Mood Effect & Initial Friendship",
+      "current_fingerprint": "f278701dbc933fb5c7c2f22f01b442771dce72eee116680bb3253a3119ef17b1",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "support.initial_friendship.effect151",
+          "target_vi": "Initial Friendship",
+          "matched_aliases": [
+            "初始牵绊值提升"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "bdcebf5aec2e73369f9c98e59428bfa99b293ba312902556e8135058480b1716"
+    },
+    {
+      "uid": "zhcn:482e40e6ef8a84d088c57714",
+      "source_batch": 206,
+      "entry_index": 24,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20066"
+      ],
+      "key": null,
+      "source_text": "训练效果提升&初始根性提升",
+      "source_fingerprint": "c7e5b2e53a55f287b08e9f780cd6f6351e6e0269591aa2c4bb048aeab9da476b",
+      "current_text": "Training Effectiveness & Tăng Guts ban đầu",
+      "current_fingerprint": "0af50a3963f51c925acb0137762d08c75febed6b06cf732cd602a48aeaeb85d0",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "support.training_effectiveness.effect155",
+          "preferred": "Training Effectiveness",
+          "accepted": [
+            "Training Effectiveness"
+          ],
+          "forbidden": [
+            "Tăng hiệu quả huấn luyện",
+            "tăng hiệu quả huấn luyện",
+            "Hiệu quả huấn luyện"
+          ],
+          "matched_aliases": [
+            "训练效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label for training effectiveness, limited to support-effect category 155."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "8827d9fac15aad7bc314a0eb616dbbbe6cf2d018c0318c2d94bcdb680dd51ebf"
+    },
+    {
+      "uid": "zhcn:bd648b5c9d03e81f27170cd1",
+      "source_batch": 206,
+      "entry_index": 27,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20069"
+      ],
+      "key": null,
+      "source_text": "力量加成&干劲效果提升",
+      "source_fingerprint": "709c9e0d5f353362c1edec97c22add0f168236c2463584252f332b69f9cb025e",
+      "current_text": "Power Bonus & Mood Effect",
+      "current_fingerprint": "70c2f314af619638fcffb400901e2fac6dfa6cab0fc5d4e69a7c3058577b96f8",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "564eaebc256078ece048a0a67e40f9b9885c0117f939fb8fb3f2faa3b2560bc0"
+    },
+    {
+      "uid": "zhcn:e69bca85276ca37e6c52ebd4",
+      "source_batch": 206,
+      "entry_index": 31,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20073"
+      ],
+      "key": null,
+      "source_text": "力量加成&训练效果提升",
+      "source_fingerprint": "c23fa3e1bb05c3260a31fc6cbf9ce6dea74c24e53ff6de503eea433c383bcbc1",
+      "current_text": "Power Bonus & Training Effectiveness",
+      "current_fingerprint": "33cd6ca9d4fbf94c8ba4000d65abe31bfd61f7a861b736968a3caf852c4e8524",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.training_effectiveness.effect155",
+          "preferred": "Training Effectiveness",
+          "accepted": [
+            "Training Effectiveness"
+          ],
+          "forbidden": [
+            "Tăng hiệu quả huấn luyện",
+            "tăng hiệu quả huấn luyện",
+            "Hiệu quả huấn luyện"
+          ],
+          "matched_aliases": [
+            "训练效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label for training effectiveness, limited to support-effect category 155."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6a8727ebe0266f03d1dedf81641dc8b5f1f538c12e31f213ea2ffd967672056d"
+    },
+    {
+      "uid": "zhcn:671229ffcfa8685b6e4125ab",
+      "source_batch": 206,
+      "entry_index": 33,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20075"
+      ],
+      "key": null,
+      "source_text": "训练效果提升&初始力量提升",
+      "source_fingerprint": "4c79bc07a082d4444c2051749ca6028350066f93275a11f65615ff275fca9f1e",
+      "current_text": "Training Effectiveness & Tăng Power ban đầu",
+      "current_fingerprint": "5b1c1fc34ec7d8d39392a4479de965f50c660160b34b43aae1f614d5cf74093a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.training_effectiveness.effect155",
+          "preferred": "Training Effectiveness",
+          "accepted": [
+            "Training Effectiveness"
+          ],
+          "forbidden": [
+            "Tăng hiệu quả huấn luyện",
+            "tăng hiệu quả huấn luyện",
+            "Hiệu quả huấn luyện"
+          ],
+          "matched_aliases": [
+            "训练效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label for training effectiveness, limited to support-effect category 155."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b3064af500a3f1323c84f35b4990c57ef460a0b3aacc2c78aa44cd2dbbd3c5c6"
+    },
+    {
+      "uid": "zhcn:64687f50bc9188236689fdd8",
+      "source_batch": 206,
+      "entry_index": 34,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20076"
+      ],
+      "key": null,
+      "source_text": "耐力加成&初始力量提升",
+      "source_fingerprint": "1cfee583eaa2c7ced5df479a4e142a54800cba973950c7c471352ac7f678ebe3",
+      "current_text": "Stamina Bonus & Tăng Power ban đầu",
+      "current_fingerprint": "2c374b1b5099acabbb5366b9dbdd6e196fd7a8e7d2670405b6e7b0ad2597740e",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.stamina_bonus.effect155",
+          "preferred": "Stamina Bonus",
+          "accepted": [
+            "Stamina Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Thể lực",
+            "Thưởng thể lực"
+          ],
+          "matched_aliases": [
+            "耐力加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b788ae705576c49ae0947bef0dd38c8c83a404f8d2ac70deb846409022b52b15"
+    },
+    {
+      "uid": "zhcn:79f40d10bff5325b14498577",
+      "source_batch": 206,
+      "entry_index": 36,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20078"
+      ],
+      "key": null,
+      "source_text": "干劲效果提升&初始牵绊值提升",
+      "source_fingerprint": "8f1440c1b47a3f3321037427a0d43dd9c6a6397f7bca3bba99a3f0284c7679ba",
+      "current_text": "Mood Effect & Initial Friendship",
+      "current_fingerprint": "f278701dbc933fb5c7c2f22f01b442771dce72eee116680bb3253a3119ef17b1",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "support.initial_friendship.effect151",
+          "target_vi": "Initial Friendship",
+          "matched_aliases": [
+            "初始牵绊值提升"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "bdcebf5aec2e73369f9c98e59428bfa99b293ba312902556e8135058480b1716"
+    },
+    {
+      "uid": "zhcn:2719f68c84dfdcd6bef423a2",
+      "source_batch": 206,
+      "entry_index": 39,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20081"
+      ],
+      "key": null,
+      "source_text": "训练效果提升&初始力量提升",
+      "source_fingerprint": "4c79bc07a082d4444c2051749ca6028350066f93275a11f65615ff275fca9f1e",
+      "current_text": "Training Effectiveness & Tăng Power ban đầu",
+      "current_fingerprint": "5b1c1fc34ec7d8d39392a4479de965f50c660160b34b43aae1f614d5cf74093a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.training_effectiveness.effect155",
+          "preferred": "Training Effectiveness",
+          "accepted": [
+            "Training Effectiveness"
+          ],
+          "forbidden": [
+            "Tăng hiệu quả huấn luyện",
+            "tăng hiệu quả huấn luyện",
+            "Hiệu quả huấn luyện"
+          ],
+          "matched_aliases": [
+            "训练效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label for training effectiveness, limited to support-effect category 155."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b3064af500a3f1323c84f35b4990c57ef460a0b3aacc2c78aa44cd2dbbd3c5c6"
+    },
+    {
+      "uid": "zhcn:a6526bbfc934f06430985ea3",
+      "source_batch": 206,
+      "entry_index": 43,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20085"
+      ],
+      "key": null,
+      "source_text": "速度加成和初始根性提升",
+      "source_fingerprint": "a99da262ab2d70b625af87fafa8c482b51f28c3ddbea678c1ac7865b2930f895",
+      "current_text": "Speed Bonus & Tăng Guts ban đầu",
+      "current_fingerprint": "a6a6f21aebc103b2b831b81a3bb028fb6a009b82fdd6cc69c49f57b2224f4745",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "support.speed_bonus.effect155",
+          "preferred": "Speed Bonus",
+          "accepted": [
+            "Speed Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Tốc độ",
+            "Thưởng tốc độ"
+          ],
+          "matched_aliases": [
+            "速度加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "f83580746897240f9d583dc394738841e06f8cb051b76d96b41ec339cb953042"
+    },
+    {
+      "uid": "zhcn:58398554c3f795e37490e929",
+      "source_batch": 206,
+      "entry_index": 44,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20086"
+      ],
+      "key": null,
+      "source_text": "训练效果提升和初始力量提升",
+      "source_fingerprint": "bdd04522cafb7b5f3699273517925d468d35afa9f53f7221f0913febf6204be2",
+      "current_text": "Training Effectiveness & Tăng Power ban đầu",
+      "current_fingerprint": "5b1c1fc34ec7d8d39392a4479de965f50c660160b34b43aae1f614d5cf74093a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.training_effectiveness.effect155",
+          "preferred": "Training Effectiveness",
+          "accepted": [
+            "Training Effectiveness"
+          ],
+          "forbidden": [
+            "Tăng hiệu quả huấn luyện",
+            "tăng hiệu quả huấn luyện",
+            "Hiệu quả huấn luyện"
+          ],
+          "matched_aliases": [
+            "训练效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label for training effectiveness, limited to support-effect category 155."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b3064af500a3f1323c84f35b4990c57ef460a0b3aacc2c78aa44cd2dbbd3c5c6"
+    },
+    {
+      "uid": "zhcn:0c3698b684377b0e46921e1c",
+      "source_batch": 206,
+      "entry_index": 45,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20087"
+      ],
+      "key": null,
+      "source_text": "力量加成和初始力量提升",
+      "source_fingerprint": "53a30c5e1ddf8541a6c86ae9162f41243a688280af159679584823f84573ee87",
+      "current_text": "Power Bonus & Tăng Power ban đầu",
+      "current_fingerprint": "366b8c988f5ea84ee9be1ed86e6c8341c731f9a5b4b5a28573ddbccf83d081e2",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6a269c37f3da28309a5390a90ab3022e31f2d2a14c46f683b48c80c336b063f4"
+    },
+    {
+      "uid": "zhcn:fd2f5044faf3a8b67d04d167",
+      "source_batch": 206,
+      "entry_index": 47,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20089"
+      ],
+      "key": null,
+      "source_text": "力量加成和初始力量提升",
+      "source_fingerprint": "53a30c5e1ddf8541a6c86ae9162f41243a688280af159679584823f84573ee87",
+      "current_text": "Power Bonus & Tăng Power ban đầu",
+      "current_fingerprint": "366b8c988f5ea84ee9be1ed86e6c8341c731f9a5b4b5a28573ddbccf83d081e2",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6a269c37f3da28309a5390a90ab3022e31f2d2a14c46f683b48c80c336b063f4"
+    },
+    {
+      "uid": "zhcn:11b8ce1bdf4e227885339ea1",
+      "source_batch": 206,
+      "entry_index": 48,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20090"
+      ],
+      "key": null,
+      "source_text": "技能Pt加成和初始羁绊值提升",
+      "source_fingerprint": "9f0512c931b7c7697c5b189f6c1a0e11af532e23237c03f07d58594a50aab825",
+      "current_text": "Skill Pt Bonus & Initial Friendship",
+      "current_fingerprint": "fe22bbcd637524c793a1cc58f3b3300511a7177268ceba4b421073d427fa8440",
+      "risk_flags": [
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.skill_points",
+          "preferred": "Skill Pt",
+          "accepted": [
+            "Skill Pt",
+            "Skill Pts",
+            "Skill Points"
+          ],
+          "forbidden": [
+            "Điểm kỹ năng",
+            "điểm kỹ năng",
+            "điểm Skill",
+            "Pt kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能Pt"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established player-facing resource terminology. UI may display Skill Pt; grammatical/plural prose may use Skill Pts or Skill Points. Generic points outside the full source aliases do not match this rule."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始羁绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        },
+        {
+          "id": "support.skill_pt_bonus.effect155",
+          "preferred": "Skill Pt Bonus",
+          "accepted": [
+            "Skill Pt Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Điểm kỹ năng",
+            "Thưởng điểm kỹ năng",
+            "Thưởng Skill Pt"
+          ],
+          "matched_aliases": [
+            "技能Pt加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "cac1a0412f1b1236a7f9a03ee61514400e61dad77213a3cb923b6f31a2bbd1a8"
+    },
+    {
+      "uid": "zhcn:0a5665ab49805dde0345b522",
+      "source_batch": 206,
+      "entry_index": 51,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20093"
+      ],
+      "key": null,
+      "source_text": "训练效果提升和初始力量提升",
+      "source_fingerprint": "bdd04522cafb7b5f3699273517925d468d35afa9f53f7221f0913febf6204be2",
+      "current_text": "Training Effectiveness & Tăng Power ban đầu",
+      "current_fingerprint": "5b1c1fc34ec7d8d39392a4479de965f50c660160b34b43aae1f614d5cf74093a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.training_effectiveness.effect155",
+          "preferred": "Training Effectiveness",
+          "accepted": [
+            "Training Effectiveness"
+          ],
+          "forbidden": [
+            "Tăng hiệu quả huấn luyện",
+            "tăng hiệu quả huấn luyện",
+            "Hiệu quả huấn luyện"
+          ],
+          "matched_aliases": [
+            "训练效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label for training effectiveness, limited to support-effect category 155."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b3064af500a3f1323c84f35b4990c57ef460a0b3aacc2c78aa44cd2dbbd3c5c6"
+    },
+    {
+      "uid": "zhcn:5254812dc3539f7ac91c8956",
+      "source_batch": 206,
+      "entry_index": 53,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20095"
+      ],
+      "key": null,
+      "source_text": "根性加成和训练效果提升",
+      "source_fingerprint": "ef5c67950069cab05f11b997d1335ffc0fea49446350fd747ec8c65b38c61837",
+      "current_text": "Guts Bonus & Training Effectiveness",
+      "current_fingerprint": "4af43cd8f667c31c828ab60f006a668fca1454ee7b3ab3032a1eece1bfb3e18f",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "support.training_effectiveness.effect155",
+          "preferred": "Training Effectiveness",
+          "accepted": [
+            "Training Effectiveness"
+          ],
+          "forbidden": [
+            "Tăng hiệu quả huấn luyện",
+            "tăng hiệu quả huấn luyện",
+            "Hiệu quả huấn luyện"
+          ],
+          "matched_aliases": [
+            "训练效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label for training effectiveness, limited to support-effect category 155."
+        },
+        {
+          "id": "support.guts_bonus.effect155",
+          "preferred": "Guts Bonus",
+          "accepted": [
+            "Guts Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Ý chí",
+            "Thưởng ý chí"
+          ],
+          "matched_aliases": [
+            "根性加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "26d495e68ec92237e8dacf0abfe68e293023fe8cef885dc417a166d0c7776caf"
+    },
+    {
+      "uid": "zhcn:9918cdf9b5cebdbadebf6ab2",
+      "source_batch": 206,
+      "entry_index": 54,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20096"
+      ],
+      "key": null,
+      "source_text": "力量加成和心情加成",
+      "source_fingerprint": "f4d8c65997d2743e24c9a3d99c2f94e29d850144256c6588f618eeb941ccdfec",
+      "current_text": "Power Bonus & Mood Effect",
+      "current_fingerprint": "70c2f314af619638fcffb400901e2fac6dfa6cab0fc5d4e69a7c3058577b96f8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "心情加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        },
+        {
+          "id": "support.power_bonus.effect155",
+          "preferred": "Power Bonus",
+          "accepted": [
+            "Power Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Sức mạnh",
+            "Thưởng sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1e9c21006c7b450143b23fa47b54440caf5bc75feea7b28fe422f8c514234368"
+    },
+    {
+      "uid": "zhcn:e020b2b26a849c63fd7c39c4",
+      "source_batch": 206,
+      "entry_index": 56,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20098"
+      ],
+      "key": null,
+      "source_text": "干劲效果提升与初始羁绊槽上升",
+      "source_fingerprint": "11e3572465c5a3b7f04cab83007908f3c274a5f2ebf68d7d9cddd833a8d82a19",
+      "current_text": "Mood Effect & Tăng thanh Gắn kết ban đầu",
+      "current_fingerprint": "fd5a7568392a065db79b1a3f94d089c1cb14e04139ef28d7da58e90f92209aed",
+      "risk_flags": [
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch",
+        "source_bridge_term"
+      ],
+      "risk_score": 19,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始羁绊槽上升"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "d8b9eb0a46ddd989f2f58ec3e61f08e51f968525a585fea25b3c545144c1aaf9"
+    },
+    {
+      "uid": "zhcn:ad9f6f17d53b3911dd229faa",
+      "source_batch": 206,
+      "entry_index": 57,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20099"
+      ],
+      "key": null,
+      "source_text": "训练效果提升与初始根性提升",
+      "source_fingerprint": "5d6f011db0f29910c7632e279a200819d3cb30b806d66efa441e22051284f1cd",
+      "current_text": "Training Effectiveness & Tăng Guts ban đầu",
+      "current_fingerprint": "0af50a3963f51c925acb0137762d08c75febed6b06cf732cd602a48aeaeb85d0",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "support.training_effectiveness.effect155",
+          "preferred": "Training Effectiveness",
+          "accepted": [
+            "Training Effectiveness"
+          ],
+          "forbidden": [
+            "Tăng hiệu quả huấn luyện",
+            "tăng hiệu quả huấn luyện",
+            "Hiệu quả huấn luyện"
+          ],
+          "matched_aliases": [
+            "训练效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label for training effectiveness, limited to support-effect category 155."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "8827d9fac15aad7bc314a0eb616dbbbe6cf2d018c0318c2d94bcdb680dd51ebf"
+    },
+    {
+      "uid": "zhcn:6741109b54ad5d549d0ee3e3",
+      "source_batch": 206,
+      "entry_index": 59,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30001"
+      ],
+      "key": null,
+      "source_text": "根性加成&初始根性提升",
+      "source_fingerprint": "fe82e18d9dcb15154aa669c05e5196d321507812690c9fafc205cece85cb85f9",
+      "current_text": "Guts Bonus & Tăng Guts ban đầu",
+      "current_fingerprint": "62f3f254f44ca099fa7fe3abea204d32b138aee36b853dc0c4e58ab842d3e111",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "support.guts_bonus.effect155",
+          "preferred": "Guts Bonus",
+          "accepted": [
+            "Guts Bonus"
+          ],
+          "forbidden": [
+            "Thưởng Ý chí",
+            "Thưởng ý chí"
+          ],
+          "matched_aliases": [
+            "根性加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Repeated player-facing Support Effect bonus label in category 155; ordinary stat prose remains unscoped."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "3ab871d022f82d9906ded3a93b055ecaea243634afc6f2c8c62db2bc44fc5094"
+    },
+    {
+      "uid": "zhcn:a26254f704d1351ca8e7cba3",
+      "source_batch": 206,
+      "entry_index": 60,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "30002"
+      ],
+      "key": null,
+      "source_text": "干劲效果提升&折扣触发率提升",
+      "source_fingerprint": "7934c12a6c893c1333bb25472bfedccb908ad6d7c2bc31d9256f48614b4c1fde",
+      "current_text": "Mood Effect tăng & Tăng tỷ lệ kích hoạt giảm giá",
+      "current_fingerprint": "dc3224221d161125502879d4eaa7c8505d258d790fa2533b28900f400662ec5d",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "8f14c81dd9390cd564470abd092e4a914dfa9a82946125a2569607b1f714a6c1"
+    }
+  ]
+}

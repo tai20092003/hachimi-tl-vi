@@ -1,0 +1,941 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36",
+  "batch_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36-b0002",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:f56437f29f44db54a2dc5be8",
+      "source_batch": 3,
+      "entry_index": 33,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "AccoutDataLink608020"
+      ],
+      "key": "AccoutDataLink608020",
+      "source_text": "若将数据绑定到<color=#ff911c>不同平台</color>，\n所持有的<color=#ff3300>当前平台购买的付费宝石\n在绑定后的平台无法使用</color>",
+      "source_fingerprint": "294e1b338f355899c9c9291af6a564282eb6e5e14605aa202a7d9cc628e48c1e",
+      "current_text": "Nếu liên kết dữ liệu với <color=#ff911c>nền tảng khác</color>,\n<color=#ff3300>Jewel trả phí đã mua trên nền tảng hiện tại\nsẽ không thể sử dụng trên nền tảng sau khi liên kết</color>",
+      "current_fingerprint": "4adaf2edf732d5fede9edc44e741664a8ad9c2f1787aa1180d4a6f8710a3c5fb",
+      "risk_flags": [
+        "source_bridge_term",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "currency.jewel.paid",
+          "preferred": "paid Jewels",
+          "accepted": [
+            "paid Jewel",
+            "paid Jewels",
+            "Jewel trả phí"
+          ],
+          "forbidden": [
+            "Jewel miễn phí",
+            "free Jewel",
+            "free Jewels"
+          ],
+          "matched_aliases": [
+            "付费宝石"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "有償ジュエル"
+          ],
+          "note": "Paid-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457"
+    },
+    {
+      "uid": "zhcn:e8a9130ce16ed93974a4df8d",
+      "source_batch": 3,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch249005"
+      ],
+      "key": "ChallengeMatch249005",
+      "source_text": "在育成中继承此赛马娘的话，继承后的赛马娘将获得\n <color=#ff911c>嘉年华BONUS技能</color>！",
+      "source_fingerprint": "5072319f2113736b9f7ad9b141b846d3848b6a38ac94e3a995c9ae07973cfdb9",
+      "current_text": "Nếu kế thừa Mã Nương này trong Huấn luyện, Mã Nương sau khi kế thừa sẽ nhận được\n <color=#ff911c>Carnival Bonus Skill</color>!",
+      "current_fingerprint": "45c0d3c97f960144ad24bcb06cc9173b75419831ca82b29d7f0592444c5ff522",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "skill.1000011",
+          "target_vi": "Carnival Bonus",
+          "matched_aliases": [
+            "嘉年华BONUS"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "0d03d1f4786ed68344748e448357e2cffc8c41c27122f96b65d8afb204fd6ee7"
+    },
+    {
+      "uid": "zhcn:afe43ff85dabcfc9956e598f",
+      "source_batch": 3,
+      "entry_index": 59,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408005"
+      ],
+      "key": "ChallengeMatch408005",
+      "source_text": "挑战比赛",
+      "source_fingerprint": "dbe3a2816eb120ff8b050bce68509983ab25ed37eea4dd923ba12f5d9a3cff7d",
+      "current_text": "Cuộc đua Thử thách",
+      "current_fingerprint": "91b9c931a8eec1e35d3f19dc37776a39d294071e0f433a48fca0ed9c15e3f697",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:fef53e4562a70c45b6ab9f7a",
+      "source_batch": 3,
+      "entry_index": 63,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408009"
+      ],
+      "key": "ChallengeMatch408009",
+      "source_text": "距比赛结束还有",
+      "source_fingerprint": "a08d909b14b2b01f47d8c240fae80aed174560d85927cf8375cae038df39e31f",
+      "current_text": "Thời gian còn lại đến khi Cuộc đua kết thúc",
+      "current_fingerprint": "ca91dd189dcfc9ed9f9beb6a5f6dfac18b5efc2d03937e0b99f43e322c804053",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:df135786e520a063aa96ae55",
+      "source_batch": 3,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408011"
+      ],
+      "key": "ChallengeMatch408011",
+      "source_text": "参加嘉年华比赛积累<color=#ff911c>挑战量表</color>吧！",
+      "source_fingerprint": "c0c03c2d04246abed76431138c14fa551f676cd841f1ee56a1cbaecd4b010a62",
+      "current_text": "Hãy tham gia Cuộc đua Carnival để tích lũy <color=#ff911c>Thanh Thử thách</color>!",
+      "current_fingerprint": "4668bdfdb4aa9328244cb87a35612b6b2212798b5744bf0c55680690600bd422",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:589322ef8ef5cbd3e9767c93",
+      "source_batch": 3,
+      "entry_index": 66,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408012"
+      ],
+      "key": "ChallengeMatch408012",
+      "source_text": "挑战量表MAX！ 前往<color=#ff911c>挑战比赛</color>吧！",
+      "source_fingerprint": "dc7d1a83f155537520e86fdcb3b12de64e9aaf56e880f919bc156e83d8b49063",
+      "current_text": "Thanh Thử thách MAX! Hãy đến <color=#ff911c>Cuộc đua Thử thách</color>!",
+      "current_fingerprint": "71f52f0b89c9e7b9d97a1caf9b575c53c98a1d121a56e62a42a8d8dbbc70e7a5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:1ae783a468ea4fd0765e2ceb",
+      "source_batch": 3,
+      "entry_index": 67,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408013"
+      ],
+      "key": "ChallengeMatch408013",
+      "source_text": "嘉年华比赛",
+      "source_fingerprint": "ae32d080b1cde9d4ccfdcf6375124b32434ccf3c9ea7071236c5ff04653228e1",
+      "current_text": "Cuộc đua Carnival",
+      "current_fingerprint": "817ca12bce9dd580b201a5abcbb04ca70afe70b0a614eb2bad307342c0a4fd27",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:f0ee03396d697e37a880d77e",
+      "source_batch": 3,
+      "entry_index": 68,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408014"
+      ],
+      "key": "ChallengeMatch408014",
+      "source_text": "参加中比赛",
+      "source_fingerprint": "7dd33cdd6597fc429441e9953829a18e19ee4a9b81e41c5fd59bbbed635e1731",
+      "current_text": "Cuộc đua đang tham gia",
+      "current_fingerprint": "db348790808dc4ca4d49e50bcb1d70b56f80c39d513301e907905c4293bce438",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:fec7dd703fa5a9da928450cd",
+      "source_batch": 3,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408015"
+      ],
+      "key": "ChallengeMatch408015",
+      "source_text": "对手赛马娘信息",
+      "source_fingerprint": "a8a95a27cb4392c0bd5c4aa078b93fb0024e1d0b88b1daea95adb1f8f2a90924",
+      "current_text": "Thông tin Mã Nương đối thủ",
+      "current_fingerprint": "4d605a864e4efc1fba61a393e09b40108901d12532cc2c03adfeda45e9c0418d",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:b7949dc0851c6c55d2bbcf1e",
+      "source_batch": 3,
+      "entry_index": 74,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408020"
+      ],
+      "key": "ChallengeMatch408020",
+      "source_text": "比赛结束",
+      "source_fingerprint": "ae41a35e5ad41665e75f6e12cf82b35b6f5a30b30acae93ab437957b838a907e",
+      "current_text": "Kết thúc cuộc đua",
+      "current_fingerprint": "2d904dfda2c139867759ff37fd8955f4f92797e01455883248f46295663e014b",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:330cbfe79be95e826d0a334b",
+      "source_batch": 3,
+      "entry_index": 75,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408021"
+      ],
+      "key": "ChallengeMatch408021",
+      "source_text": "比赛已结束",
+      "source_fingerprint": "0c1bdac4d50a84583b54bb047f3af8dd1c9699c28f7a0fe56a36759c6d3515ae",
+      "current_text": "Cuộc đua đã kết thúc",
+      "current_fingerprint": "afe568f040204d99b632a94ad67b5be75b1e665971573e43547c4780cc8786b2",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:ae933c953b7b43a4596a51aa",
+      "source_batch": 3,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408022"
+      ],
+      "key": "ChallengeMatch408022",
+      "source_text": "挑战比赛还未出现",
+      "source_fingerprint": "437eec105204bf1267b0d2f1be25b8d578b7f79ea9583a36a39b5056811af3e4",
+      "current_text": "Cuộc đua Thử thách chưa xuất hiện",
+      "current_fingerprint": "3d61c9cf14589dce8aee5ad6db8522c55b72961178b3702a4535ad40b7f2ebe9",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:bb1d67f871574bc19e9a59ad",
+      "source_batch": 3,
+      "entry_index": 77,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408023"
+      ],
+      "key": "ChallengeMatch408023",
+      "source_text": "由于与对手的赛马娘相同，无法选择",
+      "source_fingerprint": "ed714a6b02ec9e730a84f4387d713cc58a9461342471215adbb694644bcfb755",
+      "current_text": "Không thể chọn vì trùng với Mã Nương của đối thủ",
+      "current_fingerprint": "d5bb0fcc4053b9dd0eca7b5dad503ab4685c7092232d00518ba6aac081114ced",
+      "risk_flags": [
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:ef0247c3e49424a0c24530a4",
+      "source_batch": 4,
+      "entry_index": 15,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408041"
+      ],
+      "key": "ChallengeMatch408041",
+      "source_text": "选择拥有<color=#ff911c>嘉年华BONUS因子</color>的\n赛马娘，可获得<color=#ff911c>嘉年华\nBONUS技能</color>",
+      "source_fingerprint": "01e6b67bab84c43eaf3f763e63ac4126fdede2eaff4b6b3bc414dc5e8f8f396a",
+      "current_text": "Chọn Mã Nương có <color=#ff911c>Carnival Bonus Spark</color>\nsẽ nhận được <color=#ff911c>Carnival Bonus\nSkill</color>",
+      "current_fingerprint": "23bf17d5a793e7bc143f59c30c4920b27bfa37b3e8995caf42028f63de9d5151",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "skill.1000011",
+          "target_vi": "Carnival Bonus",
+          "matched_aliases": [
+            "嘉年华BONUS"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "30e2b3d7cabedc6b815eb2e45e36c5f2aa2792f66ce622b795d759eeb71d5df0"
+    },
+    {
+      "uid": "zhcn:f418573f56241f38e9a8acd0",
+      "source_batch": 4,
+      "entry_index": 17,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "ChallengeMatch408043"
+      ],
+      "key": "ChallengeMatch408043",
+      "source_text": "赛马娘已获得<color=#ff911c>嘉年华BONUS技能</color>！\n参加竞速嘉年华的活动比赛的话\n可以获得<color=#ff911c>嘉年华BONUS因子</color>哦！",
+      "source_fingerprint": "2a8e7509e6343179e793598b014d75a8056ef68f92d0a9cb47d7f55c7c566626",
+      "current_text": "Mã Nương đã nhận <color=#ff911c>Carnival Bonus Skill</color>!\nKhi tham gia Cuộc đua sự kiện Racing Carnival,\nbạn có thể nhận <color=#ff911c>Carnival Bonus Spark</color>!",
+      "current_fingerprint": "5b4fbe453408c8fed61b3f70fd9379f9ba89da0a0292e1324704e8b1603ba863",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        },
+        {
+          "id": "skill.1000011",
+          "target_vi": "Carnival Bonus",
+          "matched_aliases": [
+            "嘉年华BONUS"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1e74b6bbbb2df8cbe2725cb15ba569978c10250f572fbb60e7bf99b0d8cb167a"
+    },
+    {
+      "uid": "zhcn:eb641cb33096f28787965840",
+      "source_batch": 4,
+      "entry_index": 31,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Champions0010"
+      ],
+      "key": "Champions0010",
+      "source_text": "将使用{0}个宝石进行报名\n确定吗？",
+      "source_fingerprint": "25fe14b6bacf701760454c51985196bd5d6ac46444fd932b987668de66f7fdbf",
+      "current_text": "Sẽ dùng {0} Jewel để đăng ký\nBạn có chắc không?",
+      "current_fingerprint": "b23ec9590479dc194b6500b5447d170c3c2814841718b5d2220299404e080ad7",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457"
+    },
+    {
+      "uid": "zhcn:2452a2a318d15c7c2bd14b85",
+      "source_batch": 4,
+      "entry_index": 38,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Champions0017"
+      ],
+      "key": "Champions0017",
+      "source_text": "请选择要报名的赛马娘",
+      "source_fingerprint": "1b7451787af4af2ca894bfb6a84af95e1d86a57b719123335b2d990570570d03",
+      "current_text": "Chọn Mã Nương muốn đăng ký",
+      "current_fingerprint": "338d23c669e761e07a1a074f5fd37e52db97fb85fd089dde001d59541382939f",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:b3767dd4a2772f3fc1c3401d",
+      "source_batch": 4,
+      "entry_index": 43,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Champions0022"
+      ],
+      "key": "Champions0022",
+      "source_text": "第 {0} 场比赛",
+      "source_fingerprint": "0967e6b820a9f87ac07d83fdf267863d761d6fef09236b43bbb1be48645ccfc6",
+      "current_text": "Cuộc đua thứ {0}",
+      "current_fingerprint": "79aee58115a635620353251fdd34e97bd43d278a0702ce59c8e24370e1cda0c0",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:fc277a1cb5230e5f358ccda7",
+      "source_batch": 4,
+      "entry_index": 79,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Champions0058"
+      ],
+      "key": "Champions0058",
+      "source_text": "选择参赛的赛马娘",
+      "source_fingerprint": "31832c66175935f1307e32fb60907f62b8e1a38b7a84190912fa61196e3baf42",
+      "current_text": "Chọn Mã Nương tham gia",
+      "current_fingerprint": "55f4a4b63d7b14cb9c66c4a65b6852414031020fa4b3f01ec296c81e1766f33d",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:afec7e662a6ace6a318a57ff",
+      "source_batch": 5,
+      "entry_index": 1,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Champions0060"
+      ],
+      "key": "Champions0060",
+      "source_text": "{0:D2}/{1:D2} {2:D2}:{3:D2}开始比赛",
+      "source_fingerprint": "497fc35eca4f8a6bc01989ac78d7154adbf98adb381e4715500f3e2c4327eff8",
+      "current_text": "{0:D2}/{1:D2} {2:D2}:{3:D2} bắt đầu Cuộc đua",
+      "current_fingerprint": "7be3c637dad57d0dc57203630549f402f6a4d3bf0eefcd7715910f0ea0020ff1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    }
+  ]
+}

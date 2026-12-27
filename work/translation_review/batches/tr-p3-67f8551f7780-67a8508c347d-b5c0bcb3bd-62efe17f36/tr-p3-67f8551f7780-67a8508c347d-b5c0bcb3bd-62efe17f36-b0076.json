@@ -1,0 +1,1252 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36",
+  "batch_id": "tr-p3-67f8551f7780-67a8508c347d-b5c0bcb3bd-62efe17f36-b0076",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:888c6a5f195d51c1088c9fbe",
+      "source_batch": 202,
+      "entry_index": 13,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "151",
+        "11"
+      ],
+      "key": null,
+      "source_text": "初始力量提升",
+      "source_fingerprint": "323962700b25cca213c34723088e93c862ae8ddd784e519b0150ad9b687e9c9c",
+      "current_text": "Tăng Sức mạnh ban đầu",
+      "current_fingerprint": "1fd9ebd8d8ac4d2a2bb25343601023a6c4c8b9a4a5447facd78bc46c9719fb90",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 19,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fd7fb3f6c3e4c52374d853e14a41b8708babd8566322598403f57e34c61f0fbc"
+    },
+    {
+      "uid": "zhcn:adfc6e333023c78f24ce287a",
+      "source_batch": 202,
+      "entry_index": 14,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "151",
+        "12"
+      ],
+      "key": null,
+      "source_text": "初始根性提升",
+      "source_fingerprint": "408c8efe85b51f79b0076cadacba7b03b16039e96cb7983f1c3dfdb2883cbd04",
+      "current_text": "Tăng Guts ban đầu",
+      "current_fingerprint": "9356129f246ee1f89333175ae00f74d78e64709360b1df97ef35fa63a9abc999",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "50bbd505fcb9dece9bace35d9a920e85f71e66c1f987cd91fc53073edcb2f6b7"
+    },
+    {
+      "uid": "zhcn:df26a30f4b4f99240a16425f",
+      "source_batch": 202,
+      "entry_index": 22,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "151",
+        "2"
+      ],
+      "key": null,
+      "source_text": "提升干劲效果",
+      "source_fingerprint": "bbc4394b681542a0622d012b7992a3082646bc7a1be3024fc30e535587a0c5dd",
+      "current_text": "Tăng hiệu quả Mood",
+      "current_fingerprint": "391ca4c2da9786a5a1db57c2ca608413c3471860f7a05464db33b77fd860c3c4",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "884b42235439616a57e550ef6950759bbfec3dc0694d49cfb6c524787daf1fca"
+    },
+    {
+      "uid": "zhcn:2a1747a3fc3902dac7d3bb51",
+      "source_batch": 202,
+      "entry_index": 25,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "151",
+        "22"
+      ],
+      "key": null,
+      "source_text": "力量极限值提升",
+      "source_fingerprint": "1f9fd175725d43c148923f500ea535e7de1fe2a2eb944a10540d4a1f584f4255",
+      "current_text": "Tăng giới hạn Power",
+      "current_fingerprint": "d4935c99a344d320fce57dfa3763ef10b767d1ecc62752e5503947eb0bf7f0f7",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fd7fb3f6c3e4c52374d853e14a41b8708babd8566322598403f57e34c61f0fbc"
+    },
+    {
+      "uid": "zhcn:5c35e9488a5cf026ca8648a5",
+      "source_batch": 202,
+      "entry_index": 26,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "151",
+        "23"
+      ],
+      "key": null,
+      "source_text": "根性极限值提升",
+      "source_fingerprint": "79d57118c324984e9d9da61775dbb6e41ae228b167297c2af6acac815706408c",
+      "current_text": "Tăng giới hạn Guts",
+      "current_fingerprint": "df440f0f8a0d19e099b6030159e0401cbd46d6e8c31808cf9b27f1c95d8a2c8c",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "50bbd505fcb9dece9bace35d9a920e85f71e66c1f987cd91fc53073edcb2f6b7"
+    },
+    {
+      "uid": "zhcn:6284d1f023e603eec23e3819",
+      "source_batch": 202,
+      "entry_index": 38,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "151",
+        "5"
+      ],
+      "key": null,
+      "source_text": "力量加成",
+      "source_fingerprint": "f723b4f4f2dd8a0f75594854d9c54c408ff1bde1312ab0116b2cbf5559172eef",
+      "current_text": "Thưởng Power",
+      "current_fingerprint": "88f70e306064a19e9d0b38375739d8cedb11e38a2a5df4b59c6f1944ec033513",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fd7fb3f6c3e4c52374d853e14a41b8708babd8566322598403f57e34c61f0fbc"
+    },
+    {
+      "uid": "zhcn:bc4fee42cef7410a3d211152",
+      "source_batch": 202,
+      "entry_index": 39,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "151",
+        "6"
+      ],
+      "key": null,
+      "source_text": "根性加成",
+      "source_fingerprint": "5833e2ec223c3be7c71448bfac63457f0b5a54079aa4b28dfb5b8791f195699f",
+      "current_text": "Thưởng Guts",
+      "current_fingerprint": "64aa4dbf74519896e9a98e85d97a5cf0fb0c51672d7568410c6892fa7e450563",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "50bbd505fcb9dece9bace35d9a920e85f71e66c1f987cd91fc53073edcb2f6b7"
+    },
+    {
+      "uid": "zhcn:c599f2b138f8cf4590e27f8c",
+      "source_batch": 205,
+      "entry_index": 9,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "154",
+        "11"
+      ],
+      "key": null,
+      "source_text": "提升育成开始时的初始力量",
+      "source_fingerprint": "3c4392347d131ad19b155469695e7f40a494474b2fc586f872b92db77fd67085",
+      "current_text": "Tăng Sức mạnh ban đầu khi bắt đầu huấn luyện",
+      "current_fingerprint": "62698cda024f5f2534b57e87896915a18740907157fcee1b0d2e2569e6871a8b",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 19,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fd7fb3f6c3e4c52374d853e14a41b8708babd8566322598403f57e34c61f0fbc"
+    },
+    {
+      "uid": "zhcn:833f6d2489c6abb1545a1e75",
+      "source_batch": 205,
+      "entry_index": 10,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "154",
+        "12"
+      ],
+      "key": null,
+      "source_text": "提升育成开始时的初始根性",
+      "source_fingerprint": "be131c28a6eb394977646af3a09e42564c401ab5e86e6298d0978995ad987b66",
+      "current_text": "Tăng Guts ban đầu khi bắt đầu huấn luyện",
+      "current_fingerprint": "36dbc3f3abd595646a2bf4702e5b3ee1d5bc079412d52c11af3353035f325f10",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "50bbd505fcb9dece9bace35d9a920e85f71e66c1f987cd91fc53073edcb2f6b7"
+    },
+    {
+      "uid": "zhcn:2d031ff84767016f0c981670",
+      "source_batch": 205,
+      "entry_index": 18,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "154",
+        "2"
+      ],
+      "key": null,
+      "source_text": "提升一起训练时干劲提供的效果",
+      "source_fingerprint": "b5ca02dc8ed358661d6245b7a6fc5b988e98b46d317dd60f6bf0caf561ab08b2",
+      "current_text": "Tăng hiệu ứng Mood khi cùng huấn luyện",
+      "current_fingerprint": "db758dc3b7286b9a888963fc68fd1bbf77d2c50ee4b03d8d14510e853c86c2a5",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "884b42235439616a57e550ef6950759bbfec3dc0694d49cfb6c524787daf1fca"
+    },
+    {
+      "uid": "zhcn:99585bf0e2ba58c657696b00",
+      "source_batch": 205,
+      "entry_index": 21,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "154",
+        "22"
+      ],
+      "key": null,
+      "source_text": "提升育成开始时的力量界限值",
+      "source_fingerprint": "afddde71397e5e1f04e77410166d9371553453e40c5f2778289b8cdddbc2abea",
+      "current_text": "Tăng giới hạn Power khi bắt đầu Huấn luyện",
+      "current_fingerprint": "56fb22528f81652e2ca7df1490bb869d9f616678bc8661885e3ecfab04e093b5",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fd7fb3f6c3e4c52374d853e14a41b8708babd8566322598403f57e34c61f0fbc"
+    },
+    {
+      "uid": "zhcn:f5b4dff2a2c9b8f358f873e2",
+      "source_batch": 205,
+      "entry_index": 22,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "154",
+        "23"
+      ],
+      "key": null,
+      "source_text": "提升育成开始时的根性界限值",
+      "source_fingerprint": "8934663fd209ebd942963356ee09c1fab0ab0916e1e2741fcb5fa8bfca45f71b",
+      "current_text": "Tăng giới hạn Guts khi bắt đầu huấn luyện",
+      "current_fingerprint": "45945ca2983594744e0cfb7e70956297c220b1a3edc281507bdeb261ab173a17",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "50bbd505fcb9dece9bace35d9a920e85f71e66c1f987cd91fc53073edcb2f6b7"
+    },
+    {
+      "uid": "zhcn:217c4d0b0de4147f22578caf",
+      "source_batch": 205,
+      "entry_index": 24,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "154",
+        "25"
+      ],
+      "key": null,
+      "source_text": "提升此支援卡事件的体力回复量",
+      "source_fingerprint": "b04075036dbf8f462f96f9e3cdf9548274719297b8700023c7103a80dfea12e2",
+      "current_text": "Tăng lượng hồi Energy từ sự kiện của Support Card này",
+      "current_fingerprint": "c94e6cafbed6f062c38450f930ced9b4ac91de0b09c779e50a6031049f0d9604",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:ae664f970d94ed64f2cb7c8e",
+      "source_batch": 205,
+      "entry_index": 25,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "154",
+        "26"
+      ],
+      "key": null,
+      "source_text": "提升此支援卡事件的奖励效果",
+      "source_fingerprint": "7b371f22a4e35e6744a517174b0bf25af0b8e54120405dd4daa150ad207c136e",
+      "current_text": "Tăng hiệu ứng phần thưởng từ sự kiện của Support Card này",
+      "current_fingerprint": "4f95b6f409a05ca04a3eae237c3dda5a25c694edc7c298f19db932550cd5a0bd",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:8f596fdcfe09fe923d81dfaa",
+      "source_batch": 205,
+      "entry_index": 34,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "154",
+        "5"
+      ],
+      "key": null,
+      "source_text": "提升一起训练时力量的增加量",
+      "source_fingerprint": "aa89c8a49ffb256990b7688fa4b9bd31a5961f7fd1bca432191a58d2aa873d48",
+      "current_text": "Tăng lượng Power nhận được khi cùng huấn luyện",
+      "current_fingerprint": "97e4e821b972b26d950ad3ef368c576b4db9c1611bfd640cd618270e46793a29",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fd7fb3f6c3e4c52374d853e14a41b8708babd8566322598403f57e34c61f0fbc"
+    },
+    {
+      "uid": "zhcn:70fe02f02fe1456081b24ab8",
+      "source_batch": 205,
+      "entry_index": 35,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "154",
+        "6"
+      ],
+      "key": null,
+      "source_text": "提升一起训练时根性的增加量",
+      "source_fingerprint": "b70eb47a832c372fee875a8990f6f9620f35ce45945da9b2ab48187104cf5725",
+      "current_text": "Tăng lượng Guts nhận được khi cùng huấn luyện",
+      "current_fingerprint": "29c5b77bc8323dc52569501a8adaf6c2afbf495998834b7f78d7a091c38d9510",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "50bbd505fcb9dece9bace35d9a920e85f71e66c1f987cd91fc53073edcb2f6b7"
+    },
+    {
+      "uid": "zhcn:34cf2c742e9266cdab5d7632",
+      "source_batch": 205,
+      "entry_index": 40,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20002"
+      ],
+      "key": null,
+      "source_text": "干劲效果提升&初始牵绊值提升",
+      "source_fingerprint": "8f1440c1b47a3f3321037427a0d43dd9c6a6397f7bca3bba99a3f0284c7679ba",
+      "current_text": "Mood Effect & Initial Friendship",
+      "current_fingerprint": "f278701dbc933fb5c7c2f22f01b442771dce72eee116680bb3253a3119ef17b1",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "support.initial_friendship.effect151",
+          "target_vi": "Initial Friendship",
+          "matched_aliases": [
+            "初始牵绊值提升"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        },
+        {
+          "id": "support.initial_friendship.effect155",
+          "preferred": "Initial Friendship",
+          "accepted": [
+            "Initial Friendship"
+          ],
+          "forbidden": [
+            "Liên kết ban đầu",
+            "liên kết ban đầu",
+            "Gắn kết ban đầu",
+            "gắn kết ban đầu"
+          ],
+          "matched_aliases": [
+            "初始牵绊值"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect starting Friendship value; category scope avoids generic relationship prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "bdcebf5aec2e73369f9c98e59428bfa99b293ba312902556e8135058480b1716"
+    },
+    {
+      "uid": "zhcn:ab7cf8cd9bd0c55f67839d61",
+      "source_batch": 205,
+      "entry_index": 42,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20004"
+      ],
+      "key": null,
+      "source_text": "干劲效果提升&比赛加成",
+      "source_fingerprint": "b3e061fcd638ddc5072dd4eb0ed1b36de411b9c73ca3e756a2b5bcc8894f0d0d",
+      "current_text": "Mood Effect & Race Bonus",
+      "current_fingerprint": "56a12ff52540293317e824de140a7630c6deb24ab770802785fad660d892415b",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        },
+        {
+          "id": "support.race_bonus",
+          "preferred": "Race Bonus",
+          "accepted": [
+            "Race Bonus"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "比赛加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified all 41 pinned e7776e4 occurrences of 比赛加成/赛事加成 are Race Bonus gameplay effect. Global game-data display https://gametora.com/umamusume/supports/30036-riko-kashimoto and https://uma.guide/guides/support-cards show exact Race Bonus; same support-effect name in pinned category69 guides."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "0a09bd7fc7189d13939ee4dc8f625210db09241f9a8fb1af668fcaae73567516"
+    },
+    {
+      "uid": "zhcn:39663d4e0378cf2ca96cebfe",
+      "source_batch": 205,
+      "entry_index": 43,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20005"
+      ],
+      "key": null,
+      "source_text": "友情加成&初始力量提升",
+      "source_fingerprint": "a631e3098410d10d0230202a54cf86026b87538c9a67a39d5369ddde2f123fd5",
+      "current_text": "Friendship Bonus & Tăng Power ban đầu",
+      "current_fingerprint": "5397846e2e20881bf86a8c77446253e33a977972fbb9e852784ce3ac86463dd8",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "support.friendship_bonus.effect155",
+          "preferred": "Friendship Bonus",
+          "accepted": [
+            "Friendship Bonus"
+          ],
+          "forbidden": [
+            "Thưởng tình bạn",
+            "thưởng tình bạn"
+          ],
+          "matched_aliases": [
+            "友情加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support Effect label in category 155; scope prevents ordinary friendship prose from matching."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "9f97d17dc2cf79c5afd9ef41b5e7c6f5b9b31ffd9c8375e2f8e88d520b5231f9"
+    },
+    {
+      "uid": "zhcn:1d4eb098c22df52e20252943",
+      "source_batch": 205,
+      "entry_index": 48,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "155",
+        "20010"
+      ],
+      "key": null,
+      "source_text": "干劲效果提升&比赛加成",
+      "source_fingerprint": "b3e061fcd638ddc5072dd4eb0ed1b36de411b9c73ca3e756a2b5bcc8894f0d0d",
+      "current_text": "Mood Effect tăng & Race Bonus",
+      "current_fingerprint": "002caf7f71d1c4629f7e89814ae414f05834a4f2087fb9130126652ddfe70f5f",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "support.mood_effect.effect155",
+          "preferred": "Mood Effect",
+          "accepted": [
+            "Mood Effect"
+          ],
+          "forbidden": [
+            "Tăng hiệu ứng hứng khởi",
+            "tăng hiệu ứng hứng khởi",
+            "Hiệu ứng hứng khởi",
+            "Thưởng Hứng khởi",
+            "Thưởng hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲效果提升"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Established Support Effect label; narrower than the already-canonical generic Mood state."
+        },
+        {
+          "id": "support.race_bonus",
+          "preferred": "Race Bonus",
+          "accepted": [
+            "Race Bonus"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "比赛加成"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Verified all 41 pinned e7776e4 occurrences of 比赛加成/赛事加成 are Race Bonus gameplay effect. Global game-data display https://gametora.com/umamusume/supports/30036-riko-kashimoto and https://uma.guide/guides/support-cards show exact Race Bonus; same support-effect name in pinned category69 guides."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "0a09bd7fc7189d13939ee4dc8f625210db09241f9a8fb1af668fcaae73567516"
+    }
+  ]
+}
