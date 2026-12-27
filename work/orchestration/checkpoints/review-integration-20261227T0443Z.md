@@ -1,0 +1,11 @@
+# Serial manual integration checkpoint — 2026-12-27 04:43 UTC
+
+Status: validated local composition and actual review-merge result, NOT yet published. Actions remain disabled.
+
+GitHub source: `main` at serial claim c41c0c6f08a24ea83d79c2561fe0b2ae42ecf2e9; item-context branch `repair/review-item-context-20261227` @ 5b34941a4904aa5c87406a2006370799fb34d55e; canonical maintenance branch `audit/canonical-findings-20261227` @ e4802e410e603cc5901fd7bc402f75dfa97aba30. Isolated LF checkout composition local commit 82793f384d5d6ca7a82d75476f398ebde551dab3. Full combined suite 882/882 before integration.
+
+Actual `scripts/merge_translation_review.py --repo-root .`: 17 current-plan batches, 340 revisions, zero defers/stales/auto-defers, two old superseded context batches preserved. The 17 include new worker b0055, b0056, b0058 plus 14 old backlog batches; exact old/new JSON comparison verified only the 340 expected existing target paths changed, all values equal original worker decisions. No new worker claims were started.
+
+Local candidate Git blob IDs: localized_data/text_data_dict.json `42cea115cdfc778b5a9cf02baf95cca0fc660804`; reviewed_index.json `26c0d1ebc66c4cd377c45a82d48600fe28b6d73a`; merge_report.json `97a1998d59d294c246915f4781d81af13c213a94`. Merge report SHA256 `6f2eff0b71351115e30161180f025004f8388381c08a66d893478c71bfbfa3ec`.
+
+Continue: production regression-memory rebuild, canonical ledger refresh plus all scoped resolver scripts, terminology queue, complete pytest and Hachimi validate/index, rebuild active review plan from exact source queue, verify new plan/fingerprints and second unchanged context/plan sync. Publish only validated serial integration main commit by fast-forward/CAS. Keep batch-00233-s00 held (bridge-only credit editorial conflict) and do not integrate or publish Pages/release. Release serial claim on completion.
