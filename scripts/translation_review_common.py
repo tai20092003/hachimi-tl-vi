@@ -8,6 +8,8 @@ from pathlib import Path
 import re
 from typing import Any
 
+from hachimi_tl_vi.term_alias_mask import mask_alias_occurrences
+
 try:
     from scripts.canonical_findings import active_findings, finding_matches_item, finding_semantic_view
 except ModuleNotFoundError:
@@ -232,7 +234,7 @@ def _context_matches(
 
 def _matched_aliases(source: str, aliases: list[str], term: dict[str, Any]) -> list[str]:
     mode = str(term.get("match_mode", "contains"))
-    return [alias for alias in aliases if _alias_matches(source, alias, mode)]
+    return [alias for alias in aliases if _alias_matches(mask_alias_occurrences(source, term), alias, mode)]
 
 
 def _source_is_excluded(source: str, term: dict[str, Any]) -> bool:

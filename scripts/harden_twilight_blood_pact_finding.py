@@ -20,7 +20,8 @@ RULE = {
     "preferred": TARGET,
     "compact": [],
     "accepted": [TARGET],
-    "forbidden": [HISTORICAL_TARGET],
+    # Identical spelling after case-fold; preserve title case in the preferred form.
+    "forbidden": [],
     "require_accepted": True,
     "invalidation_scope": "item",
     "source_paths": ["text_data_dict.json"],

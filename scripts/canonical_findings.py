@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 from typing import Any
 
+from hachimi_tl_vi.term_alias_mask import mask_alias_occurrences
+
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_FINDINGS = ROOT / "glossary/canonical_findings.json"
 DEFAULT_REVIEWS = ROOT / "glossary/terminology_reviews.json"
@@ -365,7 +367,7 @@ def _rule_matches_finding_source(rule: dict[str, Any], alias_field: str, finding
         return False
     source = str(finding.get("source_zh_cn") or "")
     mode = str(rule.get("match_mode") or "contains")
-    return any(_source_matches(source, alias, mode) for alias in _strings(rule.get(alias_field)))
+    return any(_source_matches(mask_alias_occurrences(source, rule), alias, mode) for alias in _strings(rule.get(alias_field)))
 
 
 def _rule_target_forms(rule: dict[str, Any], layer: str) -> list[str]:
