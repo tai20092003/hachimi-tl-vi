@@ -172,10 +172,21 @@ def test_partial_malformed_or_unowned_result_fail_closed(tmp_path, case):
     elif case == "late_marker":
         completion = read(f["completion"]); completion["completed_at"] = "2026-12-27T01:07:00Z"; write(f["completion"], completion)
     write(f["result"], result)
-    with pytest.raises(ValueError):
-        merge(tmp_path)
+    original_result, original_completion = f["result"].read_bytes(), f["completion"].read_bytes()
+    if case in {"partial_result", "missing_claim", "late_marker"}:
+        # Incomplete/foreign/expired ownership is still a hard failure.
+        with pytest.raises(ValueError):
+            merge(tmp_path)
+    else:
+        report = merge(tmp_path)
+        assert report["counts"] == {"revise": 0, "keep": 0, "defer": 0}
+        assert len(report["held_invalid_batches"]) == 1
+        assert report["held_invalid_batches"][0]["errors"]
+        assert not report["merged_batches"] and not report["revalidated_item_policy_batches"]
+        assert read(f["index"])["entries"] == {}
     assert read(f["local"]) == f["original"]
     assert not f["marker"].exists()
+    assert f["result"].read_bytes() == original_result and f["completion"].read_bytes() == original_completion
 
 
 def test_partial_changed_bridge_evidence_excluded(tmp_path):
@@ -282,3 +293,44 @@ def test_partial_tampered_action_map_not_allowed_by_compiler_and_dashboard(tmp_p
     assert build(tmp_path)["entries"] == []
     progress = translation_review(tmp_path, datetime.now(timezone.utc), 3)
     assert progress["invalid_partial_markers"] == 1 and progress["resolved_entries"] == 0
+
+
+def test_invalid_result_held_while_independent_valid_batch_continues(tmp_path):
+    f = fixture(tmp_path)
+    batch = read(f["batch"]); result = read(f["result"]); completion = read(f["completion"]); claim = read(f["claim"])
+    # Divide the exact pinned source UIDs across two disjoint assigned batches.
+    bad_batch = {**batch, "items": batch["items"][:2]}
+    bad_result = {**result, "completed_count": 2, "decisions": result["decisions"][:2]}
+    bad_result["decisions"][1]["canonical_finding"] = "cf-not-an-object"
+    write(f["batch"], bad_batch); write(f["result"], bad_result)
+    plan_path = tmp_path / "work/translation_review/plans/p3-partial.json"
+    plan = read(plan_path); new_bid = "p3-partial-b0002"; new_claim = "c2"
+    bp = f"work/translation_review/batches/p3-partial/{new_bid}.json"
+    rp = f"work/translation_review/results/{new_bid}/{new_claim}.json"
+    cp = f"work/translation_review/completions/{new_bid}/{new_claim}.json"
+    plan["batches"].append({"batch_id": new_bid, "batch_path": bp}); plan["batch_count"] = 2
+    write(plan_path, plan)
+    write(tmp_path/bp, {**batch, "batch_id": new_bid, "items": batch["items"][2:]})
+    write(tmp_path/rp, {**result, "batch_id": new_bid, "claim_id": new_claim, "completed_count": 1, "decisions": result["decisions"][2:]})
+    write(tmp_path/cp, {**completion, "batch_id": new_bid, "claim_id": new_claim, "result_path": rp})
+    write(tmp_path/f"work/translation_review/claims/{new_bid}.json", {**claim, "batch_id": new_bid, "claim_id": new_claim, "partial_result_path": rp})
+    originals = {p:p.read_bytes() for p in (f["result"], f["completion"], f["claim"])}
+    report = merge(tmp_path)
+    assert len(report["held_invalid_batches"]) == 1
+    assert report["held_invalid_batches"][0]["batch_id"] == batch["batch_id"]
+    assert report["merged_batches"] == [new_bid] and report["counts"]["revise"] == 1
+    assert not f["marker"].exists() and read(f["local"]) == {"Cat":"Meo cu", "Dog":"Cho cu", "Bird":"Chim"}
+    assert set(read(f["index"])["entries"]) == {"zhcn:bird"}
+    assert all(p.read_bytes()==old for p,old in originals.items())
+    assert {row["uid"] for row in build(tmp_path)["entries"]} == {"zhcn:bird"}
+
+
+def test_stale_malformed_result_is_held_not_superseded_marker(tmp_path):
+    f = fixture(tmp_path)
+    (tmp_path / "GAME_CONTEXT.md").write_text("New global policy", encoding="utf-8")
+    result = read(f["result"]); result["decisions"][0]["canonical_finding"] = "cf-not-object"; write(f["result"], result)
+    original = f["result"].read_bytes()
+    report = merge(tmp_path)
+    assert len(report["held_invalid_batches"]) == 1
+    assert not report["superseded_batches"] and not f["marker"].exists()
+    assert read(f["local"]) == f["original"] and f["result"].read_bytes() == original

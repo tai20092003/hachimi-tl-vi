@@ -11,9 +11,9 @@
   "translation_review_gate": {
     "enabled": true,
     "policy_version": 3,
-    "claims_allowed": true,
-    "concurrent_translation_enabled": true,
-    "review_worker_cap": 2,
+    "claims_allowed": false,
+    "concurrent_translation_enabled": false,
+    "review_worker_cap": 0,
     "review_scope_batch_ranges": [
       [
         1,
@@ -37,8 +37,8 @@
     "active_plan_id": "tr-p3-67f8551f7780-79aaed8c5226-b5c0bcb3bd-fb2961b636",
     "unresolved_entries": 3378,
     "protocol": "TRANSLATION_REVIEW.md",
-    "reason": "Retrospective translation review is incomplete; review continues in parallel with new translation claims.",
+    "reason": "Canonical terminology refresh pending; do not start new review or translation claims until the live rebuilt plan is verified.",
     "activated_at": "2026-08-27T09:00:00Z",
-    "updated_at": "2026-12-27T08:07:45.803717Z"
+    "updated_at": "2026-12-27T09:08:28.359442Z"
   }
 }

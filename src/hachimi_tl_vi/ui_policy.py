@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -134,23 +135,57 @@ def _set_path(document: Any, path: list[Any], value: str) -> bool:
     return False
 
 
-def _replace_exact(node: Any, old: str, new: str) -> int:
+def _replace_exact(
+    node: Any, old: str, new: str, *, protected: set[tuple[tuple[str, ...], str]],
+    skipped: list[tuple[str, ...]], path: tuple[str, ...] = (),
+) -> int:
     count = 0
     if isinstance(node, dict):
-        for key, value in list(node.items()):
-            if isinstance(value, str) and value == old:
-                node[key] = new
-                count += 1
-            else:
-                count += _replace_exact(value, old, new)
+        children = list(node.items())
     elif isinstance(node, list):
-        for index, value in enumerate(node):
-            if isinstance(value, str) and value == old:
-                node[index] = new
-                count += 1
-            else:
-                count += _replace_exact(value, old, new)
+        children = list(enumerate(node))
+    else:
+        return count
+    for key, value in children:
+        location = (*path, str(key))
+        if isinstance(value, str) and value == old:
+            if (location, value) in protected:
+                skipped.append(location)
+                continue
+            node[key] = new
+            count += 1
+        else:
+            count += _replace_exact(value, old, new, protected=protected, skipped=skipped, path=location)
     return count
+
+
+def _current_reviewed_targets(repo_root: Path) -> dict[str, set[tuple[tuple[str, ...], str]]]:
+    """A broad compact replacement cannot supersede exact current semantic review.
+
+    Missing old index: retain legacy behavior. A stale target fingerprint, defer,
+    or older policy is not evidence of a current accepted target. Explicit key
+    overrides follow their existing dedicated policy; this protects only broad
+    exact replacements (which have no individual source identity).
+    """
+    index_path = repo_root / "work/translation_review/reviewed_index.json"
+    if not index_path.exists():
+        return {}
+    index = json.loads(index_path.read_text(encoding="utf8"))
+    if not isinstance(index, dict) or not isinstance(index.get("entries"), dict):
+        raise ValueError("invalid retrospective reviewed index")
+    if index.get("policy_version") != 3:
+        return {}
+    result: dict[str, set[tuple[tuple[str, ...], str]]] = {}
+    for entry in index["entries"].values():
+        if not isinstance(entry, dict) or entry.get("policy_version") != 3 or entry.get("action") not in {"keep", "revise"}:
+            continue
+        text, filename, json_path = entry.get("text"), entry.get("source_path"), entry.get("json_path")
+        if not isinstance(text, str) or not isinstance(filename, str) or not isinstance(json_path, list) or not json_path:
+            continue
+        if hashlib.sha256(text.encode("utf8")).hexdigest() != entry.get("current_fingerprint"):
+            continue
+        result.setdefault(filename, set()).add((tuple(str(key) for key in json_path), text))
+    return result
 
 
 def _is_superseded_ui_review_override(item: dict[str, Any]) -> bool:
@@ -170,6 +205,8 @@ def apply_ui_overrides(repo_root: Path, *, write: bool = True) -> dict[str, Any]
     exact_changes = 0
     missing_keys: list[str] = []
     skipped_superseded_ui_review_overrides: list[str] = []
+    skipped_reviewed_exact_replacements: list[str] = []
+    reviewed_targets = _current_reviewed_targets(repo_root)
 
     def get_doc(filename: str) -> Any:
         if filename not in docs:
@@ -199,7 +236,9 @@ def apply_ui_overrides(repo_root: Path, *, write: bool = True) -> dict[str, Any]
         new = str(item["to"])
         for filename in item.get("files", ["localize_dict.json"]):
             document = get_doc(str(filename))
-            count = _replace_exact(document, old, new)
+            skipped: list[tuple[str, ...]] = []
+            count = _replace_exact(document, old, new, protected=reviewed_targets.get(str(filename), set()), skipped=skipped)
+            skipped_reviewed_exact_replacements.extend(f"{filename}:{list(path)!r}" for path in skipped)
             if count:
                 exact_changes += count
                 changed_files.add(str(filename))
@@ -221,5 +260,6 @@ def apply_ui_overrides(repo_root: Path, *, write: bool = True) -> dict[str, Any]
         "total_changes": key_changes + exact_changes,
         "missing_keys": missing_keys,
         "skipped_superseded_ui_review_overrides": skipped_superseded_ui_review_overrides,
+        "skipped_reviewed_exact_replacements": skipped_reviewed_exact_replacements,
         "write": write,
     }

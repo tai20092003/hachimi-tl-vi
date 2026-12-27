@@ -400,6 +400,25 @@ def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> 
             else:
                 finding["canonical_resolution"] = None
             continue
+        if finding_id in {"cf-02b3d25641433cfb", "cf-ad89ae9385ba924e", "cf-d39cfe606d4c854c", "cf-dc9ef1bd0ee0af6d", "cf-fa3b4a8c89c84ce6"}:
+            # Prior alias-level resolution confused the character Mejiro Bright
+            # and ordinary "bright future" catalog prose with Skill 光明.
+            legacy = {"layer": "locked", "term_id": "reviewed.skill_name.6b9641d2417b"}
+            character = {"layer": "locked", "term_id": "character.mejiro_bright"}
+            known = {("15", "107401"), ("15", "107446"), ("15", "901074"), ("10", "1007401"), ("10", "1007402"), ("10", "10111"), ("10", "10142"), ("113", "107401"), ("113", "107402"), ("113", "107403"), ("163", "1074")}
+            def covered_bright(item):
+                if item.get("source_path") != "text_data_dict.json" or _guard_matches_item(item, legacy, community_terms, locked_terms):
+                    return False
+                key = tuple(map(str, item.get("json_path") or []))
+                source = str(item.get("source_text") or "")
+                if key in known:
+                    return "目白光明" in source and _guard_matches_item(item, character, community_terms, locked_terms)
+                return key == ("128", "1138") and "光明的未来" in source
+            if evidence and all(covered_bright(item) for item in evidence):
+                finding["canonical_resolution"] = {"layer": "context_guard", "term_id": legacy["term_id"], "target_vi": "Ánh sáng"}
+            else:
+                finding["canonical_resolution"] = None
+            continue
         if finding_id == "cf-f5747cdfbd135ea9":
             # This historical alias-level finding was incorrectly resolved to the
             # character on source alias alone. The concrete evidence is the race.

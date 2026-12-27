@@ -466,6 +466,7 @@ def merge(repo_root: Path) -> dict[str, Any]:
         "superseded_batches": [],
         "revalidated_item_policy_batches": [],
         "partial_merged_batches": [],
+        "held_invalid_batches": [],
         "already_merged": [],
         "counts": {"keep": 0, "revise": 0, "defer": 0},
         "revised_uids": [],
@@ -522,6 +523,36 @@ def merge(repo_root: Path) -> dict[str, Any]:
                             skipped[uid] = "source_bridge_context_changed"
                     if not eligible:
                         reason = "item_scoped_policy_changed"
+        expected_result = Path("work/translation_review/results") / batch_id / f"{claim_id}.json"
+        if completion.get("result_path") != expected_result.as_posix():
+            raise ValueError(f"{batch_id}: completion result_path mismatch")
+        result = _load_result(repo_root, expected_result, batch_id)
+        if reason is None and eligible is not None and not _partial_completion_owned(repo_root, completion, result, len(batch["items"])):
+            raise ValueError(f"{batch_id}: incomplete or unowned partial-carry source result")
+        decisions, errors = _validate_result(
+            completion,
+            result,
+            batch,
+            bridge_term_rules,
+            bridge_risk_rules,
+            bridge_hash,
+            defer_term_conflicts=True,
+        )
+        if errors:
+            # A malformed worker result must contribute no marker, finding,
+            # localized target, reviewed-index row, or regression event. Hold
+            # its exact original evidence and continue independent batches.
+            # Corrupt assigned plan data is not an isolated worker-result error.
+            if any(error in {"invalid assigned items", "duplicate assigned UIDs"} for error in errors):
+                raise ValueError(f"{batch_id}: " + "; ".join(errors))
+            report["held_invalid_batches"].append({
+                "batch_id": batch_id,
+                "claim_id": claim_id,
+                "result_path": expected_result.as_posix(),
+                "result_sha256": result_digest((repo_root / expected_result).read_bytes()),
+                "errors": errors,
+            })
+            continue
         if reason is not None:
             write_json(merged_path, {
                 "schema_version": 1,
@@ -536,24 +567,6 @@ def merge(repo_root: Path) -> dict[str, Any]:
             continue
         if item_policy_changed:
             report["revalidated_item_policy_batches"].append(batch_id)
-
-        expected_result = Path("work/translation_review/results") / batch_id / f"{claim_id}.json"
-        if completion.get("result_path") != expected_result.as_posix():
-            raise ValueError(f"{batch_id}: completion result_path mismatch")
-        result = _load_result(repo_root, expected_result, batch_id)
-        if eligible is not None and not _partial_completion_owned(repo_root, completion, result, len(batch["items"])):
-            raise ValueError(f"{batch_id}: incomplete or unowned partial-carry source result")
-        decisions, errors = _validate_result(
-            completion,
-            result,
-            batch,
-            bridge_term_rules,
-            bridge_risk_rules,
-            bridge_hash,
-            defer_term_conflicts=True,
-        )
-        if errors:
-            raise ValueError(f"{batch_id}: " + "; ".join(errors))
 
         if eligible is not None:
             # Complete schema validation runs first. Never apply any skipped

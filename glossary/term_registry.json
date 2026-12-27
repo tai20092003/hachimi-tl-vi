@@ -200,7 +200,13 @@
         "知识就是力量",
         "用这份力量，抓住胜利。",
         "精神力量",
-        "辉煌力量"
+        "辉煌力量",
+        "也提供了力量",
+        "化逆境为力量",
+        "信念的力量、比任何东西都要强大",
+        "强烈信念化为力量",
+        "化信念为力量",
+        "展现出坚定不移的力量"
       ],
       "exclude_source_exact": [
         "力量的泉源"
@@ -220,7 +226,9 @@
       "character_dialogue_stat_scope": "explicit_mechanic_only",
       "exclude_alias_occurrences_within": [
         "不轻言放弃的毅力",
-        "充满毅力"
+        "充满毅力",
+        "展现出毅力的大阪少女",
+        "日本第一的超毅力"
       ]
     },
     {
@@ -331,7 +339,8 @@
         "传奇赛事",
         "レジェンドレース",
         "运动比赛",
-        "体育赛事"
+        "体育赛事",
+        "摔跤比赛"
       ]
     },
     {
@@ -346,7 +355,8 @@
       "target_vi": "Turf",
       "locked": true,
       "exclude_alias_occurrences_within": [
-        "伪装成草地"
+        "伪装成草地",
+        "躺在草地上"
       ]
     },
     {
@@ -387,7 +397,10 @@
         "英里"
       ],
       "target_vi": "Mile",
-      "locked": true
+      "locked": true,
+      "exclude_alias_occurrences_within": [
+        "パールスマイル"
+      ]
     },
     {
       "id": "distance.medium",
@@ -469,7 +482,10 @@
         "领跑"
       ],
       "target_vi": "Front Runner",
-      "locked": true
+      "locked": true,
+      "exclude_alias_occurrences_within": [
+        "夏风领跑者"
+      ]
     },
     {
       "id": "style.senko",
@@ -493,7 +509,10 @@
         "差行"
       ],
       "target_vi": "Late Surger",
-      "locked": true
+      "locked": true,
+      "exclude_alias_occurrences_within": [
+        "差し上げる"
+      ]
     },
     {
       "id": "style.oikomi",
@@ -563,7 +582,13 @@
         "绿宝石",
         "蓝宝石"
       ],
-      "context_note": "宝石 is the Jewel currency only in actual currency context. Do not match the substring 宝石 inside character name 第一红宝石 (Daiichi Ruby) or gemstone compounds such as 绿宝石 and 蓝宝石."
+      "context_note": "宝石 is the Jewel currency only in actual currency context. Do not match the substring 宝石 inside character name 第一红宝石 (Daiichi Ruby) or gemstone compounds such as 绿宝石 and 蓝宝石.",
+      "exclude_alias_occurrences_within": [
+        "世上的各种\r\n宝石",
+        "任何一种宝石",
+        "最顶级宝石",
+        "为甜点宝石而着迷"
+      ]
     },
     {
       "id": "character.anshinzawa_sasami",
@@ -2391,7 +2416,17 @@
         "きっと飛べる！"
       ],
       "note": "Pinned skill 103502211 is きっと飛べる！. 'Nhất định sẽ bay được!' follows the Japanese wording rather than the more hyperbolic zh-CN bridge.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "103502211"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "skill.dareyori_mae_e",
@@ -2752,7 +2787,41 @@
         "光明的征兆",
         "目白光明"
       ],
-      "context_note": "Standalone Skill 光明 maps to Ánh sáng only as that Skill identity. Do not match the alias inside the distinct longer Skill title 光明的征兆 or the verified character name 目白光明 (Mejiro Bright)."
+      "context_note": "Standalone Skill 光明 maps to Ánh sáng only as that Skill identity. Do not match the alias inside the distinct longer Skill title 光明的征兆 or the verified character name 目白光明 (Mejiro Bright).",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203642"
+        ],
+        [
+          "147",
+          "2036401"
+        ],
+        [
+          "147",
+          "2036402"
+        ],
+        [
+          "147",
+          "2036403"
+        ],
+        [
+          "172",
+          "2036401"
+        ],
+        [
+          "172",
+          "2036402"
+        ],
+        [
+          "172",
+          "2036403"
+        ]
+      ],
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.skill_name.5907479481a9",
@@ -3425,7 +3494,17 @@
         "千万バリキ！！！"
       ],
       "note": "Game8/GameWith xác minh evolution skill JP là 千万バリキ！！！. 数量 千万 = 10.000.000 và バリキ = mã lực; giữ ba dấu cảm thán để bảo toàn nhịp nhấn của title.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "103502111"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.3693411ee4ae",
@@ -4882,7 +4961,17 @@
         "夏風フロントランナー"
       ],
       "note": "Current JP skill references verify 夏風フロントランナー; translate the title naturally without confusing the loanword Front Runner with the locked Nige running-style term.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "102003211"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.fc5b1b0d9ef0",
@@ -5440,7 +5529,41 @@
         "プレリュード"
       ],
       "note": "Current Japanese references verify the loanword title プレリュード; preserve the established musical term Prelude.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203922"
+        ],
+        [
+          "147",
+          "2039201"
+        ],
+        [
+          "147",
+          "2039202"
+        ],
+        [
+          "147",
+          "2039203"
+        ],
+        [
+          "172",
+          "2039201"
+        ],
+        [
+          "172",
+          "2039202"
+        ],
+        [
+          "172",
+          "2039203"
+        ]
+      ],
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.skill_name.49c98522f420",
@@ -5666,7 +5789,7 @@
       "zh_cn": [
         "弧线教授"
       ],
-      "target_vi": "Giáo sư đường cong",
+      "target_vi": "Giáo Sư Cung Tuyến",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0037.04",
@@ -5675,7 +5798,7 @@
       "ja": [
         "弧線のプロフェッサー"
       ],
-      "note": "Current Japanese references verify 弧線のプロフェッサー; the Vietnamese title preserves its distinctive professor/curvature image.",
+      "note": "Current Japanese references verify 弧線のプロフェッサー; the Vietnamese title preserves its distinctive professor/curvature image. Exact verified skill_name_style title takes precedence for this same JP identity; prior curation rendering was Giáo sư đường cong.",
       "invalidation_scope": "item"
     },
     {
@@ -5720,7 +5843,7 @@
       "zh_cn": [
         "弯道回复×"
       ],
-      "target_vi": "Khúc cua hồi phục×",
+      "target_vi": "Hồi Phục Khúc Cua×",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0037.08",
@@ -5729,7 +5852,7 @@
       "ja": [
         "コーナー回復×"
       ],
-      "note": "Current Japanese references verify コーナー回復×; use the established Khúc cua pattern and preserve ×.",
+      "note": "Current Japanese references verify コーナー回復×; use the established Khúc cua pattern and preserve ×. Exact verified skill_name_style title takes precedence for this same JP identity; prior curation rendering was Khúc cua hồi phục×.",
       "invalidation_scope": "item"
     },
     {
@@ -5792,7 +5915,7 @@
       "zh_cn": [
         "强攻策"
       ],
-      "target_vi": "Chiến thuật cường công",
+      "target_vi": "Cường Công Kế",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0037.13",
@@ -5801,7 +5924,7 @@
       "ja": [
         "強攻策"
       ],
-      "note": "Current Japanese references verify 強攻策; Chiến thuật cường công is a concise tactical rendering.",
+      "note": "Current Japanese references verify 強攻策; Chiến thuật cường công is a concise tactical rendering. Exact verified skill_name_style title takes precedence for this same JP identity; prior curation rendering was Chiến thuật cường công.",
       "invalidation_scope": "item"
     },
     {
@@ -6080,7 +6203,8 @@
       "context_note": "心动 is a locked Skill title only in Skill context. Do not match it inside the category-128 song description where 心动的预感 is ordinary prose, or inside the distinct category-150 support unique-effect title 怦然心动的记忆♪.",
       "exclude_alias_occurrences_within": [
         "#心动不已？",
-        "☆闪亮★心动☆雀跃∞美妙∞"
+        "☆闪亮★心动☆雀跃∞美妙∞",
+        "怦然心动"
       ]
     },
     {
@@ -6375,7 +6499,17 @@
       "exclude_source_contains": [
         "怦然心动的记忆♪"
       ],
-      "context_note": "怦然心动 is a locked Skill title (JP トキメキハート), but the longer category-150 support unique-effect title 怦然心动的记忆♪ is a distinct title and must not inherit the Skill matcher by substring."
+      "context_note": "怦然心动 is a locked Skill title (JP トキメキハート), but the longer category-150 support unique-effect title 怦然心动的记忆♪ is a distinct title and must not inherit the Skill matcher by substring.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203041"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.31567e20345b",
@@ -6645,7 +6779,17 @@
         "日之本一のド根性"
       ],
       "note": "Skill 100103211 is verified as 日之本一のド根性; 'Ý chí thép số một Nhật Bản' captures the emphatic super-guts sense naturally.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100103211"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.29bd34cab80c",
@@ -6653,7 +6797,7 @@
       "zh_cn": [
         "日本第一赛马娘"
       ],
-      "target_vi": "Uma Musume số một Nhật Bản",
+      "target_vi": "Mã Nương số một Nhật Bản",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0048.09",
@@ -6662,8 +6806,18 @@
       "ja": [
         "日本一のウマ娘"
       ],
-      "note": "Skill 202061 is verified as 日本一のウマ娘; use the project's canonical world term Uma Musume rather than literal horse-racing wording.",
-      "invalidation_scope": "item"
+      "note": "Skill 202061 is verified as 日本一のウマ娘; use the project's canonical world term Uma Musume rather than literal horse-racing wording. Verified JP 日本一のウマ娘; align the old Uma Musume rendering to current established Mã Nương terminology, with named-title scope only.",
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "202061"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.760bea641466",
@@ -6970,7 +7124,17 @@
         "吉兆です！"
       ],
       "note": "Current Japanese skill data verifies 吉兆です！; the Vietnamese title preserves the concise exclamatory statement rather than the more literary Chinese bridge.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "105601111"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "skill.race_essence_stamina",
@@ -7394,7 +7558,41 @@
         "さらなる高みへ"
       ],
       "note": "Public JP skill data maps ID 203122 to さらなる高みへ. The verified Japanese means striving toward a still higher level; ‘Vươn tới tầm cao mới’ is concise and natural.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203122"
+        ],
+        [
+          "147",
+          "2031201"
+        ],
+        [
+          "147",
+          "2031202"
+        ],
+        [
+          "147",
+          "2031203"
+        ],
+        [
+          "172",
+          "2031201"
+        ],
+        [
+          "172",
+          "2031202"
+        ],
+        [
+          "172",
+          "2031203"
+        ]
+      ],
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.skill_name.330e2a548c08",
@@ -8188,7 +8386,17 @@
         "出力1000万%！！"
       ],
       "note": "JP skill ID 106601111 là 出力1000万%！！, evolution trực tiếp của 出力1000％！. Dùng cùng family 'Công suất'; 1000万 = 10.000.000 và giữ % cùng hai dấu cảm thán.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "106601111"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.836628019c9d",
@@ -8569,7 +8777,17 @@
         "ゼロレイテンシ"
       ],
       "note": "Locator 47:105003111 is verified as JP ゼロレイテンシ (zero latency). 'Độ trễ bằng 0' is the standard Vietnamese technical meaning and fits the character's system-like naming without borrowing an English localization.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "105003111"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.8e0e3b12710b",
@@ -9021,7 +9239,10 @@
         "トップランナー"
       ],
       "note": "Locator 47:201271 is verified as JP トップランナー. 'Người dẫn đầu' is the direct natural Vietnamese concept and remains distinct from 先頭プライド.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "exclude_alias_occurrences_within": [
+        "夏风领跑者"
+      ]
     },
     {
       "id": "reviewed.skill_name.94c38d2292d7",
@@ -29181,7 +29402,10 @@
       "ja": [
         "シンボリクリスエス"
       ],
-      "note": "characters.json identifies Symboli Kris S / シンボリクリスエス; observed_terms.json confirms the project uses a normal space in the Roman name."
+      "note": "characters.json identifies Symboli Kris S / シンボリクリスエス; observed_terms.json confirms the project uses a normal space in the Roman name.",
+      "exclude_alias_occurrences_within": [
+        "此乃吉兆！"
+      ]
     },
     {
       "id": "character.meisho_doto",
@@ -40618,8 +40842,42 @@
       "source_paths": [
         "text_data_dict.json"
       ],
-      "match_mode": "exact",
-      "note": "Skill/factor ID 10570203 bridges zh-CN 灿然阔步 to JP 爛然闊歩 for New Year Mr. C.B. The exact JP display title is independently corroborated while no official Global title is verified, so preserve Japanese instead of inventing English/Vietnamese naming."
+      "match_mode": "contains",
+      "note": "Skill/factor ID 10570203 bridges zh-CN 灿然阔步 to JP 爛然闊歩 for New Year Mr. C.B. The exact JP display title is independently corroborated while no official Global title is verified, so preserve Japanese instead of inventing English/Vietnamese naming.",
+      "json_path_prefixes": [
+        [
+          "47",
+          "110571"
+        ],
+        [
+          "47",
+          "910571"
+        ],
+        [
+          "147",
+          "10570201"
+        ],
+        [
+          "147",
+          "10570202"
+        ],
+        [
+          "147",
+          "10570203"
+        ],
+        [
+          "172",
+          "10570201"
+        ],
+        [
+          "172",
+          "10570202"
+        ],
+        [
+          "172",
+          "10570203"
+        ]
+      ]
     },
     {
       "id": "reviewed.source_bridge.826d2de05670",
@@ -44062,6 +44320,138 @@
       ],
       "match_mode": "contains",
       "note": "Cygames official scenario mechanics https://umamusume.jp/contents/game/scenario/toresenken/ identifies 習得ゲージ as the meter accumulated to acquire Ramen Tips (ラーメンのコツ). This compact Vietnamese UI term describes its actual role without claiming an official Global label. All seven pinned e7776e4 occurrences verified, including tutorial."
+    },
+    {
+      "id": "reviewed.system_label.2509192a98c1",
+      "category": "system",
+      "zh_cn": [
+        "队伍轨迹"
+      ],
+      "target_vi": "Team History",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.team-history-verified",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "TeamBuilding400100"
+        ],
+        [
+          "TeamBuilding408045"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Exact Global in-game UI screenshots https://uma.guide/img/guides/article/dreamrecord.webp and https://uma.guide/img/guides/article/dreamwin.webp in https://uma.guide/guides/dream-team establish Team History and Team History Record Bonus. This overrides older fan EN Team Status/Roster wording. Only the two exact pinned e7776e4 localize keys, not generic roster."
+    },
+    {
+      "id": "reviewed.system_label.3c5ab7df9b0c",
+      "category": "system",
+      "zh_cn": [
+        "队伍轨迹 名册加成"
+      ],
+      "target_vi": "Team History Record Bonus",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.team-history-record-bonus-verified",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "TeamBuilding408045"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact Global in-game UI screenshots https://uma.guide/img/guides/article/dreamrecord.webp and https://uma.guide/img/guides/article/dreamwin.webp in https://uma.guide/guides/dream-team establish Team History and Team History Record Bonus. This overrides older fan EN Team Status/Roster wording. Only the two exact pinned e7776e4 localize keys, not generic roster."
+    },
+    {
+      "id": "reviewed.system_label.f804331d67fe",
+      "category": "system",
+      "zh_cn": [
+        "反应可靠"
+      ],
+      "target_vi": "Tiến triển vững chắc",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.mecha-research-progress-s-verified",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "localize_dict.json",
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "SingleModeScenarioMecha194009"
+        ],
+        [
+          "63",
+          "264"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Cygames JP scenario https://umamusume.jp/contents/game/scenario/mechaumamusume/ and primary screenshot https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/40ffc72248434c2db5f3ea2f5fb8f01f/5-1-1.png show research progress status 確かな手応え. Hands-on game evidence https://www.4gamer.net/games/414/G041434/20241008046/ confirms remaining Research Lv to reach S-evaluation. Exact pinned tutorial 63/264 independently says 反应可靠 guarantees S evaluation in UGE; exact localize keys 194009 (status) and 194077 (remaining to threshold). Natural Vietnamese localization, not claim official Global label or literal machine reaction/race distance."
+    },
+    {
+      "id": "reviewed.system_label.b28b147356ec",
+      "category": "system",
+      "zh_cn": [
+        "距反应可靠"
+      ],
+      "target_vi": "Còn tới mốc Tiến triển vững chắc",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.mecha-research-progress-s-threshold-verified",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "SingleModeScenarioMecha194077"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Cygames JP scenario https://umamusume.jp/contents/game/scenario/mechaumamusume/ and primary screenshot https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/40ffc72248434c2db5f3ea2f5fb8f01f/5-1-1.png show research progress status 確かな手応え. Hands-on game evidence https://www.4gamer.net/games/414/G041434/20241008046/ confirms remaining Research Lv to reach S-evaluation. Exact pinned tutorial 63/264 independently says 反应可靠 guarantees S evaluation in UGE; exact localize keys 194009 (status) and 194077 (remaining to threshold). Natural Vietnamese localization, not claim official Global label or literal machine reaction/race distance."
+    },
+    {
+      "id": "reviewed.skill_name.07c95f23b1f4",
+      "category": "skill_name",
+      "zh_cn": [
+        "为甜点宝石而着迷"
+      ],
+      "target_vi": "Mê Đắm Viên Ngọc Sa Mạc",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill-vivlos-desert-jewel",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "デザートジュエルに魅せられ"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "109102111"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Official Cygames skill list https://umamusume.jp/news/detail?id=3413 confirms デザートジュエルに魅せられ; exact JP-only evolution Skill 109102111 verified https://umamusu.wiki/Game:Skills/109102111. Both https://gametora.com/umamusume/characters/109102-vivlos and https://www.mihonostudios.com/database/skills/109102111 render Desert Jewel’s Allure (not official Global). Primary Cygames Vivlos profile https://umamusume.jp/character/vivlos/ confirms fascination with Dubai and its glamorous life, so desert is the evidenced motif, not dessert/currency as the lossy Chinese bridge implies. Exact single pinned e7776e4 title key only. Preserve old defer as historical evidence and supersede it with this specific JP-backed lock."
     }
   ]
 }

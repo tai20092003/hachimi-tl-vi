@@ -97,3 +97,27 @@ def test_policy_v3_skips_unreconfirmed_v2_ui_review_override(tmp_path: Path) -> 
     assert report["total_changes"] == 0
     assert data["Heroes511003"] == "Chi tiết Hero Gauge"
     assert report["skipped_superseded_ui_review_overrides"]
+
+
+def test_exact_compact_override_preserves_only_current_accepted_semantic_review(tmp_path: Path) -> None:
+    import hashlib
+    old = "Năng lực Trainer"; new = "Năng lực"
+    fingerprint = hashlib.sha256(old.encode("utf8")).hexdigest()
+    (tmp_path / "glossary").mkdir(); (tmp_path / "localized_data").mkdir()
+    (tmp_path / "work/translation_review").mkdir(parents=True)
+    filename = "localize_dict.json"
+    (tmp_path / "glossary/ui_overrides.json").write_text(json.dumps({"schema_version":1,"key_overrides":[],"exact_replacements":[{"files":[filename],"from":old,"to":new}]}),encoding="utf8")
+    local = tmp_path / "localized_data" / filename
+    local.write_text(json.dumps({"Accepted":old,"Nested":[old,old],"Unreviewed":old,"Stale":old,"Deferred":old,"Legacy":old},ensure_ascii=False),encoding="utf8")
+    base = {"text":old,"current_fingerprint":fingerprint,"source_path":filename,"policy_version":3,"action":"revise"}
+    index = {"policy_version":3,"entries":{
+        "one":{**base,"json_path":["Accepted"]},"two":{**base,"json_path":["Nested",0],"action":"keep"},
+        "three":{**base,"json_path":["Stale"],"current_fingerprint":"other"},"four":{**base,"json_path":["Deferred"],"action":"defer"},
+        "five":{**base,"json_path":["Legacy"],"policy_version":2},
+    }}
+    (tmp_path/"work/translation_review/reviewed_index.json").write_text(json.dumps(index,ensure_ascii=False),encoding="utf8")
+    report = apply_ui_overrides(tmp_path)
+    assert json.loads(local.read_text(encoding="utf8")) == {"Accepted":old,"Nested":[old,new],"Unreviewed":new,"Stale":new,"Deferred":new,"Legacy":new}
+    assert report["exact_changes"] == 5 and report["skipped_reviewed_exact_replacements"] == ["localize_dict.json:['Accepted']","localize_dict.json:['Nested', '0']"]
+    again = apply_ui_overrides(tmp_path)
+    assert again["total_changes"] == 0
