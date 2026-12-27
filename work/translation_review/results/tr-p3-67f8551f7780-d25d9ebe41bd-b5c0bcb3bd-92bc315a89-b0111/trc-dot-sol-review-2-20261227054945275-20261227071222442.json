@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "plan_id": "tr-p3-67f8551f7780-d25d9ebe41bd-b5c0bcb3bd-92bc315a89",
   "batch_id": "tr-p3-67f8551f7780-d25d9ebe41bd-b5c0bcb3bd-92bc315a89-b0111",
   "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227071222442",
   "worker_id": "dot-sol-review-2-20261227054945275",
-  "reviewed_at": "2026-12-27T07:13:09.310Z",
-  "completed_count": 15,
+  "reviewed_at": "2026-12-27T07:13:17.256Z",
+  "completed_count": 20,
   "decisions": [
     {
       "uid": "zhcn:92926e70da178b391a8f8e4a",
@@ -140,6 +140,59 @@
       "reason": "Giữ sắc thái nhân vật và ý chính đúng nguồn.",
       "terminology_basis": "Nguồn trực tiếp.",
       "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b153f14ab2e7fa5bc2d068c7",
+      "current_fingerprint": "6e527bcf2bd5a2b001a81fe8a26d5faf2b9ff95fb7023ff1c03fabe7dc07bbd0",
+      "action": "defer",
+      "reason": "Khóa gameplay/tên Skill hiện áp vào văn xuôi mô tả tính cách, sai nghĩa; cần tách scope.",
+      "terminology_basis": "common.stat.guts: Guts",
+      "confidence": "high",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "吐槽如闪电一般\\n展现出毅力的大阪少女",
+        "concept": "Gameplay label overmatch in narrative/profile",
+        "match_mode": "exact",
+        "scope": "source_path",
+        "reason": "Khóa gameplay/tên Skill hiện áp vào văn xuôi mô tả tính cách, sai nghĩa; cần tách scope.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:cc2546201e70b847658d100d",
+      "current_fingerprint": "b62040e01079ef07d6561d1315d1cd80d8fd58b09470fb5de9eaab5f1fffe45f",
+      "action": "revise",
+      "reason": "Đối chiếu nguyên văn, sửa lời văn/UI và dùng thuật ngữ khóa nhất quán; giữ nguyên số, biến, tag và xuống dòng.",
+      "terminology_basis": "common.world.umamusume, common.world.umamusume.profile_shorthand",
+      "confidence": "high",
+      "proposed_text": "Mục tiêu là trở thành công chúa!\\nMã Nương mạnh mẽ, hào sảng"
+    },
+    {
+      "uid": "zhcn:f21b2db10cb50b859d5c168a",
+      "current_fingerprint": "e6a4171a8a6bc648d0f9510cd664b1acb8dc68d6328dc420cde86b849b40977c",
+      "action": "revise",
+      "reason": "Đối chiếu nguyên văn, sửa lời văn/UI và dùng thuật ngữ khóa nhất quán; giữ nguyên số, biến, tag và xuống dòng.",
+      "terminology_basis": "common.world.umamusume, common.world.umamusume.profile_shorthand",
+      "confidence": "high",
+      "proposed_text": "Nụ cười rạng rỡ như hoa♪\\nMã Nương biết thấu hiểu lòng người"
+    },
+    {
+      "uid": "zhcn:f39700e7e803f135dcfe8379",
+      "current_fingerprint": "42e621f2d703960feeeb005b4e08dd15158034e808a4ce8cece60429d41a255e",
+      "action": "revise",
+      "reason": "Đối chiếu nguyên văn, sửa lời văn/UI và dùng thuật ngữ khóa nhất quán; giữ nguyên số, biến, tag và xuống dòng.",
+      "terminology_basis": "common.world.umamusume, common.world.umamusume.profile_shorthand",
+      "confidence": "high",
+      "proposed_text": "Chẳng điều gì trói buộc được cô ấy!\\nMã Nương hoạt bát, mộc mạc và chân thành"
+    },
+    {
+      "uid": "zhcn:f6b21a092f296b09c82b41c6",
+      "current_fingerprint": "775d72bdb6e3bfec35ff72c6f029bd05142fc3ecd36a34b2e2b45f01c9baedcb",
+      "action": "revise",
+      "reason": "Đối chiếu nguyên văn, sửa lời văn/UI và dùng thuật ngữ khóa nhất quán; giữ nguyên số, biến, tag và xuống dòng.",
+      "terminology_basis": "common.world.umamusume, common.world.umamusume.profile_shorthand",
+      "confidence": "high",
+      "proposed_text": "Quản lý mọi thứ thật nghiêm ngặt.\\nMã Nương tài giỏi, vừa lạnh lùng vừa đầy nhiệt huyết"
     }
   ]
 }
