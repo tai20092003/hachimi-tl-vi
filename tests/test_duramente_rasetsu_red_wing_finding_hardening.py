@@ -56,7 +56,10 @@ def test_hardener_resolves_duramente_unique_skill_and_is_idempotent(tmp_path: Pa
     rule = next(item for item in community["terms"] if item["id"] == RULE_ID)
     assert rule["preferred"] == TARGET
     assert rule["accepted"] == [TARGET]
-    assert "Xích Dực La Sát vượt cửu thiên" in rule["forbidden"]
+    # The reviewer still prefers TARGET's capitalization, but the persistent
+    # case-insensitive guard must not forbid its own accepted target.
+    assert "Xích Dực La Sát vượt cửu thiên".casefold() == TARGET.casefold()
+    assert not any(value.casefold() == TARGET.casefold() for value in rule["forbidden"])
     assert rule["match_mode"] == "contains"
     assert rule["source_paths"] == ["text_data_dict.json"]
 

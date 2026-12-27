@@ -53,7 +53,10 @@ def test_hardener_resolves_rhein_kraft_unique_skill_and_is_idempotent(tmp_path: 
     rule = next(item for item in community["terms"] if item["id"] == RULE_ID)
     assert rule["preferred"] == TARGET
     assert rule["accepted"] == [TARGET]
-    assert "Mãi mãi tỏa sáng" in rule["forbidden"]
+    # The reviewer still prefers TARGET's capitalization, but the persistent
+    # case-insensitive guard must not forbid its own accepted target.
+    assert "Mãi mãi tỏa sáng".casefold() == TARGET.casefold()
+    assert not any(value.casefold() == TARGET.casefold() for value in rule["forbidden"])
     assert rule["match_mode"] == "contains"
 
     reviews = json.loads((tmp_path / "glossary" / "terminology_reviews.json").read_text(encoding="utf-8"))
