@@ -381,6 +381,25 @@ def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> 
             continue
         finding_id = str(finding.get("finding_id") or "")
         evidence = [item for item in finding.get("evidence", []) if isinstance(item, dict)]
+        if finding_id in {"cf-2411aab42ba1820a", "cf-76bb24521375c568", "cf-aa96f099a1027a81", "cf-ce19b29487f0f44b", "cf-dae17683dc3fd50f"}:
+            # Historical alias-level findings incorrectly inherited a Skill title
+            # on ordinary adjective/prose: character profile and song metadata.
+            # Recheck every actual evidence context; never clear new title evidence.
+            legacy = {"layer": "locked", "term_id": "reviewed.skill_name.129dce8a1fe3"}
+            skill = {"layer": "community", "term_id": "skill.supreme_be"}
+            known_contexts = {("163", "1085"), ("144", "1086"), ("128", "1056")}
+            if evidence and all(
+                item.get("source_path") == "text_data_dict.json"
+                and tuple(map(str, item.get("json_path") or [])) in known_contexts
+                and "至高无上" in str(item.get("source_text") or "")
+                and not _guard_matches_item(item, legacy, community_terms, locked_terms)
+                and not _guard_matches_item(item, skill, community_terms, locked_terms)
+                for item in evidence
+            ):
+                finding["canonical_resolution"] = {"layer": "context_guard", "term_id": legacy["term_id"], "target_vi": "Hãy Là Tối Thượng"}
+            else:
+                finding["canonical_resolution"] = None
+            continue
         if finding_id == "cf-f5747cdfbd135ea9":
             # This historical alias-level finding was incorrectly resolved to the
             # character on source alias alone. The concrete evidence is the race.

@@ -1200,7 +1200,10 @@
         "localize_dict.json"
       ],
       "match_mode": "contains",
-      "note": "Paid-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured."
+      "note": "Paid-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured.",
+      "exclude_source_exact": [
+        "将先使用免费宝石\n按购买顺序使用付费宝石"
+      ]
     },
     {
       "id": "currency.jewel.free",
@@ -1227,7 +1230,10 @@
         "localize_dict.json"
       ],
       "match_mode": "contains",
-      "note": "Free-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured."
+      "note": "Free-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured.",
+      "exclude_source_exact": [
+        "将先使用免费宝石\n按购买顺序使用付费宝石"
+      ]
     },
     {
       "id": "gacha.exchange_points",
@@ -1519,20 +1525,54 @@
       ],
       "match_mode": "exact",
       "basis": "Tanino Gimlet's JP profile lists 神話、哲学、ヴ行の発音、日曜大工. The zh-CN bridge corrupted ヴ行 into mixed-script Vu行. Here ヴ行 means the Japanese V-series sounds, not a literal 'Vu row'; 日曜大工 is hobbyist DIY woodworking. Keep this correction scoped to the exact profile item."
+    },
+    {
+      "id": "currency.jewel.free.shop0136_coexistence",
+      "ja": [
+        "無償ジュエル"
+      ],
+      "zh_cn": [
+        "将先使用免费宝石\n按购买顺序使用付费宝石"
+      ],
+      "preferred": "free Jewels",
+      "accepted": [
+        "free Jewel",
+        "free Jewels",
+        "Jewel miễn phí"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "match_mode": "exact",
+      "note": "Verified exact Shop0136 source requires both free and paid Jewel identities. This same complete source must retain both terms, without cross-forbidding the other required concept."
+    },
+    {
+      "id": "currency.jewel.paid.shop0136_coexistence",
+      "ja": [
+        "有償ジュエル"
+      ],
+      "zh_cn": [
+        "将先使用免费宝石\n按购买顺序使用付费宝石"
+      ],
+      "preferred": "paid Jewels",
+      "accepted": [
+        "paid Jewel",
+        "paid Jewels",
+        "Jewel trả phí"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "match_mode": "exact",
+      "note": "Verified exact Shop0136 source requires both free and paid Jewel identities. This same complete source must retain both terms, without cross-forbidding the other required concept."
     }
   ],
-  "untrusted_sources": [
-    {
-      "id": "bridge.skill.dekoboko_nail",
-      "zh_cn_exact": [
-        "凹凸马蹄"
-      ],
-      "ja": [
-        "凸凹ネイル"
-      ],
-      "mode": "defer_until_canonical",
-      "note": "The zh-CN title changes the JP image ネイル (nail) into a horseshoe image; do not translate the zh-CN wording literally."
-    },
+  "untrusted_sources": [],
+  "resolved_sources": [
     {
       "id": "bridge.skill.frontline_target",
       "zh_cn_exact": [
@@ -1542,7 +1582,119 @@
         "前列狙い"
       ],
       "mode": "defer_until_canonical",
-      "note": "The zh-CN title is lossy: JP means targeting/aiming for the front positions rather than merely 'moving forward'."
+      "note": "The zh-CN title is lossy: JP means targeting/aiming for the front positions rather than merely 'moving forward'.",
+      "resolution": "canonical_verified",
+      "canonical_term_id": "reviewed.skill_name.321d0fec9832",
+      "canonical_target": "Nhắm Tuyến Đầu",
+      "source_path": "text_data_dict.json",
+      "json_path_prefixes": [
+        [
+          "47",
+          "201682"
+        ],
+        [
+          "147",
+          "2016801"
+        ],
+        [
+          "147",
+          "2016802"
+        ],
+        [
+          "147",
+          "2016803"
+        ],
+        [
+          "172",
+          "2016801"
+        ],
+        [
+          "172",
+          "2016802"
+        ],
+        [
+          "172",
+          "2016803"
+        ]
+      ],
+      "resolution_note": "Lossy bridge risk superseded only after existing verified lock and all seven pinned source occurrences checked; other unresolved risks remain hard-defer."
+    },
+    {
+      "id": "bridge.skill.dekoboko_nail",
+      "zh_cn_exact": [
+        "凹凸马蹄"
+      ],
+      "ja": [
+        "凸凹ネイル"
+      ],
+      "mode": "defer_until_canonical",
+      "note": "The zh-CN title changes the JP image ネイル (nail) into a horseshoe image; do not translate the zh-CN wording literally.",
+      "resolution": "canonical_verified",
+      "canonical_term_id": "skill.dekoboko_nail.title47",
+      "canonical_target": "Móng Tay Đính Nổi",
+      "source_path": "text_data_dict.json",
+      "json_path_prefixes": [
+        [
+          "47",
+          "201801"
+        ]
+      ],
+      "resolution_note": "Pinned e7776e4 has exactly one source occurrence 47/201801. JP Skill 凸凹ネイル is verified by game data https://umamusu.wiki/Game:Skills/201801; its visual meaning is raised/3D nail art, not hoof. Official Cygames Tosen Jordan profile https://umamusume.jp/character/tosenjordan directly confirms fashion nails and care after a broken nail. Preserve the character-specific nail-art joke, not Chinese horseshoe substitution."
+    },
+    {
+      "id": "curation.bridge.194d468aaef15a63",
+      "zh_cn_exact": [
+        "情不自禁的绯色百合"
+      ],
+      "mode": "defer_until_canonical",
+      "evidence": [
+        {
+          "path": "work/curation/results/term-0041/cur-20260826T114929Z-ecf7e0b1.json",
+          "batch_id": "term-0041",
+          "claim_id": "cur-20260826T114929Z-ecf7e0b1",
+          "note": "JP title スカーレットリリィの高揚 is verified, but the zh-CN wording reshapes the image; 'Scarlet Lily' and 高揚 have multiple defensible Vietnamese treatments, so defer."
+        }
+      ],
+      "note": "Curation evidence flags this zh-CN source as semantically lossy/interpretive or unsafe to canonicalize without JP-backed evidence. Do not preserve a literal zh-CN-derived Vietnamese title; use canonical JP-backed evidence or defer.",
+      "resolution": "canonical_verified",
+      "canonical_term_id": "skill.verified_variant.100971",
+      "canonical_target": "Hưng Phấn Của Bách Hợp Đỏ",
+      "source_path": "text_data_dict.json",
+      "json_path_prefixes": [
+        [
+          "47",
+          "100971"
+        ],
+        [
+          "47",
+          "900971"
+        ],
+        [
+          "147",
+          "10970101"
+        ],
+        [
+          "147",
+          "10970102"
+        ],
+        [
+          "147",
+          "10970103"
+        ],
+        [
+          "172",
+          "10970101"
+        ],
+        [
+          "172",
+          "10970102"
+        ],
+        [
+          "172",
+          "10970103"
+        ]
+      ],
+      "resolution_note": "Official JP スカーレットリリィの高揚 and exact IDs verified; retained old curation evidence. Generated registry must be rebuilt after compiling the lock."
     }
   ]
 }

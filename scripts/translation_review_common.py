@@ -385,29 +385,37 @@ def canonical_finding_matches(
             result.append(finding_semantic_view(finding))
     return result
 
-def batch_item_contexts_unchanged(repo_root: Path, batch: dict[str, Any]) -> bool:
-    """Prove a batch unaffected by a changed item-scoped policy.
+def batch_item_context_matches(repo_root: Path, batch: dict[str, Any]) -> set[str] | None:
+    """Return exact unchanged item UIDs, or None for missing/malformed evidence.
 
-    No global-policy mismatch is allowed by the caller. The original source
-    text hash, every recorded per-item context, including scoped active
-    findings, must still match. Missing evidence fails closed. The normal
-    review validator and current-target fingerprint checks are still required.
+    A changed item is not evidence against other items. This proof is only
+    valid after the caller checks the global context and policy version.
+    Dynamic validation and exact current target checks are still required.
     """
     items = batch.get("items")
     if not isinstance(items, list) or not items:
-        return False
+        return None
     locked = load_locked_terms(repo_root)
     community = load_community_terms(repo_root)
     findings = load_canonical_findings(repo_root)
+    unchanged: set[str] = set()
+    seen: set[str] = set()
     for item in items:
         if not isinstance(item, dict) or "item_context_sha256" not in item:
-            return False
+            return None
+        uid = item.get("uid")
+        if not isinstance(uid, str) or not uid.strip() or uid in seen:
+            return None
+        seen.add(uid)
         source = item.get("source_text")
         if not isinstance(source, str) or text_fingerprint(source) != item.get("source_fingerprint"):
-            return False
+            return None
+        current = item.get("current_text")
+        if not isinstance(current, str) or text_fingerprint(current) != item.get("current_fingerprint"):
+            return None
         key, source_path, json_path = item.get("key"), item.get("source_path"), item.get("json_path")
         if not isinstance(source_path, str) or not isinstance(json_path, list):
-            return False
+            return None
         matching_findings = canonical_finding_matches(
             key, source, findings, source_path=source_path, json_path=json_path
         )
@@ -415,9 +423,15 @@ def batch_item_contexts_unchanged(repo_root: Path, batch: dict[str, Any]) -> boo
             key=key, source=source, source_path=source_path, json_path=json_path,
             locked_terms=locked, community_terms=community, canonical_findings=matching_findings,
         )
-        if current_hash != item["item_context_sha256"]:
-            return False
-    return True
+        if current_hash == item["item_context_sha256"]:
+            unchanged.add(uid)
+    return unchanged
+
+
+def batch_item_contexts_unchanged(repo_root: Path, batch: dict[str, Any]) -> bool:
+    """Compatibility proof: require every item's context to remain unchanged."""
+    matches = batch_item_context_matches(repo_root, batch)
+    return matches is not None and len(matches) == len(batch["items"])
 
 
 def load_source_bridge_config(repo_root: Path) -> dict[str, Any]:
