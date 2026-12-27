@@ -1,0 +1,2080 @@
+{
+  "schema_version": 1,
+  "status": "independent_review_draft_not_imported",
+  "import_allowed": false,
+  "purpose": "Audit-only delta; no merge/import authority. Prior checkpoint remains unchanged. Re-read exact source and external artifacts, current guards before later approved import.",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "total_shards": 5,
+  "total_rows": 100,
+  "items": [
+    {
+      "filename": "external-review-batch-00942-s02.json",
+      "local_file_sha256": "4cc3a608de17988ffb72fe02532490cf0c98f522971a8910046039dfc7b906ca",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00942-s02",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "3ca9318cf73676369d420fdd437ae223ce72fc05",
+        "external_result_blob_sha": "85a91b6ed62e688dd9fd759ed877f93999a6c690",
+        "external_completion_blob_sha": "c1f189873e187d2ae35e5cbce60c22e4aea64937",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00942-s02",
+          "batch": 942,
+          "shard": 2,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00942-s02.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:17:00.589078Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:39:05.997Z",
+        "raw_qa": {
+          "chunk_id": "cf15f9",
+          "wall_time_seconds": 0.395010716,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00942-s02: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "61706d",
+          "wall_time_seconds": 0.279226698,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00942-s02: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 40,
+            "uid": "zhcn:02c2aa6d0c75e6c6daed5cfc",
+            "json_path": [
+              "48",
+              "408031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6194262d9019b97037936f82bc1a215294e03bd874ed2083527d7e604afee10d",
+            "source_text": "比赛中盘速度大幅提升\\n＜短距离/英里＞",
+            "decision": "revise",
+            "original_target": "Speed tăng mạnh ở giữa Cuộc đua\\n＜Sprint/Mile＞",
+            "candidate_target": "Speed tăng mạnh vào chặng giữa cuộc đua\\n＜Sprint/Mile＞",
+            "reason": "Established chặng giữa cuộc đua phrase, not generic midpoint.",
+            "original_target_sha256": "589290c10957204672b594ce0cfaaebbf991032a58734e8e0fda16d92ea3aaba",
+            "candidate_target_sha256": "755324b1f043b03fb05461fd9d1d7be478bacafdc0862221bc17fa759c7f1caa"
+          },
+          {
+            "entry_index": 41,
+            "uid": "zhcn:8496c57b830791336c77066f",
+            "json_path": [
+              "48",
+              "408041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d7d39fe004e968e72cfa9a0ba5f1d1975ca48e10e2bb5968f6f81e1a70e2fdde",
+            "source_text": "在弯道处速度大幅提升\\n＜短距离＞",
+            "decision": "keep",
+            "original_target": "Speed tăng mạnh ở khúc cua\\n＜Sprint＞",
+            "candidate_target": "Speed tăng mạnh ở khúc cua\\n＜Sprint＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "087a27b2e9afedbdb14b6da945ded59d1248c3b697d47717f923dd62264b0edf",
+            "candidate_target_sha256": "087a27b2e9afedbdb14b6da945ded59d1248c3b697d47717f923dd62264b0edf"
+          },
+          {
+            "entry_index": 42,
+            "uid": "zhcn:a404afdacad21abfe5a696bf",
+            "json_path": [
+              "48",
+              "408051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8138e628497fa5163d76cfe367810ee40db9be33faddeee077499fb5c413c858",
+            "source_text": "在比赛终盘加速度提升\\n之后比赛进入最后200m时\\n速度稍微提升＜短距离＞",
+            "decision": "revise",
+            "original_target": "Gia tốc tăng ở chặng cuối Cuộc đua\\nsau đó khi Cuộc đua vào 200m cuối\\nSpeed tăng nhẹ＜Sprint＞",
+            "candidate_target": "Gia tốc tăng ở chặng cuối cuộc đua;\\nsau đó khi cuộc đua còn 200m cuối,\\nSpeed tăng nhẹ＜Sprint＞",
+            "reason": "Precisely express race has 200m remaining and preserve two-stage acceleration→Speed.",
+            "original_target_sha256": "f8fe667e8c474f0895e7915801cf67e213536dc9a30411f941d5e5643e48f7cb",
+            "candidate_target_sha256": "e95ab8998369e8852d8ffce5f11e57266ad12416647fb652a263add5d3ba15cf"
+          },
+          {
+            "entry_index": 43,
+            "uid": "zhcn:23794fad30b13ba8d19bb69c",
+            "json_path": [
+              "48",
+              "408061"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e00c211d1ceca2dd7ccab021cb68468325a86478b9b04f6b370c85eff5bac12a",
+            "source_text": "在弯道处加速度提升\\n之后比赛进入最后200m时\\n速度稍微提升\\n＜短距离/英里＞",
+            "decision": "revise",
+            "original_target": "Gia tốc tăng ở khúc cua\\nsau đó khi Cuộc đua vào 200m cuối\\nSpeed tăng nhẹ\\n＜Sprint/Mile＞",
+            "candidate_target": "Gia tốc tăng ở khúc cua;\\nsau đó khi cuộc đua còn 200m cuối,\\nSpeed tăng nhẹ\\n＜Sprint/Mile＞",
+            "reason": "Precisely express 200m remaining, preserve corner acceleration and subsequent Speed effect.",
+            "original_target_sha256": "ed3a61d9ad6a914cb6132117be5d1574db2a6ff7c22133da3311ae62edcd697f",
+            "candidate_target_sha256": "5993631d680753225e2124166eedb114a5dff973a3fe084da2e9d93e1c8cbe0e"
+          },
+          {
+            "entry_index": 44,
+            "uid": "zhcn:4038ac46e3ca7828c7aa4f5f",
+            "json_path": [
+              "48",
+              "409011"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0727fab0989311450c147bab8312c8a5270ca1061b8f1d543d9cbc6ca81baef7",
+            "source_text": "临近终盘位于领头或是距离领头4马身以内时\\n在终盘提升加速度,之后在最终直线\\n稍微提升速度＜先行・长距离＞",
+            "decision": "revise",
+            "original_target": "Khi sắp vào chặng cuối, nếu dẫn đầu hoặc cách đầu không quá 4 thân\\nthì gia tốc tăng ở chặng cuối, sau đó trên đường thẳng cuối\\nSpeed tăng nhẹ＜Pace Chaser・Long＞",
+            "candidate_target": "Nếu đang dẫn đầu hoặc cách vị trí dẫn đầu không quá 4 thân khi chặng cuối sắp tới,\\ngia tốc tăng ở chặng cuối; sau đó trên đoạn thẳng cuối,\\nSpeed tăng nhẹ＜Pace Chaser・Long＞",
+            "reason": "Clarify distance to leader, ≤4 horse lengths, end-phase acceleration then final straight Speed.",
+            "original_target_sha256": "58a7dd2f1f9fc19ba8c245fbce42f1829d37c68f08127b74984d6577489f08b8",
+            "candidate_target_sha256": "fe5180198de65de5b53504213c02ae096f35dcecd56ebb9a6effb82cd3089912"
+          },
+          {
+            "entry_index": 45,
+            "uid": "zhcn:c7127f26b5c86bbc3cce35e3",
+            "json_path": [
+              "48",
+              "409021"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1b519aac8cfa05043bafff9b7f48293168393c55b1774bb6a25a1ec5296757e5",
+            "source_text": "进入中盘直线时回复耐力\\n并小幅向前突进＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Khi vào đường thẳng giữa chặng, hồi Stamina\\nvà lao lên một chút＜Medium/Long＞",
+            "candidate_target": "Hồi Stamina khi vào đoạn thẳng ở chặng giữa\\nvà lao nhẹ về phía trước＜Medium/Long＞",
+            "reason": "Clarify midrace straight rather than middle of a segment; plain small forward surge.",
+            "original_target_sha256": "30898afced57355084f780c4d53dd7d980a89806bb03fc199cc8bbb4511abdad",
+            "candidate_target_sha256": "6a4d98e0b331c708ec3e15987c6697d9fd30d057a6d5d17ce46bdf505a745f60"
+          },
+          {
+            "entry_index": 46,
+            "uid": "zhcn:5a9464c4d3d011b088d6b833",
+            "json_path": [
+              "48",
+              "409031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0be6f069c4639c0070de57ac4c9e498f58738495f11bdc93016bb144d3788bd0",
+            "source_text": "比赛中盘一段时间内速度提升\\n并回复少量耐力＜中距离＞",
+            "decision": "revise",
+            "original_target": "Giữa Cuộc đua, Speed tăng trong một lúc\\nvà hồi một ít Stamina＜Medium＞",
+            "candidate_target": "Speed tăng trong một khoảng thời gian ở chặng giữa cuộc đua\\nvà hồi một ít Stamina＜Medium＞",
+            "reason": "Exact midrace duration and modest Stamina restoration in natural Vietnamese.",
+            "original_target_sha256": "eaf437bc837a6fd3c4cfcb74c95819dfa4672f5e065a627c3c5a095c9dbc18fe",
+            "candidate_target_sha256": "eb3194f76b83f2b94bd503fc92f6d75293d8cd8d89ec423b8c6dde3d4dc1f354"
+          },
+          {
+            "entry_index": 47,
+            "uid": "zhcn:df183529ea3906e56f580ef5",
+            "json_path": [
+              "48",
+              "409041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fe37debeb2f06aea14d212a5f08443e75590b81343618ebe795e390a2800a1c0",
+            "source_text": "在最后冲刺的关键阶段\\n速度大幅提升＜中距离/长距离＞",
+            "decision": "keep",
+            "original_target": "Ở giai đoạn quyết định của nước rút cuối\\nSpeed tăng mạnh＜Medium/Long＞",
+            "candidate_target": "Ở giai đoạn quyết định của nước rút cuối\\nSpeed tăng mạnh＜Medium/Long＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "9d216eb96ea8394158ac9daf359b34f4dc97c6bc9e73b60e5b845032d5b2690a",
+            "candidate_target_sha256": "9d216eb96ea8394158ac9daf359b34f4dc97c6bc9e73b60e5b845032d5b2690a"
+          },
+          {
+            "entry_index": 48,
+            "uid": "zhcn:510cb86428ccf2a5b07e72bb",
+            "json_path": [
+              "48",
+              "409051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a3d686de5de37e507843955b73bff1871fda711c03f6fe059481ea207c9c5093",
+            "source_text": "在2000m以上的比赛中\\n比赛序盘或中盘期间\\n被超越或进行竞争时将大幅提升速度\\n＜作战・领放＞",
+            "decision": "revise",
+            "original_target": "Trong Cuộc đua từ 2000m trở lên\\ngiai đoạn đầu hoặc giữa Cuộc đua\\nkhi bị vượt hoặc tranh đua, Speed tăng mạnh\\n＜Style・Front Runner＞",
+            "candidate_target": "Trong cuộc đua từ 2000m trở lên,\\nkhi bị vượt hoặc tranh vị trí\\nở chặng đầu hay chặng giữa cuộc đua, Speed tăng mạnh\\n＜Style・Front Runner＞",
+            "reason": "Clearly tie 2000m minimum, early/mid position contest or being passed to strong Speed increase.",
+            "original_target_sha256": "c0ea477626a5e55ff30aabc453335c9906b953b673e934f93e6d8573afeda419",
+            "candidate_target_sha256": "f24f56583060eed25f4e46e7b6a104bf6a2fa8114ef5329b7387508e96f50a68"
+          },
+          {
+            "entry_index": 49,
+            "uid": "zhcn:c69fd7493e8a8228b3cdd7e7",
+            "json_path": [
+              "48",
+              "409061"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "048d6607d93ab529daf5b330e75ba7e7849a25a5b077c0ccc47b5812609984bc",
+            "source_text": "在弯道上速度大幅提升\\n＜中距离/长距离＞",
+            "decision": "keep",
+            "original_target": "Speed tăng mạnh ở khúc cua\\n＜Medium/Long＞",
+            "candidate_target": "Speed tăng mạnh ở khúc cua\\n＜Medium/Long＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "61dfb999a667c45565d883a1d5952e6af728b85f9e4f4c287405ff344a014739",
+            "candidate_target_sha256": "61dfb999a667c45565d883a1d5952e6af728b85f9e4f4c287405ff344a014739"
+          },
+          {
+            "entry_index": 50,
+            "uid": "zhcn:e0ee1537899cb864d00d338b",
+            "json_path": [
+              "48",
+              "410011"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "993899e2726057ef348c87de2ad711bca71baada64ea831147e04b0aad08f3ef",
+            "source_text": "比赛中盘一段时间内向前突进",
+            "decision": "revise",
+            "original_target": "Lao vọt lên trong một lúc ở giữa Cuộc đua",
+            "candidate_target": "Lao về phía trước trong một khoảng thời gian ở chặng giữa cuộc đua",
+            "reason": "Plain forward surge of duration; avoid overstated 'vọt', precise midrace.",
+            "original_target_sha256": "e244c405566500303e8e1dc4141a2e73c43d99d9c714a34e5995e7f12f59193a",
+            "candidate_target_sha256": "925eb5f6cbb4d63a531bedbd8f33b47afdc9e7646cf1ab36cbbe96f63fd3a0c3"
+          },
+          {
+            "entry_index": 51,
+            "uid": "zhcn:20eee6e9c1f262f74c928928",
+            "json_path": [
+              "48",
+              "410021"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "62f1f6bcf3d68f64ec3207becf32e8e3c7cf8bed63dd2c5d33ed0ff7df9c71ca",
+            "source_text": "直线上速度大幅提升",
+            "decision": "revise",
+            "original_target": "Speed tăng mạnh trên đường thẳng",
+            "candidate_target": "Speed tăng mạnh trên đoạn thẳng",
+            "reason": "Straight track segment is đoạn thẳng, not road.",
+            "original_target_sha256": "c0887a0f8a29c9c780b58e694f5cc1260b4493255e75c70d4ab881b78e9ba1f7",
+            "candidate_target_sha256": "611d439727a041f121b88763d348d584261d44b95ea1b36b97e243e45cb890c7"
+          },
+          {
+            "entry_index": 52,
+            "uid": "zhcn:06a11cb2da3c2b450d961aba",
+            "json_path": [
+              "48",
+              "410031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7fe9bf86e6a632680314449cf388c31e94e7cb5d77a95355ef2f8c232f6bdbbe",
+            "source_text": "比赛中盘速度大幅提升",
+            "decision": "revise",
+            "original_target": "Speed tăng mạnh ở giữa Cuộc đua",
+            "candidate_target": "Speed tăng mạnh ở chặng giữa cuộc đua",
+            "reason": "Exact midrace phase phrasing.",
+            "original_target_sha256": "f272a271d856562d40a145e8b8e01abd2db0ca938442307a13a06b709b4aa67c",
+            "candidate_target_sha256": "df9b85ebf33c006fe41a0ba20bd41f50d6b33d68ce95a385f5c2093165bce51c"
+          },
+          {
+            "entry_index": 53,
+            "uid": "zhcn:2bc912806170de2dad0ea58f",
+            "json_path": [
+              "48",
+              "410041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "92aceb9f38f255f1be3601af2cd4005221c471477dae01669a176aada629c8dc",
+            "source_text": "起跑时加速度提升\\n之后在最终冲刺的关键时刻\\n稍微向前突进＜作战・领放＞",
+            "decision": "revise",
+            "original_target": "Gia tốc tăng khi xuất phát\\nsau đó ở thời khắc quyết định của nước rút cuối\\nhơi lao vọt lên＜Style・Front Runner＞",
+            "candidate_target": "Gia tốc tăng khi xuất phát;\\nsau đó ở thời điểm then chốt của nước rút cuối,\\nlao nhẹ về phía trước＜Style・Front Runner＞",
+            "reason": "Attenuated forward effect preserves source magnitude, not contradictory hơi lao vọt.",
+            "original_target_sha256": "0fbda66ca7e62151ec409e5f52025224af7ad3ee03c07093d8f41e159d9935c0",
+            "candidate_target_sha256": "259872cb2a7c8e0c6bd16081a385aedb09d9590fbcc66ee530079222c8a8e914"
+          },
+          {
+            "entry_index": 54,
+            "uid": "zhcn:4c9e28eed6a98093dc12cb81",
+            "json_path": [
+              "48",
+              "410051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "cc87a5b5a5a26d390ae323822d1c9034558c24b20ad4cd6f4236ec29b1158af6",
+            "source_text": "在终盘的最终弯道位于队伍中间往前时\\n若距离终点尚远则提升加速度\\n之后在最终直线上稍微向前突进＜先行/差行＞",
+            "decision": "revise",
+            "original_target": "Ở khúc cua cuối của chặng cuối, khi ở nhóm giữa trở lên\\nnếu còn xa đích thì gia tốc tăng\\nsau đó hơi lao lên trên đường thẳng cuối＜Pace Chaser/Late Surger＞",
+            "candidate_target": "Nếu ở nhóm giữa trở về trước tại khúc cua cuối ở chặng cuối,\\nvà còn xa đích thì gia tốc tăng;\\nsau đó lao nhẹ về phía trước trên đoạn thẳng cuối＜Pace Chaser/Late Surger＞",
+            "reason": "Exact forward half of pack, still far from finish, then final straight surge; use đoạn thẳng.",
+            "original_target_sha256": "3f454fbaf17398069c0fe555565e5f4fff83c53e940f71b80891284043d88721",
+            "candidate_target_sha256": "21f983731cbbee16578928171583a0582803fae5bdd4b336af0e2d136ed1fbeb"
+          },
+          {
+            "entry_index": 55,
+            "uid": "zhcn:7e8234667b67a2eca075285e",
+            "json_path": [
+              "48",
+              "410061"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "18256dbce2b8975c80d94045c98cf10787daf11cb31d15a43aa1cd9d8ca9e24a",
+            "source_text": "临近比赛终盘时\\n若位于中后方则速度提升\\n之后在最终冲刺的关键时刻\\n稍微向前突进＜作战・追赶＞",
+            "decision": "revise",
+            "original_target": "Khi sắp vào chặng cuối Cuộc đua\\nnếu ở nhóm giữa-sau thì Speed tăng\\nsau đó ở thời khắc quyết định của nước rút cuối\\nhơi lao vọt lên＜Style・End Closer＞",
+            "candidate_target": "Khi cuộc đua sắp vào chặng cuối,\\nnếu ở nhóm giữa trở về sau, Speed tăng;\\nsau đó ở thời điểm then chốt của nước rút cuối,\\nlao nhẹ về phía trước＜Style・End Closer＞",
+            "reason": "Exact middle-or-rear position, slight surge despite raw 'vọt'.",
+            "original_target_sha256": "89aee130c9c225383be0e342574d547818ed46a1541ade8b96ad295168d22c16",
+            "candidate_target_sha256": "6701208daf79963dc8da2c6ae52573db6d259866c801e8d81e1aac9cbad1e45b"
+          },
+          {
+            "entry_index": 56,
+            "uid": "zhcn:1c9731e69d2a0f3ab1fb23f3",
+            "json_path": [
+              "48",
+              "411011"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1229a3e31f42fa53f28ee26a8baf85d6956b7c14419ee9e8d14e53ab55aafc7f",
+            "source_text": "在比赛中盘速度大幅提升\\n＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Speed tăng mạnh ở giữa Cuộc đua\\n＜Medium/Long＞",
+            "candidate_target": "Speed tăng mạnh ở chặng giữa cuộc đua\\n＜Medium/Long＞",
+            "reason": "Exact midrace phase and typed Medium/Long restriction.",
+            "original_target_sha256": "72e9c1e9c09aff98a9b8a701a0af6a99e63133ecc9f1bdded8b02e18a7a2a8ad",
+            "candidate_target_sha256": "d2ad28e73295f26364ae9b182a0665645bfb6abf618abbbf519064af83902731"
+          },
+          {
+            "entry_index": 57,
+            "uid": "zhcn:0e0ca2bf6ac1e6e9b911edfe",
+            "json_path": [
+              "48",
+              "411021"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3c08a13dc89e8f223181a448fbedfb03728063174d2dcc2dffb1ca7ad90f625c",
+            "source_text": "在比赛中盘一段时间内速度提升\\n＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Speed tăng trong một lúc ở giữa Cuộc đua\\n＜Medium/Long＞",
+            "candidate_target": "Speed tăng trong một khoảng thời gian ở chặng giữa cuộc đua\\n＜Medium/Long＞",
+            "reason": "Exact midrace duration phrasing.",
+            "original_target_sha256": "164ea6644011fbdfaf2e9e4a1fc26056110c0c773c54cca75cd04d1880c040a5",
+            "candidate_target_sha256": "ac01ac02811742bf56c287ded69e5aeca89aec1fdbe7c5715964c6833f50cd34"
+          },
+          {
+            "entry_index": 58,
+            "uid": "zhcn:83d717104542545e313d0e13",
+            "json_path": [
+              "48",
+              "411031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e7d1d50c62c188258335347f046a9faf870dce85b501e22abacb98f8006d08ee",
+            "source_text": "在比赛中盘的弯道一段时间内\\n速度少量提升,之后在最终直线\\n稍微向前突击＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Ở khúc cua giữa Cuộc đua, trong một lúc\\nSpeed tăng một ít, sau đó trên đường thẳng cuối\\nhơi đột phá lên＜Medium/Long＞",
+            "candidate_target": "Trên khúc cua ở chặng giữa cuộc đua, trong một khoảng thời gian,\\nSpeed tăng nhẹ; sau đó trên đoạn thẳng cuối,\\nlao nhẹ về phía trước＜Medium/Long＞",
+            "reason": "Clarify corner during midrace, not midpoint corner; preserve duration, small Speed gain then slight final straight surge.",
+            "original_target_sha256": "4b2842dd2be1f49febd16b8994f9792ea83d27d58bafe06d0c9de9adeca585a7",
+            "candidate_target_sha256": "807f394225d57fc4ee4c678c507c0beea8310ced6996034a53d8d96c1dfb8d9a"
+          },
+          {
+            "entry_index": 59,
+            "uid": "zhcn:e5198d27fcc2cb75a54e53f1",
+            "json_path": [
+              "48",
+              "411041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9dec8fb1c82a79835d3af18909e7c2a03e99b10a9fa994ecd1010e55b14fee72",
+            "source_text": "最终冲刺的关键时刻\\n速度大幅提升＜中距离/长距离＞",
+            "decision": "keep",
+            "original_target": "Thời khắc quyết định của nước rút cuối\\nSpeed tăng mạnh＜Medium/Long＞",
+            "candidate_target": "Thời khắc quyết định của nước rút cuối\\nSpeed tăng mạnh＜Medium/Long＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "bacab58adcadf70f62f840bf5b4d4ec77f4a5d82cd0d41b496eb6cfc20f79b29",
+            "candidate_target_sha256": "bacab58adcadf70f62f840bf5b4d4ec77f4a5d82cd0d41b496eb6cfc20f79b29"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00942-s03.json",
+      "local_file_sha256": "9f1335e34e27947dd66133636d0add86af421e4220173799ccd4c660d797b506",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00942-s03",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "3ca9318cf73676369d420fdd437ae223ce72fc05",
+        "external_result_blob_sha": "b1142284dc99c4b4fc222b79ab9cec0925fb594f",
+        "external_completion_blob_sha": "15915a499e0f9dac7c5d0cf02da851f83ce1b64b",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00942-s03",
+          "batch": 942,
+          "shard": 3,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00942-s03.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:17:00.699423Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:39:40.910Z",
+        "raw_qa": {
+          "chunk_id": "ca5013",
+          "wall_time_seconds": 0.370816955,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00942-s03: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "131020",
+          "wall_time_seconds": 0.330314401,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00942-s03: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 60,
+            "uid": "zhcn:a51bdacd46d9e14c5fb9d2d5",
+            "json_path": [
+              "48",
+              "411051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e4ba61ab2e9b297f93d8c979a5cc43bf02085c8dbcaaf68c166274f64b95cd62",
+            "source_text": "比赛中盘位于中后方时\\n速度大幅提升＜中距离＞",
+            "decision": "revise",
+            "original_target": "Khi ở nhóm giữa-sau vào giữa Cuộc đua\\nSpeed tăng mạnh＜Medium＞",
+            "candidate_target": "Nếu ở nhóm giữa trở về sau vào chặng giữa cuộc đua,\\nSpeed tăng mạnh＜Medium＞",
+            "reason": "Clarify middle or rear pack at midrace; preserve Medium restriction.",
+            "original_target_sha256": "e9dfd525e7f5b7013c89599c64692d0fa7c54b2862c1b5037ab4d887151554be",
+            "candidate_target_sha256": "c0f2ad02cf1345b197b4ca616d9654bcf2a11e9efbb8a735912f444667e17f44"
+          },
+          {
+            "entry_index": 61,
+            "uid": "zhcn:4e3a55f229c3b24b1b24e5de",
+            "json_path": [
+              "48",
+              "411061"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "86f9c19ae4335d2921d335689a9285d735efd5f5df0ca11e66b61b788d6debd8",
+            "source_text": "比赛中盘位于中间往前的位置时\\n速度大幅提升＜中距离＞",
+            "decision": "revise",
+            "original_target": "Khi ở vị trí từ giữa trở lên vào giữa Cuộc đua\\nSpeed tăng mạnh＜Medium＞",
+            "candidate_target": "Nếu ở nhóm giữa trở về trước vào chặng giữa cuộc đua,\\nSpeed tăng mạnh＜Medium＞",
+            "reason": "Clarify pack middle towards front, not rank 'middle or above'; exact midrace.",
+            "original_target_sha256": "f30fb2b8a734ade9806db4e723fceabe7fa964109371581d6af2ed211a7d97e9",
+            "candidate_target_sha256": "dcd86da0a798edeea4af133f823b0259cd1037865a54412f5e34d8e4f9238706"
+          },
+          {
+            "entry_index": 62,
+            "uid": "zhcn:d74b84b2869836f2ad22fc4e",
+            "json_path": [
+              "48",
+              "412011"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "883c4fab2e4d4485dfbbc748f984d6f796409fe6b2c535a3170531576ba21c32",
+            "source_text": "正后方长时间有赛马娘时\\n速度会大幅提升",
+            "decision": "keep",
+            "original_target": "Khi có Mã Nương bám ngay sau trong thời gian dài\\nSpeed sẽ tăng mạnh",
+            "candidate_target": "Khi có Mã Nương bám ngay sau trong thời gian dài\\nSpeed sẽ tăng mạnh",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "86ff5aaa48639f0c9148f9c55593e49e270680f5c86d80bbbec238c11c4bec83",
+            "candidate_target_sha256": "86ff5aaa48639f0c9148f9c55593e49e270680f5c86d80bbbec238c11c4bec83"
+          },
+          {
+            "entry_index": 63,
+            "uid": "zhcn:f301b98f5138e7e535c6a726",
+            "json_path": [
+              "48",
+              "412021"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "28a049af489f8d7a02445284586df2c61aeea4050c6c0e80ee9afeffea801db2",
+            "source_text": "起跑时加速力会提升\\n之后在比赛中盘\\n速度会小幅提升＜作战·领放＞",
+            "decision": "revise",
+            "original_target": "Gia tốc sẽ tăng khi xuất phát\\nsau đó ở giữa Cuộc đua\\nSpeed sẽ tăng một chút＜Style・Front Runner＞",
+            "candidate_target": "Gia tốc tăng khi xuất phát;\\nsau đó ở chặng giữa cuộc đua,\\nSpeed tăng nhẹ＜Style·Front Runner＞",
+            "reason": "Restore source literal typed restriction delimiter ·, not ・; precise midrace.",
+            "original_target_sha256": "2a9ff24c2aca5047b7bf1a43cf60fd96d30940bd529adcfcc5da5b7f9ad0dc7f",
+            "candidate_target_sha256": "fb4517b00d7e23b128930cba1e131abe48b3c9a000a00881289a2e7e72ee5127"
+          },
+          {
+            "entry_index": 64,
+            "uid": "zhcn:d33e204c17f3896e62d63917",
+            "json_path": [
+              "48",
+              "412031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f108211c3d66fb2bca94f5c286c09f228976166cbb777da13869bbdb58de5ccf",
+            "source_text": "在比赛序盘或中盘\\n被超越或进行竞争时\\n会大幅向前冲出＜作战·先行＞",
+            "decision": "revise",
+            "original_target": "Ở giai đoạn đầu hoặc giữa Cuộc đua\\nkhi bị vượt hoặc tranh đua\\nsẽ lao mạnh về phía trước＜Style・Pace Chaser＞",
+            "candidate_target": "Khi bị vượt hoặc tranh vị trí\\nở chặng đầu hay chặng giữa cuộc đua,\\nlao mạnh về phía trước＜Style·Pace Chaser＞",
+            "reason": "Restore source literal typed delimiter ·; clear early/midrace contest or being passed trigger.",
+            "original_target_sha256": "e6ce5e0301cdd7aabbcd4b83d54b218eb5ae405162d0590f747eb024841c12c4",
+            "candidate_target_sha256": "5e99b232c332d95915f85464f3b7edb5074e3d88e3e35dcc30bffba61b6a8d02"
+          },
+          {
+            "entry_index": 65,
+            "uid": "zhcn:e2206a7dc706eb3fa46c721e",
+            "json_path": [
+              "48",
+              "412041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "530101fd3ee185a1a74a6c5b1a0ecdc2879bb1521cd14b89e8e337012c7a6d02",
+            "source_text": "在比赛中盘速度会大幅提升",
+            "decision": "revise",
+            "original_target": "Speed sẽ tăng mạnh ở giữa Cuộc đua",
+            "candidate_target": "Speed tăng mạnh ở chặng giữa cuộc đua",
+            "reason": "Precise midrace phrase, retain strong Speed increase.",
+            "original_target_sha256": "cc89a851e57d2048714b5ce2220d99ed5b37ff1686155957039cb4bd1cac1cbf",
+            "candidate_target_sha256": "df9b85ebf33c006fe41a0ba20bd41f50d6b33d68ce95a385f5c2093165bce51c"
+          },
+          {
+            "entry_index": 66,
+            "uid": "zhcn:f920d022120e32cce02a1be7",
+            "json_path": [
+              "48",
+              "412051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "37c6581e8dc1bb9ed49c261fc1401c5b33661bda49b8ff59bd2ec8412cdc54a5",
+            "source_text": "在比赛中盘的一段时间内速度会提升\\n＜居中/后追＞",
+            "decision": "revise",
+            "original_target": "Giữa Cuộc đua, Speed sẽ tăng trong một lúc\\n＜Late Surger/End Closer＞",
+            "candidate_target": "Speed tăng trong một khoảng thời gian ở chặng giữa cuộc đua\\n＜Late Surger/End Closer＞",
+            "reason": "Precise midrace duration and typed Late Surger/End Closer restriction.",
+            "original_target_sha256": "d8c87c5c36c6488ff9c13fe563ebfde7b0067b1ee8e11056f3c301bde453a782",
+            "candidate_target_sha256": "e051c92b65aff81b272085fb31fb68981319d9b21b3f141cb49a54bf2439e4e4"
+          },
+          {
+            "entry_index": 67,
+            "uid": "zhcn:ebee963e8c63fbe1c17254cd",
+            "json_path": [
+              "48",
+              "413011"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "08798d5ccf502444fe92bbe2954394228915dd5056ec7f7d6829e14aa8c53a78",
+            "source_text": "紧跟在前方赛马娘身后\n或处于领头位置且后方紧跟赛马娘的状态\n持续较长时间时，速度大幅提升",
+            "decision": "keep",
+            "original_target": "Khi bám sát sau Mã Nương phía trước\nhoặc dẫn đầu và có Mã Nương bám sát phía sau\ntrong thời gian khá dài, Speed tăng mạnh",
+            "candidate_target": "Khi bám sát sau Mã Nương phía trước\nhoặc dẫn đầu và có Mã Nương bám sát phía sau\ntrong thời gian khá dài, Speed tăng mạnh",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "9eb15acabe9d576fcf2e693f8273dc39d1323ca752b571fdc848b8deb0f305df",
+            "candidate_target_sha256": "9eb15acabe9d576fcf2e693f8273dc39d1323ca752b571fdc848b8deb0f305df"
+          },
+          {
+            "entry_index": 68,
+            "uid": "zhcn:1ec901e3415b1519c57effb2",
+            "json_path": [
+              "48",
+              "413021"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "eeb4a9b17d4f7e0327c4be1d446176c86cb6961b5a3578d4d1ccf124f5bf9342",
+            "source_text": "在比赛中盘进行超越或处于领头位置时\n速度提升。之后在最终盘的前段\n若正处于最后冲刺阶段，则速度稍微提升",
+            "decision": "revise",
+            "original_target": "Khi vượt hoặc đang dẫn đầu ở giữa Cuộc đua\nSpeed tăng. Sau đó ở phần đầu chặng cuối cùng\nnếu đang trong nước rút cuối thì Speed tăng nhẹ",
+            "candidate_target": "Khi vượt đối thủ hoặc đang dẫn đầu ở chặng giữa cuộc đua,\nSpeed tăng. Sau đó vào phần đầu giai đoạn cuối cùng,\nnếu đang ở nước rút cuối, Speed tăng nhẹ",
+            "reason": "Clarify passing opponent or leading in midrace, then initial final phase and last spurt; explicit separate conditions.",
+            "original_target_sha256": "554cb84426d396ae9bce5ac10113630f8f4f78624d30a001e34c057c09526aef",
+            "candidate_target_sha256": "6e26051716d31d00b68d45089833228039a1c78098192d145505f621b41cd3d9"
+          },
+          {
+            "entry_index": 69,
+            "uid": "zhcn:0e53eaf99d7a00c618e7a25c",
+            "json_path": [
+              "48",
+              "413031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "43d7f7c596e17d3045defd3616761bb3843148a07b6d6465e0ca02462ad96edc",
+            "source_text": "在比赛中盘，一段时间内速度提升\n＜沙土＞",
+            "decision": "revise",
+            "original_target": "Giữa Cuộc đua, Speed tăng trong một lúc\n＜Dirt＞",
+            "candidate_target": "Speed tăng trong một khoảng thời gian ở chặng giữa cuộc đua\n＜Dirt＞",
+            "reason": "Precise midrace duration, exact Dirt restriction.",
+            "original_target_sha256": "69a301675aed67355e025c1bd0564312413a2d31dde14abd625a4ba119943deb",
+            "candidate_target_sha256": "30aa42634ae6eafebf65cf97e28e3114441e8ac0119e676913384f8bc589bce8"
+          },
+          {
+            "entry_index": 70,
+            "uid": "zhcn:99e4d14241fd9f15b97fe553",
+            "json_path": [
+              "48",
+              "413041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d777a8bfc8855e3ceaeb85fa91e7dcd2fc34c272b8f4c03568688e8e12f4416a",
+            "source_text": "在比赛最终盘的前段\n若正处于最后冲刺阶段则\n速度大幅提升",
+            "decision": "keep",
+            "original_target": "Ở phần đầu chặng cuối cùng của Cuộc đua\nnếu đang trong nước rút cuối thì\nSpeed tăng mạnh",
+            "candidate_target": "Ở phần đầu chặng cuối cùng của Cuộc đua\nnếu đang trong nước rút cuối thì\nSpeed tăng mạnh",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "9d909a463afb0534c4e18ce421d1b28ebb23d7677da2c790d76ab343710660c2",
+            "candidate_target_sha256": "9d909a463afb0534c4e18ce421d1b28ebb23d7677da2c790d76ab343710660c2"
+          },
+          {
+            "entry_index": 71,
+            "uid": "zhcn:ff82bbc55d725c8840049654",
+            "json_path": [
+              "48",
+              "413051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3875642c89d5a568c1965fa4ae465e76256f1f830810fc30d9131712153430cf",
+            "source_text": "在比赛中盘，速度大幅提升\n＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Giữa Cuộc đua, Speed tăng mạnh\n＜Medium/Long＞",
+            "candidate_target": "Speed tăng mạnh ở chặng giữa cuộc đua\n＜Medium/Long＞",
+            "reason": "Precise midrace and strong Speed increase.",
+            "original_target_sha256": "9d3862938a3754b88da8b5fa79cdccca50c9531085552867f3f6e6bbc49131e7",
+            "candidate_target_sha256": "dea715d30ea4d4e39be008b0b913a95b4bf8070a4d98e96e412f4b8c47aa79ac"
+          },
+          {
+            "entry_index": 72,
+            "uid": "zhcn:d7e086833e88c22c288aec4b",
+            "json_path": [
+              "48",
+              "414011"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d8bd3c97e9f46152d9d1fdb5f713e6339d8319074d407994b0d2fa90f188caa1",
+            "source_text": "若紧随其后的赛马娘保持较长时间\\n则速度大幅提升",
+            "decision": "keep",
+            "original_target": "Nếu có Mã Nương bám sát phía sau trong thời gian dài\\nthì Speed tăng mạnh",
+            "candidate_target": "Nếu có Mã Nương bám sát phía sau trong thời gian dài\\nthì Speed tăng mạnh",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "d0dd7ca981186484bbbc850c2b93b9b29dc1a6f6f4fc5f5f7a80b0cbf30ad985",
+            "candidate_target_sha256": "d0dd7ca981186484bbbc850c2b93b9b29dc1a6f6f4fc5f5f7a80b0cbf30ad985"
+          },
+          {
+            "entry_index": 73,
+            "uid": "zhcn:2188c407573a9d5db723222a",
+            "json_path": [
+              "48",
+              "414021"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8c72ae3c15332e3e717ca6c34b3d1c89080630bffb15f0ff115a4bac7aaa4df0",
+            "source_text": "在比赛中盘开始时大幅回复耐力\\n并稍微向前突进\\n＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Khi bắt đầu đoạn giữa Cuộc đua, hồi nhiều Stamina\\nvà hơi lao vọt lên\\n＜Medium/Long＞",
+            "candidate_target": "Hồi nhiều Stamina khi chặng giữa cuộc đua bắt đầu\\nvà lao nhẹ về phía trước\\n＜Medium/Long＞",
+            "reason": "Plain slightly forward effect and large Stamina recovery at midrace start; raw vọt overstates.",
+            "original_target_sha256": "44d328bcc23e83c15a2d7fedaea1b2c2dcd41525021a58554aabebb97981858c",
+            "candidate_target_sha256": "2290687f07c93142dbad9a22f058d83a1b43d24309192657945392335e791c94"
+          },
+          {
+            "entry_index": 74,
+            "uid": "zhcn:293d92f34a5bf3bc1ae98494",
+            "json_path": [
+              "48",
+              "414031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3c08a13dc89e8f223181a448fbedfb03728063174d2dcc2dffb1ca7ad90f625c",
+            "source_text": "在比赛中盘一段时间内速度提升\\n＜中距离/长距离＞",
+            "decision": "revise",
+            "original_target": "Speed tăng trong một lúc ở giữa Cuộc đua\\n＜Medium/Long＞",
+            "candidate_target": "Speed tăng trong một khoảng thời gian ở chặng giữa cuộc đua\\n＜Medium/Long＞",
+            "reason": "Precise midrace duration and typed restrictions.",
+            "original_target_sha256": "164ea6644011fbdfaf2e9e4a1fc26056110c0c773c54cca75cd04d1880c040a5",
+            "candidate_target_sha256": "ac01ac02811742bf56c287ded69e5aeca89aec1fdbe7c5715964c6833f50cd34"
+          },
+          {
+            "entry_index": 75,
+            "uid": "zhcn:e0c2edbf39efe55f8cd909a3",
+            "json_path": [
+              "48",
+              "414041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2dad96d8e06c18a34be3633977b1b8c8ba53f20f7751fe472860b4f54e193d67",
+            "source_text": "比赛中盘速度大幅提升\\n在中距离比赛中若所有基础能力\\n都足够高则效果改变\\n变为极大幅度向前突进",
+            "decision": "revise",
+            "original_target": "Speed tăng mạnh ở giữa Cuộc đua\\nTrong Cuộc đua Medium, nếu mọi chỉ số cơ bản\\nđều đủ cao thì hiệu quả thay đổi\\nthành lao vọt lên cực mạnh",
+            "candidate_target": "Speed tăng mạnh ở chặng giữa cuộc đua;\\ntrong cuộc đua Medium, nếu tất cả chỉ số cơ bản\\nđều đủ cao thì hiệu quả thay đổi\\nthành lao rất mạnh về phía trước",
+            "reason": "Clear initial Speed increase that changes to stronger forward surge only for Medium and all sufficient base stats.",
+            "original_target_sha256": "18f3d69ba85ca72ed9bb7df03d597be335291e562ca6e61cbbc217eb65fa2e49",
+            "candidate_target_sha256": "13cf1e0ff3b177d0681d6c2cd0016ce081c7d1468e54e15d039fe945b56c8f62"
+          },
+          {
+            "entry_index": 76,
+            "uid": "zhcn:d368508780923508c90ef7cf",
+            "json_path": [
+              "48",
+              "414051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f925b4c9f309147e6bd9b7901d3f48a8d63465b88b5235af652396a47f89b604",
+            "source_text": "比赛中盘位于前方时\\n速度大幅提升＜英里＞",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước vào giữa Cuộc đua\\nSpeed tăng mạnh＜Mile＞",
+            "candidate_target": "Nếu ở phía trước vào chặng giữa cuộc đua,\\nSpeed tăng mạnh＜Mile＞",
+            "reason": "Precise midrace front position and Mile restriction.",
+            "original_target_sha256": "6fc3879fd4c774fa4416d6c17f0ad0b8ecda7d50ccff8e3804fe59b86ebcafd9",
+            "candidate_target_sha256": "e261774360fcf334c63d60ea75cd4252e02f51e60e55ffd5c6b829b1e3684a31"
+          },
+          {
+            "entry_index": 77,
+            "uid": "zhcn:097c6a3d81ef3ea9d870a716",
+            "json_path": [
+              "48",
+              "414061"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e12e9f313f597b490d594bd9a19bf30f7777933e216df84170345ca8d32cbec5",
+            "source_text": "在比赛最终阶段开始时\\n若处于最后冲刺中\\n则速度大幅提升＜英里＞",
+            "decision": "keep",
+            "original_target": "Khi bắt đầu giai đoạn cuối cùng của Cuộc đua\\nnếu đang trong nước rút cuối\\nthì Speed tăng mạnh＜Mile＞",
+            "candidate_target": "Khi bắt đầu giai đoạn cuối cùng của Cuộc đua\\nnếu đang trong nước rút cuối\\nthì Speed tăng mạnh＜Mile＞",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "92a3775b09ac2bf67755fe5b17acdaee6fd897dcb502fbfbf010ea23f5a4c331",
+            "candidate_target_sha256": "92a3775b09ac2bf67755fe5b17acdaee6fd897dcb502fbfbf010ea23f5a4c331"
+          },
+          {
+            "entry_index": 78,
+            "uid": "zhcn:6458854941856c2172cb3755",
+            "json_path": [
+              "48",
+              "900011"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2bce4f234c08ec9b9464f3b72e09ae2be7fd51e13297555ebc468088858cbc2b",
+            "source_text": "在比赛终盘身处前方并完成超越时\\n能稍微向前突进\\n并且极少量提升加速度",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước và vượt xong ở chặng cuối Cuộc đua\\ncó thể hơi lao vọt lên\\nvà gia tốc tăng cực ít",
+            "candidate_target": "Khi ở phía trước và vượt đối thủ vào chặng cuối cuộc đua,\\nlao nhẹ về phía trước\\nvà gia tốc tăng cực nhẹ",
+            "reason": "完成超越 = successfully pass opponent, natural wording not vượt xong; slight surge plus extremely small acceleration.",
+            "original_target_sha256": "48776044eba4ffc750d2cc4b80cda5e0433a13c4afb73efeabfc9813ee61acb8",
+            "candidate_target_sha256": "964a82a0b427e4f2f11c76d777d9d5a1de22015e0b8eee1ee2e9f2e0b2f09713"
+          },
+          {
+            "entry_index": 79,
+            "uid": "zhcn:4886ca15a7953ce4d74c2108",
+            "json_path": [
+              "48",
+              "900021"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fa0ad3b2fb24a92d54b84edb673c6e96ef421bfc391a9e694d04352658da7fef",
+            "source_text": "在比赛中后半段位于第一并拉开差距时\\n提升速度",
+            "decision": "revise",
+            "original_target": "Ở nửa giữa-sau Cuộc đua, khi đứng đầu và nới rộng cách biệt\\nSpeed tăng",
+            "candidate_target": "Nếu ở hạng nhất và tạo khoảng cách vào khoảng giữa đến nửa sau cuộc đua,\\nSpeed tăng",
+            "reason": "Clarify mid-to-later portion, rank first and opening gap condition; avoid ambiguous 'nửa giữa-sau'.",
+            "original_target_sha256": "f06452afb692b7b5af4189ae942fcb107637830c948774409b3c912d3fca8516",
+            "candidate_target_sha256": "0496dba8a187cb3e81672c0404eb923bf6571659944a7d2c0f355e8c107790f0"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00944-s00.json",
+      "local_file_sha256": "18c24c8eac61575ad442e74d7c781855fd17f8c7f5555ed04602d3989c20af22",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00944-s00",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "3ca9318cf73676369d420fdd437ae223ce72fc05",
+        "external_result_blob_sha": "1a181d86a1e10baaabb9f4662d47244453eb37f5",
+        "external_completion_blob_sha": "460b2e14cbde5f2171e500d7dc8cc08edc40a3f3",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00944-s00",
+          "batch": 944,
+          "shard": 0,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00944-s00.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:17:00.808574Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:41:44.419Z",
+        "raw_qa": {
+          "chunk_id": "124fad",
+          "wall_time_seconds": 0.297900236,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00944-s00: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "f01e21",
+          "wall_time_seconds": 0.363487402,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00944-s00: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 0,
+            "uid": "zhcn:dd0b324bfbfed214404c7ffa",
+            "json_path": [
+              "48",
+              "900841"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e29ae9b690cedf425e5f33a89882aebf727c5cd31269ab3f4ccebad6b4f0c12c",
+            "source_text": "比赛终盘位于后方时,在最终直线处\\n稍微向前突进",
+            "decision": "revise",
+            "original_target": "Khi ở phía sau tại chặng cuối cuộc đua,\\ntrên đoạn thẳng cuối lao lên nhẹ",
+            "candidate_target": "Nếu ở phía sau vào chặng cuối cuộc đua, trên đoạn thẳng cuối,\\nlao nhẹ về phía trước",
+            "reason": "Clear slight forward surge at final straight after rear-position late phase; natural fluent word order.",
+            "original_target_sha256": "9110cced9ae490eab6a59ff810845558c3dfece7b71d237b5a267bd757593697",
+            "candidate_target_sha256": "10101d838807065f74cc72dabf6f87c1c9f033921185656e182200fa570cf3c9"
+          },
+          {
+            "entry_index": 1,
+            "uid": "zhcn:829124695f50ecb2530b7f44",
+            "json_path": [
+              "48",
+              "900851"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c09901fff9dac45f9fd6c8cec750f3cfc4ee2ab224a79793e62ec24da7e3d656",
+            "source_text": "冷静地进行比赛,突入终盘时位于后方附近时\\n稍微向前突进,并略微威慑从领头开始\\n至多4名赛马娘",
+            "decision": "revise",
+            "original_target": "Bình tĩnh thi đấu, khi cuộc đua vào chặng cuối đang ở gần cuối đoàn\\nthì lao lên nhẹ, đồng thời uy hiếp nhẹ\\ntối đa 4 Mã Nương tính từ vị trí dẫn đầu",
+            "candidate_target": "Nếu giữ bình tĩnh trong cuộc đua và ở gần phía sau khi vào chặng cuối,\\nlao nhẹ về phía trước và uy hiếp rất nhẹ từ vị trí dẫn đầu\\nđến tối đa 4 Mã Nương",
+            "reason": "Distinct very slight intimidation magnitude and exact at most 4 leaders, calm race and rear phase conditions.",
+            "original_target_sha256": "2ae86549b37fcb4dccf853016a502e4e5f2b696a515d0fb072b843d386631a29",
+            "candidate_target_sha256": "a96ba1032944d7a2729ec79d883c4adc5a1400be40c257547e253eab58a8933d"
+          },
+          {
+            "entry_index": 2,
+            "uid": "zhcn:23a60b84b208cded7a609b42",
+            "json_path": [
+              "48",
+              "900861"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b1b90efc70a69afe2a6e776ca8d5633d57f9996b987c59abf4b06d7b3005ddf4",
+            "source_text": "剩余1000m时若位于前方\\n则稍微加快速度",
+            "decision": "revise",
+            "original_target": "Nếu ở phía trước khi còn 1000m\\nthì tăng tốc nhẹ",
+            "candidate_target": "Nếu ở phía trước khi còn 1000m,\\nSpeed tăng nhẹ",
+            "reason": "Use canonical Speed, exact 1000m, not ambiguous acceleration/tăng tốc.",
+            "original_target_sha256": "523d7bf426ecf5d98df05587a1a35fcad91b3fdaa2f4a5f394651797d4d56e09",
+            "candidate_target_sha256": "558083e9e0099ea0a0dc31a56715b804533a5190fb997659251e2b8815f00d1b"
+          },
+          {
+            "entry_index": 3,
+            "uid": "zhcn:12dd5bd4a4a813a8b8e59315",
+            "json_path": [
+              "48",
+              "900871"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e0c383d412b4a66b0f43119d87fa586e7b87d4626bacadcb7cb93b06ebaba1af",
+            "source_text": "剩余400米\\n位于前方并被后方马娘紧追时\\n略微容易突围",
+            "decision": "revise",
+            "original_target": "Còn 400m,\\nkhi ở phía trước và bị Mã Nương phía sau bám sát,\\nsẽ dễ bứt phá hơn đôi chút",
+            "candidate_target": "Khi còn 400 mét,\\nnếu ở phía trước và bị Mã Nương phía sau bám sát,\\ndễ bứt phá hơn một chút",
+            "reason": "Preserve exact source 400米 numeric-unit representation as 400 mét; retain breakaway and rear pressure.",
+            "original_target_sha256": "06083eafcc4db254e0606d1dcc6a8fd4969cbe14dda7f32e05b19e446a252b67",
+            "candidate_target_sha256": "71c9fd293412fcd419aa47021967706f6d23b62de56a54781d2ca778498382d2"
+          },
+          {
+            "entry_index": 4,
+            "uid": "zhcn:aca63c49f8e88ce7f83aa97f",
+            "json_path": [
+              "48",
+              "900881"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0fe638dc15ce4915247fbf7cd4e21614f5314d60af23973cde809b62b0ec8013",
+            "source_text": "最终弯道位于队伍中间时\\n比赛剩余400m后速度稍微提升\\n若是中距离赛在中盘有过赶超\\n则速度少量提升",
+            "decision": "revise",
+            "original_target": "Khi ở giữa đoàn tại khúc cua cuối,\\nsau mốc còn 400m Speed tăng nhẹ;\\nnếu là cuộc đua Medium và đã vượt lên ở giữa chặng,\\nSpeed tăng một chút",
+            "candidate_target": "Nếu ở nhóm giữa tại khúc cua cuối,\\nSpeed tăng nhẹ khi cuộc đua còn không quá 400m;\\nnếu là cuộc đua Medium và từng vượt đối thủ vào chặng giữa,\\nSpeed tăng một ít",
+            "reason": "Maintain literal distinction 稍微 vs 少量 and no invented additive mechanic; exact ≤400m, Medium and prior midrace pass.",
+            "original_target_sha256": "453369098f97a6226a030d9af7956c70bccb0a0d1f70d33e74b4e0187899b977",
+            "candidate_target_sha256": "32045aba8d478fee4640f96a04bfd4cfafc0ced4da91150121f4099f698b7e73"
+          },
+          {
+            "entry_index": 5,
+            "uid": "zhcn:553a6a79f9d163a3e81a11ce",
+            "json_path": [
+              "48",
+              "900891"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "53ec715ad3805624938c975a576c1ba9e9272d302f791607e081464ea3b74ec0",
+            "source_text": "在比赛中段左右若位于前方\\n则速度稍微提升,并回复极少量体力\\n如果比赛距离在2400m及以上\\n回复量增加",
+            "decision": "revise",
+            "original_target": "Khoảng giữa cuộc đua, nếu ở phía trước\\nthì Speed tăng nhẹ và hồi phục rất ít Stamina;\\nnếu cự ly đua từ 2400m trở lên,\\nlượng hồi phục tăng",
+            "candidate_target": "Nếu ở phía trước quanh điểm giữa cuộc đua,\\nSpeed tăng nhẹ và hồi cực ít Stamina;\\nnếu cự ly cuộc đua từ 2400m trở lên,\\nlượng hồi tăng",
+            "reason": "Preserve minute Stamina recovery and exact 2400m threshold; clearer halfway point.",
+            "original_target_sha256": "767d8e180f3b600adc4aace57e48c28b7df6bc9dd81f2343f4324a5261c8fb36",
+            "candidate_target_sha256": "210d6bb32c94e7d9fca76659a8018e1999dce59cbe916d44294e20c8c46c5a0f"
+          },
+          {
+            "entry_index": 6,
+            "uid": "zhcn:99d8f76053410ed9581a04cc",
+            "json_path": [
+              "48",
+              "900901"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "639fc3738e286d864f5fd6af8297b2698e75bc6546745e8f7f38849bf576734a",
+            "source_text": "比赛前半段的弯道位于前方时,短时间内\\n速度稍微提升,若是英里或中距离比赛\\n则在之后终盘的最终直线被后方逼近时\\n较短时间内极小幅向前突进＜草地＞",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước tại khúc cua nửa đầu cuộc đua,\\nSpeed tăng nhẹ trong thời gian ngắn; nếu là cuộc đua Mile hoặc Medium,\\nvề sau khi bị áp sát từ phía sau trên đoạn thẳng cuối,\\nsẽ lao lên rất nhẹ trong khoảng ngắn＜Turf＞",
+            "candidate_target": "Nếu ở phía trước trên khúc cua trong nửa đầu cuộc đua,\\nSpeed tăng nhẹ trong thời gian ngắn; nếu là cuộc đua Mile hoặc Medium,\\nsau đó khi bị áp sát từ phía sau trên đoạn thẳng cuối ở chặng cuối,\\nlao cực nhẹ về phía trước trong thời gian khá ngắn＜Turf＞",
+            "reason": "Restore explicit final straight of late phase and extremely small brief forward surge, exact Mile/Medium/Turf.",
+            "original_target_sha256": "e747add3b8c1bbe9ce1eb36a1ea7d2ccae73a2a9518f8826ac948ea82913cb3d",
+            "candidate_target_sha256": "7432ab532c6f5babc72a784edf6ca49ad41acd4f81c6b7c5ecb967ac551a8ad5"
+          },
+          {
+            "entry_index": 7,
+            "uid": "zhcn:395ab05c1db3fc659486e147",
+            "json_path": [
+              "48",
+              "900911"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5bfbe5c93f15370d58d67b9fcd56525279ed18605ae1cfb87a87720f66302503",
+            "source_text": "进入终盘最终直线时若位于队伍中间\\n则剩余300m之后速度略微提升\\n如果能冷静地进行比赛\\n则速度少量提升",
+            "decision": "revise",
+            "original_target": "Nếu ở giữa đoàn khi vào đoạn thẳng cuối của chặng cuối\\nthì sau mốc còn 300m Speed tăng nhẹ;\\nnếu đã thi đấu bình tĩnh trong cuộc đua\\nthì Speed tăng một chút",
+            "candidate_target": "Nếu ở nhóm giữa khi vào đoạn thẳng cuối ở chặng cuối,\\nSpeed tăng rất nhẹ khi còn không quá 300m;\\nnếu có thể giữ bình tĩnh trong cuộc đua,\\nSpeed tăng nhẹ",
+            "reason": "Distinguish very slight vs small Speed increase, preserve ≤300m and calm-running condition.",
+            "original_target_sha256": "188990447ad7e8184162bba9c325005146dfae52ff7a94623a80964cfdea1f03",
+            "candidate_target_sha256": "b3539c8dfe973aecbc04e758e7e8156e26c55000c4c9cd01cc7843d2c802c53d"
+          },
+          {
+            "entry_index": 8,
+            "uid": "zhcn:7b0c459c3377f51012980ca3",
+            "json_path": [
+              "48",
+              "900921"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "30329228a8a089d6a16b8aef0e497af22b61c25527e75fd59bb08f8251f4529e",
+            "source_text": "在比赛中段附近处于优势位置时\\n速度会小幅提升",
+            "decision": "keep",
+            "original_target": "Khi ở vị trí lợi thế quanh đoạn giữa cuộc đua,\\nSpeed tăng nhẹ",
+            "candidate_target": "Khi ở vị trí lợi thế quanh đoạn giữa cuộc đua,\\nSpeed tăng nhẹ",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "ba1cd848e78aee63c8c3a5804fbd6c7a1166affb11da1f45dad488ae0ba2bd1a",
+            "candidate_target_sha256": "ba1cd848e78aee63c8c3a5804fbd6c7a1166affb11da1f45dad488ae0ba2bd1a"
+          },
+          {
+            "entry_index": 9,
+            "uid": "zhcn:439b412ae2a28cf4898a541d",
+            "json_path": [
+              "48",
+              "900931"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1baf9615539b1dfeee0d04677767df766b2c7b181a2477aa28cc3097cad13fd2",
+            "source_text": "终盘初段的某处位于前方时\\n略微向前突进,若是短距离或英里比赛\\n则提升技能效果",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước tại một điểm đầu chặng cuối,\\nlao lên nhẹ; nếu là cuộc đua Sprint hoặc Mile\\nthì hiệu quả Skill tăng",
+            "candidate_target": "Nếu ở phía trước tại một vị trí ở đầu chặng cuối,\\nlao rất nhẹ về phía trước; nếu là cuộc đua Sprint hoặc Mile,\\nhiệu quả Skill tăng",
+            "reason": "Very slight forward surge, exact early-final point and Sprint/Mile effect.",
+            "original_target_sha256": "10f7813429266d4a63385febcadc6d8b9bfa97073afacc3fec4264fed4119eb2",
+            "candidate_target_sha256": "d7325e876d71467e9b7f663f2169b31f4e0834c9f13691e4c63a2f4ab9336b68"
+          },
+          {
+            "entry_index": 10,
+            "uid": "zhcn:276182deee1e70ef3e69dbc4",
+            "json_path": [
+              "48",
+              "900941"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "25e089e34d1350404abb6a51625d5c457a6b8a94123befa2d9d7bfd234aff7f7",
+            "source_text": "在比赛进行一半时位置处于中间梯队\\n则速度稍微提升,若是中距离比赛\\n则速度少量提升",
+            "decision": "revise",
+            "original_target": "Khi ở nhóm giữa lúc cuộc đua đi được một nửa,\\nSpeed tăng nhẹ; nếu là cuộc đua Medium\\nthì Speed tăng một chút",
+            "candidate_target": "Nếu ở nhóm giữa khi cuộc đua đi được một nửa,\\nSpeed tăng nhẹ; nếu là cuộc đua Medium,\\nSpeed tăng một ít",
+            "reason": "Keep source conditional tier change without falsely adding a second effect; exact halfway and Medium.",
+            "original_target_sha256": "c43aca694ff8055a2eae3dc2c0ca37bcd6f55928094f077b841aa024e6187f42",
+            "candidate_target_sha256": "f8af9f6bafa10d9350e7819e39381e7b29e80ea74b8a79c94581f5021883183d"
+          },
+          {
+            "entry_index": 11,
+            "uid": "zhcn:51c1c13371a7a6410a820957",
+            "json_path": [
+              "48",
+              "900951"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9e5b2e89914d98406aa037fc230c0acace3496848de2299c29ba9e821570433c",
+            "source_text": "比赛进入终盘时若位于前方\\n会极小幅向前冲出，在短距离比赛中\\n则会持续极小幅向前冲出\\n直到抵达终点＜作战·先行＞",
+            "decision": "revise",
+            "original_target": "Nếu ở phía trước khi cuộc đua vào chặng cuối\\nsẽ lao vọt lên rất nhẹ; trong cuộc đua Sprint\\nthì liên tục lao vọt lên rất nhẹ\\ncho đến khi về đích＜Style・Pace Chaser＞",
+            "candidate_target": "Nếu ở phía trước khi cuộc đua vào chặng cuối,\\nlao cực nhẹ về phía trước; trong cuộc đua Sprint,\\nlao cực nhẹ liên tục về phía trước\\ncho đến khi cán đích＜Style·Pace Chaser＞",
+            "reason": "Restore exact typed source delimiter ·, unambiguous extremely slight continuous Sprint effect until finish; no extra vọt intensity.",
+            "original_target_sha256": "1e1d5291ae5dee3a172fe7f78e9060c4293e1d7a263724ee95c55c76a9325c34",
+            "candidate_target_sha256": "627dd96c32d73d96539fed48c76162b2e5501b39ff1f08d2d2747e74f0c52f6f"
+          },
+          {
+            "entry_index": 12,
+            "uid": "zhcn:b811bc662947c1b03940ba8e",
+            "json_path": [
+              "48",
+              "900961"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9d83e26bb6921eaf9c50dd1bf8db71d537d75fbfd38a7fa9e68b20f8f62759da",
+            "source_text": "在比赛后半段的第3弯道位于队伍中间\\n则短时间内速度稍微提升\\n之后在终盘的最终直线准备超越时\\n速度极小幅提升",
+            "decision": "revise",
+            "original_target": "Nếu ở giữa đoàn tại khúc cua thứ 3 nửa sau cuộc đua\\nthì Speed tăng nhẹ trong thời gian ngắn;\\nsau đó khi chuẩn bị vượt trên đoạn thẳng cuối,\\nSpeed tăng rất nhẹ",
+            "candidate_target": "Nếu ở nhóm giữa tại khúc cua thứ 3 trong nửa sau cuộc đua,\\nSpeed tăng nhẹ trong thời gian ngắn;\\nsau đó khi chuẩn bị vượt đối thủ trên đoạn thẳng cuối ở chặng cuối,\\nSpeed tăng cực nhẹ",
+            "reason": "Preserve second activation at final straight of late phase and extremely small Speed effect from 极小幅.",
+            "original_target_sha256": "5f68ce848334ff3164b2712cefdf89d12c842e3e7600e6bbe099635f1d5805d0",
+            "candidate_target_sha256": "5fb71f488bfce8240e54c93cd11cdaa430d917d5f48fbed476d59f922432f3d1"
+          },
+          {
+            "entry_index": 13,
+            "uid": "zhcn:6ae53bf64029dbd4155132ca",
+            "json_path": [
+              "48",
+              "900971"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d42cdc8f6f02c0722a290f9188a98981cd489fd5a360309b199b9d1a7426ae95",
+            "source_text": "剩余300m的位置处在中游位置时\\n速度少量提升",
+            "decision": "keep",
+            "original_target": "Khi ở nhóm giữa tại vị trí còn 300m,\\nSpeed tăng một chút",
+            "candidate_target": "Khi ở nhóm giữa tại vị trí còn 300m,\\nSpeed tăng một chút",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "83b36300ad9bd5b8db69a40afa94c7e019c14380149447f141e7640383d838ac",
+            "candidate_target_sha256": "83b36300ad9bd5b8db69a40afa94c7e019c14380149447f141e7640383d838ac"
+          },
+          {
+            "entry_index": 14,
+            "uid": "zhcn:47f25f11164471554829c0f9",
+            "json_path": [
+              "48",
+              "900981"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d12ca5bca2d0a8b081434481f5fedc0aeae6d28ab432226f2bf5314ca1a8012d",
+            "source_text": "在临近终盘的某处\\n微量提升速度",
+            "decision": "revise",
+            "original_target": "Tại một điểm gần chặng cuối,\\nSpeed tăng rất nhẹ",
+            "candidate_target": "Tại một vị trí khi chặng cuối sắp tới,\\nSpeed tăng cực nhẹ",
+            "reason": "微量 is extremely small effect, precise approaching late phase.",
+            "original_target_sha256": "41157f14caa550256cff18ea950b6634ff464ec039cd3838410b8a10456591f2",
+            "candidate_target_sha256": "487d5a73eb1eea0d73f1315671161a18e161f48ebdbbbe3b87c7c86319844774"
+          },
+          {
+            "entry_index": 15,
+            "uid": "zhcn:c24d79a6633c540dfe477f58",
+            "json_path": [
+              "48",
+              "900991"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9c20562bb6d876c97c0922914ce9269e2c20d0a762a8fd5e0396e8db7d63920b",
+            "source_text": "沙土比赛时在中盘的弯道上竞争过后\\n在最后冲刺时处于好位置\\n加速度会微量上升",
+            "decision": "revise",
+            "original_target": "Trong cuộc đua Dirt, sau khi tranh giành ở khúc cua giữa chặng,\\nnếu ở vị trí tốt lúc nước rút cuối,\\ngia tốc tăng rất nhẹ",
+            "candidate_target": "Nếu từng tranh vị trí ở khúc cua vào chặng giữa của cuộc đua Dirt,\\nvà ở vị trí thuận lợi khi nước rút cuối,\\ngia tốc tăng cực nhẹ",
+            "reason": "Clarify midrace corner competition and extremely slight acceleration at last spurt in Dirt.",
+            "original_target_sha256": "642807877890b5749781ccc4830cfa52ddb43edcf21fff915f39930c9d1f3e9a",
+            "candidate_target_sha256": "7edd90dd2fb122ed220ee1911c1878a0021d0153b4914db3b127d88d85cc995e"
+          },
+          {
+            "entry_index": 16,
+            "uid": "zhcn:b676420027f407368623d8a6",
+            "json_path": [
+              "48",
+              "901001"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "42662462baf660bb509c11d0ff9f469207acb1d7a8a77e5d8ec357e16ffed574",
+            "source_text": "剩余300m时位于前方,则速度微量提升\\n若在沙土比赛中与领头赛马娘距离较近时\\n再略微向前突进",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước lúc còn 300m, Speed tăng rất nhẹ;\\nnếu trong cuộc đua Dirt đang ở gần Mã Nương dẫn đầu\\nthì còn lao lên nhẹ",
+            "candidate_target": "Nếu ở phía trước khi còn 300m, Speed tăng cực nhẹ;\\nnếu ở gần Mã Nương dẫn đầu trong cuộc đua Dirt,\\nlao rất nhẹ thêm về phía trước",
+            "reason": "Distinguish 微量 Speed, 略微 additional forward surge, exact 300m and near-leader Dirt.",
+            "original_target_sha256": "06aa881a3cd7c637b6ecd8ba5eb7f5eb32a42a9f8ee163159fdf186938a2ac22",
+            "candidate_target_sha256": "5c5d8902b0c4d510988f3590350719ba377f962db1547cc85ecfb751e68e55bf"
+          },
+          {
+            "entry_index": 17,
+            "uid": "zhcn:c4e8bcd61e3bd25806046cc8",
+            "json_path": [
+              "48",
+              "901021"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e69cde92d15b4a56474e83f2f78275c3f6dce3901c3cd9913dc1d5c5bf7a6004",
+            "source_text": "比赛前半段在队伍中间且前方或后方\\n长时间有赛马娘紧贴,则回复极少量体力\\n之后在比赛中段附近的直线处\\n短时间内速度少量提升",
+            "decision": "revise",
+            "original_target": "Nửa đầu cuộc đua ở giữa đoàn và phía trước hoặc phía sau\\ncó Mã Nương bám sát lâu thì hồi phục rất ít Stamina;\\nsau đó trên đoạn thẳng quanh giữa cuộc đua,\\nSpeed tăng một chút trong thời gian ngắn",
+            "candidate_target": "Nếu ở nhóm giữa trong nửa đầu cuộc đua và có Mã Nương\\nbám sát trước hoặc sau lâu, hồi cực ít Stamina;\\nsau đó trên đoạn thẳng quanh điểm giữa cuộc đua,\\nSpeed tăng nhẹ trong thời gian ngắn",
+            "reason": "Natural halfway straight and exact long closely-followed/contact condition, minute recovery and brief small Speed effect.",
+            "original_target_sha256": "80af787fff205e145ea82d934ff1eb4ff1e1b947f58a031cce24ff17dea78767",
+            "candidate_target_sha256": "9edc25feaaa3cee2bcbd05030347c742e86afa97836dfc25b18d5cc05c80d55b"
+          },
+          {
+            "entry_index": 18,
+            "uid": "zhcn:e5066e1e3b444bb879eb8a68",
+            "json_path": [
+              "48",
+              "901031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f5ebe9558ab75a334534f3cf92f1d8806ac6fe51ae4873689661228601a9b916",
+            "source_text": "比赛中盘位于前方竞争时\n持续一段时间略微提升速度\n此外若正在进行比拼，之后\n持续一段时间极微小向前突进",
+            "decision": "revise",
+            "original_target": "Khi tranh giành ở phía trước giữa cuộc đua,\nSpeed tăng nhẹ trong một khoảng thời gian;\nngoài ra nếu đang so kè, sau đó\nsẽ lao lên cực nhẹ trong một khoảng thời gian",
+            "candidate_target": "Nếu tranh vị trí ở phía trước vào chặng giữa cuộc đua,\nSpeed tăng rất nhẹ liên tục trong một khoảng thời gian;\nngoài ra, nếu đang đua giằng co, sau đó\nlao cực nhẹ về phía trước trong một khoảng thời gian",
+            "reason": "Precise midrace phase, sustained very slight Speed followed by extremely slight forward effect if competing.",
+            "original_target_sha256": "af6ae68f3d59ce8f3deb146fa4f15e42dd86f2c0dfe4919d07ae0775e8e28e00",
+            "candidate_target_sha256": "9a40693acb35a735a564ebe0d837b2554b91a91f5c55b941a14192b2b3e4fb85"
+          },
+          {
+            "entry_index": 19,
+            "uid": "zhcn:9dbb570d77c0d6455b7f861f",
+            "json_path": [
+              "48",
+              "901041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "26d3d3ba0a692dc0c32bd76b6249cc428f2189bbac341e3437e429d68fdf2ea4",
+            "source_text": "第三弯道位于领头时,速度微量提升\\n并回复微量体力,若是东京竞马场\\n中距离比赛则增加技能持续时间",
+            "decision": "revise",
+            "original_target": "Khi dẫn đầu tại khúc cua thứ ba, Speed tăng rất nhẹ\\nvà hồi phục rất ít Stamina; nếu là cuộc đua Medium\\ntại Trường đua Tokyo thì thời gian hiệu lực Skill tăng",
+            "candidate_target": "Nếu dẫn đầu tại khúc cua thứ ba, Speed tăng cực nhẹ\\nvà hồi cực ít Stamina; nếu là cuộc đua Medium\\ntại trường đua Tokyo, thời gian hiệu lực Skill tăng",
+            "reason": "Distinguish 微量 Speed and minute Stamina recovery; Tokyo Medium duration increase exact.",
+            "original_target_sha256": "73094309059be6aa7c94500b261a2e5a2bfd3a4744a95b8d5dc8d3c50ad3c96f",
+            "candidate_target_sha256": "c1957cbc62b65981cc6b020ef3be998bfa38aa8539b88f6970bba350418dfb9a"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00944-s01.json",
+      "local_file_sha256": "ff9d60031e089852c45def5c10eecf421aeb804b34433b62e9618368bed447fc",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00944-s01",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "744070f888c6c7eefaa6744cad554e8241d3441d",
+        "external_result_blob_sha": "09c7f0a78443660f54fbb097062fca493cbcbe1d",
+        "external_completion_blob_sha": "bbfa5815bf4552a313207fa8755ef72b208d608d",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00944-s01",
+          "batch": 944,
+          "shard": 1,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00944-s01.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:17:00.919014Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:45:06.282Z",
+        "raw_qa": {
+          "chunk_id": "d8eacd",
+          "wall_time_seconds": 0.352355618,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00944-s01: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "389ecb",
+          "wall_time_seconds": 0.329144162,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00944-s01: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 20,
+            "uid": "zhcn:40fa6ffe92ebfe3c73768457",
+            "json_path": [
+              "48",
+              "901051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e67c681835c4dfe3c5f23b1569c6019790708136fd28b5ef004a2ea2b0a99432",
+            "source_text": "在比赛中段左右处在中间集团\\n速度稍微提升,若是中距离比赛,且至此为止\\n发动过7次技能,则速度会稍稍提高",
+            "decision": "revise",
+            "original_target": "Khi ở nhóm giữa khoảng giữa cuộc đua,\\nSpeed tăng nhẹ; nếu là cuộc đua Medium và đến lúc đó\\nđã kích hoạt 7 lần Skill thì Speed tăng hơi cao hơn",
+            "candidate_target": "Nếu ở nhóm giữa quanh điểm giữa cuộc đua,\\nSpeed tăng nhẹ; nếu là cuộc đua Medium, và đến lúc đó\\nđã kích hoạt Skill 7 lần, Speed tăng nhẹ hơn nữa",
+            "reason": "Natural midpoint positioning, 7 Skill activations exactly with Medium condition; preserve slight bonus tier.",
+            "original_target_sha256": "12e43a73991a25d5a3628a492fabe7cc8bfb8ceda3f4ac84479ca3a1ed513717",
+            "candidate_target_sha256": "01cc8d1c79e1139d7d77fdcaeb80efd4daf29bff1d252781f3654a3f6e00d5b0"
+          },
+          {
+            "entry_index": 21,
+            "uid": "zhcn:3050e016da05a6f6c0e9ae0b",
+            "json_path": [
+              "48",
+              "901061"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c296fca3a5018155026bf6c6dd12ad5df411d9a6781a4ce3097023a7ee818423",
+            "source_text": "最终弯道后半部分位于队伍中间时\\n速度持续微量提升,且在长距离比赛\\n低人气的情况下,速度持续少量提升",
+            "decision": "revise",
+            "original_target": "Khi ở giữa đoàn tại nửa sau khúc cua cuối,\\nSpeed liên tục tăng rất nhẹ; và trong cuộc đua Long\\nnếu hạng yêu thích thấp thì Speed liên tục tăng một chút",
+            "candidate_target": "Nếu ở nhóm giữa tại nửa sau khúc cua cuối,\\nSpeed tăng cực nhẹ liên tục; trong cuộc đua Long\\nnếu mức độ được yêu thích thấp, Speed tăng nhẹ liên tục",
+            "reason": "Precise sustained minute Speed and low popularity condition, retain Long scaling.",
+            "original_target_sha256": "18b91e496dfe9a81e56e9dad0ce4182228e6510e7e195198cfa2efeba2d0bd27",
+            "candidate_target_sha256": "477dee8596756776beb111966d1c86f46bb77e09efc04c099e1ecd7a74315984"
+          },
+          {
+            "entry_index": 22,
+            "uid": "zhcn:e0240d89bbafb51a7a1a5eca",
+            "json_path": [
+              "48",
+              "901071"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "12c2fafe1a64ef7008a340fba28195d64ba98cf329c44723c4c5f594afd3d4bd",
+            "source_text": "在终盘的最终直线位于领头时\\n速度略微提升",
+            "decision": "revise",
+            "original_target": "Khi dẫn đầu trên đoạn thẳng cuối của chặng cuối,\\nSpeed tăng nhẹ",
+            "candidate_target": "Nếu dẫn đầu trên đoạn thẳng cuối ở chặng cuối,\\nSpeed tăng rất nhẹ",
+            "reason": "略微 = very slight, retain leading final straight.",
+            "original_target_sha256": "9c33b00444f5e5aef21c2552ef554a9be847087408bcbaf9d8eab2e3f3fbf7eb",
+            "candidate_target_sha256": "c637c3f691e7f73bbedbfe4a61c6cf8d8c61e96f208dfcbb07ca5f7bbdff506e"
+          },
+          {
+            "entry_index": 23,
+            "uid": "zhcn:bd889238b4b3b4992610258a",
+            "json_path": [
+              "48",
+              "901081"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "54e53787eb005a571a3c0e97d583a22cd6546c01e664ce2b78395c69aceafc65",
+            "source_text": "比赛中段位于后方时速度稍微提升\\n之后在终盘的最终弯道处\\n准备超越时\\n短时间内极小幅向前突进",
+            "decision": "revise",
+            "original_target": "Khi ở phía sau giữa cuộc đua, Speed tăng nhẹ;\\nsau đó tại khúc cua cuối của chặng cuối,\\nkhi chuẩn bị vượt lên,\\nsẽ lao lên rất nhẹ trong thời gian ngắn",
+            "candidate_target": "Nếu ở phía sau quanh điểm giữa cuộc đua, Speed tăng nhẹ;\\nsau đó trên khúc cua cuối ở chặng cuối,\\nkhi chuẩn bị vượt đối thủ,\\nlao cực nhẹ về phía trước trong thời gian ngắn",
+            "reason": "Exact halfway point, final corner before pass, extremely slight brief forward surge.",
+            "original_target_sha256": "e4d7e0f35dcbd5735738f5f0635314d2cf81724beafb547e06b764ef65b716f8",
+            "candidate_target_sha256": "ee12c517ba2b87c62c4b61e210938f0838cd666bc38ff94af9dd8189f994f9f5"
+          },
+          {
+            "entry_index": 24,
+            "uid": "zhcn:14999d089eca5bc76e249655",
+            "json_path": [
+              "48",
+              "901091"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "aea879c2609869699c14af09cdca8beeacf6914dda7379f1ef51706f4a295a52",
+            "source_text": "在比赛前半段的弯道若位于队伍中间\\n则略微提升速度,若是短距离或英里比赛\\n则变为略微持续提升速度",
+            "decision": "revise",
+            "original_target": "Nếu ở giữa đoàn tại khúc cua nửa đầu cuộc đua\\nthì Speed tăng nhẹ; nếu là cuộc đua Sprint hoặc Mile\\nthì chuyển thành Speed tăng nhẹ liên tục",
+            "candidate_target": "Nếu ở nhóm giữa trên khúc cua ở nửa đầu cuộc đua,\\nSpeed tăng rất nhẹ; nếu là cuộc đua Sprint hoặc Mile,\\nSpeed tăng rất nhẹ liên tục",
+            "reason": "Distinguish 略微 very slight Speed and sustained effect for Sprint or Mile; no magnitude change.",
+            "original_target_sha256": "c54ae945afda60bb727d50b0237ee092c9cd043f284a66884147bd0eb8f04f3f",
+            "candidate_target_sha256": "36d68f50c3d02f6ab507c38d9ccc7ddcc5cb4f69192602d12d621a905e8f2744"
+          },
+          {
+            "entry_index": 25,
+            "uid": "zhcn:1675a8df4ccebef393436a1f",
+            "json_path": [
+              "48",
+              "901101"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "986da772d70807aed67f11a2382d6e8abe1fc1f82e2df8467f9705614eb297d1",
+            "source_text": "比赛剩余800m自身位于队伍中间\\n则短时间内极小幅向前突进并提升极微加速度\\n若是根干距离的比赛且自身位于后方\\n则额外提供极少加速度",
+            "decision": "revise",
+            "original_target": "Khi còn 800m mà bản thân ở giữa đoàn,\\nlao lên rất nhẹ trong thời gian ngắn và gia tốc tăng cực nhẹ;\\nnếu là cuộc đua cự ly chuẩn và bản thân ở phía sau\\nthì được thêm rất ít gia tốc",
+            "candidate_target": "Nếu bản thân ở nhóm giữa khi cuộc đua còn 800m,\\nlao cực nhẹ về phía trước trong thời gian ngắn và gia tốc tăng cực nhẹ;\\nnếu là cuộc đua cự ly tiêu chuẩn và bản thân ở phía sau,\\ngia tốc tăng thêm cực nhẹ",
+            "reason": "Preserve exact 800m, extremely small forward and acceleration effects; standardized cự ly tiêu chuẩn.",
+            "original_target_sha256": "d0761abaac3115ee4c000b0f1ac19758e0214e7beba3ca57999f19347de96a25",
+            "candidate_target_sha256": "5cc7859c0cc24f1336c9773639988dc0a0b1c27220202d578413378399164448"
+          },
+          {
+            "entry_index": 26,
+            "uid": "zhcn:b42ab85a2f87e75111df5046",
+            "json_path": [
+              "48",
+              "901111"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ade072b97753874656a289550f27a5c3b77758040550b6ebcc1e436fa09f95ea",
+            "source_text": "比赛中段附近位于队伍中间时\\n微量持续性提升速度,若当前位于上坡则提高效果量",
+            "decision": "revise",
+            "original_target": "Khi ở giữa đoàn quanh đoạn giữa cuộc đua,\\nSpeed liên tục tăng rất nhẹ; nếu đang lên dốc thì hiệu quả tăng",
+            "candidate_target": "Nếu ở nhóm giữa quanh điểm giữa cuộc đua,\\nSpeed tăng cực nhẹ liên tục; nếu đang lên dốc, hiệu quả tăng",
+            "reason": "微量 minute continuous effect, midpoint and uphill scaling precise.",
+            "original_target_sha256": "932d5cc917888c363c8de32f84318a6077124dd2187dda99128563843e2df1b5",
+            "candidate_target_sha256": "5d74c9f259d0082cb4f46d9ce21320994f5e79f2d2dd4b26ac94b1dfdcd52d62"
+          },
+          {
+            "entry_index": 27,
+            "uid": "zhcn:a5254d03cb3d48e19ec413a8",
+            "json_path": [
+              "48",
+              "901121"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "104f834902f557642dbafe84dfe988b9e52204eff795b1676d83df04a3c5ac83",
+            "source_text": "当进入比赛最终冲刺阶段时\\n速度在短时间内微幅提升",
+            "decision": "revise",
+            "original_target": "Khi vào giai đoạn nước rút cuối của cuộc đua,\\nSpeed tăng nhẹ trong thời gian ngắn",
+            "candidate_target": "Khi bước vào nước rút cuối của cuộc đua,\\nSpeed tăng rất nhẹ trong thời gian ngắn",
+            "reason": "微幅 is very slight, not plain slight.",
+            "original_target_sha256": "3e866e1a68dc6426cad7dbe72de6ac109e27eac87dea91e58253eb116752a64d",
+            "candidate_target_sha256": "bbaf5556ede192a88ab7fc37988461706f32adcc295c05a834cbc0077f3320e3"
+          },
+          {
+            "entry_index": 28,
+            "uid": "zhcn:7c0598c2b09b667d11ab81d4",
+            "json_path": [
+              "48",
+              "901131"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "261bc5c3ffd2df34c770536de220a94c4f56fc6698dbe85adc34c46755397bc5",
+            "source_text": "比赛前半段的弯道若位于好位置\\n则速度稍微提升,若是2200m的比赛则速度持续稍微提升",
+            "decision": "keep",
+            "original_target": "Nếu ở vị trí tốt tại khúc cua nửa đầu cuộc đua\\nthì Speed tăng nhẹ; nếu là cuộc đua 2200m thì Speed tăng nhẹ liên tục",
+            "candidate_target": "Nếu ở vị trí tốt tại khúc cua nửa đầu cuộc đua\\nthì Speed tăng nhẹ; nếu là cuộc đua 2200m thì Speed tăng nhẹ liên tục",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "aa6426538fd53d56cb8fc15c83a8feb7910ae68939c33d78ec4b764a3b3b6ec2",
+            "candidate_target_sha256": "aa6426538fd53d56cb8fc15c83a8feb7910ae68939c33d78ec4b764a3b3b6ec2"
+          },
+          {
+            "entry_index": 29,
+            "uid": "zhcn:39ae65b7fbe81deed672f91b",
+            "json_path": [
+              "48",
+              "901141"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0a6620cd61424ad86137ab9ee1124d63494390aca126b667bc014ec7fe948e25",
+            "source_text": "比赛中间点位于队伍中部或更后方时\n少许向前突进",
+            "decision": "revise",
+            "original_target": "Khi ở giữa đoàn hoặc sau hơn tại điểm giữa cuộc đua,\nlao lên một chút",
+            "candidate_target": "Nếu ở nhóm giữa trở về sau tại điểm giữa cuộc đua,\nlao nhẹ về phía trước",
+            "reason": "Precise midpoint and middle-or-rear pack condition; natural slight surge.",
+            "original_target_sha256": "dbf29c0efa72ff4e14949f3dc2058110033916ab364d08ebfffe817c6dcb7f43",
+            "candidate_target_sha256": "84245bd95b90a863082d032adfe9a9f2e938e9e7d48d87f8e81479e91403487e"
+          },
+          {
+            "entry_index": 30,
+            "uid": "zhcn:430e5e24d716ccbb7425d54a",
+            "json_path": [
+              "48",
+              "901151"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a0863f964c33815c39163fcf91228aab00c5985ddd4cc00176e2ff1247f67a7d",
+            "source_text": "剩余1000m的位置向前持续极小幅突进＜作战・追赶＞",
+            "decision": "revise",
+            "original_target": "Tại vị trí còn 1000m, liên tục lao lên rất nhẹ＜Style・End Closer＞",
+            "candidate_target": "Khi còn 1000m, lao cực nhẹ liên tục về phía trước＜Style・End Closer＞",
+            "reason": "极小幅 extremely slight sustained forward effect, exact 1000m and End Closer.",
+            "original_target_sha256": "352a9f64dd6972b7188f045bbbe17581e57483784f31964e4ebd412f823210ea",
+            "candidate_target_sha256": "74f02abd7d525f510c514aa1773673252b26b16a67f8d73257ea7583b6fbeeb3"
+          },
+          {
+            "entry_index": 31,
+            "uid": "zhcn:ccc283deb1659c9f7491bb55",
+            "json_path": [
+              "48",
+              "901161"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a37f23341909446c19af9998a627a4ad1344b6d7feb097b42b22486de0ececa3",
+            "source_text": "在比赛前半段的弯道位于前方时\\n速度微量提升,之后在终盘的最终直线\\n位于队伍前方,则短时间内速度少量提升",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước tại khúc cua nửa đầu cuộc đua,\\nSpeed tăng rất nhẹ; sau đó trên đoạn thẳng cuối của chặng cuối,\\nnếu ở đầu đoàn thì Speed tăng một chút trong thời gian ngắn",
+            "candidate_target": "Nếu ở phía trước trên khúc cua ở nửa đầu cuộc đua,\\nSpeed tăng cực nhẹ; sau đó trên đoạn thẳng cuối ở chặng cuối,\\nnếu ở phía trước đoàn đua, Speed tăng nhẹ trong thời gian ngắn",
+            "reason": "Distinguish minute first Speed gain and brief modest final straight effect, precise front position.",
+            "original_target_sha256": "fe3f2905a4e1dfad6a836cbf40f5e6339b64f9410bd6e507ab985dd116cea778",
+            "candidate_target_sha256": "0b47e0220027f075e8430e041ec6a9836ecabe724fef292a9808ceae94fa8a28"
+          },
+          {
+            "entry_index": 32,
+            "uid": "zhcn:a13e1a6f39138f4d1108c45b",
+            "json_path": [
+              "48",
+              "901171"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "aa80a7dfeba2c1dbe7ff3d97dd26ef40a81f30f29731ebe45789cd67de012748",
+            "source_text": "若比赛中盘以及往后完成超越\\n进入终盘的最终直线时短时间内速度稍微提升\\n若作战为追赶且比赛中盘以及往后完成3次及以上超越\\n则变为短时间内速度提升",
+            "decision": "revise",
+            "original_target": "Nếu hoàn tất vượt đối thủ từ giữa cuộc đua trở đi,\\nkhi vào đoạn thẳng cuối Speed tăng nhẹ trong thời gian ngắn;\\nnếu Style là End Closer và đã vượt từ 3 lần trở lên từ giữa chặng\\nthì chuyển thành Speed tăng trong thời gian ngắn",
+            "candidate_target": "Nếu đã vượt đối thủ từ chặng giữa cuộc đua trở đi,\\nSpeed tăng nhẹ trong thời gian ngắn khi vào đoạn thẳng cuối ở chặng cuối;\\nnếu dùng Style End Closer và vượt đối thủ từ 3 lần trở lên từ chặng giữa cuộc đua trở đi,\\nSpeed tăng trong thời gian ngắn",
+            "reason": "Explicit late-phase final straight, exact ≥3 passes since midrace under End Closer; preserve replacement not additive.",
+            "original_target_sha256": "40078d05fd918b04be31d223b1783f68864e3051a7929ec37a5b3b8b4bf560b6",
+            "candidate_target_sha256": "ee830f30b84e83923ec901452a052898e52b3e33a681d0b9a975d628283f8300"
+          },
+          {
+            "entry_index": 33,
+            "uid": "zhcn:1ccba9494a90cca3649d6d7e",
+            "json_path": [
+              "48",
+              "901181"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d0d55cebf5195495b182fbe516cb7df4506afc10775ea95b334fd84c588f643c",
+            "source_text": "在比赛中段附近速度稍稍提升\\n在草地中距离比赛中\\n若技能发动时处于队伍中列或之后\\n则较长时间持续微弱提升速度",
+            "decision": "revise",
+            "original_target": "Quanh đoạn giữa cuộc đua Speed tăng hơi nhẹ;\\ntrong cuộc đua Turf Medium,\\nnếu khi Skill kích hoạt đang ở giữa đoàn hoặc sau hơn\\nthì Speed liên tục tăng nhẹ trong thời gian khá dài",
+            "candidate_target": "Speed tăng nhẹ đôi chút quanh điểm giữa cuộc đua;\\ntrong cuộc đua Turf Medium,\\nnếu ở nhóm giữa trở về sau khi kích hoạt Skill,\\nSpeed tăng rất nhẹ liên tục trong thời gian dài hơn",
+            "reason": "Precise midpoint and long-duration weak continuous Speed effect on Turf Medium.",
+            "original_target_sha256": "5b31815549456e190d5d59ac756819333ace2da783119e32d0821d731b697c8d",
+            "candidate_target_sha256": "2d57bf91cf807a590415d5ca8cca0f070f9e02c13d46edb684ee5f6f12eefd49"
+          },
+          {
+            "entry_index": 34,
+            "uid": "zhcn:efe4b776825ed467b90c71bb",
+            "json_path": [
+              "48",
+              "901191"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b80a340c4ed4b38eefed7440d871fda0487d6ff1981942419948727761033011",
+            "source_text": "冲进终盘时位于后方且距离终点尚远\\n则短时间内向前极小幅突进\\n如果是中山竞马场或阪神竞马场的中长距离比赛\\n则之后在直线上短时间内向前小幅突进",
+            "decision": "revise",
+            "original_target": "Khi lao vào chặng cuối ở phía sau và còn cách đích xa,\\nlao lên rất nhẹ trong thời gian ngắn;\\nnếu là cuộc đua Medium hoặc Long tại Trường đua Nakayama hay Hanshin\\nthì sau đó trên đoạn thẳng lao lên nhẹ trong thời gian ngắn",
+            "candidate_target": "Nếu ở phía sau và còn xa đích khi vào chặng cuối,\\nlao cực nhẹ về phía trước trong thời gian ngắn;\\nnếu là cuộc đua Medium hoặc Long tại trường đua Nakayama hay Hanshin,\\nsau đó lao nhẹ về phía trước trong thời gian ngắn trên đoạn thẳng",
+            "reason": "Distinguish extremely slight early-final surge, then small subsequent straight surge only exact track/distance.",
+            "original_target_sha256": "a5cdad38702c454fe5c336b24ca4dca9f6b1344b18945ece65e9db25f839b9d0",
+            "candidate_target_sha256": "0dffbdff8332a6f1488732b5fb4da694506c5f91dfe63afbef19dd47acd3f2f2"
+          },
+          {
+            "entry_index": 35,
+            "uid": "zhcn:cd808ecf73e5a047a696b141",
+            "json_path": [
+              "48",
+              "901201"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1597abb42f590f0ef8a992b6669f8a0557334bdc94879f0cb68590a92aefff83",
+            "source_text": "第4浪时若位于前方则短时间\\n稍微提升速度",
+            "decision": "revise",
+            "original_target": "Khi đến đợt sóng thứ 4, nếu ở phía trước\\nthì Speed tăng nhẹ trong thời gian ngắn",
+            "candidate_target": "Nếu ở phía trước tại furlong thứ 4, trong thời gian ngắn\\nSpeed tăng nhẹ",
+            "reason": "第4浪 is game source CN mistranslation of 4ハロン目, exact skill 901201 https://umamusu.wiki/Game%3ASkills/901201 confirms furlong==3 (zero-based fourth furlong), GameTora condition viewer https://gametora.com/umamusume/skill-condition-viewer?skill=100103111 explains ~600–800m. Not fourth ocean wave.",
+            "original_target_sha256": "98b538b8a88a693afcbf582161c3110c3c1e88fc35d5b4fd5efa85440fe14800",
+            "candidate_target_sha256": "fc3162fab96ec2705c4956f33797da1ec99a419085626dbcdeceab958157cf48"
+          },
+          {
+            "entry_index": 36,
+            "uid": "zhcn:beaf239bb71a76a46eb705a7",
+            "json_path": [
+              "48",
+              "901211"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a505e0988e0cf2084cd3b9fbf22501d8e54aa297bf8a600c7cdb64ffa26519f6",
+            "source_text": "最终弯道完成赶超后\\n在最终冲刺时速度稍微提升\\n若在短距离和英里比赛发动技能时\\n自身位于队伍中间,则变为速度少量提升",
+            "decision": "revise",
+            "original_target": "Sau khi vượt lên xong ở khúc cua cuối,\\nlúc nước rút cuối Speed tăng nhẹ;\\nnếu khi Skill kích hoạt trong cuộc đua Sprint và Mile\\nbản thân ở giữa đoàn thì chuyển thành Speed tăng một chút",
+            "candidate_target": "Sau khi vượt đối thủ trên khúc cua cuối,\\nSpeed tăng nhẹ trong nước rút cuối;\\nnếu ở nhóm giữa khi kích hoạt Skill trong cuộc đua Sprint hoặc Mile,\\nhiệu quả đổi thành Speed tăng một ít",
+            "reason": "Source short or mile classes, not logically impossible simultaneous Sprint and Mile; explicit tier replacement and successful pass.",
+            "original_target_sha256": "910d899e0e26eb6fe2fc1d06121b1ff3332df5d2dedf9618f68ff35389264ab1",
+            "candidate_target_sha256": "87b77b4fa878c9136be4f9feba830039222788c371b5cfee07c2892d355a0229"
+          },
+          {
+            "entry_index": 37,
+            "uid": "zhcn:51568504adf777ca2df9a236",
+            "json_path": [
+              "48",
+              "901241"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5b6bbdc62f5722c11c65dc17d39ac6fd48cbba55595baa045f1efb0263169f9c",
+            "source_text": "临近终盘的某处若位于前方\\n则略微提升速度",
+            "decision": "revise",
+            "original_target": "Nếu ở phía trước tại một điểm gần chặng cuối\\nthì Speed tăng nhẹ",
+            "candidate_target": "Nếu ở phía trước tại một vị trí khi chặng cuối sắp tới,\\nSpeed tăng rất nhẹ",
+            "reason": "Preserve very slight effect (略微), exact point approaching late phase and front position.",
+            "original_target_sha256": "86137addf8392a95621eaa92e27a5045bbac6003c2ec750597bcdaa181e4048b",
+            "candidate_target_sha256": "c33c7b159cca0599bf76b7d025a59755856f10703d65251444fe7cf222335b19"
+          },
+          {
+            "entry_index": 38,
+            "uid": "zhcn:02bbdb70f9835bdc45cd2409",
+            "json_path": [
+              "48",
+              "901271"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "552c8a62298742ecd97073236b0a3a5933ec32a418622a0d40b40ac9484c58cb",
+            "source_text": "比赛后半段的直线处位于中间位置时\\n速度稍微提升\\n若是长距离比赛则提升效果量",
+            "decision": "keep",
+            "original_target": "Khi ở vị trí giữa trên đoạn thẳng nửa sau cuộc đua,\\nSpeed tăng nhẹ;\\nnếu là cuộc đua Long thì hiệu quả tăng",
+            "candidate_target": "Khi ở vị trí giữa trên đoạn thẳng nửa sau cuộc đua,\\nSpeed tăng nhẹ;\\nnếu là cuộc đua Long thì hiệu quả tăng",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a4ca711209a89017e662f3568ab5ac69a156b4d09249d140161a9af43d490b26",
+            "candidate_target_sha256": "a4ca711209a89017e662f3568ab5ac69a156b4d09249d140161a9af43d490b26"
+          },
+          {
+            "entry_index": 39,
+            "uid": "zhcn:128186de9c47e116a078ea68",
+            "json_path": [
+              "48",
+              "901291"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "92a62934a5af8cde2ea6b9a918d65aa20d58043cf5820fca97b41ca2c6e4f7cf",
+            "source_text": "在中盘弯道位于前方时\n短时间内少量向前突进＜草地＞",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước tại khúc cua giữa chặng,\nlao lên một chút trong thời gian ngắn＜Turf＞",
+            "candidate_target": "Nếu ở phía trước trên khúc cua ở chặng giữa,\nlao nhẹ về phía trước trong thời gian ngắn＜Turf＞",
+            "reason": "Midrace corner rather than middle segment; natural small forward surge and Turf restriction.",
+            "original_target_sha256": "5d104a4d0cd3b0917392eabfcbbb2767a996828341a8b90529c3c1c5215cce29",
+            "candidate_target_sha256": "200c527e398524d29e800b76dafcdbecfd51d341fa7f99420111023303b998fe"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00945-s01.json",
+      "local_file_sha256": "1e6cd140c9e67936468bb9307855a32d6e6f9332fe7182d37d416d59e6694767",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00945-s01",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "744070f888c6c7eefaa6744cad554e8241d3441d",
+        "external_result_blob_sha": "0666cd4b25a9f57bfcf915277b208c57c34b6f53",
+        "external_completion_blob_sha": "d630c5460c5fcc74610f30ed32bf58622f052e43",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00945-s01",
+          "batch": 945,
+          "shard": 1,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00945-s01.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:17:01.341755Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:45:40.559Z",
+        "raw_qa": {
+          "chunk_id": "871e2d",
+          "wall_time_seconds": 0.46242703,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00945-s01: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "6a7c26",
+          "wall_time_seconds": 0.520264437,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00945-s01: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 20,
+            "uid": "zhcn:695fa57e2b913e2a05244d95",
+            "json_path": [
+              "48",
+              "910511"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d60e2d3dd6f34029eb4de5874ee75a1cff6043bed160d86537e68c26ba39a1ae",
+            "source_text": "在剩余200m的地点自身位于第二名\\n与中间队伍之间的位置时,速度稍微提升\\n且附近赛马娘数量达3人以上时再稍微向前小幅突进",
+            "decision": "revise",
+            "original_target": "Khi còn 200m mà bản thân ở vị trí giữa hạng hai\\nvà nhóm giữa, Speed tăng nhẹ;\\nvà nếu gần đó có từ 3 Mã Nương trở lên thì còn lao lên nhẹ thêm",
+            "candidate_target": "Khi còn 200m, nếu bản thân nằm từ hạng hai\\nđến nhóm giữa, Speed tăng nhẹ;\\nnếu có ít nhất 3 Mã Nương ở gần thì lao nhẹ thêm về phía trước",
+            "reason": "Clarify rank interval from second to midpack, not 'between second rank and group'; exact 200m and ≥3 nearby.",
+            "original_target_sha256": "ca7972f729fe52768a98adef3ee553160a3eb0c12fae1d09419490d71a38a034",
+            "candidate_target_sha256": "5c4698d071bdaf4c980280724171910551330e84b93f2dedc0a9337fd8040b46"
+          },
+          {
+            "entry_index": 21,
+            "uid": "zhcn:7aa48d7ef34d5b7c1dbd2bf9",
+            "json_path": [
+              "48",
+              "910521"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f67d9dc7727ac64e8d75d2f326310923ef1d287d8a35c1ac11de68bc9beab5e9",
+            "source_text": "最终直线上若与先头集团拉开了距离\\n则拉开的距离越远就越要继续努力\\n速度会一点点提升",
+            "decision": "revise",
+            "original_target": "Nếu trên đoạn thẳng cuối bị nhóm dẫn đầu bỏ xa\\nthì càng bị bỏ xa càng phải cố gắng,\\nSpeed tăng dần từng chút",
+            "candidate_target": "Nếu cách nhóm dẫn đầu một khoảng trên đoạn thẳng cuối,\\nkhoảng cách càng xa càng muốn cố gắng,\\nSpeed tăng từng chút",
+            "reason": "Source distance from leading group and motivation; more natural wording without loss.",
+            "original_target_sha256": "f651f491425cf99deb7336b434a26a5ae055e1918b6b8df52aadba02d8dd8310",
+            "candidate_target_sha256": "bfa9a3f0ea2b6a76fac6fc51fdeee57d9416414822a30e6f7fdb6e6bc4bf2829"
+          },
+          {
+            "entry_index": 22,
+            "uid": "zhcn:e519176235dbde55c8cab8dd",
+            "json_path": [
+              "48",
+              "910531"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "bd866d94396b87a84171ac77333acc122bfd47d685a97bc3d3d8f2707fedf4c1",
+            "source_text": "剩余200m处位于前方时速度略微提升\\n若在短距离比赛的终盘进行过赶超\\n则速度少量提升",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước tại mốc còn 200m, Speed tăng nhẹ;\\nnếu đã vượt lên ở chặng cuối của cuộc đua Sprint\\nthì Speed tăng một chút",
+            "candidate_target": "Nếu ở phía trước khi còn 200m, Speed tăng rất nhẹ;\\nnếu từng vượt đối thủ ở chặng cuối của cuộc đua Sprint,\\nSpeed tăng nhẹ",
+            "reason": "Distinguish very slight base vs small conditional Sprint effect after overtaking.",
+            "original_target_sha256": "ec06b0d9808d5a7a5fdf700818fdb5ee02c31b280cb51bdc4f4d5e5dc8e1acc6",
+            "candidate_target_sha256": "53b383ee27dcf59e68c2186846e9c0e35af551b524b0aa6cceefffa25ba2fdf3"
+          },
+          {
+            "entry_index": 23,
+            "uid": "zhcn:c595e0420bcabbeafcc249d5",
+            "json_path": [
+              "48",
+              "910551"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ce89cc2fe678e838c0b806973d7253db64a8c6597ad6c7e2fc5579ca99c3e0d3",
+            "source_text": "在终盘的最终弯道处于中间集团时\\n若附近有其他赛马娘，则在最终直线上\\n速度会小幅提升，并且\\n状态绝佳时会极小幅向前冲出",
+            "decision": "revise",
+            "original_target": "Khi ở nhóm giữa tại khúc cua cuối của chặng cuối,\\nnếu gần đó có Mã Nương khác thì trên đoạn thẳng cuối\\nSpeed tăng nhẹ, và\\nkhi trạng thái cực tốt thì lao vọt lên rất nhẹ",
+            "candidate_target": "Nếu ở nhóm giữa trên khúc cua cuối ở chặng cuối,\\nvà có Mã Nương khác ở gần, trên đoạn thẳng cuối\\nSpeed tăng nhẹ; đồng thời,\\nnếu Mood Great, lao cực nhẹ về phía trước",
+            "reason": "状态绝佳 means Mood Great game status, not vague physical state; preserve minute forward surge in addition to Speed.",
+            "original_target_sha256": "e9dd4cfa973eb2432b8ab38d96e88fd41d93c11bc778f3fca6c2d60038e5253e",
+            "candidate_target_sha256": "d03cf7236bbbbc20139d892696fb7296625403316b5d66223a8e35e6d88e8c08"
+          },
+          {
+            "entry_index": 24,
+            "uid": "zhcn:83e67fff163c7b73fc128242",
+            "json_path": [
+              "48",
+              "910561"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f531e06c4e853d8409610267027c438347c8f7ebf822dba59ea2e027424a664e",
+            "source_text": "比赛后半程在队伍后方被堵住时\\n幸运之力会眷顾其身\\n速度微微提升",
+            "decision": "revise",
+            "original_target": "Khi bị chặn ở cuối đoàn trong nửa sau cuộc đua,\\nsức mạnh may mắn sẽ ưu ái,\\nSpeed tăng rất nhẹ",
+            "candidate_target": "Nếu bị chặn ở phía sau đoàn đua trong nửa sau cuộc đua,\\nđược sức mạnh may mắn che chở,\\nSpeed tăng cực nhẹ",
+            "reason": "Natural luck motif and very small Speed, retain blocked rear-half condition.",
+            "original_target_sha256": "c00460be0e196d817f60f172ee12ebb617c5b16ad27b5329bf42df94d74be10c",
+            "candidate_target_sha256": "63e951ab058465ec457082cba4401891bc2b78f57072faaf7684385058e6f2e6"
+          },
+          {
+            "entry_index": 25,
+            "uid": "zhcn:c0cd8a8a04052b4eb4fda586",
+            "json_path": [
+              "48",
+              "910571"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2dc464ce9a9f99df6b4189ef80ad48c191adfd9976664d38fdaa74359a8a3a4f",
+            "source_text": "比赛后半段位于后方时,根据\\n剩余耐力进行相应时间的长距离冲刺\\n使速度持续极少量提升",
+            "decision": "revise",
+            "original_target": "Khi ở phía sau trong nửa sau cuộc đua, tùy theo\\nStamina còn lại mà nước rút đường Long trong thời gian tương ứng,\\nkhiến Speed liên tục tăng rất ít",
+            "candidate_target": "Nếu ở phía sau trong nửa sau cuộc đua, dựa vào\\nStamina còn lại để nước rút kéo dài trong thời gian tương ứng,\\nSpeed tăng cực nhẹ liên tục",
+            "reason": "长距离冲刺 here means prolonged last spurt (JP ロングスパート), no Long distance class; W12 verified exact source/skill duration scales Stamina. Correct raw's false Long restriction.",
+            "original_target_sha256": "6171846b1f47216e3401d601a5d25c0e1640f56663a7a11b803de0e00404020b",
+            "candidate_target_sha256": "e20c0a939af1f81febdc008e195d82e21f05e7c1bf9028776585641c32a14cb7"
+          },
+          {
+            "entry_index": 26,
+            "uid": "zhcn:0006390fe7579470f4858fbe",
+            "json_path": [
+              "48",
+              "910581"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f53b972c0c25f879a2ed847f6d1ffbd64cd0a756e5905b0e6652a63351f7a871",
+            "source_text": "进入最终直线时若位于前方\\n则提升少量速度\\n并使前后各2名赛马娘略微畏惧",
+            "decision": "revise",
+            "original_target": "Nếu ở phía trước khi vào đoạn thẳng cuối\\nthì Speed tăng một chút\\nvà khiến 2 Mã Nương phía trước lẫn phía sau hơi e sợ",
+            "candidate_target": "Nếu ở phía trước khi vào đoạn thẳng cuối,\\nSpeed tăng nhẹ\\nvà khiến 2 Mã Nương ở mỗi phía trước và sau hơi e sợ",
+            "reason": "前后各2 means 2 in EACH direction (up to 4 total), raw ambiguous two total. Exact debuff retained.",
+            "original_target_sha256": "309d1f04a23a0a9f5ce9a6a1cb1a2ee81b9cb5617782ce067c92b347017f8855",
+            "candidate_target_sha256": "ef63c196fc7f104088cf362ab372cd510dc59feeeb9604191e4920d68568df3b"
+          },
+          {
+            "entry_index": 27,
+            "uid": "zhcn:1e86427f82fc2b8bfc37cce3",
+            "json_path": [
+              "48",
+              "910591"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1014d83954cb62aa3959208c04b59d53fe6bd8f908338d26fd7b322e6f4be948",
+            "source_text": "临近比赛终盘的下坡处、位于队伍中央\\n且距离终点较远时\\n速度略微上升",
+            "decision": "revise",
+            "original_target": "Trên đoạn dốc xuống gần chặng cuối cuộc đua, khi ở giữa đoàn\\nvà còn cách đích xa,\\nSpeed tăng nhẹ",
+            "candidate_target": "Nếu ở giữa đoàn trên đoạn xuống dốc khi cuộc đua sắp vào chặng cuối\\nvà còn xa đích,\\nSpeed tăng rất nhẹ",
+            "reason": "Very slight Speed and exact downhill before late phase, middle position far from finish.",
+            "original_target_sha256": "3b9b496a56c105075a85119f42b27fae0af00e5d37365c9e40923b26a06fa513",
+            "candidate_target_sha256": "a5a1ee39d871f7e3a75ca333bd78951f6e099398cb7d8f105e0e4fca0dc649db"
+          },
+          {
+            "entry_index": 28,
+            "uid": "zhcn:4d3cd57bd7aedb1ff81e4a9c",
+            "json_path": [
+              "48",
+              "910601"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "64626c8d470e0a464e916a6ca4f0c8adf20971f776b54e43b05a09a66300702c",
+            "source_text": "最终弯道之后超过对手\\n并在最终直线处于中间集团时略微加快速度\\n若人气处于后列则能持续提高速度",
+            "decision": "revise",
+            "original_target": "Sau khúc cua cuối, vượt đối thủ\\nvà ở nhóm giữa trên đoạn thẳng cuối thì Speed tăng nhẹ;\\nnếu hạng yêu thích nằm ở nhóm sau thì Speed liên tục tăng",
+            "candidate_target": "Nếu vượt đối thủ sau khúc cua cuối\\nvà ở nhóm giữa trên đoạn thẳng cuối, Speed tăng rất nhẹ;\\nnếu mức độ được yêu thích thấp, Speed có thể tăng liên tục",
+            "reason": "Clear passing after final turn, very slight Speed plus low popularity sustained effect.",
+            "original_target_sha256": "64bc62900a8d3b5bf7edf3654dfc67ce5ac2a6a5ad3ca0d2790244fb85307795",
+            "candidate_target_sha256": "fa6e5aaf59f46d35133ff3edc460e4476a8db17e0344a792a5992e379b45c91b"
+          },
+          {
+            "entry_index": 29,
+            "uid": "zhcn:314d43d052b6b6cc2b162104",
+            "json_path": [
+              "48",
+              "910611"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c9402dcd6c3329110c4dc4c9229e2071af7c693df58032f73d8ee79e761fe756",
+            "source_text": "赛程前半,没有焦躁并处于最后方附近\\n等待机会时,在最终直线\\n会略微提高加速度",
+            "decision": "revise",
+            "original_target": "Nửa đầu chặng đua, khi không nôn nóng, ở gần cuối đoàn\\nchờ thời cơ, trên đoạn thẳng cuối\\ngia tốc tăng nhẹ",
+            "candidate_target": "Trong nửa đầu chặng đua, nếu không rơi vào Rushed và ở gần cuối đoàn,\\nchờ thời cơ, thì trên đoạn thẳng cuối\\ngia tốc tăng rất nhẹ",
+            "reason": "没有焦躁 is avoidance of named Rushed game state; not emotional nôn nóng. Preserve waiting rear position and very slight final straight acceleration.",
+            "original_target_sha256": "495271f495ac501c93cf9dfa567307996ebe21e9d39d033b625fddd1e108713c",
+            "candidate_target_sha256": "e9acc24893c6c07f671d7761e269bbc394678830551185dd37d7d7d32aa29eb3"
+          },
+          {
+            "entry_index": 30,
+            "uid": "zhcn:b61f7b321474a33f9a091a07",
+            "json_path": [
+              "48",
+              "910621"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ca1d66eff74740498cddfa1ca26c7702cf5822452a64a572f56778192a0ad9d7",
+            "source_text": "若在比赛后半的弯道处位于队伍中间\\n则根据剩余体力在相应时间内略微提升速度\\n中距离比赛时额外提升极少加速度",
+            "decision": "revise",
+            "original_target": "Nếu ở giữa đoàn tại khúc cua nửa sau cuộc đua\\nthì tùy Stamina còn lại, Speed tăng nhẹ trong thời gian tương ứng;\\nnếu là cuộc đua Medium thì gia tốc tăng thêm rất ít",
+            "candidate_target": "Nếu ở nhóm giữa tại khúc cua trong nửa sau cuộc đua,\\nSpeed tăng rất nhẹ trong thời gian tương ứng với Stamina còn lại;\\nnếu là cuộc đua Medium, gia tốc tăng thêm cực nhẹ",
+            "reason": "Precise very slight Speed duration scales Stamina, Medium minute added acceleration.",
+            "original_target_sha256": "74bbfacbcba359a32ec45215d57c3e7b629a103001a5f30b3209e503c3cd8aa9",
+            "candidate_target_sha256": "c9f36ea11713a0948f9d30e8e9b6923e28339ad4f07317e966401428e2490868"
+          },
+          {
+            "entry_index": 31,
+            "uid": "zhcn:18ab127e6ffe3d303166cb37",
+            "json_path": [
+              "48",
+              "910631"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b01c07ffe48573c4e4d45b2e19cc616ed16bb577d988b2cc088322986ebc20c8",
+            "source_text": "比赛中盘初期试图超越\n或被接近时，短暂少许向前突进",
+            "decision": "revise",
+            "original_target": "Khi tìm cách vượt lên hoặc bị áp sát ở đầu giữa cuộc đua,\nlao lên một chút trong chốc lát",
+            "candidate_target": "Khi định vượt đối thủ hoặc bị áp sát vào đầu chặng giữa cuộc đua,\nlao nhẹ về phía trước trong chốc lát",
+            "reason": "Exact initial midrace phase, intending to pass or being approached, brief slight surge.",
+            "original_target_sha256": "f20674925854e9b157e42b73bec4b0dfcb5fc77830fc664f7da703a72e5163a5",
+            "candidate_target_sha256": "03220fbb851bb979c9fedd9647185724e02f2608afe08ed4779580c285a6b38f"
+          },
+          {
+            "entry_index": 32,
+            "uid": "zhcn:5c8632b32f8b121ad7fb9a14",
+            "json_path": [
+              "48",
+              "910641"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0ca0206d408d51147ece4fed46a2b240a3d3fe70b744534cab32c49ba3bfd61d",
+            "source_text": "在比赛中段以后的直线位于领头时\\n长时间内速度持续微量提升",
+            "decision": "revise",
+            "original_target": "Khi dẫn đầu trên đoạn thẳng từ giữa cuộc đua trở đi,\\nSpeed liên tục tăng rất nhẹ trong thời gian dài",
+            "candidate_target": "Nếu dẫn đầu trên đoạn thẳng từ giữa cuộc đua trở đi,\\nSpeed tăng cực nhẹ liên tục trong một thời gian dài",
+            "reason": "Minute sustained Speed for long duration while leading on straight from mid-point.",
+            "original_target_sha256": "9799382887a328aeaa74a41774cad1fd9510a70232c2fad5defc093c54b40765",
+            "candidate_target_sha256": "f8d5b146dc231cdb73c9b779f0fc1cfc6fb7c0bd0edcaf5b9702768f15eb0711"
+          },
+          {
+            "entry_index": 33,
+            "uid": "zhcn:9ba9963062b5e91721cf0281",
+            "json_path": [
+              "48",
+              "910651"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8c08c0a97d6c69d6c0f0d1ef3683d228a29aba11fb86f4ccfe984c6d00fb96ea",
+            "source_text": "比赛序盘位于前方竞争时\\n速度稍微提升,若是英里比赛\\n则消耗体力使速度少量提升",
+            "decision": "revise",
+            "original_target": "Khi tranh giành ở phía trước lúc đầu cuộc đua,\\nSpeed tăng nhẹ; nếu là cuộc đua Mile\\nthì tiêu hao Stamina để Speed tăng một chút",
+            "candidate_target": "Khi tranh vị trí ở phía trước vào chặng đầu cuộc đua,\\nSpeed tăng nhẹ; nếu là cuộc đua Mile,\\ntiêu hao Stamina để Speed tăng một ít",
+            "reason": "Natural early phase position competition and Mile stamina cost, no unsupported additive effect.",
+            "original_target_sha256": "0a2aa84ca8720735889f78a2a11369367c90c4c53e0c2d7ca545147eaf068e4b",
+            "candidate_target_sha256": "2ebf694ebf33486eb23133c4686de97901db6b3e51f3025ebec27fd13612822a"
+          },
+          {
+            "entry_index": 34,
+            "uid": "zhcn:4e3e85292193964e50103e68",
+            "json_path": [
+              "48",
+              "910671"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ffbafc1ec498c6548fdf299d8f810b7fefd1225503ed70eebd873e940ed534c4",
+            "source_text": "比赛中段附近位于中间集团时\\n稍微提升速度\\n并回复微量体力",
+            "decision": "revise",
+            "original_target": "Khi ở nhóm giữa quanh đoạn giữa cuộc đua,\\nSpeed tăng nhẹ\\nvà hồi phục rất ít Stamina",
+            "candidate_target": "Nếu ở nhóm giữa quanh điểm giữa cuộc đua,\\nSpeed tăng nhẹ\\nvà hồi cực ít Stamina",
+            "reason": "Precise midpoint and minute Stamina recovery.",
+            "original_target_sha256": "c9ad57189cac54362723528a2fe76a1e957ee1988c75468eba86a9958d3800bf",
+            "candidate_target_sha256": "3576836dff5636468e954c8e7580f1fefbfac2fb269798df0263c3f9908a6d27"
+          },
+          {
+            "entry_index": 35,
+            "uid": "zhcn:90e3782fa40bf0411c9126a6",
+            "json_path": [
+              "48",
+              "910681"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9d801f97a7be97cc8fafe19f6aa68e8168fbc5ccf583773ba15a492160d84389",
+            "source_text": "在终盘的弯道处位于前方,且距离终点尚远时\\n短时间内稍微向前突进\\n并提升略微加速度",
+            "decision": "revise",
+            "original_target": "Khi ở phía trước tại khúc cua chặng cuối và còn cách đích xa,\\nlao lên nhẹ trong thời gian ngắn\\nvà gia tốc tăng nhẹ",
+            "candidate_target": "Nếu ở phía trước tại khúc cua trong chặng cuối và còn xa đích,\\nlao nhẹ về phía trước trong thời gian ngắn\\nvà gia tốc tăng rất nhẹ",
+            "reason": "Differentiate slight forward surge and very slight acceleration at final phase corner, far from finish.",
+            "original_target_sha256": "006a73d50eee2f2b76fe7bb1fe29c99a047a5c57b28ac07e7efd484f3122c4bf",
+            "candidate_target_sha256": "1dfe924aac85ae888ba7d78d2e2401f7b08d0e21c1341fffdc2e93eb922552a1"
+          },
+          {
+            "entry_index": 36,
+            "uid": "zhcn:489f4b0e8809cf448a0d556e",
+            "json_path": [
+              "48",
+              "910691"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "61b5333c4420c1d160ee594fe52657a1ad14e2870ac51bccc7ace2e1e265153f",
+            "source_text": "如果在比赛中盘展开竞争\\n且在剩下650m处处于好位置\\n则稍微持续提升加速度",
+            "decision": "revise",
+            "original_target": "Nếu diễn ra tranh giành ở giữa cuộc đua\\nvà ở vị trí tốt tại mốc còn 650m\\nthì gia tốc tăng nhẹ liên tục",
+            "candidate_target": "Nếu tranh vị trí ở chặng giữa cuộc đua\\nvà ở vị trí thuận lợi khi còn 650m,\\ngia tốc tăng nhẹ liên tục",
+            "reason": "Precise midrace position contest and good position at 650m; continuous small acceleration.",
+            "original_target_sha256": "06a343e0d5014eab7abd61a03d634d13e103f42ab27433f092562f31e24f1964",
+            "candidate_target_sha256": "95f32f338ec1944fd006fe8117cbe0691491fce18bff1ffe03985de0bce57e73"
+          },
+          {
+            "entry_index": 37,
+            "uid": "zhcn:a6c983cb411352106164dacb",
+            "json_path": [
+              "48",
+              "910701"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f6f931327ddd61ef87af925cab749e276c3bb84ef0df0207f8ee862be79b03bb",
+            "source_text": "比赛将近一半时若位于中间位置\\n则速度持续极少量提升\\n若是中距离比赛且力量有十二分强劲\\n则速度长时间持续极少量提升",
+            "decision": "revise",
+            "original_target": "Nếu ở vị trí giữa khi cuộc đua đi được gần một nửa\\nthì Speed liên tục tăng rất ít;\\nnếu là cuộc đua Medium và Power cực kỳ mạnh mẽ\\nthì Speed liên tục tăng rất ít trong thời gian dài",
+            "candidate_target": "Nếu ở nhóm giữa khi cuộc đua gần tới điểm giữa,\\nSpeed tăng cực nhẹ liên tục;\\nnếu là cuộc đua Medium và Power cực cao,\\nSpeed tăng cực nhẹ liên tục trong thời gian dài",
+            "reason": "Power is high stat threshold rather than 'mạnh mẽ'; exact continuous minute increase and Long duration for Medium.",
+            "original_target_sha256": "397e6163d5c0efe09ba3728e59db013336e10bfbf321a6685a8324163ef7a870",
+            "candidate_target_sha256": "3643220b542d56cad5e1596f9d9884d50471f6a49dcf0fb4d86d6f833f4f75d5"
+          },
+          {
+            "entry_index": 38,
+            "uid": "zhcn:bf7f7eb7207e6a72c2b18755",
+            "json_path": [
+              "48",
+              "910711"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e3bb93d2b70e81747e348980984bc59e4403016025dfdfe5e4b2c01ee37c0b8e",
+            "source_text": "在比赛终盘的最终直线处于好位置且身后的\\n马娘接近时,消耗少量体力,速度\\n稍微上升并向前极小幅突进",
+            "decision": "revise",
+            "original_target": "Khi ở vị trí tốt trên đoạn thẳng cuối của chặng cuối cuộc đua và Mã Nương\\nphía sau áp sát, tiêu hao một chút Stamina, Speed\\ntăng nhẹ và lao lên rất nhẹ",
+            "candidate_target": "Nếu ở vị trí thuận lợi trên đoạn thẳng cuối ở chặng cuối cuộc đua và Mã Nương phía sau\\náp sát, tiêu hao một ít Stamina, Speed tăng nhẹ\\nvà lao cực nhẹ về phía trước",
+            "reason": "Exact late-phase final straight, rear runner approach, cost, slight Speed and extremely small forward effect.",
+            "original_target_sha256": "953b68752ad00b77bfb66fbe39d428bae030829fd1afec9576ed3f5858392073",
+            "candidate_target_sha256": "575db56af8cd7ec29725f988efc22a696e8938bbc3246c6b18d2dc6161b307e1"
+          },
+          {
+            "entry_index": 39,
+            "uid": "zhcn:fa5a4751d3f244901ed5b5cf",
+            "json_path": [
+              "48",
+              "910721"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "430fbce3af67766c7f5067b924fb04f1db4f594a6b34d34f844bf6d454cb9e71",
+            "source_text": "若在比赛中段前后进行竞争\\n则在比赛后半段随机位置\\n稍微提升速度",
+            "decision": "revise",
+            "original_target": "Nếu có tranh giành quanh đoạn giữa cuộc đua\\nthì tại một vị trí ngẫu nhiên ở nửa sau cuộc đua,\\nSpeed tăng nhẹ",
+            "candidate_target": "Nếu tranh vị trí quanh điểm giữa cuộc đua,\\ntại một vị trí ngẫu nhiên ở nửa sau cuộc đua,\\nSpeed tăng nhẹ",
+            "reason": "Precise midpoint contest and random second-half trigger, natural phrasing.",
+            "original_target_sha256": "db41bb44bd767c6ad61d7b5ca42886bc05cdec8ab58ab106c900db589d2bfb3d",
+            "candidate_target_sha256": "07723d39e6cc145e8a6d47153946c8b765409aefc54bdd2c263601e92890a3ce"
+          }
+        ]
+      }
+    }
+  ],
+  "earlier_W13_revalidation": {
+    "file_sha256": "0aafab0f52ebdf5ebb9287f20a54e29bdbb5e58d5b927fa68a96f09b9800a2a7",
+    "head": "744070f888c6c7eefaa6744cad554e8241d3441d",
+    "private_draft_count": 98,
+    "private_strict_count": 86,
+    "external_candidates": [
+      {
+        "task_id": "batch-00927-s02",
+        "file": "external-review-batch-00927-s02.json",
+        "file_sha256": "60960bda5cc671ef72b51a4eb32d0aad092c2e9652d7f8f818849de88f9c071f",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00931-s00",
+        "file": "external-review-batch-00931-s00.json",
+        "file_sha256": "00ab8afb80bc93f28f177707db4e0858788fa31eaedbe0eafd52925584cd67fe",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00931-s01",
+        "file": "external-review-batch-00931-s01.json",
+        "file_sha256": "70dba24753bcb93938601daf8871ca8c82cb936e0cc9cf7a776bfd475bd135b7",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00931-s02",
+        "file": "external-review-batch-00931-s02.json",
+        "file_sha256": "ec4ff361f8c00c0fe5205ac185fbdf884e2e3d189cb3f55a77bfeb1b47c30503",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00931-s03",
+        "file": "external-review-batch-00931-s03.json",
+        "file_sha256": "306c9e398d885248e8cb75d0318fcedda2906cf3d2064cd4e79d06dc04e07858",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00941-s00",
+        "file": "external-review-batch-00941-s00.json",
+        "file_sha256": "d481feaea45692694c8af2e13653f45166b700c4e0ff0da380e0743e49a02ad0",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00941-s01",
+        "file": "external-review-batch-00941-s01.json",
+        "file_sha256": "b87cf07a0dc4f09037e9ac569faf931f4835be2405ce65dc053b916d9945a8fb",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00941-s03",
+        "file": "external-review-batch-00941-s03.json",
+        "file_sha256": "78bfc0e0854c6f2aebd9328935edd219adba061b1f10358c2989ce63137baf00",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00942-s02",
+        "file": "external-review-batch-00942-s02.json",
+        "file_sha256": "4cc3a608de17988ffb72fe02532490cf0c98f522971a8910046039dfc7b906ca",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00942-s03",
+        "file": "external-review-batch-00942-s03.json",
+        "file_sha256": "9f1335e34e27947dd66133636d0add86af421e4220173799ccd4c660d797b506",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      },
+      {
+        "task_id": "batch-00944-s00",
+        "file": "external-review-batch-00944-s00.json",
+        "file_sha256": "18c24c8eac61575ad442e74d7c781855fd17f8c7f5555ed04602d3989c20af22",
+        "rows": 20,
+        "ops": 20,
+        "errors": [],
+        "category_counts": {
+          "48": 20
+        }
+      }
+    ]
+  }
+}
