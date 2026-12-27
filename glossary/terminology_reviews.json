@@ -76066,7 +76066,8 @@
       "exclude_alias_occurrences_within": [
         "世上的各种\r\n宝石",
         "任何一种宝石",
-        "最顶级宝石"
+        "最顶级宝石",
+        "为甜点宝石而着迷"
       ]
     },
     {
@@ -76228,7 +76229,11 @@
         "精神力量",
         "辉煌力量",
         "也提供了力量",
-        "化逆境为力量"
+        "化逆境为力量",
+        "信念的力量、比任何东西都要强大",
+        "强烈信念化为力量",
+        "化信念为力量",
+        "展现出坚定不移的力量"
       ]
     },
     {
@@ -79578,6 +79583,29 @@
       "json_path_prefixes": [
         [
           "SingleModeScenarioMecha194077"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.skill-vivlos-desert-jewel",
+      "source_zh_cn": "为甜点宝石而着迷",
+      "ja": [
+        "デザートジュエルに魅せられ"
+      ],
+      "action": "lock",
+      "target_vi": "Mê Đắm Viên Ngọc Sa Mạc",
+      "kind": "skill_name",
+      "category": "skill_name",
+      "note": "Official Cygames skill list https://umamusume.jp/news/detail?id=3413 confirms デザートジュエルに魅せられ; exact JP-only evolution Skill 109102111 verified https://umamusu.wiki/Game:Skills/109102111. Both https://gametora.com/umamusume/characters/109102-vivlos and https://www.mihonostudios.com/database/skills/109102111 render Desert Jewel’s Allure (not official Global). Primary Cygames Vivlos profile https://umamusume.jp/character/vivlos/ confirms fascination with Dubai and its glamorous life, so desert is the evidenced motif, not dessert/currency as the lossy Chinese bridge implies. Exact single pinned e7776e4 title key only. Preserve old defer as historical evidence and supersede it with this specific JP-backed lock.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "109102111"
         ]
       ],
       "match_mode": "exact",
