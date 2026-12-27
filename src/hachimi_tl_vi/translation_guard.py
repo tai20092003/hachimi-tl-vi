@@ -3,6 +3,7 @@ from __future__ import annotations
 from collections import Counter
 
 from .bridge_credit import normalize_verified_bridge_credit
+from .term_alias_mask import mask_alias_occurrences
 import json
 from pathlib import Path
 import re
@@ -147,7 +148,8 @@ class TranslationQualityGuard:
                 continue
             aliases = _strings(term.get("source_aliases"))
             mode = str(term.get("match_mode", "contains"))
-            matched = [alias for alias in aliases if _alias_matches(source, alias, mode)]
+            alias_source = mask_alias_occurrences(source, term)
+            matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
             if matched:
                 matches.append({"term": term, "aliases": matched})
         return matches
@@ -236,7 +238,8 @@ class TranslationQualityGuard:
                 continue
             aliases = _strings(term.get("zh_cn"))
             mode = str(term.get("match_mode", "contains"))
-            matched = [alias for alias in aliases if _alias_matches(source, alias, mode)]
+            alias_source = mask_alias_occurrences(source, term)
+            matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
             if not matched:
                 continue
             # Documented precedence: player-facing community rules override an

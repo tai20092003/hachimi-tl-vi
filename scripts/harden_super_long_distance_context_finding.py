@@ -40,10 +40,15 @@ def harden(repo_root: Path = ROOT) -> bool:
             continue
         matched = True
         exclusions = [str(value) for value in term.get("exclude_source_contains", []) if str(value)]
-        term["exclude_source_contains"] = list(dict.fromkeys([*exclusions, EXCLUSION]))
+        remaining = [value for value in exclusions if value != EXCLUSION]
+        if remaining:
+            term["exclude_source_contains"] = remaining
+        else:
+            term.pop("exclude_source_contains", None)
+        term["exclude_alias_occurrences_within"] = [EXCLUSION]
         term["basis"] = (
             "Common EN-version Long distance class. The zh-CN alias 长距离 must not fire as a substring "
-            "inside the distinct 超长距离 compound used by super-long-distance Skill labels."
+            "inside the distinct 超长距离 compound used by super-long-distance Skill labels. Match a separate ordinary 长距离 occurrence when present."
         )
         break
 
@@ -53,6 +58,22 @@ def harden(repo_root: Path = ROOT) -> bool:
     changed = before != json.dumps(payload, ensure_ascii=False, sort_keys=True)
     if changed:
         _write(path, payload)
+    registry_path = repo_root / "glossary" / "term_registry.json"
+    if registry_path.exists():
+        registry = _load(registry_path)
+        before = json.dumps(registry, ensure_ascii=False, sort_keys=True)
+        for term in registry.get("terms", []):
+            if (
+                isinstance(term, dict)
+                and term.get("id") == "distance.long"
+                and term.get("locked")
+                and term.get("zh_cn") == ["长距离"]
+                and term.get("target_vi") == "Long"
+            ):
+                term["exclude_alias_occurrences_within"] = [EXCLUSION]
+        if before != json.dumps(registry, ensure_ascii=False, sort_keys=True):
+            _write(registry_path, registry)
+            changed = True
     return changed
 
 

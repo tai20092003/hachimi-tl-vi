@@ -7,7 +7,7 @@ context conflated its + variants with the distinct アオハル燃焼 / 燃烧�
 family, and a later legacy review lock attempted to preserve the Global family
 name Ignited Spirit. Individual Skill names in this repository are localized,
 so keep one Vietnamese canonical family and remove every conflicting family-level
-legacy rule/lock while leaving exact individual Skill locks untouched.
+legacy rule/lock while aligning only the five conflicting exact individual Skill locks.
 """
 
 import json
@@ -20,6 +20,15 @@ PREFERRED = "Thắp lửa thanh xuân"
 LEGACY_CONFLICT_ID = "skill.aoharu.ignited_spirit.family"
 LEGACY_REVIEW_DECISION_ID = "audit.finding.aoharu-ignited-spirit-family"
 LEGACY_LOCKED_TERM_ID = "reviewed.skill_name.151234fc3eb9"
+# Exact reviewed aliases and established existing Vietnamese names in category 147.
+IGNITION_TITLES = {
+    "reviewed.skill_name.889adcfee2b7": ("点燃青春・速", "Ignited Spirit SPD", "Thắp lửa thanh xuân・Tốc độ", 1),
+    "reviewed.skill_name.8fc3279a446b": ("点燃青春・体", "Ignited Spirit STA", "Thắp lửa thanh xuân・Thể lực", 2),
+    "reviewed.skill_name.b4886e782306": ("点燃青春・力", "Ignited Spirit PWR", "Thắp lửa thanh xuân・Sức mạnh", 3),
+    "reviewed.skill_name.98500990d018": ("点燃青春・根", "Ignited Spirit GUTS", "Thắp lửa thanh xuân・Ý chí", 4),
+    "reviewed.skill_name.d4ef1c10f513": ("点燃青春・智", "Ignited Spirit WIT", "Thắp lửa thanh xuân・Trí tuệ", 5),
+}
+
 
 AOHARU_IGNITION = {
     "id": "skill.aoharu_ignition.family",
@@ -100,6 +109,21 @@ def harden(repo_root: Path = ROOT) -> bool:
         raise ValueError("glossary/terminology_reviews.json decisions must be a list")
     before = json.dumps(reviews, ensure_ascii=False, sort_keys=True)
     _remove_by_id(decisions, id_field="decision_id", record_id=LEGACY_REVIEW_DECISION_ID)
+    for source, legacy, target, index in IGNITION_TITLES.values():
+        for decision in decisions:
+            if (
+                isinstance(decision, dict)
+                and decision.get("decision_id") == f"audit.finding.aoharu-ignited-spirit-{index}"
+                and decision.get("source_zh_cn") == source
+                and decision.get("target_vi") in (legacy, target)
+                and decision.get("action") == "lock"
+            ):
+                decision["target_vi"] = target
+                decision["note"] = (
+                    "Verified JP アオハル点火 individual Skill, aligned with the existing "
+                    "Vietnamese family and matching exact localized title. Keep the separate アオハル燃焼 family."
+                )
+
     if before != json.dumps(reviews, ensure_ascii=False, sort_keys=True):
         _write(reviews_path, reviews)
         changed = True
@@ -111,6 +135,17 @@ def harden(repo_root: Path = ROOT) -> bool:
         raise ValueError("glossary/term_registry.json terms must be a list")
     before = json.dumps(registry, ensure_ascii=False, sort_keys=True)
     _remove_by_id(registry_terms, id_field="id", record_id=LEGACY_LOCKED_TERM_ID)
+    for term in registry_terms:
+        if not isinstance(term, dict) or term.get("id") not in IGNITION_TITLES:
+            continue
+        source, legacy, target, _ = IGNITION_TITLES[term["id"]]
+        if term.get("zh_cn") == [source] and term.get("target_vi") in (legacy, target) and term.get("locked"):
+            term["target_vi"] = target
+            term["note"] = (
+                "Verified JP アオハル点火 individual Skill, aligned with the existing "
+                "Vietnamese family and matching exact localized title. Keep the separate アオハル燃焼 family."
+            )
+
     if before != json.dumps(registry, ensure_ascii=False, sort_keys=True):
         _write(registry_path, registry)
         changed = True
