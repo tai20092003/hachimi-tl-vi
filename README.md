@@ -12,14 +12,17 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 | Current phase | **retrospective_translation_review** |
 | Primary integration lane | **Retrospective translation Audit Round 1** — stage **mass_review** (`main`) |
 | Canonical parallelism | **ON** — domain work parallel / integration serial; 0 active-or-claimable domain lanes, 0 ready for integration, 7 canonical domains complete; configured domain-worker cap 5 |
-| Pinned source coverage | **39,060 / 1,158,825 (3.37%)** — 1,119,765 remaining |
-| Current translation wave | **39,060 / 131,560 (29.69%)** — 92,500 queued remaining |
+| Pinned source coverage | **42,280 / 1,158,825 (3.65%)** — 1,116,545 remaining |
+| Current translation wave | **42,280 / 131,560 (32.14%)** — 89,280 queued remaining |
+| Reviewed external import | **80 entries / 4 shards** actually imported; **0 owner approval records** (manual only; not readiness) |
+| Held translation candidates | **19,600 entries / 980 shards** — not counted as worker-complete or merged |
 | Deferred pinned entries | **1,027,265** — these must be promoted in later deterministic waves, not ignored |
-| Translation Audit Round 1 | **19,520 / 19,520 entries reviewed at least once (100.00%)** — ledger keep/revise/defer **14,792/3,052/1,676**; 15,982 / 19,520 currently resolved (81.88%); current generation **33 / 177 batches (18.64%)**, 0 merged decisions; 3,538 unresolved; gate **REVIEW ACTIVE / TRANSLATION OPEN** |
-| Audit merge backlog | **33 completed batch** awaiting bounded reconciliation (normally ≤5 min) |
+| Translation Audit Round 1 | **19,520 / 19,520 entries reviewed at least once (100.00%)** — ledger keep/revise/defer **14,779/3,734/1,007**; 16,203 / 19,520 currently resolved (83.01%); current generation **36 / 166 batches (21.69%)**, 0 merged decisions; 3,317 unresolved; gate **REVIEW ACTIVE / TRANSLATION OPEN** |
+| Partial review carry | **0** batches; **0** items require fresh review; **0** invalid partial markers excluded |
+| Audit merge backlog | **36 completed batch** awaiting bounded reconciliation (normally ≤5 min) |
 | UI review | **0 / 6,459 reviewed items (0.00%)** |
 | Context curation | Speech **100.00%**, terminology **99.60%** |
-| Active worker claims | **6** |
+| Active worker claims | **7** |
 
 **Roadmap:** ▶ Retrospective translation Audit Round 1
 
