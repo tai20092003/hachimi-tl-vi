@@ -4,17 +4,17 @@
   "task_id": "batch-00911-s00",
   "batch": 911,
   "shard": 0,
-  "worker_id": "gpt56sol-auto11-20260907-135338-translation",
+  "claim_id": "tr-sol62-translate1-wave5-20261227065352547-batch-00911-s00",
+  "worker_id": "sol62-translate1-wave5-20261227065352547",
   "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
-  "source_queue_git_commit": "ba3815ed06a2a9bb3fddb38a6e1ea7ca64506da2",
-  "claimed_at": "2026-09-07T06:53:38Z",
-  "heartbeat_at": "2026-09-07T07:00:18Z",
-  "lease_expires_at": "2026-09-07T07:00:18Z",
-  "status": "released",
-  "released_at": "2026-12-27T04:26:12.553053+00:00",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "claimed_at": "2026-12-27T07:18:53.135Z",
+  "heartbeat_at": "2026-12-27T07:18:53.135Z",
+  "lease_expires_at": "2026-12-27T07:24:53.135Z",
+  "status": "active",
   "partial_result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00911-s00.json",
-  "translated_count": 10,
-  "progress_token": "aa47bd6b164572c468d2b1e5e2a30fc3538d6c19",
-  "release_reason": "Ten remaining entries are individual Skill titles still deferred/unresolved in repository canonical evidence: indices 0,3,6,8,10,11,12,13,16,18. Resume only after their canonical mappings land; preserve the 10 validated translations already checkpointed.",
-  "requeue_reason": "deterministic completion validation failure"
+  "takeover_from": {
+    "worker_id": "gpt56sol-auto11-20260907-135338-translation",
+    "released_at": "2026-12-27T04:26:12.553053+00:00"
+  }
 }
