@@ -21,7 +21,8 @@ RULE = {
     "preferred": TARGET,
     "compact": [],
     "accepted": [TARGET],
-    "forbidden": ["Xích Dực La Sát vượt cửu thiên"],
+    # Capitalization belongs to title style; a case-insensitive matcher cannot forbid the same spelling.
+    "forbidden": [],
     "require_accepted": True,
     "invalidation_scope": "item",
     "source_paths": ["text_data_dict.json"],
