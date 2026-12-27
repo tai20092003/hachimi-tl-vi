@@ -111,13 +111,14 @@ def test_cleat_accepts_player_facing_term() -> None:
     assert matches["system.support_card"]["accepted_present"] is True
 
 
-def test_known_lossy_zhcn_title_is_untrusted() -> None:
+def test_known_lossy_zhcn_title_is_untrusted(unverified_bridge_fixture) -> None:
     _, risks = _bridge_rules()
     nail = source_bridge_risk_matches("凹凸马蹄", risks)
     front = source_bridge_risk_matches("前行", risks)
     unrelated = source_bridge_risk_matches("继续前行", risks)
     assert nail == []  # Verified original nail-art identity now scoped to Skill 201801.
-    remaining = source_bridge_risk_matches("一念胜负", risks)
+    assert not source_bridge_risk_matches("一念胜负", risks)  # JP identity 203741 now locked.
+    remaining = source_bridge_risk_matches("待核实的技能名", [*risks, unverified_bridge_fixture])
     assert remaining and remaining[0]["mode"] == "defer_until_canonical"
     assert front == []  # Verified JP-backed canonical title now enforced in all seven exact keys.
     assert unrelated == []
@@ -158,15 +159,15 @@ def test_merge_auto_defers_non_high_confidence_keep() -> None:
     assert reasons == ["non_high_confidence_keep"]
 
 
-def test_merge_auto_defers_known_lossy_source_even_if_translation_looks_fluent() -> None:
+def test_merge_auto_defers_known_lossy_source_even_if_translation_looks_fluent(unverified_bridge_fixture) -> None:
     terms, risks = _bridge_rules()
     reasons, _, matched_risks = _bridge_auto_defer_reasons(
-        {"source_text": "一念胜负"},
-        "Một niệm thắng thua",
+        {"source_text": "待核实的技能名"},
+        "Tên kỹ năng có vẻ trôi chảy",
         "keep",
         "high",
         terms,
-        risks,
+        [*risks, unverified_bridge_fixture],
     )
     assert "source_bridge_untrusted_source" in reasons
     assert matched_risks

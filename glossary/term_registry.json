@@ -206,7 +206,9 @@
         "信念的力量、比任何东西都要强大",
         "强烈信念化为力量",
         "化信念为力量",
-        "展现出坚定不移的力量"
+        "展现出坚定不移的力量",
+        "将回忆变作力量",
+        "自秘汤涌出的力量"
       ],
       "exclude_source_exact": [
         "力量的泉源"
@@ -228,7 +230,8 @@
         "不轻言放弃的毅力",
         "充满毅力",
         "展现出毅力的大阪少女",
-        "日本第一的超毅力"
+        "日本第一的超毅力",
+        "决心的毅力女孩"
       ]
     },
     {
@@ -340,7 +343,9 @@
         "レジェンドレース",
         "运动比赛",
         "体育赛事",
-        "摔跤比赛"
+        "摔跤比赛",
+        "赛事的天才",
+        "呈现未知的比赛"
       ]
     },
     {
@@ -469,7 +474,8 @@
         "心情绝佳！\r\n出发吧，我要让所有人见识到\r\n将赢得今天比赛的王牌跑法！",
         "小匠的跑法还是如此凌厉、\r\n却又如此美丽…。呵呵;\r\n我也不能落后呢。",
         "闭上眼，就会浮现出大量的\r\n画面……呵呵，\r\n今天该展现怎样的跑法呢。",
-        "稍微跑了一下，感觉腿脚\n比平时更轻…。今天，我想试试\n各种不同的跑法。"
+        "稍微跑了一下，感觉腿脚\n比平时更轻…。今天，我想试试\n各种不同的跑法。",
+        "激动人心的跑法"
       ]
     },
     {
@@ -2444,7 +2450,12 @@
         "誰より前へ！"
       ],
       "note": "Pinned skill 202691 is 誰より前へ！. 'Tiến lên trước tất cả!' preserves the direct competitive meaning in natural Vietnamese.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "exclude_alias_occurrences_within": [
+        "众星捧月、一马当先！",
+        "众星捧月,一马当先！",
+        "众星捧月 一马当先！"
+      ]
     },
     {
       "id": "reviewed.skill_name.d9dba0e68a51",
@@ -3129,7 +3140,10 @@
         "パイオニア"
       ],
       "note": "JP ID 202952 verified; direct, stable Vietnamese concept for Pioneer.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "exclude_alias_occurrences_within": [
+        "先锋的心得"
+      ]
     },
     {
       "id": "reviewed.skill_name.a09217a8ec82",
@@ -3146,8 +3160,18 @@
       "ja": [
         "先陣の心得"
       ],
-      "note": "JP skill 先陣の心得 is independently verified; 'Bí quyết tiên phong' is compact and preserves 心得 as practical know-how.",
-      "invalidation_scope": "item"
+      "note": "JP skill 先陣の心得 is independently verified; 'Bí quyết tiên phong' is compact and preserves 心得 as practical know-how. Exact JP 先陣の心得 and distinct numeric gold Skill 201191 https://umamusu.wiki/Game:Skills/201191, publisher https://umamusume.jp/news/detail?id=3413. Pinned factor2011901–03 actually names white 保持领先, so this gold-title lock deliberately does not extend to that factor.",
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201191"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.a280593f3925",
@@ -3457,8 +3481,42 @@
       "ja": [
         "十万バリキ"
       ],
-      "note": "GameWith/Game8 xác minh JP skill là 十万バリキ. バリキ là 'mã lực' và 十万 là 100.000; bản Việt dạng số rõ, ngắn và ổn định cho tên kỹ năng.",
-      "invalidation_scope": "item"
+      "note": "GameWith/Game8 xác minh JP skill là 十万バリキ. バリキ là 'mã lực' và 十万 là 100.000; bản Việt dạng số rõ, ngắn và ổn định cho tên kỹ năng. Exact white Skill 201412 https://umamusu.wiki/Game:Skills/201412 plus six pinned matching factor/Spark keys, preserve approved native 100.000 mã lực title.",
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201412"
+        ],
+        [
+          "147",
+          "2014101"
+        ],
+        [
+          "147",
+          "2014102"
+        ],
+        [
+          "147",
+          "2014103"
+        ],
+        [
+          "172",
+          "2014101"
+        ],
+        [
+          "172",
+          "2014102"
+        ],
+        [
+          "172",
+          "2014103"
+        ]
+      ],
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.skill_name.4ba7f043a206",
@@ -6204,7 +6262,8 @@
       "exclude_alias_occurrences_within": [
         "#心动不已？",
         "☆闪亮★心动☆雀跃∞美妙∞",
-        "怦然心动"
+        "怦然心动",
+        "心动☆悍马娘！"
       ]
     },
     {
@@ -6607,7 +6666,7 @@
       "zh_cn": [
         "悍马娘"
       ],
-      "target_vi": "Uma Musume bất kham",
+      "target_vi": "Mã Nương bất kham",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0040.19",
@@ -6616,8 +6675,21 @@
       "ja": [
         "じゃじゃウマ娘"
       ],
-      "note": "Candidate locator 201281 matches JP じゃじゃウマ娘; preserve the project's canonical Uma Musume term while carrying the unruly/spirited じゃじゃ nuance.",
-      "invalidation_scope": "item"
+      "note": "Candidate locator 201281 matches JP じゃじゃウマ娘; preserve the project's canonical Uma Musume term while carrying the unruly/spirited じゃじゃ nuance. Exact JP じゃじゃウマ娘 https://umamusu.wiki/Game:Skills/201281, official Cygames 3413. Prior Uma Musume term was explicit then-current world policy; align this one title to current Mã Nương. Do not force this exact title inside distinct evolution titles.",
+      "invalidation_scope": "item",
+      "exclude_alias_occurrences_within": [
+        "心动☆悍马娘！"
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201281"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "skill.niigata_racecourse_x",
@@ -9242,7 +9314,17 @@
       "invalidation_scope": "item",
       "exclude_alias_occurrences_within": [
         "夏风领跑者"
-      ]
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201271"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.94c38d2292d7",
@@ -28788,7 +28870,12 @@
       "ja": [
         "エルコンドルパサー"
       ],
-      "note": "Verified by characters.json as El Condor Pasa / エルコンドルパサー; promote the unique merged mapping and avoid a Chinese semantic calque."
+      "note": "Verified by characters.json as El Condor Pasa / エルコンドルパサー; promote the unique merged mapping and avoid a Chinese semantic calque.",
+      "exclude_alias_occurrences_within": [
+        "神鹰腾跃术",
+        "腾飞的神鹰",
+        "神鹰猛击波"
+      ]
     },
     {
       "id": "character.inari_one",
@@ -44452,6 +44539,1256 @@
       ],
       "match_mode": "exact",
       "note": "Official Cygames skill list https://umamusume.jp/news/detail?id=3413 confirms デザートジュエルに魅せられ; exact JP-only evolution Skill 109102111 verified https://umamusu.wiki/Game:Skills/109102111. Both https://gametora.com/umamusume/characters/109102-vivlos and https://www.mihonostudios.com/database/skills/109102111 render Desert Jewel’s Allure (not official Global). Primary Cygames Vivlos profile https://umamusume.jp/character/vivlos/ confirms fascination with Dubai and its glamorous life, so desert is the evidenced motif, not dessert/currency as the lossy Chinese bridge implies. Exact single pinned e7776e4 title key only. Preserve old defer as historical evidence and supersede it with this specific JP-backed lock."
+    },
+    {
+      "id": "reviewed.skill_name.8f7d5210e093",
+      "category": "skill_name",
+      "zh_cn": [
+        "一念胜负"
+      ],
+      "target_vi": "Cơ Hội Thắng Trong Chớp Mắt",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-203741",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "刹那の勝機"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203741"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 203741: JP 刹那の勝機, confirmed by https://umamusu.wiki/Game:Skills/203741. Exact numeric game-data identity and independent existing source bridge/JP evidence, not a publisher English label. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.81360ceb173c",
+      "category": "skill_name",
+      "zh_cn": [
+        "一抹春风荡头纱"
+      ],
+      "target_vi": "Gió Xuân Thổi Tung Voan Cưới",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-105102211",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "ヴェール揺らす春疾風"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "105102211"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 105102211: JP ヴェール揺らす春疾風, confirmed by https://umamusu.wiki/Game:Skills/105102211. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.e84ed83a29a9",
+      "category": "skill_name",
+      "zh_cn": [
+        "一流的存在"
+      ],
+      "target_vi": "Phong Thái Hạng Nhất",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-106103221",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "一流の在り方"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "106103221"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 106103221: JP 一流の在り方, confirmed by https://umamusu.wiki/Game:Skills/106103221. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.868290f84ed5",
+      "category": "skill_name",
+      "zh_cn": [
+        "一等星的华丽曲"
+      ],
+      "target_vi": "Arabesque Của Sao Sáng Nhất",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-107001211",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "一等星のアラベスク"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "107001211"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 107001211: JP 一等星のアラベスク, confirmed by https://umamusu.wiki/Game:Skills/107001211. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.b23d2a6de94f",
+      "category": "skill_name",
+      "zh_cn": [
+        "伏龙觉醒"
+      ],
+      "target_vi": "Phục Long Thức Tỉnh",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-110402111",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "伏竜は目覚めて"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110402111"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 110402111: JP 伏竜は目覚めて, confirmed by https://umamusu.wiki/Game:Skills/110402111. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.a67a00669b2b",
+      "category": "skill_name",
+      "zh_cn": [
+        "大地奏鸣"
+      ],
+      "target_vi": "Mặt Đất Rộn Ràng",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-105701211",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "弾む大地"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "105701211"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 105701211: JP 弾む大地, confirmed by https://umamusu.wiki/Game:Skills/105701211. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.5c8a1cd99fbb",
+      "category": "skill_name",
+      "zh_cn": [
+        "大航海任我逍遥"
+      ],
+      "target_vi": "Đại Hải Trình, Tiêu Dao",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-110702211",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "大航海、飄々と"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110702211"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 110702211: JP 大航海、飄々と, confirmed by https://umamusu.wiki/Game:Skills/110702211. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.591bec747a7a",
+      "category": "skill_name",
+      "zh_cn": [
+        "岿然之星"
+      ],
+      "target_vi": "Aster Vững Vàng",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-107001111",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "揺るがぬアスター"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "107001111"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 107001111: JP 揺るがぬアスター, confirmed by https://umamusu.wiki/Game:Skills/107001111. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.1cbb159b2208",
+      "category": "skill_name",
+      "zh_cn": [
+        "斗魂切蛋糕！"
+      ],
+      "target_vi": "Cắt Bánh Đầy Khí Thế!",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-101202211",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "闘魂入刀！"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "101202211"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 101202211: JP 闘魂入刀！, confirmed by https://umamusu.wiki/Game:Skills/101202211. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.fc00f6e21eca",
+      "category": "skill_name",
+      "zh_cn": [
+        "最强最劲公主"
+      ],
+      "target_vi": "Công Chúa Đỉnh Của Đỉnh",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-103902121",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "最っっっ高のプリンセス"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "103902121"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 103902121: JP 最っっっ高のプリンセス, confirmed by https://umamusu.wiki/Game:Skills/103902121. Exact numeric game-data identity and independent existing source bridge/JP evidence, not a publisher English label. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.dbf669ba97ac",
+      "category": "skill_name",
+      "zh_cn": [
+        "梦想的再生"
+      ],
+      "target_vi": "Cách Tái Sinh Giấc Mơ",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-210342",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "夢の再生方法"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "210342"
+        ],
+        [
+          "147",
+          "2103401"
+        ],
+        [
+          "147",
+          "2103402"
+        ],
+        [
+          "147",
+          "2103403"
+        ],
+        [
+          "172",
+          "2103401"
+        ],
+        [
+          "172",
+          "2103402"
+        ],
+        [
+          "172",
+          "2103403"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Exact pinned e7776e4 title/Skill ID 210342: JP 夢の再生方法, confirmed by https://umamusu.wiki/Game:Skills/210342. Exact numeric game-data identity and independent existing source bridge/JP evidence, not a publisher English label. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.e40f82ab5c62",
+      "category": "skill_name",
+      "zh_cn": [
+        "此身为剑所天成、拔剑！",
+        "此身为剑所天成,拔剑！",
+        "此身为剑所天成 拔剑！"
+      ],
+      "target_vi": "Giương Cao Thanh Kiếm Linh Hồn!",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-100471",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "掲げよ、己が魂の剣を！"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100471"
+        ],
+        [
+          "47",
+          "900471"
+        ],
+        [
+          "147",
+          "10470101"
+        ],
+        [
+          "147",
+          "10470102"
+        ],
+        [
+          "147",
+          "10470103"
+        ],
+        [
+          "172",
+          "10470101"
+        ],
+        [
+          "172",
+          "10470102"
+        ],
+        [
+          "172",
+          "10470103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Exact pinned e7776e4 title/Skill ID 100471: JP 掲げよ、己が魂の剣を！, confirmed by https://umamusu.wiki/Game:Skills/100471. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.6e6cc031c87d",
+      "category": "skill_name",
+      "zh_cn": [
+        "英里神 降☆临"
+      ],
+      "target_vi": "Thần Mile Giáng☆Thế",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-106502211",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "マイル神、爆☆誕"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "106502211"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 106502211: JP マイル神、爆☆誕, confirmed by https://umamusu.wiki/Game:Skills/106502211. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.38d85881e630",
+      "category": "skill_name",
+      "zh_cn": [
+        "英雄之路的指明灯"
+      ],
+      "target_vi": "Chỉ Lối Thành Anh Hùng",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-104701111",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "英雄への道標"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "104701111"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 104701111: JP 英雄への道標, confirmed by https://umamusu.wiki/Game:Skills/104701111. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.b281a95f126b",
+      "category": "skill_name",
+      "zh_cn": [
+        "茉莉安的矛戟"
+      ],
+      "target_vi": "Mâu Kích Của Morrígan",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-102202211",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "モリガンの矛戟"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "102202211"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 102202211: JP モリガンの矛戟, confirmed by https://umamusu.wiki/Game:Skills/102202211. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.708ef9d79e52",
+      "category": "skill_name",
+      "zh_cn": [
+        "荣华之路、谁人能挡"
+      ],
+      "target_vi": "Bước Đường Vinh Hoa, Ai Dám Cản",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-111002111",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "栄華の歩み、誰ぞ遮る"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "111002111"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 111002111: JP 栄華の歩み、誰ぞ遮る, confirmed by https://umamusu.wiki/Game:Skills/111002111. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.91f92b29f209",
+      "category": "skill_name",
+      "zh_cn": [
+        "观光大使名声大噪"
+      ],
+      "target_vi": "Xứng Danh Đại Sứ Du Lịch!",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-109901211",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "観光大使の面目躍如！"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "109901211"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 109901211: JP 観光大使の面目躍如！, confirmed by https://umamusu.wiki/Game:Skills/109901211. Exact numeric game-data identity and independent existing source bridge/JP evidence, not a publisher English label. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.4b3cc8cf9c5d",
+      "category": "skill_name",
+      "zh_cn": [
+        "跨越沧海的遁走曲"
+      ],
+      "target_vi": "Khúc Fugue Vượt Trùng Dương",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-100202121",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "滄海を越えしフーガ"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100202121"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 100202121: JP 滄海を越えしフーガ, confirmed by https://umamusu.wiki/Game:Skills/100202121. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=155, https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.ee33bd822138",
+      "category": "skill_name",
+      "zh_cn": [
+        "决心的毅力女孩"
+      ],
+      "target_vi": "Cô Gái Quyết Chí",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-102901221",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "決意の根性娘"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "102901221"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 102901221: JP 決意の根性娘, confirmed by https://umamusu.wiki/Game:Skills/102901221. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.87ff64cf11d3",
+      "category": "skill_name",
+      "zh_cn": [
+        "赛事的天才"
+      ],
+      "target_vi": "Thiên Tài Đường Đua",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-100302111",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "レースの天才"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100302111"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 100302111: JP レースの天才, confirmed by https://umamusu.wiki/Game:Skills/100302111. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.e204e25a6cd3",
+      "category": "skill_name",
+      "zh_cn": [
+        "心动☆悍马娘！"
+      ],
+      "target_vi": "Thót Tim☆Mã Nương Bất Kham!",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-100402111",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "ドキッ☆じゃじゃウマ娘！"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100402111"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 100402111: JP ドキッ☆じゃじゃウマ娘！, confirmed by https://umamusu.wiki/Game:Skills/100402111. Exact numeric game-data identity and independent existing source bridge/JP evidence, not a publisher English label. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.1b70d1adfcc0",
+      "category": "skill_name",
+      "zh_cn": [
+        "神鹰腾跃术"
+      ],
+      "target_vi": "Kỹ Thuật Bật Nhảy Của Condor",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-101402121",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "コンドル跳躍術"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "101402121"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 101402121: JP コンドル跳躍術, confirmed by https://umamusu.wiki/Game:Skills/101402121. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.2ef4ba10b04a",
+      "category": "skill_name",
+      "zh_cn": [
+        "腾飞的神鹰"
+      ],
+      "target_vi": "Condor Vút Lên",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-101402211",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "昇りコンドル"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "101402211"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 101402211: JP 昇りコンドル, confirmed by https://umamusu.wiki/Game:Skills/101402211. Exact numeric game-data identity and independent existing source bridge/JP evidence, not a publisher English label. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.c6669dbd712d",
+      "category": "skill_name",
+      "zh_cn": [
+        "将回忆变作力量"
+      ],
+      "target_vi": "Biến Ký Ức Thành Sức Mạnh",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-jp-skill-102202111",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "思い出を力に変えて"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "102202111"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact pinned e7776e4 title/Skill ID 102202111: JP 思い出を力に変えて, confirmed by https://umamusu.wiki/Game:Skills/102202111. Publisher confirms the exact JP name: https://umamusume.jp/news/detail?id=3413. Source inventory verified all associated title/factor keys; preserve original JP meaning and commercial-game title style. Any prior defer remains historical evidence; this specific scoped lock supersedes it."
+    },
+    {
+      "id": "reviewed.skill_name.08495f75bcab",
+      "category": "skill_name",
+      "zh_cn": [
+        "神鹰猛击波"
+      ],
+      "target_vi": "Sóng Mãnh Kích Condor",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill.condor_mougekiha",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "コンドル猛撃波"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json",
+        "character_system_text_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110141"
+        ],
+        [
+          "47",
+          "910141"
+        ],
+        [
+          "147",
+          "10140201"
+        ],
+        [
+          "147",
+          "10140202"
+        ],
+        [
+          "147",
+          "10140203"
+        ],
+        [
+          "172",
+          "10140201"
+        ],
+        [
+          "172",
+          "10140202"
+        ],
+        [
+          "172",
+          "10140203"
+        ],
+        [
+          "1014",
+          "40003"
+        ],
+        [
+          "1014",
+          "40004"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Cygames expressly lists コンドル猛撃波 as unique and inherited skill title https://umamusume.jp/news/detail?id=3413; exact Skill ID 110141 https://umamusu.wiki/Game:Skills/110141. Condor is the bird-themed named attack, not the complete character name El Condor Pasa. Preserve character recognition outside that title, including the separate speaker reference in activation 1014/40004."
+    },
+    {
+      "id": "reviewed.skill_name.dc5bfad5ba46",
+      "category": "skill_name",
+      "zh_cn": [
+        "信念坚定"
+      ],
+      "target_vi": "Niềm Tin Kiên Định",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill.unwavering_conviction.203052",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "揺るがぬ信念"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203052"
+        ],
+        [
+          "147",
+          "2030501"
+        ],
+        [
+          "147",
+          "2030502"
+        ],
+        [
+          "147",
+          "2030503"
+        ],
+        [
+          "172",
+          "2030501"
+        ],
+        [
+          "172",
+          "2030502"
+        ],
+        [
+          "172",
+          "2030503"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Exact Skill 203052 https://umamusu.wiki/Game:Skills/203052; Cygames confirms 揺るがぬ信念 https://umamusume.jp/news/detail?id=3413. Existing three factor names use Niềm tin kiên định; retain that natural Vietnamese title and scope mask to all seven pinned Skill/factor keys. The generic conviction noun does not identify the character Believe."
+    },
+    {
+      "id": "reviewed.race_grade.7af8f3bbc9af",
+      "category": "race_grade",
+      "zh_cn": [
+        "交流重赏"
+      ],
+      "target_vi": "Cuộc đua graded liên hệ thống",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.race.collaborative_graded",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "交流重賞"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "localize_dict.json",
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "Race9511077"
+        ],
+        [
+          "48",
+          "109802211"
+        ],
+        [
+          "48",
+          "202251"
+        ],
+        [
+          "48",
+          "202252"
+        ],
+        [
+          "48",
+          "202253"
+        ],
+        [
+          "48",
+          "202254"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "NAR explains that graded dirt races are shared across local and central racing systems https://www.keiba.go.jp/dirtgraderace/whatisdirtgraderace.html; JRA confirms the collaborative graded race calendar https://www.jra.go.jp/keiba/program/2026/pdf/bangumi/kouryu.pdf. Exact Umamusume Japanese Skill IDs 202251–54 are 交流重賞◎/○/× and 交流重賞の鬼. Keep repo's player-facing graded terminology but distinguish JRA–NAR cross-system racing from ordinary informal giao lưu. Exact 16 pinned source occurrences, title/factor/description/UI scopes."
+    },
+    {
+      "id": "reviewed.skill_name.da04e095eac4",
+      "category": "skill_name",
+      "zh_cn": [
+        "交流重赏◎"
+      ],
+      "target_vi": "Đua Graded Liên Hệ Thống◎",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill.collaborative_graded.202251",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "交流重賞◎"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "202251"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "NAR explains that graded dirt races are shared across local and central racing systems https://www.keiba.go.jp/dirtgraderace/whatisdirtgraderace.html; JRA confirms the collaborative graded race calendar https://www.jra.go.jp/keiba/program/2026/pdf/bangumi/kouryu.pdf. Exact Umamusume Japanese Skill IDs 202251–54 are 交流重賞◎/○/× and 交流重賞の鬼. Keep repo's player-facing graded terminology but distinguish JRA–NAR cross-system racing from ordinary informal giao lưu. Exact 16 pinned source occurrences, title/factor/description/UI scopes. Numeric Skill reference https://umamusu.wiki/Game:Skills/202251."
+    },
+    {
+      "id": "reviewed.skill_name.c875b7eb45f5",
+      "category": "skill_name",
+      "zh_cn": [
+        "交流重赏○"
+      ],
+      "target_vi": "Đua Graded Liên Hệ Thống○",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill.collaborative_graded.202252",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "交流重賞○"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "202252"
+        ],
+        [
+          "147",
+          "2022501"
+        ],
+        [
+          "147",
+          "2022502"
+        ],
+        [
+          "147",
+          "2022503"
+        ],
+        [
+          "172",
+          "2022501"
+        ],
+        [
+          "172",
+          "2022502"
+        ],
+        [
+          "172",
+          "2022503"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "NAR explains that graded dirt races are shared across local and central racing systems https://www.keiba.go.jp/dirtgraderace/whatisdirtgraderace.html; JRA confirms the collaborative graded race calendar https://www.jra.go.jp/keiba/program/2026/pdf/bangumi/kouryu.pdf. Exact Umamusume Japanese Skill IDs 202251–54 are 交流重賞◎/○/× and 交流重賞の鬼. Keep repo's player-facing graded terminology but distinguish JRA–NAR cross-system racing from ordinary informal giao lưu. Exact 16 pinned source occurrences, title/factor/description/UI scopes. Numeric Skill reference https://umamusu.wiki/Game:Skills/202252."
+    },
+    {
+      "id": "reviewed.skill_name.ac7f92378978",
+      "category": "skill_name",
+      "zh_cn": [
+        "交流重赏×"
+      ],
+      "target_vi": "Đua Graded Liên Hệ Thống×",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill.collaborative_graded.202253",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "交流重賞×"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "202253"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "NAR explains that graded dirt races are shared across local and central racing systems https://www.keiba.go.jp/dirtgraderace/whatisdirtgraderace.html; JRA confirms the collaborative graded race calendar https://www.jra.go.jp/keiba/program/2026/pdf/bangumi/kouryu.pdf. Exact Umamusume Japanese Skill IDs 202251–54 are 交流重賞◎/○/× and 交流重賞の鬼. Keep repo's player-facing graded terminology but distinguish JRA–NAR cross-system racing from ordinary informal giao lưu. Exact 16 pinned source occurrences, title/factor/description/UI scopes. Numeric Skill reference https://umamusu.wiki/Game:Skills/202253."
+    },
+    {
+      "id": "reviewed.skill_name.f34ddfbd0595",
+      "category": "skill_name",
+      "zh_cn": [
+        "交流重赏之鬼"
+      ],
+      "target_vi": "Bậc Thầy Đua Graded Liên Hệ Thống",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill.collaborative_graded.202254",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "交流重賞の鬼"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "202254"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "NAR explains that graded dirt races are shared across local and central racing systems https://www.keiba.go.jp/dirtgraderace/whatisdirtgraderace.html; JRA confirms the collaborative graded race calendar https://www.jra.go.jp/keiba/program/2026/pdf/bangumi/kouryu.pdf. Exact Umamusume Japanese Skill IDs 202251–54 are 交流重賞◎/○/× and 交流重賞の鬼. Keep repo's player-facing graded terminology but distinguish JRA–NAR cross-system racing from ordinary informal giao lưu. Exact 16 pinned source occurrences, title/factor/description/UI scopes. Numeric Skill reference https://umamusu.wiki/Game:Skills/202254."
+    },
+    {
+      "id": "reviewed.skill_name.88e19d473207",
+      "category": "skill_name",
+      "zh_cn": [
+        "激动人心的跑法",
+        "战栗之奔"
+      ],
+      "target_vi": "Bước Chạy Mê Hoặc",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.named-scope-203942",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "シビれる走り"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203942"
+        ],
+        [
+          "147",
+          "2039401"
+        ],
+        [
+          "147",
+          "2039402"
+        ],
+        [
+          "147",
+          "2039403"
+        ],
+        [
+          "172",
+          "2039401"
+        ],
+        [
+          "172",
+          "2039402"
+        ],
+        [
+          "172",
+          "2039403"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Publisher lists シビれる走り at https://umamusume.jp/news/detail?id=3413. Exact game ID https://umamusu.wiki/Game:Skills/203942. Pinned Spark and alternate factor title 战栗之奔 share the same Skill; the exhilarating run is the title's motif, not a selected Style."
+    },
+    {
+      "id": "reviewed.skill_name.3983613ca5de",
+      "category": "skill_name",
+      "zh_cn": [
+        "呈现未知的比赛"
+      ],
+      "target_vi": "Cho Ta Thấy Bước Chạy Tới Miền Chưa Biết",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.named-scope-300071",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "未知への走りを見せてくれ"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "300071"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Prior pinned curation already verifies 未知への走りを見せてくれ; exact game ID https://umamusu.wiki/Game:Skills/300071. The Japanese imperative asks to see the character's run toward what is unknown, not to show an unknown race. Preserve line-like title."
+    },
+    {
+      "id": "reviewed.skill_name.dfed270c8c40",
+      "category": "skill_name",
+      "zh_cn": [
+        "自秘汤涌出的力量"
+      ],
+      "target_vi": "Sức Mạnh Tuôn Trào Từ Suối Nóng Bí Ẩn",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.named-scope-412051",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "秘湯より湧くチカラ"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "412051"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Cygames lists this scenario evolution title at https://umamusume.jp/news/detail?id=3413, exact game ID https://umamusu.wiki/Game:Skills/412051. Strength welling up from a hidden hot spring is a literary title, not a raw Power stat label."
+    },
+    {
+      "id": "reviewed.skill_name.2df5fa9b7c3d",
+      "category": "skill_name",
+      "zh_cn": [
+        "众星捧月、一马当先！",
+        "众星捧月,一马当先！",
+        "众星捧月 一马当先！"
+      ],
+      "target_vi": "Trở Thành Tớ Của Mọi Người!",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.kitasan-minna-no-atashi-e",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "ミンナノアタシへ！"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "120681"
+        ],
+        [
+          "47",
+          "920681"
+        ],
+        [
+          "147",
+          "10680301"
+        ],
+        [
+          "147",
+          "10680302"
+        ],
+        [
+          "147",
+          "10680303"
+        ],
+        [
+          "172",
+          "10680301"
+        ],
+        [
+          "172",
+          "10680302"
+        ],
+        [
+          "172",
+          "10680303"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Publisher Cygames explicitly confirms ミンナノアタシへ！ as both unique and inherited Skill https://umamusume.jp/news/detail?id=155 and https://umamusume.jp/news/detail?id=3413. Exact numeric Skill 120681 https://umamusu.wiki/Game:Skills/120681, character Kitasan Black [結願のしまい華]. The original title voices becoming everyone's Kitasan, not the Chinese-derived moon/first-place idiom, nor separate Skill 202691 誰より前へ！. Preserve the aspiration and first-person casual title styling in Vietnamese only for eight pinned family keys."
+    },
+    {
+      "id": "reviewed.skill_name.cd87dc92b677",
+      "category": "skill_name",
+      "zh_cn": [
+        "悍马娘姐姐"
+      ],
+      "target_vi": "Chị Gái Bất Kham",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill.stubborn_sis.103101111",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "じゃじゃウマお姉ちゃん"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "103101111"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Exact evolution Skill 103101111 https://umamusu.wiki/Game:Skills/103101111, distinct from 201281. Ines Fujin's sister role and stubborn/unruly wordplay both retained in compact Vietnamese."
+    },
+    {
+      "id": "reviewed.skill_name.0dbf30412a6e",
+      "category": "skill_name",
+      "zh_cn": [
+        "百万马力"
+      ],
+      "target_vi": "1.000.000 mã lực",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill.million_horsepower.201411",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "百万バリキ"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201411"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Cygames explicitly lists 百万バリキ and 十万バリキ https://umamusume.jp/news/detail?id=3413; exact Skill 201411 https://umamusu.wiki/Game:Skills/201411. Preserve million Japanese horsepower motif, consistent with previously approved 100.000 and 10.000.000 mã lực. Category65 identical text is not included."
     }
   ]
 }

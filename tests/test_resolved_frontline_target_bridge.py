@@ -6,10 +6,11 @@ from scripts.merge_translation_review import _bridge_auto_defer_reasons
 from scripts.harden_resolved_frontline_target_bridge import TITLE_KEYS,SPARK_KEYS,TARGET,RISK_ID
 ROOT=Path(__file__).resolve().parents[1]
 
-def test_verified_frontline_title_clears_only_resolved_bridge_risk():
+def test_verified_frontline_title_clears_only_resolved_bridge_risk(unverified_bridge_fixture):
     cfg=load_source_bridge_config(ROOT);risks=cfg["untrusted_sources"];terms=cfg["terms"]
     assert source_bridge_risk_matches("前行",risks)==[]
-    assert source_bridge_risk_matches("一念胜负",risks)
+    assert not source_bridge_risk_matches("一念胜负",risks)  # Exact JP skill 203741 now verified.
+    assert source_bridge_risk_matches("待核实的技能名", [*risks, unverified_bridge_fixture])
     manual=json.loads((ROOT/"glossary/source_bridge_terms.json").read_bytes())
     resolved=next(r for r in manual["resolved_sources"] if r["id"]==RISK_ID)
     assert resolved["canonical_target"]==TARGET

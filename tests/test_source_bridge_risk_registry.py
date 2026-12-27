@@ -130,3 +130,18 @@ def test_classifier_excludes_plain_uncertainty_and_script_only_rewrites() -> Non
     assert not is_confirmed_lossy_note("The source replaces the katakana title with English.")
     assert not is_confirmed_lossy_note("The exact Japanese title was not verified strongly enough; defer.")
     assert not is_confirmed_lossy_note("Several Vietnamese renderings are plausible.")
+
+
+def test_verified_scope_does_not_retire_unverified_peer(tmp_path: Path) -> None:
+    results = tmp_path / "results"
+    note = "Pinned skill is JP X. The zh-CN title is not title-equivalent."
+    _write_result(results, "mixed", [
+        {"source_zh_cn": "一念胜负", "action": "defer", "note": note},
+        {"source_zh_cn": "待核实的技能名", "action": "defer", "note": note},
+    ])
+    registry = {"terms": [{"id":"skill.exact", "zh_cn":["一念胜负"],
+                            "target_vi":"Cơ Hội Thắng Trong Chớp Mắt", "locked":True,
+                            "source_paths":["text_data_dict.json"], "json_path_prefixes":[["47","203741"]]}]}
+    output = build_registry(results, registry, {"canonical_examples":[]})
+    assert output["summary"]["skipped_already_canonical"] == 1
+    assert [r["zh_cn_exact"] for r in output["untrusted_sources"]] == [["待核实的技能名"]]

@@ -40,7 +40,9 @@ def test_title_masks_do_not_relax_generic_terms_or_actual_character_names():
     guard = TranslationQualityGuard(ROOT / 'glossary')
     cases = [
         ('毅力', 'Nghị lực', ['5', '3'], 'community_required:common.stat.guts'),
-        ('领跑者', 'Người dẫn đầu', ['47', '999'], 'community_required:common.style.front_runner'),
+        # The exact real Top Runner title is a full-name lock only at 47/201271;
+        # elsewhere the generic registry still enforces Front Runner.
+        ('领跑者', 'Người dẫn đầu', ['47', '999'], 'locked_term_required:style.nige'),
         ('信念', 'Niềm tin', ['170', '1095'], 'character_name_required:1095'),
         ('吉兆', 'Điềm lành', ['170', '1083'], 'character_name_required:1083'),
         ('赛马娘', 'Uma Musume', ['5', '3'], 'community_required:common.world.umamusume'),

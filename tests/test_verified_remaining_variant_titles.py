@@ -45,7 +45,7 @@ def test_existing_approved_arrow_line_and_japanese_wedding_title_not_relocalized
         assert guard.validate(source,'Tên khác',**ctx)
 
 
-def test_scarlet_lily_bridge_resolution_preserves_historical_evidence_and_other_risks():
+def test_scarlet_lily_bridge_resolution_preserves_historical_evidence_and_other_risks(unverified_bridge_fixture):
     from scripts.translation_review_common import load_source_bridge_config,source_bridge_risk_matches
     from scripts.merge_translation_review import _bridge_auto_defer_reasons
     resolved=json.loads((ROOT/'glossary/source_bridge_terms.json').read_bytes())['resolved_sources']
@@ -53,4 +53,5 @@ def test_scarlet_lily_bridge_resolution_preserves_historical_evidence_and_other_
     assert row['canonical_term_id']=='skill.verified_variant.100971' and row['evidence']
     risks=load_source_bridge_config(ROOT)['untrusted_sources']
     assert not source_bridge_risk_matches('情不自禁的绯色百合',risks)
-    assert source_bridge_risk_matches('一念胜负',risks)
+    assert not source_bridge_risk_matches('一念胜负',risks)
+    assert source_bridge_risk_matches('待核实的技能名', [*risks, unverified_bridge_fixture])

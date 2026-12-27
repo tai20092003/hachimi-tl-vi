@@ -44,8 +44,19 @@ ORDER = (
     # The older yumori_washin hardener also addresses this rule. Retain the
     # later verified context/basis, including its exact worker fingerprint.
     "harden_wonder_acute_yumori_wagokoro_finding",
+    "harden_verified_jp_skill_identity",
+    "harden_verified_condor_collaborative_grades",
+    "harden_verified_named_skill_scope",
+    "harden_verified_kitasan_vanguard_scope",
+    "harden_verified_runner_horsepower",
 )
-COMPILE_AFTER: frozenset[str] = frozenset()
+COMPILE_AFTER: frozenset[str] = frozenset({
+    "harden_verified_jp_skill_identity",
+    "harden_verified_condor_collaborative_grades",
+    "harden_verified_named_skill_scope",
+    "harden_verified_kitasan_vanguard_scope",
+    "harden_verified_runner_horsepower",
+})
 REVIEW_PATH = Path("glossary/terminology_reviews.json")
 
 

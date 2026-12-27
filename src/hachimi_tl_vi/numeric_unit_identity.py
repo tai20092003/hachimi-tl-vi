@@ -81,15 +81,43 @@ def _mission_target_matches_value(target: str, expected: int) -> bool:
 # intentionally localize Japanese number words / unit magnitude into digits.
 # Never accept this equivalence for another source, key or a different target.
 _VERIFIED_NUMERIC_SKILL_TITLES = {
+    "201411": ("百万马力", "1.000.000 mã lực"),
+    "201412": ("十万马力", "100.000 mã lực"),
     "103502111": ("千万马力！！！", "10.000.000 mã lực!!!"),
     "105003111": ("零延迟", "Độ trễ bằng 0"),
     "106601111": ("输出1000万%！！", "Công suất 10.000.000%!!"),
 }
 
 
+# Exact white 201412 Spark/factor title family only; the gold 201411
+# and unrelated category65 source with 百万马力 must not share this scope.
+_HORSEPOWER_FACTOR_KEYS = {"2014101", "2014102", "2014103"}
+
+
+def _verified_horsepower_spark_scope(source: str, source_path: str | None, json_path: list[Any] | None) -> bool:
+    path = tuple(map(str, json_path or []))
+    return (source_path == "text_data_dict.json" and len(path) == 2
+        and path[0] == "172" and path[1] in _HORSEPOWER_FACTOR_KEYS
+        and source == "能获得「十万马力」技能折扣的因子")
+
+
+def _verified_horsepower_spark_target(target: str) -> bool:
+    # Only the verified quoted Skill number may introduce digits; reject
+    # incorrect magnitude, a second title, or any additional numeric token.
+    matches = list(re.finditer(r"「([^」]*)」", target))
+    if len(matches) != 1 or matches[0].group(1).strip().casefold() != "100.000 mã lực":
+        return False
+    match=matches[0]
+    return not re.search(r"\d", target[:match.start()] + target[match.end():])
+
+
 def _verified_skill_title_target(source: str, source_path: str | None, json_path: list[Any] | None) -> str | None:
     path = tuple(map(str, json_path or []))
-    if source_path != "text_data_dict.json" or len(path) != 2 or path[0] != "47":
+    if source_path != "text_data_dict.json" or len(path) != 2:
+        return None
+    if path[0] == "147" and path[1] in _HORSEPOWER_FACTOR_KEYS and source == "十万马力":
+        return "100.000 mã lực"
+    if path[0] != "47":
         return None
     row = _VERIFIED_NUMERIC_SKILL_TITLES.get(path[1])
     return row[1] if row is not None and source == row[0] else None
@@ -98,7 +126,7 @@ def _verified_skill_title_target(source: str, source_path: str | None, json_path
 def is_verified_unit_scope(
     source: str, *, source_path: str | None = None, json_path: list[Any] | None = None,
 ) -> bool:
-    return _verified_skill_title_target(source, source_path, json_path) is not None or verified_mission_threshold_value(source, source_path=source_path, json_path=json_path) is not None or (
+    return _verified_skill_title_target(source, source_path, json_path) is not None or _verified_horsepower_spark_scope(source, source_path, json_path) or verified_mission_threshold_value(source, source_path=source_path, json_path=json_path) is not None or (
         source_path == "localize_dict.json" and source in _HISTORICAL_JRA_CLASSES
     ) or (
         source == _TITLE and source_path == "text_data_dict.json"
@@ -119,6 +147,8 @@ def verified_unit_equivalence(
     title_target = _verified_skill_title_target(source, source_path, json_path)
     if title_target is not None:
         return target.strip().casefold() == title_target.casefold()
+    if _verified_horsepower_spark_scope(source, source_path, json_path):
+        return _verified_horsepower_spark_target(target)
     mission_value=verified_mission_threshold_value(source, source_path=source_path, json_path=json_path)
     if mission_value is not None:
         return _mission_target_matches_value(target, mission_value)
