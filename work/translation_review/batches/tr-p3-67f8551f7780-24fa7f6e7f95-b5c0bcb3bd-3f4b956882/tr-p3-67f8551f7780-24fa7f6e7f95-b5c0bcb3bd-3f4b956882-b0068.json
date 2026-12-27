@@ -1,0 +1,1005 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-24fa7f6e7f95-b5c0bcb3bd-3f4b956882",
+  "batch_id": "tr-p3-67f8551f7780-24fa7f6e7f95-b5c0bcb3bd-3f4b956882-b0068",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:ec71dc1b43bd9c9717782acb",
+      "source_batch": 104,
+      "entry_index": 57,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0093"
+      ],
+      "key": "TeamStadium0093",
+      "source_text": "第{0}场比赛 {1}",
+      "source_fingerprint": "d9d3ba7b9847a14ea3d7e747103de4717fa49a9b65b88e8dec80e9666d3c916e",
+      "current_text": "Cuộc đua thứ {0} {1}",
+      "current_fingerprint": "e69b5f667a0c127ebe6ed418627035dcfb2b1c68db51d2064e90bded326dc32d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:64b4006fdf0e3a08f092c63f",
+      "source_batch": 104,
+      "entry_index": 64,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0100"
+      ],
+      "key": "TeamStadium0100",
+      "source_text": "支援卡应援加成",
+      "source_fingerprint": "d3933932b508403aa879ca1d179f4cfa4609fa27641c705a243e2fe02842f20e",
+      "current_text": "Bonus cổ vũ Support Card",
+      "current_fingerprint": "4980ddfabfc17f60d371259792f1c30aff342cb6f9ddfd13081a8896008b384c",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:a7c709ceb00008718d0d1ca8",
+      "source_batch": 104,
+      "entry_index": 68,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0104"
+      ],
+      "key": "TeamStadium0104",
+      "source_text": "・支援卡应援加成是与团队竞技场得分相关的加成。",
+      "source_fingerprint": "37cb38649e7a5fea3f5268adfa96df61952e44c017695822778c0ad7e642482f",
+      "current_text": "・Bonus cổ vũ Support Card được cộng vào điểm Team Trials.",
+      "current_fingerprint": "cd02f034fa5bebe4ff07648ef9d1c24bf34320d487c453c088dd4ecf263d9104",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.system_label.b71bef4b1ba2",
+          "target_vi": "Team Trials",
+          "matched_aliases": [
+            "团队竞技场"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "aeb404aea574a23b4ae8edbf47005d69089dac9269a9e9e0353d5442f891d8e1"
+    },
+    {
+      "uid": "zhcn:19994449e76cc055be347c18",
+      "source_batch": 104,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0105"
+      ],
+      "key": "TeamStadium0105",
+      "source_text": "・将支援卡提升至Lv20以上后可获得加成。Lv越高\n　获得的加成越高。",
+      "source_fingerprint": "0370170683cc2d0f3b824417acb24780cd95a589d915383d242339581ae30a9d",
+      "current_text": "・Nâng Support Card lên Lv20 trở lên để nhận bonus. Lv càng cao,\n　bonus nhận được càng lớn.",
+      "current_fingerprint": "0dcb59afb91225f794ffe30d33188075f7403f25dbdeae26660ec589b6ff6bae",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "increase_direction_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:1ad138e4ae182c64f263e561",
+      "source_batch": 104,
+      "entry_index": 70,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0106"
+      ],
+      "key": "TeamStadium0106",
+      "source_text": "・拥有的所有支援卡的加成总计值为\n　支援卡应援加成。",
+      "source_fingerprint": "161c602c5d100f400e71093c5244b49234169d3bfa5dd0b5ad7a11dc292d387a",
+      "current_text": "・Bonus cổ vũ Support Card là tổng bonus của\n　tất cả Support Card bạn sở hữu.",
+      "current_fingerprint": "38809f57816300480835913664900688bcb1f45b9a3a7a880d3627a2b9d301c9",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:78f52fd60df0aece8bbfade6",
+      "source_batch": 104,
+      "entry_index": 71,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0107"
+      ],
+      "key": "TeamStadium0107",
+      "source_text": "・支援卡应援加成上限为+{0:0}%。",
+      "source_fingerprint": "ec624d391cb6f193a0f0316e1a5be723f1e10a5c939bfa1d4c9a95ad495b77a7",
+      "current_text": "・Giới hạn bonus cổ vũ Support Card là +{0:0}%.",
+      "current_fingerprint": "69d5dafcee39c1747f1f6e48aadeb8af7e72b3cfcdec99e7c53f0c464c38ff7b",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:d0daa14a0b8a880e9d560aa2",
+      "source_batch": 104,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium352001"
+      ],
+      "key": "TeamStadium352001",
+      "source_text": "比赛开始后将不能更改缩短版的设定",
+      "source_fingerprint": "fad12c7df6c168c709f38c8f3f4ab07fd7e67fddc65df70d44a706d3ea89165d",
+      "current_text": "Sau khi Cuộc đua bắt đầu sẽ không thể thay đổi cài đặt bản rút gọn",
+      "current_fingerprint": "df022e88496f7511883b51230d2ae1c95f80acfb1cf4109c3dfdf966e5f54062",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:5c2f719c469b173840c59d69",
+      "source_batch": 106,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194045"
+      ],
+      "key": "TrainerSkill194045",
+      "source_text": "可以使用宝石兑换不足的部分",
+      "source_fingerprint": "ac59463a56ccef22d7b6cac07839cb0d147ce2746ae2a20a8ee81fe7dae1f15d",
+      "current_text": "Có thể dùng Jewel để bù phần còn thiếu",
+      "current_fingerprint": "b93466c5abe76db463afe18d71e30b939024c4e0fa5b32d78b3246690e08f6a5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457"
+    },
+    {
+      "uid": "zhcn:990ba230ba29b8f00238e30b",
+      "source_batch": 106,
+      "entry_index": 77,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608005"
+      ],
+      "key": "TrainerSkill608005",
+      "source_text": "发动能力时如果能力Pt不足，\n似乎可以<color=#ff911c>使用宝石购买</color>哦！",
+      "source_fingerprint": "b44c55021575758000c9a4c334ff1138f87ae0fa4bf845312fdaf86550ffa803",
+      "current_text": "Khi kích hoạt năng lực, nếu không đủ Pt Năng lực,\ncó thể <color=#ff911c>dùng Jewel để mua</color>!",
+      "current_fingerprint": "607088b5dd194c2beb1d3784a7616b6537ebc8361309873cb4fdfc5ef4e2e3fc",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457"
+    },
+    {
+      "uid": "zhcn:5144d665064484f73d074451",
+      "source_batch": 107,
+      "entry_index": 38,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080024"
+      ],
+      "key": "TrainingChallenge4080024",
+      "source_text": "不在报名赛马娘的更改期间内",
+      "source_fingerprint": "2e8e4bd96ff56dcd9e2d5d83e89472cb1443e4f4bd29b7b98987cf4168f52028",
+      "current_text": "Không nằm trong thời gian có thể thay đổi Mã Nương đăng ký",
+      "current_fingerprint": "9e5f21d5dacfbd9b50177b0702a2ecb994fe799b2e98a2b956694b811413acb6",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:99b7c49e567bb41d2fb2f270",
+      "source_batch": 107,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080026"
+      ],
+      "key": "TrainingChallenge4080026",
+      "source_text": "报名赛马娘更改确认",
+      "source_fingerprint": "5c145723f881bbd05151d1ed6ef9d62179707e7f922bff59d40b56ce2e79e9f3",
+      "current_text": "Xác nhận đổi Mã Nương đăng ký",
+      "current_fingerprint": "a38daf64e2906de77d0522503df458b6e048570d35e8f2a03423284af54b5dac",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:960d2e9c9b17b3fc05fc56ff",
+      "source_batch": 107,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080027"
+      ],
+      "key": "TrainingChallenge4080027",
+      "source_text": "更改报名赛马娘",
+      "source_fingerprint": "b62b62da8d44b0863e5371691f3f08bfa0913a9f4bc36fb76162ab47db10db14",
+      "current_text": "Thay đổi Mã Nương đăng ký",
+      "current_fingerprint": "15bb5a2ff6295d816425825d7104a99f7f04ae694818f6c27a0c0780442b33da",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:e01f201c2cc393429366205d",
+      "source_batch": 107,
+      "entry_index": 42,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080028"
+      ],
+      "key": "TrainingChallenge4080028",
+      "source_text": "<atlas=PreIn sprite=utx_ico_notice_00/>报名的赛马娘只能更改{0}次",
+      "source_fingerprint": "8f7accbf3f5e4d671c14a71cfea09909811a95814e3e05e2167bf9748e325bfc",
+      "current_text": "<atlas=PreIn sprite=utx_ico_notice_00/>Mã Nương đăng ký chỉ đổi được {0} lần",
+      "current_fingerprint": "1bbb25bd38d8107936852a320f98a63c8b6041afda92853bcaed26da6d43902b",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:b59a23859389f6f7c2719658",
+      "source_batch": 107,
+      "entry_index": 43,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080029"
+      ],
+      "key": "TrainingChallenge4080029",
+      "source_text": "确定要更改报名参加排行榜的赛马娘吗？",
+      "source_fingerprint": "4482fbfb4e6eec49ffe1e0c3149ce5f769f303476a9a6f43ca6c45c38b6c1920",
+      "current_text": "Bạn có chắc muốn thay đổi Mã Nương đăng ký tham gia BXH không?",
+      "current_fingerprint": "93f1141c825fd10692a183857105d62e7a840651270dc7e2708b0c5ec1c4ab53",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:1cae9cc077b3921242553e0e",
+      "source_batch": 107,
+      "entry_index": 44,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080030"
+      ],
+      "key": "TrainingChallenge4080030",
+      "source_text": "更改报名赛马娘后，更改后的育成赛马娘的\n亲密度将会提升",
+      "source_fingerprint": "6046bf6d80a20aa77cab6d022e13559a10a131b50b606e2332a89bb2a6845ced",
+      "current_text": "Sau khi thay đổi Mã Nương đăng ký, độ thân thiết của Mã Nương huấn luyện mới\nsẽ tăng",
+      "current_fingerprint": "d6b009b4c526cc9c3dd637f6153559b50ebae92537f6863073d42d4791b69d26",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 19,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "matched_aliases": [
+            "育成赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "4a46f58513e575ce268d90c1f05779dca1304867f3c97fa5b0e96e00d2cdede0"
+    },
+    {
+      "uid": "zhcn:0da77f368a1a40cfb6beb355",
+      "source_batch": 107,
+      "entry_index": 56,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4180107"
+      ],
+      "key": "TrainingChallenge4180107",
+      "source_text": "支援卡\n排名",
+      "source_fingerprint": "a72673da55337be81a59050b1057f7e0e79a6b536a4d9eee3d8cfe9bb8051545",
+      "current_text": "Support Card\nXếp hạng",
+      "current_fingerprint": "c44948d2b20a5e7a6ff58937a23f6f5b71bcb8faeffad8f1d2c188a5b8d6ae8b",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:7a75565bb6fc72bb7c6c936d",
+      "source_batch": 107,
+      "entry_index": 57,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4180108"
+      ],
+      "key": "TrainingChallenge4180108",
+      "source_text": "赛马娘\n排名",
+      "source_fingerprint": "e5cb2c6109e9010c5c58c82133ab8552a89bbee67cf798543aafb0be26785f2a",
+      "current_text": "Mã Nương\nXếp hạng",
+      "current_fingerprint": "44feb3c2b8f24c502113df036489cdab703c4b2a75c1b1f3c4b95559398711ef",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:82e74f6fa71db313b377f8ea",
+      "source_batch": 107,
+      "entry_index": 71,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4180502"
+      ],
+      "key": "TrainingChallenge4180502",
+      "source_text": "没有可租借的赛马娘",
+      "source_fingerprint": "df67c2196e39cb249744b11baeffe10a640c5af47a1f37363b52aaeb7f6a5de1",
+      "current_text": "Không có Mã Nương có thể thuê",
+      "current_fingerprint": "74a60b46ecd2b2af070112f32998c3351729ac21ae9ae02e3869c98eebb80c0b",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:1d7c98bfd262bcef2ed606bd",
+      "source_batch": 108,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4180906"
+      ],
+      "key": "TrainingChallenge4180906",
+      "source_text": "获胜比赛",
+      "source_fingerprint": "c24baf1c51fcef635f9b1755ed4b4657056b7f13b0aeff4ad32e8c7da5bab81a",
+      "current_text": "Cuộc đua đã thắng",
+      "current_fingerprint": "5da5080efe0173eb458c73b2a1cb33324c1eede47c23a250d2fdff5cd3e00775",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:9ca0fe80505efb7f6f543892",
+      "source_batch": 108,
+      "entry_index": 10,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4180907"
+      ],
+      "key": "TrainingChallenge4180907",
+      "source_text": "{0}比赛",
+      "source_fingerprint": "57b364efee90f689d073ec32c070522642863f20a453e2016f626432a839e4ef",
+      "current_text": "{0} cuộc đua",
+      "current_fingerprint": "c9c8a20d433dba82e4db7dfe0a9bdd14d0441ee748e89b221d2a2a8593ebdcc2",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    }
+  ]
+}
