@@ -237,12 +237,16 @@ def _context_matches(
     return True
 
 
-def _matched_aliases(source: str, aliases: list[str], term: dict[str, Any], source_path: str | None = None) -> list[str]:
+def _matched_aliases(
+    source: str, aliases: list[str], term: dict[str, Any],
+    source_path: str | None = None, json_path: list[Any] | None = None,
+) -> list[str]:
     qualified = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
     if qualified is not None:
         return qualified
     mode = str(term.get("match_mode", "contains"))
-    return [alias for alias in aliases if _alias_matches(mask_alias_occurrences(source, term), alias, mode)]
+    mask = mask_alias_occurrences(source, term, source_path=source_path, json_path=json_path)
+    return [alias for alias in aliases if _alias_matches(mask, alias, mode)]
 
 
 def _source_is_excluded(source: str, term: dict[str, Any]) -> bool:
@@ -275,7 +279,7 @@ def item_scoped_context_hash(
             if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
                 continue
             aliases = _strings(term.get(alias_field))
-            if not _matched_aliases(source, aliases, term, source_path):
+            if not _matched_aliases(source, aliases, term, source_path, json_path):
                 continue
             matched.append({"layer": layer, "term": item_term_policy_view(term, source_path)})
     for finding in canonical_findings or []:
@@ -311,7 +315,7 @@ def locked_term_matches(
         if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
             continue
         aliases = [str(v) for v in term.get("zh_cn", []) if str(v)]
-        matched_aliases = _matched_aliases(source, aliases, term, source_path)
+        matched_aliases = _matched_aliases(source, aliases, term, source_path, json_path)
         if not matched_aliases:
             continue
         expected = str(term["target_vi"])
@@ -345,7 +349,7 @@ def community_term_matches(
         if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
             continue
         aliases = [str(v) for v in term.get("source_aliases", []) if str(v)]
-        matched_aliases = _matched_aliases(source, aliases, term, source_path)
+        matched_aliases = _matched_aliases(source, aliases, term, source_path, json_path)
         if not matched_aliases:
             continue
         accepted = list(dict.fromkeys(
@@ -484,7 +488,7 @@ def source_bridge_term_matches(
         if not _context_matches(term, key=key, source_path=source_path, json_path=json_path):
             continue
         aliases = [str(v) for v in term.get("zh_cn", []) if str(v)]
-        matched_aliases = _matched_aliases(source, aliases, term, source_path)
+        matched_aliases = _matched_aliases(source, aliases, term, source_path, json_path)
         if not matched_aliases:
             continue
         accepted = [str(v) for v in term.get("accepted", []) if str(v)]

@@ -153,7 +153,7 @@ class TranslationQualityGuard:
                 continue
             aliases = _strings(term.get("source_aliases"))
             mode = str(term.get("match_mode", "contains"))
-            alias_source = mask_alias_occurrences(source, term)
+            alias_source = mask_alias_occurrences(source, term, source_path=source_path, json_path=json_path)
             matched = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
             if matched is None:
                 matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
@@ -253,7 +253,7 @@ class TranslationQualityGuard:
                 continue
             aliases = _strings(term.get("zh_cn"))
             mode = str(term.get("match_mode", "contains"))
-            alias_source = mask_alias_occurrences(source, term)
+            alias_source = mask_alias_occurrences(source, term, source_path=source_path, json_path=json_path)
             matched = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
             if matched is None:
                 matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
@@ -279,7 +279,7 @@ class TranslationQualityGuard:
             mode = str(term.get("match_mode", "contains"))
             matched = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
             if matched is None:
-                matched = [alias for alias in aliases if _alias_matches(mask_alias_occurrences(source, term), alias, mode)]
+                matched = [alias for alias in aliases if _alias_matches(mask_alias_occurrences(source, term, source_path=source_path, json_path=json_path), alias, mode)]
             if not matched:
                 continue
             bridge_term_matched = True

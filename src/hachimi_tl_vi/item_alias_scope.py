@@ -1,0 +1,64 @@
+"""Exact source-proven prose alias masks for pinned game descriptions.
+
+Only the exact category/key, complete source SHA and listed term ID permit
+masking one verified span. All actual strategy/stat/distance mentions and
+all other fields remain strict.
+"""
+from __future__ import annotations
+
+import hashlib
+from typing import Any
+
+_VERIFIED_ITEM_ALIAS_SPANS = {
+    ('48', '10071'): ('c4f47551096c00a4eab46568f70391d450f2cdec61f285379fe4021cd894bb7b', '长距离冲刺', ('distance.long', 'common.distance.long')),
+    ('48', '10091'): ('5159bc7c73dc7243415e3f78030362cfd7827c05ebc38e8b7781df2f7736d226', '成为第一的力量', ('stat.power', 'common.stat.power')),
+    ('48', '100071'): ('c4f47551096c00a4eab46568f70391d450f2cdec61f285379fe4021cd894bb7b', '长距离冲刺', ('distance.long', 'common.distance.long')),
+    ('48', '100091'): ('dc6a8a9846bfb297774ed0a6d0b0fbcda5d2f4493ac18f142f6cd8a7990e86b4', '成为第一的力量', ('stat.power', 'common.stat.power')),
+    ('48', '100741'): ('263abe1eba4689a14a074bf3456aecfca854dade66b6db7ce09c8ab5f1cf0952', '长距离冲刺', ('distance.long', 'common.distance.long')),
+    ('48', '100871'): ('25fbc0bfc7ff19d133c51eec68e328644501ab264ff738149844ce58df806e3e', '跑法让粉丝心中留下深刻印象', ('style.generic', 'common.style')),
+    ('48', '110121'): ('9a2cd2db2ab70fff25e7fee70ba77db4b866d940913ead9ab896dc4f267cc51d', '完成三次追赶', ('style.oikomi', 'common.style.end_closer')),
+    ('48', '110191'): ('d56cbb73a99415dd0369a9e1a12f3870e9a74e07db931262846d2828477aa73f', '萌之力量', ('stat.power', 'common.stat.power')),
+    ('48', '110371'): ('793d1efdcc27465604a19053ec87af15cf39fedf4075eb044563d4093feb248f', '荣耀化作力量', ('stat.power', 'common.stat.power')),
+    ('48', '110571'): ('0f4fe012430f333ef8551c3db43bb4eb6787aea52bcad66748d845c7b4f96097', '长距离冲刺', ('distance.long', 'common.distance.long')),
+    ('48', '120131'): ('3e8e16183864083b89fb98218bdd94652cffbef9a727fe95288271a0d8598218', '长距离冲刺', ('distance.long', 'common.distance.long')),
+    ('48', '202471'): ('274c8f29bc0e08fc53b3271c6fc9b29269ba9790a3ac5ff4770f57780ac34c23', '进行追赶', ('style.oikomi', 'common.style.end_closer')),
+    ('48', '202472'): ('b8546e2c8bc1b1f9941fb5eb76760ed78ab0d00aef9eb36a6449627585d555e0', '进行追赶', ('style.oikomi', 'common.style.end_closer')),
+    ('48', '900071'): ('08bd5d6276a049f31f4dbe70425fa1e4dc6e613a3b4a3fc614e2f6ca1ad43c8f', '长距离冲刺', ('distance.long', 'common.distance.long')),
+    ('48', '900091'): ('ee204f18900c491fb2edf71eab6a5d2e68ca34ef0f9af7a8134c25990347cbca', '成为第一的力量', ('stat.power', 'common.stat.power')),
+    ('48', '900401'): ('4138d9b60f4eb52614403bae84c340b69b8964bfaab0564afc44bc9e0df5c092', '加速追赶前方', ('style.oikomi', 'common.style.end_closer')),
+    ('48', '900741'): ('10e84ea9a30d9f069f7ab96abe40b0f2093b52410dfbd49362d16f2c8e4fc5bf', '长距离冲刺', ('distance.long', 'common.distance.long')),
+    ('48', '910121'): ('89cf3c87670c7ce02e4a0a3e95aedbabe847d74455793afc474fdc9893438669', '完成三次追赶', ('style.oikomi', 'common.style.end_closer')),
+    ('48', '910371'): ('a0bb5a5bde94c37cc7c521375f036a7f1db1d3bcff30e59a7f85bf9b87f5f0f9', '荣耀化作力量', ('stat.power', 'common.stat.power')),
+    ('48', '910571'): ('2dc464ce9a9f99df6b4189ef80ad48c191adfd9976664d38fdaa74359a8a3a4f', '长距离冲刺', ('distance.long', 'common.distance.long')),
+    ('48', '920131'): ('49bbd20fc0e9ef4651942f045a835aff09dfae18870f42691f51038b63ca2ca9', '长距离冲刺', ('distance.long', 'common.distance.long')),
+    ('48', '101003211'): ('9552079716310fb4278bfebe98406ebf994d78bc92096645a56ed5b0a6ca736a', '提早位于领放', ('style.nige', 'common.style.front_runner')),
+    ('48', '107202211'): ('b4470a9807c34d888de9ded2465fa0412d35b950e5bdf77d135ca3c9283fb8f0', '进行追赶', ('style.oikomi', 'common.style.end_closer')),
+    ('48', '108802111'): ('bd4f83dc1b14badcbb8b09938400528df8458f890e70949f3e2ce72e37cbe200', '进行追赶', ('style.oikomi', 'common.style.end_closer')),
+    ('48', '113301211'): ('3155e7c71df3cd61e19c45236bc558987e079224bff9adb06d9ac663c0c440f3', '进行追赶', ('style.oikomi', 'common.style.end_closer')),
+    ('143', '14'): ('40ed1d40f67d8e893e3a72ad38979bbfe8c7198c4ad80b97196ae08cf46e1e78', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
+    ('143', '15'): ('1fec347e91f5d8fb17f060a31e1bb1dbff2e7b99e6e0d6ef5866bf8adf579121', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
+    ('143', '16'): ('f57411bbb6f14a0cbc3706ad83dace14ac71e190ca435c499138b5c9502d5c93', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
+    ('143', '17'): ('1328f47ef30f3089a90d9c1ed04ff759e3b0408a85891bfef4e3bd89608856fb', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
+    ('143', '18'): ('db7afb64a52c9dbcb779af8041c080cfc2265323d0c058c44c6ff5ca87245c1d', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
+    ('143', '22'): ('3904790e8a2ab159f80e8d57e97323ab101b756899ac193c5cdd45854aae780c', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
+}
+
+
+def verified_item_alias_spans(
+    source: str, term_id: str, *,
+    source_path: str | None = None, json_path: list[Any] | None = None,
+) -> tuple[str, ...]:
+    path = tuple(map(str, json_path or []))
+    if source_path != "text_data_dict.json" or len(path) != 2:
+        return ()
+    record = _VERIFIED_ITEM_ALIAS_SPANS.get(path)
+    if record is None:
+        return ()
+    fingerprint, span, allowed_rule_ids = record
+    if term_id not in allowed_rule_ids:
+        return ()
+    if hashlib.sha256(source.encode("utf-8")).hexdigest() != fingerprint:
+        return ()
+    if source.count(span) != 1:
+        return ()
+    return (span,)
