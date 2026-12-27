@@ -19,6 +19,7 @@ try:
         load_community_terms,
         load_json,
         load_locked_terms,
+        load_recheck_requests,
         load_skill_examples,
         load_source_bridge_config,
         locked_term_matches,
@@ -43,6 +44,7 @@ except ModuleNotFoundError:
         load_community_terms,
         load_json,
         load_locked_terms,
+        load_recheck_requests,
         load_skill_examples,
         load_source_bridge_config,
         locked_term_matches,
@@ -333,6 +335,7 @@ def build_plan(repo_root: Path, batch_size: int) -> dict[str, Any]:
     locked_prefilter = ReviewAliasPrefilter(locked_terms, "zh_cn")
     community_prefilter = ReviewAliasPrefilter(community_terms, "source_aliases")
     canonical_findings = load_canonical_findings(repo_root)
+    recheck_requests = load_recheck_requests(repo_root)
     skill_examples = load_skill_examples(repo_root)
     bridge_config = load_source_bridge_config(repo_root)
     bridge_term_rules = [item for item in bridge_config.get("terms", []) if isinstance(item, dict)]
@@ -393,6 +396,8 @@ def build_plan(repo_root: Path, batch_size: int) -> dict[str, Any]:
                 locked_terms=locked_candidates,
                 community_terms=community_candidates,
                 canonical_findings=finding_matches,
+                uid=uid,
+                recheck_requests=recheck_requests,
             )
 
             prior = reviewed_entries.get(uid)

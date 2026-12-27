@@ -42,6 +42,8 @@ SOURCE_BRIDGE_PATH = "glossary/source_bridge_terms.json"
 SOURCE_BRIDGE_GENERATED_PATH = "glossary/source_bridge_risks.generated.json"
 SOURCE_BRIDGE_PATHS = (SOURCE_BRIDGE_PATH, SOURCE_BRIDGE_GENERATED_PATH)
 CANONICAL_FINDINGS_PATH = "glossary/canonical_findings.json"
+RECHECK_REQUESTS_PATH = "glossary/translation_recheck_requests.json"
+
 
 
 def load_json(path: Path, default: Any = None) -> Any:
@@ -99,6 +101,48 @@ def context_snapshot_hash(repo_root: Path) -> str:
     return digest.hexdigest()
 
 
+def load_recheck_requests(repo_root: Path) -> list[dict[str, Any]]:
+    """Stable, exact identity scopes that require one fresh review decision.
+
+    Existing reviewed history is never deleted or directly rewritten. Requests
+    become part of the matching item's context; a subsequent accepted decision
+    stores that context and is resolved normally. A missing file means no
+    targeted rechecks, preserving all earlier policy hashes.
+    """
+    payload = load_json(repo_root / RECHECK_REQUESTS_PATH, None)
+    if payload is None:
+        return []
+    if not isinstance(payload, dict) or payload.get("schema_version") != 1 or not isinstance(payload.get("requests"), list):
+        raise ValueError("invalid translation recheck request registry")
+    out = []
+    ids = set()
+    for row in payload["requests"]:
+        if not isinstance(row, dict):
+            raise ValueError("invalid translation recheck request")
+        rid, uid = row.get("request_id"), row.get("uid")
+        source_path, json_path = row.get("source_path"), row.get("json_path")
+        fingerprint, version = row.get("source_fingerprint"), row.get("scope_version")
+        prior = row.get("prior_current_fingerprint")
+        if (not isinstance(rid, str) or not rid.strip() or rid in ids or
+            not isinstance(uid, str) or not re.fullmatch(r"[A-Za-z0-9_-]+:[0-9a-f]{24}", uid) or
+            not isinstance(source_path, str) or not source_path or source_path.startswith("/") or
+            chr(92) in source_path or ":" in source_path or ".." in source_path.split("/") or
+            not isinstance(json_path, list) or not json_path or not all(isinstance(v, str) for v in json_path) or
+            not isinstance(fingerprint, str) or not re.fullmatch(r"[0-9a-f]{64}", fingerprint) or
+            not isinstance(prior, str) or not re.fullmatch(r"[0-9a-f]{64}", prior) or
+            not isinstance(version, str) or not version.strip() or
+            not isinstance(row.get("reason"), str) or not row["reason"].strip()):
+            raise ValueError("invalid/duplicate exact translation recheck scope")
+        ids.add(rid)
+        # Historical current fingerprint/reason are evidence, not an
+        # enforcement effect. Keeping version/source identity stable avoids
+        # reopening repaired targets after their accepted fresh decision.
+        out.append({"id":rid,"uid":uid,"source_path":source_path,
+                    "json_path":json_path,"source_fingerprint":fingerprint,
+                    "scope_version":version})
+    return sorted(out, key=lambda row: row["id"])
+
+
 def item_scoped_policy_hash(repo_root: Path) -> str:
     """Hash terminology policy that can reopen only matching review items.
 
@@ -114,6 +158,9 @@ def item_scoped_policy_hash(repo_root: Path) -> str:
             [term for term in terms if isinstance(term, dict)],
             key=lambda term: str(term.get("id", "")),
         )
+    requests = load_recheck_requests(repo_root)
+    if requests:
+        semantic[RECHECK_REQUESTS_PATH] = requests
     encoded = json.dumps(semantic, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return hashlib.sha256(encoded).hexdigest()
 
@@ -267,6 +314,8 @@ def item_scoped_context_hash(
     locked_terms: list[dict[str, Any]],
     community_terms: list[dict[str, Any]],
     canonical_findings: list[dict[str, Any]] | None = None,
+    uid: str | None = None,
+    recheck_requests: list[dict[str, Any]] | None = None,
 ) -> str | None:
     matched: list[dict[str, Any]] = []
     for layer, terms, alias_field in (
@@ -284,6 +333,11 @@ def item_scoped_context_hash(
             matched.append({"layer": layer, "term": item_term_policy_view(term, source_path)})
     for finding in canonical_findings or []:
         matched.append({"layer": "canonical_finding", "term": finding_semantic_view(finding)})
+    for request in recheck_requests or []:
+        if (request["uid"] == uid and request["source_path"] == source_path and
+            request["json_path"] == [str(v) for v in json_path or []] and
+            request["source_fingerprint"] == text_fingerprint(source)):
+            matched.append({"layer":"translation_recheck","term":request})
     if not matched:
         return None
     matched.sort(key=lambda item: (item["layer"], str(item["term"].get("id", ""))))
@@ -405,6 +459,7 @@ def batch_item_context_matches(repo_root: Path, batch: dict[str, Any]) -> set[st
     locked = load_locked_terms(repo_root)
     community = load_community_terms(repo_root)
     findings = load_canonical_findings(repo_root)
+    requests = load_recheck_requests(repo_root)
     unchanged: set[str] = set()
     seen: set[str] = set()
     for item in items:
@@ -429,6 +484,7 @@ def batch_item_context_matches(repo_root: Path, batch: dict[str, Any]) -> set[st
         current_hash = item_scoped_context_hash(
             key=key, source=source, source_path=source_path, json_path=json_path,
             locked_terms=locked, community_terms=community, canonical_findings=matching_findings,
+            uid=uid, recheck_requests=requests,
         )
         if current_hash == item["item_context_sha256"]:
             unchanged.add(uid)
