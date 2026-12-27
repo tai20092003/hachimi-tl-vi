@@ -2,7 +2,11 @@
 from __future__ import annotations
 
 import re
+import hashlib
+from decimal import Decimal
 from typing import Any
+
+from .verified_mission67_values import CATEGORY67_SINGLE_AMOUNT
 
 
 _TITLE = "从约15亿年前说你好"
@@ -12,10 +16,71 @@ _HISTORICAL_JRA_CLASSES = {
 }
 
 
+# Pinned e7776e4 category 190: exactly 433 fan-count and Team Trials
+# cumulative-score entries using 万. Every full-source template and allowed
+# amount below was independently enumerated from the user source queue.
+_MISSION_THRESHOLDS = {
+    "育成时粉丝数\\n累计获得{n}万人以上": {50,100,150,200},
+    "在团队竞技场中\\n累计得分{n}万以上": {50,100,200,300},
+    "育成粉丝数\\n累计获得{n}万人以上\t": {10},
+    "在育成中粉丝数\\n累计获得{n}万人以上": {50,100,150,200},
+    "团队竞技场得分\\n累计获得{n}万以上": {20,50,100,200,300},
+    "在育成中累计获得\\n{n}万人以上的粉丝数": {50,100,150,200},
+    "在团队竞技场中累计获得\\n{n}万以上的得分": {50,100,200,300},
+    "在养成中累计获得\\n{n}万名以上的粉丝": {50,100,150,200},
+    "在队伍竞技场中累计获得\\n{n}万以上的评分": {50,100,200,300},
+    "在育成中累计获得\\n{n}万以上粉丝数": {50,100,150,200},
+    "在团队竞技场中累计\\n获得{n}万以上分数": {50,100,200,300},
+    "在育成中累计获得\\n{n}万以上的粉丝": {50,100,150,200},
+    "【追加】粉丝数达到{n}万人以上\\n完成育成": {10},
+    "育成粉丝数\\n累计获得{n}万人以上": {50,100,150,200},
+}
+_MISSION_VALUES = {template.format(n=amount): amount*10000 for template,amounts in _MISSION_THRESHOLDS.items() for amount in amounts}
+_MISSION_UNIT_FACTORS = {"nghìn":1000,"ngàn":1000,"vạn":10000,"triệu":1000000,"tỷ":1000000000,"tỉ":1000000000}
+_MISSION_AMOUNT = re.compile(r"(?<![0-9.,+\-])([0-9]+(?:[.,][0-9]{1,2})?)\s*(nghìn|ngàn|vạn|triệu|tỷ|tỉ)(?!\w)",re.IGNORECASE)
+_MISSION_INTEGER = re.compile(r"(?<![0-9.,+\-])(?:[0-9]{1,3}(?P<sep>[., \u00a0\u202f])[0-9]{3}(?:(?P=sep)[0-9]{3})*|[0-9]+)(?![0-9.,])")
+
+
+def verified_mission_threshold_value(
+    source: str, *, source_path: str | None = None, json_path: list[Any] | None = None,
+) -> int | None:
+    path=tuple(map(str,json_path or []))
+    if source_path!="text_data_dict.json" or len(path)!=2:return None
+    if path[0]=="190":
+        return _MISSION_VALUES.get(source)
+    if path[0]=="67":
+        record=CATEGORY67_SINGLE_AMOUNT.get(path[1])
+        if record is not None and hashlib.sha256(source.encode("utf-8")).hexdigest()==record[0]:
+            return record[1]
+    return None
+
+
+def _mission_target_matches_value(target: str, expected: int) -> bool:
+    # Vietnamese native magnitude words and integer digit grouping are allowed,
+    # never a different magnitude or an additional numeric expression. Reject
+    # ambiguous 3-digit fractional units (2.000 triệu), signed or extra values.
+    units=list(_MISSION_AMOUNT.finditer(target))
+    if units:
+        if len(units)!=1:return False
+        match=units[0]
+        value=Decimal(match.group(1).replace(",", "."))*_MISSION_UNIT_FACTORS[match.group(2).casefold()]
+    else:
+        integers=list(_MISSION_INTEGER.finditer(target))
+        if len(integers)!=1:return False
+        match=integers[0]
+        value=int(re.sub(r"[^0-9]","",match.group(0)))
+    # A plain grouped integer may not be followed by a magnitude word
+    # (2.000.000 triệu is not two million); also reject doubled units.
+    if re.match(r"\s*(nghìn|ngàn|vạn|triệu|tỷ|tỉ)(?!\w)",target[match.end():],re.IGNORECASE):return False
+    if re.search(r"[+\-]\s*$",target[:match.start()]):return False
+    if re.search(r"\d",target[:match.start()]+target[match.end():]):return False
+    return value==expected
+
+
 def is_verified_unit_scope(
     source: str, *, source_path: str | None = None, json_path: list[Any] | None = None,
 ) -> bool:
-    return (
+    return verified_mission_threshold_value(source, source_path=source_path, json_path=json_path) is not None or (
         source_path == "localize_dict.json" and source in _HISTORICAL_JRA_CLASSES
     ) or (
         source == _TITLE and source_path == "text_data_dict.json"
@@ -33,6 +98,9 @@ def verified_unit_equivalence(
     亿 = 100,000,000; the pinned 15亿 years are 1.5 billion years.
     万 = 10,000; the verified historical JRA class amounts are yen.
     """
+    mission_value=verified_mission_threshold_value(source, source_path=source_path, json_path=json_path)
+    if mission_value is not None:
+        return _mission_target_matches_value(target, mission_value)
     if source_path == "localize_dict.json" and source in _HISTORICAL_JRA_CLASSES:
         return target.strip().casefold() == _HISTORICAL_JRA_CLASSES[source].casefold()
     if source != _TITLE or source_path != "text_data_dict.json":

@@ -37,7 +37,9 @@
       "exclude_alias_occurrences_within": [
         "赛马娘锦标",
         "赛马娘，Pretty Derby",
-        "赛马娘名鉴"
+        "赛马娘名鉴",
+        "殿堂赛马娘",
+        "殿堂入りウマ娘"
       ]
     },
     {
@@ -315,13 +317,19 @@
       "target_vi": "Cuộc đua",
       "locked": true,
       "exclude_source_contains": [
-        "传奇比赛",
         "15种独特的比赛",
         "德比赛马娘"
       ],
       "context_note": "Generic 比赛/レース maps to Cuộc đua, but must not fire when 比赛 denotes non-racing sports competitions; the U.A.F. scenario phrase 15种独特的比赛 refers to its fifteen sports disciplines.",
       "exclude_source_exact": [
         "目标比赛"
+      ],
+      "exclude_alias_occurrences_within": [
+        "比赛加成",
+        "赛事加成",
+        "传奇比赛",
+        "传奇赛事",
+        "レジェンドレース"
       ]
     },
     {
@@ -361,7 +369,11 @@
         "短距离"
       ],
       "target_vi": "Sprint",
-      "locked": true
+      "locked": true,
+      "exclude_alias_occurrences_within": [
+        "淀短距离锦标",
+        "淀短距離ステークス"
+      ]
     },
     {
       "id": "distance.mile",
@@ -2500,7 +2512,21 @@
         "勝利のチケットを、君にッ！"
       ],
       "note": "Pinned skill 100351 is 勝利のチケットを、君にッ！. 'Tấm vé chiến thắng này, tặng bạn!' follows the Japanese wording directly and preserves its emphatic gift-like phrasing.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100351"
+        ],
+        [
+          "47",
+          "900351"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.8ac8b8e1a063",
@@ -7307,7 +7333,17 @@
         "エネルギッシュ"
       ],
       "note": "Public JP skill data maps ID 203731 to エネルギッシュ. ‘Đầy sức sống’ is natural Vietnamese and avoids reusing the system label Năng lượng as if this were the training energy gauge.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203731"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.6fb21d531160",
@@ -7673,7 +7709,41 @@
         "張り切り"
       ],
       "note": "Public JP skill data maps ID 203732 to 張り切り. ‘Hăng hái’ is concise and captures energetic eagerness naturally.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203732"
+        ],
+        [
+          "147",
+          "2037301"
+        ],
+        [
+          "147",
+          "2037302"
+        ],
+        [
+          "147",
+          "2037303"
+        ],
+        [
+          "172",
+          "2037301"
+        ],
+        [
+          "172",
+          "2037302"
+        ],
+        [
+          "172",
+          "2037303"
+        ]
+      ],
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.skill_name.f5b2c367e35d",
@@ -14253,6 +14323,12 @@
         "text_data_dict.json"
       ],
       "json_path_prefixes": [
+        [
+          "28"
+        ],
+        [
+          "29"
+        ],
         [
           "32"
         ],
@@ -28595,7 +28671,12 @@
       "ja": [
         "ウイニングチケット"
       ],
-      "note": "Verified by characters.json as Winning Ticket / ウイニングチケット; promote the queue's unique merged mapping rather than translating the Chinese source literally."
+      "note": "Verified by characters.json as Winning Ticket / ウイニングチケット; promote the queue's unique merged mapping rather than translating the Chinese source literally.",
+      "exclude_alias_occurrences_within": [
+        "为你奉上 胜利奖券！",
+        "为你奉上,胜利奖券！",
+        "为你奉上、胜利奖券！"
+      ]
     },
     {
       "id": "character.ines_fujin",
@@ -37656,7 +37737,28 @@
       "invalidation_scope": "item",
       "note": "Repository bridge evidence and external current JP references verify Skill 20168 as 前列狙い. Preserve its front-position targeting meaning; reject the lossy Tiến lên calque.",
       "match_mode": "exact",
-      "context_note": "前行 is the lossy zh-CN title for JP 前列狙い only when it is the complete Skill-title source. Do not match the distinct Skill 稳步前行 / JP 一歩ずつ前へ."
+      "context_note": "前行 is the lossy zh-CN title for JP 前列狙い only when it is the complete Skill-title source. Do not match the distinct Skill 稳步前行 / JP 一歩ずつ前へ.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201682"
+        ],
+        [
+          "147",
+          "2016801"
+        ],
+        [
+          "147",
+          "2016802"
+        ],
+        [
+          "147",
+          "2016803"
+        ]
+      ]
     },
     {
       "id": "reviewed.skill_name.129dce8a1fe3",
@@ -42100,6 +42202,754 @@
       ],
       "match_mode": "contains",
       "note": "JP 憧れは桜を越える！, Skill 100691. Official Cygames https://umamusume.jp/news/detail?id=155 confirms skill; https://umamusume.jp/character/sakurachiyonoo shows aspiration to challenge Maruzensky and spring/blossoming sayings. Preserve Sakura flower/name motif without inventing obstacle. Scope is pinned skill/factor/description keys, not generic prose."
+    },
+    {
+      "id": "reviewed.skill_name.bde3a948ec89",
+      "category": "skill_name",
+      "zh_cn": [
+        "永世光辉 照耀那晦暝吧",
+        "永世光辉,照耀那晦暝吧",
+        "永世光辉、照耀那晦暝吧"
+      ],
+      "target_vi": "Vĩnh Quang Chiếu Rọi U Minh",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-100671",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100671"
+        ],
+        [
+          "47",
+          "900671"
+        ],
+        [
+          "147",
+          "10670101"
+        ],
+        [
+          "147",
+          "10670102"
+        ],
+        [
+          "147",
+          "10670103"
+        ],
+        [
+          "172",
+          "10670101"
+        ],
+        [
+          "172",
+          "10670102"
+        ],
+        [
+          "172",
+          "10670103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 100671 晦冥を照らせ永遠の耀き. Official title invokes eternal light illuminating deep darkness; compact literary Vietnamese. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.948cc6b464ad",
+      "category": "skill_name",
+      "zh_cn": [
+        "驰骋于光 猎取群星",
+        "驰骋于光,猎取群星",
+        "驰骋于光、猎取群星"
+      ],
+      "target_vi": "Cưỡi Ánh Sáng, Săn Tinh Tú",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-110701",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110701"
+        ],
+        [
+          "47",
+          "910701"
+        ],
+        [
+          "147",
+          "10700201"
+        ],
+        [
+          "147",
+          "10700202"
+        ],
+        [
+          "147",
+          "10700203"
+        ],
+        [
+          "172",
+          "10700201"
+        ],
+        [
+          "172",
+          "10700202"
+        ],
+        [
+          "172",
+          "10700203"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 110701 駆るは光、狩るは星々. Official paired verb wordplay 駆る and 狩る, preserving the paired light/stars image. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.a2c2ffd020e5",
+      "category": "skill_name",
+      "zh_cn": [
+        "烈火缭乱 无敌之舞",
+        "烈火缭乱,无敌之舞",
+        "烈火缭乱、无敌之舞"
+      ],
+      "target_vi": "Liệt Hỏa Rực Nở, Vũ Điệu Vô Song",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-100721",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100721"
+        ],
+        [
+          "47",
+          "900721"
+        ],
+        [
+          "147",
+          "10720101"
+        ],
+        [
+          "147",
+          "10720102"
+        ],
+        [
+          "147",
+          "10720103"
+        ],
+        [
+          "172",
+          "10720101"
+        ],
+        [
+          "172",
+          "10720102"
+        ],
+        [
+          "172",
+          "10720103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 100721 烈火繚乱、無敵之舞. Official fiery blooming dance motif, preserve distinct title from the other sword-themed skill. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.8d3a4d73fe0f",
+      "category": "skill_name",
+      "zh_cn": [
+        "刚勇果断 烈火之刀",
+        "刚勇果断,烈火之刀",
+        "刚勇果断、烈火之刀"
+      ],
+      "target_vi": "Cương Dũng Quả Đoán, Đao Liệt Hỏa",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-110721",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "110721"
+        ],
+        [
+          "47",
+          "910721"
+        ],
+        [
+          "147",
+          "10720201"
+        ],
+        [
+          "147",
+          "10720202"
+        ],
+        [
+          "147",
+          "10720203"
+        ],
+        [
+          "172",
+          "10720201"
+        ],
+        [
+          "172",
+          "10720202"
+        ],
+        [
+          "172",
+          "10720203"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 110721 剛勇果断、烈火之刀. Official four-character heroic resolve and fire blade; compact Han-Viet title cadence. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.16413e599a9d",
+      "category": "skill_name",
+      "zh_cn": [
+        "志如鸿鹄 先驱通途",
+        "志如鸿鹄,先驱通途",
+        "志如鸿鹄、先驱通途"
+      ],
+      "target_vi": "Ước Mơ Lớn Dần, Lối Tiên Phong",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-101241",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "101241"
+        ],
+        [
+          "47",
+          "901241"
+        ],
+        [
+          "147",
+          "11240101"
+        ],
+        [
+          "147",
+          "11240102"
+        ],
+        [
+          "147",
+          "11240103"
+        ],
+        [
+          "172",
+          "11240101"
+        ],
+        [
+          "172",
+          "11240102"
+        ],
+        [
+          "172",
+          "11240103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 101241 ふくらむ夢、先駆の途. Exact JP Skill https://umamusu.wiki/Game:Skills/101241; retain growing dream and pioneering path, not the added Chinese swan metaphor. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.70fa6acb9802",
+      "category": "skill_name",
+      "zh_cn": [
+        "开拓晓霞，紧握朝阳",
+        "开辟晓霞，把握晨曦"
+      ],
+      "target_vi": "Mở Lối Ráng Sớm, Nắm Lấy Bình Minh",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-111241",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "111241"
+        ],
+        [
+          "47",
+          "911241"
+        ],
+        [
+          "147",
+          "11240201"
+        ],
+        [
+          "147",
+          "11240202"
+        ],
+        [
+          "147",
+          "11240203"
+        ],
+        [
+          "172",
+          "11240201"
+        ],
+        [
+          "172",
+          "11240202"
+        ],
+        [
+          "172",
+          "11240203"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 111241 暁霞を拓き、朝を掴む. Official dawn imagery, opening the morning haze and taking hold of the morning; both bridge variants share the exact IDs. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.a4a1c14c903d",
+      "category": "skill_name",
+      "zh_cn": [
+        "『旅途愉快 朋友』",
+        "『旅途愉快,朋友』",
+        "『旅途愉快、朋友』"
+      ],
+      "target_vi": "『Vậy Nhé, Chúc Chuyến Đi Tốt Lành』",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-101191",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "101191"
+        ],
+        [
+          "47",
+          "901191"
+        ],
+        [
+          "147",
+          "11190101"
+        ],
+        [
+          "147",
+          "11190102"
+        ],
+        [
+          "147",
+          "11190103"
+        ],
+        [
+          "172",
+          "11190101"
+        ],
+        [
+          "172",
+          "11190102"
+        ],
+        [
+          "172",
+          "11190103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 101191 『それでは、よき旅を』. Exact JP Skill https://umamusu.wiki/Game:Skills/101191; polite quoted farewell with prelude, not added Chinese friend address. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.b6fbb55a4524",
+      "category": "skill_name",
+      "zh_cn": [
+        "熊熊燃烧的绝对意志"
+      ],
+      "target_vi": "Quyết Tâm Tuyệt Đối Bùng Cháy",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-100731",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100731"
+        ],
+        [
+          "47",
+          "900731"
+        ],
+        [
+          "147",
+          "10730101"
+        ],
+        [
+          "147",
+          "10730102"
+        ],
+        [
+          "147",
+          "10730103"
+        ],
+        [
+          "172",
+          "10730101"
+        ],
+        [
+          "172",
+          "10730102"
+        ],
+        [
+          "172",
+          "10730103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 100731 燃え盛るは絶対の意志. Exact JP Skill https://umamusu.wiki/Game:Skills/100731; absolute determination burning fiercely; quyết tâm is a natural Vietnamese rendering of 意志, distinct from the gameplay Guts stat. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.6e0aa4314527",
+      "category": "skill_name",
+      "zh_cn": [
+        "悠远极北"
+      ],
+      "target_vi": "Cực Bắc Xa Xăm",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-101181",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "101181"
+        ],
+        [
+          "47",
+          "901181"
+        ],
+        [
+          "147",
+          "11180101"
+        ],
+        [
+          "147",
+          "11180102"
+        ],
+        [
+          "147",
+          "11180103"
+        ],
+        [
+          "172",
+          "11180101"
+        ],
+        [
+          "172",
+          "11180102"
+        ],
+        [
+          "172",
+          "11180103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 101181 悠遠のファーノース. Official Far North loanword plus distant, faraway sense; natural Vietnamese motif. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.6e33c95ea0a2",
+      "category": "skill_name",
+      "zh_cn": [
+        "激昂锐意"
+      ],
+      "target_vi": "Allegro Hào Khí",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-101171",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "101171"
+        ],
+        [
+          "47",
+          "901171"
+        ],
+        [
+          "147",
+          "11170101"
+        ],
+        [
+          "147",
+          "11170102"
+        ],
+        [
+          "147",
+          "11170103"
+        ],
+        [
+          "172",
+          "11170101"
+        ],
+        [
+          "172",
+          "11170102"
+        ],
+        [
+          "172",
+          "11170103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 101171 鋭気のアレグロ. Exact JP Skill https://umamusu.wiki/Game:Skills/101171; keep musical term Allegro as a title motif instead of losing the image through Chinese calque. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.e6a27647fcef",
+      "category": "skill_name",
+      "zh_cn": [
+        "燃起来燃起来气氛炒起来！"
+      ],
+      "target_vi": "Quẩy Lên, Quẩy Lên, Giơ Tay Nào!",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-100651",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100651"
+        ],
+        [
+          "47",
+          "900651"
+        ],
+        [
+          "147",
+          "10650101"
+        ],
+        [
+          "147",
+          "10650102"
+        ],
+        [
+          "147",
+          "10650103"
+        ],
+        [
+          "172",
+          "10650101"
+        ],
+        [
+          "172",
+          "10650102"
+        ],
+        [
+          "172",
+          "10650103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 100651 アゲてアゲてぷちょへんざ！. Official playful repeated hype plus slang pronunciation of put your hands up; preserve the rhythm and crowd call. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.0f572b1b47b6",
+      "category": "skill_name",
+      "zh_cn": [
+        "豪华☆喷泉"
+      ],
+      "target_vi": "Đài Phun Nước☆Xa Hoa",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.verified-variant-100911",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100911"
+        ],
+        [
+          "47",
+          "900911"
+        ],
+        [
+          "147",
+          "10910101"
+        ],
+        [
+          "147",
+          "10910102"
+        ],
+        [
+          "147",
+          "10910103"
+        ],
+        [
+          "172",
+          "10910101"
+        ],
+        [
+          "172",
+          "10910102"
+        ],
+        [
+          "172",
+          "10910103"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "JP Skill 100911 デラックス☆ファウンテン. Official deluxe fountain motif, preserve star and natural Vietnamese title ordering. Verified e7776e4 exact punctuation/source variants and item keys only."
+    },
+    {
+      "id": "reviewed.skill_name.ce0fd0fa8b65",
+      "category": "skill_name",
+      "zh_cn": [
+        "凹凸马蹄"
+      ],
+      "target_vi": "Móng Tay Đính Nổi",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.skill-dekoboko-nail",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "凸凹ネイル"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "201801"
+        ]
+      ],
+      "match_mode": "exact",
+      "note": "Pinned e7776e4 has exactly one source occurrence 47/201801. JP Skill 凸凹ネイル is verified by game data https://umamusu.wiki/Game:Skills/201801; its visual meaning is raised/3D nail art, not hoof. Official Cygames Tosen Jordan profile https://umamusume.jp/character/tosenjordan directly confirms fashion nails and care after a broken nail. Preserve the character-specific nail-art joke, not Chinese horseshoe substitution."
+    },
+    {
+      "id": "reviewed.system_label.d7a809711feb",
+      "category": "system",
+      "zh_cn": [
+        "殿堂赛马娘"
+      ],
+      "target_vi": "Veteran Umamusume",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.veteran-umamusume",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "ja": [
+        "殿堂入りウマ娘"
+      ],
+      "invalidation_scope": "item",
+      "source_paths": [
+        "character_system_text_dict.json",
+        "hashed_dict.json",
+        "localize_dict.json",
+        "text_data_dict.json"
+      ],
+      "match_mode": "contains",
+      "note": "Official Cygames Global news https://umamusume.com/news/1214/ (Champions Meeting), https://umamusume.com/news/1233/ (Spark Research) and https://umamusume.com/news/1241/ (Transfer Requests) explicitly use Veteran Umamusume for the trained-character system. Japanese official race event guide https://umamusume.jp/contents/game/raceevent/?t=3 denotes the same concept 殿堂入りウマ娘. All 106 pinned e7776e4 exact Chinese compound occurrences reviewed across four source paths; not a Hall of Fame award or generic Mã Nương. Preserve separate generic world aliases."
+    },
+    {
+      "id": "reviewed.system_label.53e397af31e4",
+      "category": "support_effect",
+      "zh_cn": [
+        "比赛加成",
+        "赛事加成"
+      ],
+      "target_vi": "Race Bonus",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.support-race-bonus",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json",
+        "localize_dict.json",
+        "hashed_dict.json"
+      ],
+      "match_mode": "contains",
+      "note": "Verified all 41 pinned e7776e4 occurrences of 比赛加成/赛事加成 are Race Bonus gameplay effect. Global game-data display https://gametora.com/umamusume/supports/30036-riko-kashimoto and https://uma.guide/guides/support-cards show exact Race Bonus; same support-effect name in pinned category69 guides."
+    },
+    {
+      "id": "reviewed.system_label.d7f08d40c0eb",
+      "category": "event",
+      "zh_cn": [
+        "传奇赛事"
+      ],
+      "target_vi": "Legend Race",
+      "locked": true,
+      "review": {
+        "decision_id": "audit.finding.legend-races-variant",
+        "source": "glossary/terminology_reviews.json"
+      },
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "67"
+        ]
+      ],
+      "match_mode": "contains",
+      "note": "Official Cygames Global https://umamusume.com/news/1230/ specifies Daily Legend Races and limited-time Legend Race events; official JP race event guide https://umamusume.jp/contents/game/raceevent?t=3 verifies same game mode. Pinned Chinese aliases 传奇比赛 and 传奇赛事 refer to this mode, not generic race. Preserve approved singular/plural forms."
     }
   ]
 }

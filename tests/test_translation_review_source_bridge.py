@@ -116,8 +116,10 @@ def test_known_lossy_zhcn_title_is_untrusted() -> None:
     nail = source_bridge_risk_matches("凹凸马蹄", risks)
     front = source_bridge_risk_matches("前行", risks)
     unrelated = source_bridge_risk_matches("继续前行", risks)
-    assert nail and nail[0]["mode"] == "defer_until_canonical"
-    assert front and front[0]["mode"] == "defer_until_canonical"
+    assert nail == []  # Verified original nail-art identity now scoped to Skill 201801.
+    remaining = source_bridge_risk_matches("一念胜负", risks)
+    assert remaining and remaining[0]["mode"] == "defer_until_canonical"
+    assert front == []  # Verified JP-backed canonical title now enforced in all seven exact keys.
     assert unrelated == []
 
 
@@ -159,8 +161,8 @@ def test_merge_auto_defers_non_high_confidence_keep() -> None:
 def test_merge_auto_defers_known_lossy_source_even_if_translation_looks_fluent() -> None:
     terms, risks = _bridge_rules()
     reasons, _, matched_risks = _bridge_auto_defer_reasons(
-        {"source_text": "前行"},
-        "Tiến lên",
+        {"source_text": "一念胜负"},
+        "Một niệm thắng thua",
         "keep",
         "high",
         terms,
