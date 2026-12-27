@@ -71497,7 +71497,18 @@
       "target_vi": "Flower Bud Awaiting Spring",
       "kind": "condition",
       "category": "condition",
-      "note": "Verified as JP 春待つ蕾, Sakura Laurel's early-Career Condition after Make Debut. Direct English rendering is used because Sakura Laurel is not yet released on Global."
+      "note": "Verified as JP 春待つ蕾, Sakura Laurel's early-Career Condition after Make Debut. Direct English rendering is used because Sakura Laurel is not yet released on Global.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142",
+          "24"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
     },
     {
       "decision_id": "audit.finding.condition-biko-pegasus-passionate-vow-family",
@@ -79202,6 +79213,119 @@
         [
           "16",
           "1098"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.tiara-umamusume-verified",
+      "source_zh_cn": "后冠赛马娘",
+      "ja": [
+        "ティアラウマ娘"
+      ],
+      "action": "lock",
+      "target_vi": "Mã Nương tuyến Tiara",
+      "kind": "system_label",
+      "category": "system",
+      "note": "Cygames JP story glossary https://umamusume.jp/contents/game/mainstory/part2/ defines ティアラウマ娘 as those targeting the Tiara-route races, distinct from winners of the three titles. Exact 7 relevant e7776e4 profile/event/voice records; preserve Vietnamese Mã Nương and existing Triple Tiara terminology. Do not capture the 71 三后冠赛马娘 or one 双后冠赛马娘 race-commentary records.",
+      "source_paths": [
+        "text_data_dict.json",
+        "character_system_text_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "163",
+          "1109"
+        ],
+        [
+          "88",
+          "10114"
+        ],
+        [
+          "181",
+          "501109116"
+        ],
+        [
+          "181",
+          "501109404"
+        ],
+        [
+          "1109",
+          "20037"
+        ],
+        [
+          "1109",
+          "70001"
+        ],
+        [
+          "1109",
+          "92002"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.ramen-acquisition-gauge-verified",
+      "source_zh_cn": "习得槽",
+      "ja": [
+        "習得ゲージ"
+      ],
+      "action": "lock",
+      "target_vi": "Thanh bí quyết",
+      "kind": "system_label",
+      "category": "system",
+      "note": "Cygames official scenario mechanics https://umamusume.jp/contents/game/scenario/toresenken/ identifies 習得ゲージ as the meter accumulated to acquire Ramen Tips (ラーメンのコツ). This compact Vietnamese UI term describes its actual role without claiming an official Global label. All seven pinned e7776e4 occurrences verified, including tutorial.",
+      "source_paths": [
+        "localize_dict.json",
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "SingleModeScenarioRamen619076"
+        ],
+        [
+          "SingleModeScenarioRamen619077"
+        ],
+        [
+          "SingleModeScenarioRamen619078"
+        ],
+        [
+          "SingleModeScenarioRamen619097"
+        ],
+        [
+          "SingleModeScenarioRamen619098"
+        ],
+        [
+          "SingleModeScenarioRamen619114"
+        ],
+        [
+          "63",
+          "365"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "decision_id": "audit.finding.condition-sakura-laurel-spring-bud-verified-context",
+      "source_zh_cn": "待春之蕾",
+      "ja": [
+        "春待つ蕾"
+      ],
+      "action": "lock",
+      "target_vi": "Flower Bud Awaiting Spring",
+      "kind": "condition",
+      "category": "condition",
+      "note": "Existing reviewed exact lock already verifies Sakura Laurel condition 春待つ蕾. JP character event data https://gametora.com/ja/umamusume/characters/107601-sakura-laurel independently confirms the named condition and recovery in her early Career. Only one pinned e7776e4 source occurrence, 142/24. Preserve established English localization, explicitly not official Global; later unresolved defer superseded by concrete JP identity proof.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "142",
+          "24"
         ]
       ],
       "match_mode": "exact",
