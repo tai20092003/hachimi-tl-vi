@@ -1521,18 +1521,8 @@
       "basis": "Tanino Gimlet's JP profile lists 神話、哲学、ヴ行の発音、日曜大工. The zh-CN bridge corrupted ヴ行 into mixed-script Vu行. Here ヴ行 means the Japanese V-series sounds, not a literal 'Vu row'; 日曜大工 is hobbyist DIY woodworking. Keep this correction scoped to the exact profile item."
     }
   ],
-  "untrusted_sources": [
-    {
-      "id": "bridge.skill.dekoboko_nail",
-      "zh_cn_exact": [
-        "凹凸马蹄"
-      ],
-      "ja": [
-        "凸凹ネイル"
-      ],
-      "mode": "defer_until_canonical",
-      "note": "The zh-CN title changes the JP image ネイル (nail) into a horseshoe image; do not translate the zh-CN wording literally."
-    },
+  "untrusted_sources": [],
+  "resolved_sources": [
     {
       "id": "bridge.skill.frontline_target",
       "zh_cn_exact": [
@@ -1542,7 +1532,64 @@
         "前列狙い"
       ],
       "mode": "defer_until_canonical",
-      "note": "The zh-CN title is lossy: JP means targeting/aiming for the front positions rather than merely 'moving forward'."
+      "note": "The zh-CN title is lossy: JP means targeting/aiming for the front positions rather than merely 'moving forward'.",
+      "resolution": "canonical_verified",
+      "canonical_term_id": "reviewed.skill_name.321d0fec9832",
+      "canonical_target": "Nhắm Tuyến Đầu",
+      "source_path": "text_data_dict.json",
+      "json_path_prefixes": [
+        [
+          "47",
+          "201682"
+        ],
+        [
+          "147",
+          "2016801"
+        ],
+        [
+          "147",
+          "2016802"
+        ],
+        [
+          "147",
+          "2016803"
+        ],
+        [
+          "172",
+          "2016801"
+        ],
+        [
+          "172",
+          "2016802"
+        ],
+        [
+          "172",
+          "2016803"
+        ]
+      ],
+      "resolution_note": "Lossy bridge risk superseded only after existing verified lock and all seven pinned source occurrences checked; other unresolved risks remain hard-defer."
+    },
+    {
+      "id": "bridge.skill.dekoboko_nail",
+      "zh_cn_exact": [
+        "凹凸马蹄"
+      ],
+      "ja": [
+        "凸凹ネイル"
+      ],
+      "mode": "defer_until_canonical",
+      "note": "The zh-CN title changes the JP image ネイル (nail) into a horseshoe image; do not translate the zh-CN wording literally.",
+      "resolution": "canonical_verified",
+      "canonical_term_id": "skill.dekoboko_nail.title47",
+      "canonical_target": "Móng Tay Đính Nổi",
+      "source_path": "text_data_dict.json",
+      "json_path_prefixes": [
+        [
+          "47",
+          "201801"
+        ]
+      ],
+      "resolution_note": "Pinned e7776e4 has exactly one source occurrence 47/201801. JP Skill 凸凹ネイル is verified by game data https://umamusu.wiki/Game:Skills/201801; its visual meaning is raised/3D nail art, not hoof. Official Cygames Tosen Jordan profile https://umamusume.jp/character/tosenjordan directly confirms fashion nails and care after a broken nail. Preserve the character-specific nail-art joke, not Chinese horseshoe substitution."
     }
   ]
 }
