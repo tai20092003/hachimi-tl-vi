@@ -1,0 +1,988 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "ui-p3-67f8551f7780-04b751468970-57e1794703",
+  "batch_id": "ui-p3-67f8551f7780-04b751468970-57e1794703-b0007",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "terminology_snapshot_sha256": "57e179470307afe603962738500daf94956ec8339d94d99409875bc360aa69d7",
+  "review_generation": "full-semantic-community-reset",
+  "items": [
+    {
+      "key": "Race9511077",
+      "path": [
+        "Race9511077"
+      ],
+      "source_text": "交流重赏",
+      "source_fingerprint": "7af8f3bbc9af7df461b85eb94fa3d24d54da8cbc7a0e975948c1646aa4276e02",
+      "source_batch": 55,
+      "uid": "zhcn:db01ffc5fa89f628a8c0ac70",
+      "current_text": "Giải graded giao lưu",
+      "current_fingerprint": "bc290cdc577d6062ef93803a4ff048fefbaed330ffee6bff54c1593e277e5d08",
+      "source_visual_width": 4.0,
+      "current_visual_width": 10.85,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        },
+        {
+          "id": "race.collaborative_graded",
+          "preferred": "Cuộc đua graded liên hệ thống",
+          "accepted": [
+            "Cuộc đua graded liên hệ thống"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "NAR explains that graded dirt races are shared across local and central racing systems https://www.keiba.go.jp/dirtgraderace/whatisdirtgraderace.html; JRA confirms the collaborative graded race calendar https://www.jra.go.jp/keiba/program/2026/pdf/bangumi/kouryu.pdf. Exact Umamusume Japanese Skill IDs 202251–54 are 交流重賞◎/○/× and 交流重賞の鬼. Keep repo's player-facing graded terminology but distinguish JRA–NAR cross-system racing from ordinary informal giao lưu. Exact 16 pinned source occurrences, title/factor/description/UI scopes."
+        }
+      ]
+    },
+    {
+      "key": "RaceFitAssisrance648007",
+      "path": [
+        "RaceFitAssisrance648007"
+      ],
+      "source_text": "适性确认",
+      "source_fingerprint": "f596b76be770be4b00f9e44e756fa71121b953dd6d7221eb06f5e3436e159edd",
+      "source_batch": 55,
+      "uid": "zhcn:79c6569ce0dbc2249c7d05bc",
+      "current_text": "Kiểm tra Aptitude",
+      "current_fingerprint": "7d9b6d0d3516af91c2fa85e4a8b393800a8db06bbb123bc7d66e32c1636bde0e",
+      "source_visual_width": 4.0,
+      "current_visual_width": 9.36,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.aptitude",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version system term."
+        },
+        {
+          "id": "common_ui.confirm.common0009",
+          "preferred": "Xác nhận",
+          "accepted": [
+            "Xác nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0009 is the generic Confirm control. Exact-key scope prevents confirmation prose from being treated as a fixed control label."
+        }
+      ]
+    },
+    {
+      "key": "RoomMatch0155",
+      "path": [
+        "RoomMatch0155"
+      ],
+      "source_text": "返回主页",
+      "source_fingerprint": "5ff221f046f02c60dc74439aeecfecffe53500ca459493d64fbf9fc0a6939493",
+      "source_batch": 59,
+      "uid": "zhcn:6a991be6f3b775ef3ed1361d",
+      "current_text": "Trở về trang chủ",
+      "current_fingerprint": "7cb1f9cfc511b25927110329894298be9768216fd0ea88afdffb533248f202aa",
+      "source_visual_width": 4.0,
+      "current_visual_width": 8.53,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    },
+    {
+      "key": "Shop418002",
+      "path": [
+        "Shop418002"
+      ],
+      "source_text": "现在处于兑换期限外\n返回主页",
+      "source_fingerprint": "1c906c40b1665cc193d01ce092d92b7a46d1e6489c7dcab45f76f29b9d18ff9c",
+      "source_batch": 64,
+      "uid": "zhcn:e729972acb193fab81ee73ef",
+      "current_text": "Hiện đang ngoài thời hạn đổi\nQuay về Trang chủ",
+      "current_fingerprint": "c4007ed966ad4fc9f5214d4fa7de4aa88b6e2cb8d4dbb7566eed31e51e7557b8",
+      "source_visual_width": 9.0,
+      "current_visual_width": 14.99,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    },
+    {
+      "key": "Shop497004",
+      "path": [
+        "Shop497004"
+      ],
+      "source_text": "{0}已生效\n将返回标题页面",
+      "source_fingerprint": "2819d38a4c43a7659b21a5dc10393a8a83adf3963328fc7a4f2026b0966b3481",
+      "source_batch": 64,
+      "uid": "zhcn:a8d59bfff36353370b8be752",
+      "current_text": "{0} đã có hiệu lực\nSẽ quay về màn hình tiêu đề",
+      "current_fingerprint": "f677197722046795fac1973e13c1853a60d2b40ca2adc827ddde2087db6eac3d",
+      "source_visual_width": 7.0,
+      "current_visual_width": 14.16,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.back.common0082",
+          "preferred": "Quay lại",
+          "accepted": [
+            "Quay lại"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0082 is the generic Back control. Exact-key scope excludes narrative return wording and longer destination-specific labels."
+        }
+      ]
+    },
+    {
+      "key": "SingleMode0344",
+      "path": [
+        "SingleMode0344"
+      ],
+      "source_text": "固有技能",
+      "source_fingerprint": "a0b83c1a22046c9d175e9ce8c837c91b6629007ade161fb290b22593b26942fc",
+      "source_batch": 68,
+      "uid": "zhcn:2def69f5d6353365b0123acb",
+      "current_text": "Unique Skill",
+      "current_fingerprint": "95a6d03b6aa5175983314b5dfc0aa25182502c3d350c050884850cc852409699",
+      "source_visual_width": 4.0,
+      "current_visual_width": 6.71,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.skill.unique",
+          "preferred": "Unique Skill",
+          "accepted": [
+            "Unique Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng Độc nhất",
+            "Kỹ năng độc nhất"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay category label stays English."
+        },
+        {
+          "id": "common.spark.unique_label",
+          "preferred": "Độc nhất",
+          "accepted": [
+            "Độc nhất"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Standalone localize_dict.json Character701065 label sits in the factor/Spark selection UI (neighboring keys cover priority Spark selection and inheritance specialization). This matches the established 固有因子 -> Spark độc nhất convention (common.spark.localize_ui), so the bare modifier form locks to Độc nhất rather than an ad-hoc calque elsewhere."
+        }
+      ]
+    },
+    {
+      "key": "SingleMode0364",
+      "path": [
+        "SingleMode0364"
+      ],
+      "source_text": "体力<color=#FF6D26>已满</color>",
+      "source_fingerprint": "a3d4954219c30be5371711c3486e8e10e119d980186f963aa7b6feb70c989be5",
+      "source_batch": 68,
+      "uid": "zhcn:31b36478c109252c5daa7b3c",
+      "current_text": "Năng lượng <color=#FF6D26>đã đầy</color>",
+      "current_fingerprint": "694d8ba2636b1c17f828de963360f67aecdfaba9e8ff9f3963b78efcc15ec627",
+      "source_visual_width": 4.0,
+      "current_visual_width": 9.11,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.energy.singlemode",
+          "preferred": "Energy",
+          "accepted": [
+            "Energy"
+          ],
+          "forbidden": [
+            "Thể lực",
+            "thể lực"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact Career training UI slots for the Energy gauge and its gain/loss messages. The key guard prevents ordinary physical-strength prose from matching."
+        },
+        {
+          "id": "stat.stamina.achievement_threshold",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In text_data category 131 achievement conditions, bracketed 体力 with a numeric threshold such as 1200 is the trainable Stamina stat. The training energy gauge cannot take four-digit stat values. Scope is restricted to achievement-condition category 131 so ordinary 体力 meaning Energy/physical condition elsewhere is unaffected. This is deliberately a scoped community rule, not a global reviewed lock, because the repository already canonically maps generic 体力 to Energy."
+        },
+        {
+          "id": "common.energy.verified_training_consumption",
+          "preferred": "Energy",
+          "accepted": [
+            "Energy"
+          ],
+          "forbidden": [
+            "Thể lực",
+            "thể lực"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned explicit training Energy consumption UI, including identical localize SingleModeScenarioFree419099 and hashed 4140499507176178648. Only eleven verified keys; racing stamina deductions and everyday heat/fatigue remain unaffected."
+        }
+      ]
+    },
+    {
+      "key": "SingleMode0446",
+      "path": [
+        "SingleMode0446"
+      ],
+      "source_text": "目标决定",
+      "source_fingerprint": "346c44b41b74c319dec8e2b223c46ae4d377c8c20469a591ddd8845e47f081fd",
+      "source_batch": 69,
+      "uid": "zhcn:e2a6d5cb1df0cbd7eae5a23d",
+      "current_text": "Chốt mục tiêu",
+      "current_fingerprint": "575690295b4373477f3d9d1e23c8e8d549672853b7fdcec0f8fb0b039f603383",
+      "source_visual_width": 4.0,
+      "current_visual_width": 7.04,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.confirm.common0023",
+          "preferred": "Xác nhận",
+          "accepted": [
+            "Xác nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0023 is another generic Confirm/Decide control in the Common UI group; exact key prevents a global semantic flattening of decide."
+        }
+      ]
+    },
+    {
+      "key": "SingleMode400110",
+      "path": [
+        "SingleMode400110"
+      ],
+      "source_text": "剧本固有目标",
+      "source_fingerprint": "b67e01f34eb3150cef0866895bf53210a31568cbc28683e2516c464658dbc76a",
+      "source_batch": 72,
+      "uid": "zhcn:682b9d4e045f340478574b63",
+      "current_text": "Mục tiêu riêng của kịch bản",
+      "current_fingerprint": "afb2689ec9f01a3abc2f932c114e83eed46a5028baf5c2c7e58d8435fa593770",
+      "source_visual_width": 6.0,
+      "current_visual_width": 14.41,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.spark.unique_label",
+          "preferred": "Độc nhất",
+          "accepted": [
+            "Độc nhất"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Standalone localize_dict.json Character701065 label sits in the factor/Spark selection UI (neighboring keys cover priority Spark selection and inheritance specialization). This matches the established 固有因子 -> Spark độc nhất convention (common.spark.localize_ui), so the bare modifier form locks to Độc nhất rather than an ad-hoc calque elsewhere."
+        }
+      ]
+    },
+    {
+      "key": "SingleMode419106",
+      "path": [
+        "SingleMode419106"
+      ],
+      "source_text": "确定后不可变更因子",
+      "source_fingerprint": "ad7d4cc5d4a7d50cd523073f382a6b47255776dab7456ad39b85753dfd8e1bec",
+      "source_batch": 73,
+      "uid": "zhcn:0e2cacd4afd9a6934cf6d83c",
+      "current_text": "Chốt rồi không thể đổi Spark",
+      "current_fingerprint": "2eee6cccbabaf3d67b7d86267816577143f630d23d29c9cfba946304bae49aac",
+      "source_visual_width": 9.0,
+      "current_visual_width": 14.99,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        },
+        {
+          "id": "common_ui.confirm.common0001",
+          "preferred": "Xác nhận",
+          "accepted": [
+            "Xác nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0001 is the primary generic Confirm control. Exact-key scope prevents the broad source verb from forcing prose."
+        }
+      ]
+    },
+    {
+      "key": "SingleMode419111",
+      "path": [
+        "SingleMode419111"
+      ],
+      "source_text": "确定因子前",
+      "source_fingerprint": "802820ec32df1beb094993b0e49115c92050a66c523fdffcbe57f55a9a2f3173",
+      "source_batch": 73,
+      "uid": "zhcn:6d9d4747e69193ac679e207e",
+      "current_text": "Trước khi chốt Spark",
+      "current_fingerprint": "970e68bb1b50f53310c88d52daa40a2949fd2c764debe62957f5e571ae795eca",
+      "source_visual_width": 5.0,
+      "current_visual_width": 10.85,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        },
+        {
+          "id": "common_ui.confirm.common0001",
+          "preferred": "Xác nhận",
+          "accepted": [
+            "Xác nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0001 is the primary generic Confirm control. Exact-key scope prevents the broad source verb from forcing prose."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeAutoPlay619010",
+      "path": [
+        "SingleModeAutoPlay619010"
+      ],
+      "source_text": "使用闹钟进行继续",
+      "source_fingerprint": "4d1c983e791f433f128b688114f05085773b9265cc8b6e2b6422d49b1640c857",
+      "source_batch": 78,
+      "uid": "zhcn:9b1dc4e54350748782d9e84d",
+      "current_text": "Tiếp tục bằng Đồng hồ báo thức",
+      "current_fingerprint": "75e5c7a350c5e8b9f41d7a55df3f5c25afa2320c409c5d2812d7ca605071735d",
+      "source_visual_width": 8.0,
+      "current_visual_width": 15.9,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.use.common0013",
+          "preferred": "Sử dụng",
+          "accepted": [
+            "Sử dụng",
+            "Dùng"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0013 is a generic Use control. Exact-key scope keeps ordinary prose about using an item outside this canonical UI rule."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioBreeders508073",
+      "path": [
+        "SingleModeScenarioBreeders508073"
+      ],
+      "source_text": "举办赛场将随机决定",
+      "source_fingerprint": "08c0c7f13c706b3ea740265e8a340f41f08f2dafc59ae94e5bbd011b60fde642",
+      "source_batch": 80,
+      "uid": "zhcn:1c41f5d0a6d2a4d93863f1b7",
+      "current_text": "Địa điểm được chọn ngẫu nhiên",
+      "current_fingerprint": "27761e46d730555b71e6d81ace2d515163e19bcee3baee704947108c8a74ab0f",
+      "source_visual_width": 9.0,
+      "current_visual_width": 15.57,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.confirm.common0023",
+          "preferred": "Xác nhận",
+          "accepted": [
+            "Xác nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0023 is another generic Confirm/Decide control in the Common UI group; exact key prevents a global semantic flattening of decide."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioBreeders699004",
+      "path": [
+        "SingleModeScenarioBreeders699004"
+      ],
+      "source_text": "决定目标BC比赛",
+      "source_fingerprint": "fdabd5efb721ab1a019fa749ecef81a9cd34d2414f58df774b48b7bf04b02f9f",
+      "source_batch": 80,
+      "uid": "zhcn:6cd71141003f917662e5f4e6",
+      "current_text": "Chốt cuộc đua BC mục tiêu",
+      "current_fingerprint": "78b2603b574d2ed4b178cf8fed76cdf359e5e246a34fb80a6336c593daf805e3",
+      "source_visual_width": 7.16,
+      "current_visual_width": 13.25,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.confirm.common0023",
+          "preferred": "Xác nhận",
+          "accepted": [
+            "Xác nhận"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0023 is another generic Confirm/Decide control in the Common UI group; exact key prevents a global semantic flattening of decide."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioCook425100",
+      "path": [
+        "SingleModeScenarioCook425100"
+      ],
+      "source_text": "已全部结束",
+      "source_fingerprint": "c0ef5b3a34daba1020669a51cf790b79d8ca5a8090c065891cc42fad466fee56",
+      "source_batch": 82,
+      "uid": "zhcn:2e09e58fd082071cc5fef256",
+      "current_text": "Đã kết thúc toàn bộ",
+      "current_fingerprint": "5677e598962e343f02e13320e078f169341292c3510008c994ea456ec16c092a",
+      "source_visual_width": 5.0,
+      "current_visual_width": 10.02,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common_ui.all.common0020",
+          "preferred": "Tất cả",
+          "accepted": [
+            "Tất cả"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common0020 is the generic All filter/selection label. Exact-key scope keeps generic all/every prose natural."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioFree419043",
+      "path": [
+        "SingleModeScenarioFree419043"
+      ],
+      "source_text": "消耗体力",
+      "source_fingerprint": "b18118d1df9a46b92841aa41a4357af50a59faf4d136cabc0094a802a0030558",
+      "source_batch": 83,
+      "uid": "zhcn:c8a1e7afd72780343e501bcb",
+      "current_text": "Tiêu hao Energy",
+      "current_fingerprint": "32f04c14e0f48c58132260a425d70569c7a4aea71dc0c01b84ba00faebe5568c",
+      "source_visual_width": 4.0,
+      "current_visual_width": 8.2,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.energy.singlemode",
+          "preferred": "Energy",
+          "accepted": [
+            "Energy"
+          ],
+          "forbidden": [
+            "Thể lực",
+            "thể lực"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact Career training UI slots for the Energy gauge and its gain/loss messages. The key guard prevents ordinary physical-strength prose from matching."
+        },
+        {
+          "id": "stat.stamina.achievement_threshold",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In text_data category 131 achievement conditions, bracketed 体力 with a numeric threshold such as 1200 is the trainable Stamina stat. The training energy gauge cannot take four-digit stat values. Scope is restricted to achievement-condition category 131 so ordinary 体力 meaning Energy/physical condition elsewhere is unaffected. This is deliberately a scoped community rule, not a global reviewed lock, because the repository already canonically maps generic 体力 to Energy."
+        },
+        {
+          "id": "common.energy.verified_training_consumption",
+          "preferred": "Energy",
+          "accepted": [
+            "Energy"
+          ],
+          "forbidden": [
+            "Thể lực",
+            "thể lực"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned explicit training Energy consumption UI, including identical localize SingleModeScenarioFree419099 and hashed 4140499507176178648. Only eleven verified keys; racing stamina deductions and everyday heat/fatigue remain unaffected."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioFree419099",
+      "path": [
+        "SingleModeScenarioFree419099"
+      ],
+      "source_text": "消耗体力 {0}",
+      "source_fingerprint": "d14a812826cdda41aa34b2e3c57659fb9b975066cfa446b0e90169d1c351409b",
+      "source_batch": 84,
+      "uid": "zhcn:b96ca70783e8d087c269ff48",
+      "current_text": "Tiêu hao Energy {0}",
+      "current_fingerprint": "60c1ffc5d346e077c691275db9102bccbb01cb34eee917ec16314a3ff0cd850a",
+      "source_visual_width": 4.91,
+      "current_visual_width": 9.11,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.energy.singlemode",
+          "preferred": "Energy",
+          "accepted": [
+            "Energy"
+          ],
+          "forbidden": [
+            "Thể lực",
+            "thể lực"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact Career training UI slots for the Energy gauge and its gain/loss messages. The key guard prevents ordinary physical-strength prose from matching."
+        },
+        {
+          "id": "stat.stamina.achievement_threshold",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In text_data category 131 achievement conditions, bracketed 体力 with a numeric threshold such as 1200 is the trainable Stamina stat. The training energy gauge cannot take four-digit stat values. Scope is restricted to achievement-condition category 131 so ordinary 体力 meaning Energy/physical condition elsewhere is unaffected. This is deliberately a scoped community rule, not a global reviewed lock, because the repository already canonically maps generic 体力 to Energy."
+        },
+        {
+          "id": "common.energy.verified_training_consumption",
+          "preferred": "Energy",
+          "accepted": [
+            "Energy"
+          ],
+          "forbidden": [
+            "Thể lực",
+            "thể lực"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned explicit training Energy consumption UI, including identical localize SingleModeScenarioFree419099 and hashed 4140499507176178648. Only eleven verified keys; racing stamina deductions and everyday heat/fatigue remain unaffected."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioMecha194009",
+      "path": [
+        "SingleModeScenarioMecha194009"
+      ],
+      "source_text": "反应可靠",
+      "source_fingerprint": "f804331d67fe4f2fe5e1af3f1d6047490b06b1fc4a2a364c4dad3667428f1415",
+      "source_batch": 87,
+      "uid": "zhcn:100253bf2d3fc1fe1f6b4805",
+      "current_text": "Phản ứng ổn định",
+      "current_fingerprint": "8052d4eed52977dce47b9b6774079053195cfcd7dc0a467e406ed862612dd0e5",
+      "source_visual_width": 4.0,
+      "current_visual_width": 8.53,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "scenario.mecha.research_progress_s",
+          "preferred": "Tiến triển vững chắc",
+          "accepted": [
+            "Tiến triển vững chắc"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames JP scenario https://umamusume.jp/contents/game/scenario/mechaumamusume/ and primary screenshot https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/40ffc72248434c2db5f3ea2f5fb8f01f/5-1-1.png show research progress status 確かな手応え. Hands-on game evidence https://www.4gamer.net/games/414/G041434/20241008046/ confirms remaining Research Lv to reach S-evaluation. Exact pinned tutorial 63/264 independently says 反应可靠 guarantees S evaluation in UGE; exact localize keys 194009 (status) and 194077 (remaining to threshold). Natural Vietnamese localization, not claim official Global label or literal machine reaction/race distance."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioMecha194077",
+      "path": [
+        "SingleModeScenarioMecha194077"
+      ],
+      "source_text": "距反应可靠",
+      "source_fingerprint": "b28b147356eca132615c49464860580e4ecadcd19ff41920f3f109a3c953eeb6",
+      "source_batch": 88,
+      "uid": "zhcn:10168dc3fe22f4e7d72166a1",
+      "current_text": "Phản ứng cự ly đáng tin cậy",
+      "current_fingerprint": "2b98e0dcf19718c7e91ac238f2abdd0cd1fddbdb0554c532efff01b08483040d",
+      "source_visual_width": 5.0,
+      "current_visual_width": 14.16,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "scenario.mecha.research_progress_s",
+          "preferred": "Tiến triển vững chắc",
+          "accepted": [
+            "Tiến triển vững chắc"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames JP scenario https://umamusume.jp/contents/game/scenario/mechaumamusume/ and primary screenshot https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/40ffc72248434c2db5f3ea2f5fb8f01f/5-1-1.png show research progress status 確かな手応え. Hands-on game evidence https://www.4gamer.net/games/414/G041434/20241008046/ confirms remaining Research Lv to reach S-evaluation. Exact pinned tutorial 63/264 independently says 反应可靠 guarantees S evaluation in UGE; exact localize keys 194009 (status) and 194077 (remaining to threshold). Natural Vietnamese localization, not claim official Global label or literal machine reaction/race distance."
+        },
+        {
+          "id": "scenario.mecha.research_progress_s_threshold",
+          "preferred": "Còn tới mốc Tiến triển vững chắc",
+          "accepted": [
+            "Còn tới mốc Tiến triển vững chắc"
+          ],
+          "forbidden": [],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames JP scenario https://umamusume.jp/contents/game/scenario/mechaumamusume/ and primary screenshot https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/40ffc72248434c2db5f3ea2f5fb8f01f/5-1-1.png show research progress status 確かな手応え. Hands-on game evidence https://www.4gamer.net/games/414/G041434/20241008046/ confirms remaining Research Lv to reach S-evaluation. Exact pinned tutorial 63/264 independently says 反应可靠 guarantees S evaluation in UGE; exact localize keys 194009 (status) and 194077 (remaining to threshold). Natural Vietnamese localization, not claim official Global label or literal machine reaction/race distance."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioMecha194090",
+      "path": [
+        "SingleModeScenarioMecha194090"
+      ],
+      "source_text": "育成\n赛马娘",
+      "source_fingerprint": "5fc97846355625fbf3b68348ca65825f4b312eba609983600441970ca2b134e7",
+      "source_batch": 88,
+      "uid": "zhcn:dfe3f4d009ec6444cb1723cc",
+      "current_text": "Trainee\nđang huấn luyện",
+      "current_fingerprint": "381b29f4641f937f17217900e3b4cbf35582a86caca05a2bc72e53acba573338",
+      "source_visual_width": 3.0,
+      "current_visual_width": 8.2,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 13,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "world.umamusume.shorthand.schedulebook",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The six evidence-bearing ScheduleBook UI strings use zh-CN 马娘 as the generic Umamusume world/species shorthand. Reuse the established Vietnamese term Mã Nương, but keep this short alias restricted to the reviewed ScheduleBook keys so unrelated proper-name or source-bridge uses in localize_dict.json are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ]
+    }
+  ]
+}
