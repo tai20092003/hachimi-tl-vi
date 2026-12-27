@@ -5,27 +5,26 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 <!-- AUTO_PROGRESS_START -->
 ## Live project control
 
-**Restore snapshot (27/12/2026):** exact upstream source pin and source queue rebuilt; no historical git data was recovered. GitHub Actions were disabled at the new repository when audited. Until automation is explicitly enabled, merge/aggregation is serialized manually by the coordinator. The metric block below is a restored September snapshot, not a live job count. See `work/source_queue_recovery.json`.
+**Verified manual-integration snapshot (2026-12-27 05:13 UTC):** source queue restored from its exact upstream pin, two requested worker waves integrated. GitHub Actions remain disabled; this snapshot does not auto-refresh. No new workers are started after this handoff.
 
 **Spawn worker (the only prompt you need):** `Run tai20092003/hachimi-tl-vi/WORKER_START.md from main.`
 
-| Metric | Live state |
+| Metric | Verified snapshot |
 | --- | --- |
 | Current phase | **retrospective_translation_review** |
-| Primary integration lane | **Retrospective translation Audit Round 1** — stage **mass_review** (`main`) |
-| Canonical parallelism | **ON** — domain work parallel / integration serial; 0 active-or-claimable domain lanes, 0 ready for integration, 7 canonical domains complete; configured domain-worker cap 5 |
-| Pinned source coverage | **38,080 / 1,158,825 (3.29%)** — 1,120,745 remaining |
-| Current translation wave | **38,080 / 131,560 (28.94%)** — 93,480 queued remaining |
-| Deferred pinned entries | **1,027,265** — these must be promoted in later deterministic waves, not ignored |
-| Translation Audit Round 1 | **19,520 / 19,520 entries reviewed at least once (100.00%)** — ledger keep/revise/defer **14,779/2,415/2,326**; 16,665 / 19,520 currently resolved (85.37%); current generation **5 / 143 batches (3.50%)**, 0 merged decisions; 2,855 unresolved; gate **REVIEW ACTIVE / TRANSLATION OPEN** |
-| Audit merge backlog | **5 completed batch** awaiting bounded reconciliation (normally ≤5 min) |
-| UI review | **0 / 6,459 reviewed items (0.00%)** |
-| Context curation | Speech **100.00%**, terminology **99.60%** |
-| Active worker claims | **5** |
+| Pinned source coverage | **38,180 / 1,158,825 (3.29%)** - 1,120,645 remaining |
+| Current translation wave | **38,180 / 131,560 (29.02%)** - 93,380 queued remaining |
+| Deferred pinned entries | **1,027,265** - later deterministic waves |
+| Retrospective Audit Round 1 | **17,169 / 19,520 currently resolved (87.96%)**; 2,351 unresolved in 118 batches |
+| Current review ledger | keep/revise/defer 14,781/2,913/1,826 (historical decisions do not alone prove current-context resolution) |
+| Canonical findings | **82 active**; initial canonical domain hardening complete |
+| Review gate | **REVIEW ACTIVE / TRANSLATION OPEN** when the two review lanes are staffed |
+| Integration | serialized manual validation; no non-expired worker claims at final handoff |
+| Explicit held work | bridge-credit shard 233-s00 requeued with archived evidence; two asset-template shards pending |
 
-**Roadmap:** ▶ Retrospective translation Audit Round 1
+UI review, deferred corpus waves and post-completion audits are still later phases; this manual round did not certify them completed.
 
-Machine routing lives in `work/orchestration/state.json`; canonical parallel rules are in `CANONICAL_PARALLEL.md`; detailed lifecycle is in `AUTOPILOT.md`. This block is generated from canonical repository state. The `status` branch keeps the timestamped detailed progress snapshot.
+Machine routing: `work/orchestration/state.json`, `work/parallel_state.json` and `work/translation_review/active_plan.json`. Exact source recovery: `work/source_queue_recovery.json`. Manual integration evidence: `work/orchestration/checkpoints/wave2-integration-20261227T0502Z.md`.
 <!-- AUTO_PROGRESS_END -->
 
 Mục tiêu dài hạn là ưu tiên **JP → VI** trực tiếp. Để bootstrap với dữ liệu đủ mới trong 2026, dự án hiện dùng snapshot Hachimi zh-CN của **server JP** làm semantic bridge, được pin theo commit để mọi worker dịch cùng một corpus bất biến.
