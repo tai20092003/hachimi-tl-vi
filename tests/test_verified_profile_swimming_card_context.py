@@ -10,7 +10,10 @@ def test_profile_skill_or_stat_aliases_mask_only_proven_narrative_phrases():
     s="将至高无上的爱献给比赛……\\n绝世独立，绽放于顶点的魔性之花"
     t="Dâng tình yêu cao cả nhất cho cuộc đua…\\nĐóa hoa mê hoặc độc nhất, nở rộ nơi đỉnh cao"
     assert not guard.validate(s,t,**ctx)
-    assert guard.validate("至高无上的爱 至高无上","Tình yêu cao cả nhất",**ctx)
+    # Complete pinned-title inventory now proves this adjective is not a
+    # Skill in the profile context, even if repeated; actual title keys remain strict.
+    assert not guard.validate("至高无上的爱 至高无上","Tình yêu cao cả nhất, tối cao",**ctx)
+    assert guard.validate("至高无上","Tối cao",source_path="text_data_dict.json",json_path=["47","100851"])
     ctx=dict(source_path="text_data_dict.json",json_path=["144","1100"])
     s="悠然自得、不骄不躁而又充满毅力。\\n永不言弃的有骨气的赛马娘"
     t="Ung dung tự tại, không kiêu căng nóng vội mà đầy nghị lực.\\nMột Mã Nương đầy khí phách, không bao giờ bỏ cuộc"
