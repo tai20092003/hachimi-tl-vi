@@ -1,0 +1,1951 @@
+{
+  "schema_version": 1,
+  "status": "independent_review_draft_not_imported",
+  "import_allowed": false,
+  "purpose": "Audit-only tutorial and product metadata QA delta; no authority to merge/import. Re-read current source, raw result/completion, guard, ownership before authorized processing. No song content or audio, product metadata only.",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "total_shards": 5,
+  "total_rows": 100,
+  "items": [
+    {
+      "filename": "external-review-batch-00971-s00.json",
+      "local_file_sha256": "a29fad2049d9e0cc57d7bcfe2729650fe8ed089633020cf04c894b544b6c195b",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00971-s00",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "744070f888c6c7eefaa6744cad554e8241d3441d",
+        "external_result_blob_sha": "a9e347c0ea4ce9f715274e565d6c908ee3ff80ab",
+        "external_completion_blob_sha": "88b43a347026d05c9aae6214aef7448903b114b1",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00971-s00",
+          "batch": 971,
+          "shard": 0,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00971-s00.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:47.782129Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:47:25.328Z",
+        "raw_qa": {
+          "chunk_id": "0a6adf",
+          "wall_time_seconds": 0.349813959,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00971-s00: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "88918b",
+          "wall_time_seconds": 0.339919708,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00971-s00: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 0,
+            "uid": "zhcn:6f29464cbe55079ab45b12d0",
+            "json_path": [
+              "63",
+              "315"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "3c596c8534584e33b5717a1dc537f22d2bec32c74e3058fa4719a69c3ddbc9b1",
+            "source_text": "为了振兴汤驹温泉乡，我们要进行源泉的挖掘！\\n进行训练或参加比赛时，挖掘会自动推进。\\n此外，<color=#ff9900>旅馆等级</color>会根据完成挖掘的源泉数量而提升！\\n<color=#ff9900>旅馆等级</color>会影响共举办3次的<color=#ff9900>沐浴会</color>的结果。\\n不断推进挖掘，提升<color=#ff9900>旅馆等级</color>吧！",
+            "decision": "revise",
+            "original_target": "Để chấn hưng Yukoma Onsenkyo, chúng ta sẽ khai đào các nguồn suối!\\nKhi huấn luyện hoặc tham gia cuộc đua, việc khai đào sẽ tự động tiến triển.\\nNgoài ra, <color=#ff9900>hạng Lữ quán</color> sẽ tăng theo số nguồn suối đã khai đào xong!\\n<color=#ff9900>Hạng Lữ quán</color> ảnh hưởng đến kết quả của <color=#ff9900>buổi tắm suối</color>, tổ chức tổng cộng 3 lần.\\nHãy không ngừng khai đào để nâng <color=#ff9900>hạng Lữ quán</color> nào!",
+            "candidate_target": "Để vực dậy Yukoma Onsenkyo, chúng ta sẽ khai quật các mạch suối!\\nKhi Training hoặc tham gia cuộc đua, tiến độ khai quật sẽ tự tăng.\\nNgoài ra, <color=#ff9900>cấp nhà trọ</color> sẽ tăng tùy theo số mạch suối đã khai quật xong!\\n<color=#ff9900>Cấp nhà trọ</color> ảnh hưởng đến kết quả của tổng cộng 3 <color=#ff9900>Buổi tắm</color>.\\nHãy tiếp tục khai quật để nâng <color=#ff9900>cấp nhà trọ</color> nhé!",
+            "reason": "Align established Buổi tắm and khai quật scenario labels; more natural revitalization/ryokan level wording.",
+            "original_target_sha256": "be8c367633090046d0e7ee1a94e688a5b6096a4ea47a1c41e5642e7fc609715d",
+            "candidate_target_sha256": "99c8150e8e25179bb81d92cf06a7cdf79f1b21817038fa33383ce0303e3f712c"
+          },
+          {
+            "entry_index": 1,
+            "uid": "zhcn:b39355d01a7d2c4221e55413",
+            "json_path": [
+              "63",
+              "316"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "004c8683b2bf15ccbc59c0015ef10117f6dcb3ae9a626341f9f881b1f1486efe",
+            "source_text": "开始挖掘前，要选择作为挖掘对象的源泉。\\n源泉由「沙」、「土」、「岩」3种<color=#ff9900>地层</color>构成，\\n并使用对应各地层的<color=#ff9900>挖掘装备</color>进行挖掘。\\n选择源泉时，可以强化装备，提升挖掘效率！\\n确认源泉的地层，进行装备强化吧！",
+            "decision": "revise",
+            "original_target": "Trước khi bắt đầu khai đào, hãy chọn nguồn suối làm mục tiêu.\\nNguồn suối gồm 3 loại <color=#ff9900>địa tầng</color> là 「Cát」, 「Đất」 và 「Đá」,\\nđược khai đào bằng <color=#ff9900>trang bị khai thác</color> tương ứng với từng địa tầng.\\nKhi chọn nguồn suối, bạn có thể cường hóa trang bị để tăng hiệu suất đào!\\nHãy kiểm tra địa tầng của nguồn suối rồi cường hóa trang bị nhé!",
+            "candidate_target": "Trước khi khai quật, hãy chọn mạch suối muốn khai quật.\\nMạch suối gồm 3 loại <color=#ff9900>địa tầng</color>: 「Cát」, 「Đất」, 「Đá」,\\nvà dùng <color=#ff9900>trang bị khai quật</color> tương ứng với từng địa tầng.\\nKhi chọn mạch suối, có thể cường hóa trang bị để tăng hiệu suất khai quật!\\nKiểm tra địa tầng của mạch suối rồi cường hóa trang bị nhé!",
+            "reason": "Use approved reviewed trang bị khai quật and consistent scenario wording; preserve all 3 strata and upgrade instruction.",
+            "original_target_sha256": "4fa40d6bebde5352c2dcb13ecb7c9ec0d10619a53ee51bc1307c5c70b420308d",
+            "candidate_target_sha256": "5bd4550c12e6b3555c92ed4aebc00abe630b08c2bd07ba5b0874d01ea04977e2"
+          },
+          {
+            "entry_index": 2,
+            "uid": "zhcn:e43e316b39dd74f506320c25",
+            "json_path": [
+              "63",
+              "317"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d46545c52340e80d35b964573b9765ce315c34288a548a2f3bd1a1b74b8fa587",
+            "source_text": "各指令推进的挖掘量是固定的，但在训练时\\n会根据<color=#ff9900>「一同训练的角色人数」</color>\\n追加挖掘量！\\n选择训练时，也请注意挖掘量！",
+            "decision": "revise",
+            "original_target": "Lượng đào tiến triển theo mỗi lệnh là cố định, nhưng khi huấn luyện,\\nlượng đào sẽ được cộng thêm tùy theo\\n<color=#ff9900>số nhân vật cùng huấn luyện</color>!\\nKhi chọn bài huấn luyện, hãy chú ý cả lượng đào!",
+            "candidate_target": "Lượng khai quật của mỗi lệnh là cố định, nhưng khi Training\\ntùy theo <color=#ff9900>「số nhân vật cùng Training」</color>\\nsẽ khai quật thêm!\\nKhi chọn Training, hãy chú ý cả lượng khai quật nhé!",
+            "reason": "Consistent khai quật / Training; restore exact source highlighted 「」 grouping and line break order.",
+            "original_target_sha256": "89620a632e62c80fd8965d849d19ed46d3bcb009a081ad45505274123eee44a0",
+            "candidate_target_sha256": "34c6fde1235e7fc16714d11dbe417ca13f360f08ebedf40c4a7ac84f2a381313"
+          },
+          {
+            "entry_index": 3,
+            "uid": "zhcn:92b3d0867a3af71c80e7c44c",
+            "json_path": [
+              "63",
+              "318"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8c423d447a8c53b8c1aad799380c0cf76a61f09ab6d1803ea8b23b96e5bb0a2c",
+            "source_text": "随着挖掘的进度，每个地层都能获得不同的基础能力。\\n但是，挖掘会比平时的训练或比赛消耗更多体力，\\n选择指令时请注意体力管理！\\n此外，完成挖掘时，有时也能获得<color=#ff9900>入浴券</color>！",
+            "decision": "revise",
+            "original_target": "Theo tiến độ khai đào, mỗi địa tầng cho bạn các chỉ số cơ bản khác nhau.\\nTuy nhiên, khai đào tốn nhiều Energy hơn huấn luyện hay cuộc đua thông thường,\\nnên hãy chú ý quản lý Energy khi chọn lệnh!\\nNgoài ra, khi đào xong, đôi lúc bạn còn nhận được <color=#ff9900>vé tắm</color>!",
+            "candidate_target": "Khi tiến độ khai quật tăng, mỗi địa tầng sẽ giúp nhận các chỉ số cơ bản khác nhau.\\nTuy nhiên khai quật tiêu hao nhiều Energy hơn Training hay cuộc đua thông thường,\\nhãy chú ý quản lý Energy lúc chọn lệnh!\\nNgoài ra, đôi khi hoàn tất khai quật còn nhận được <color=#ff9900>Vé tắm</color>!",
+            "reason": "Align scenario terminology Energy, Training, khai quật, Vé tắm; exact rewards and extra energy cost.",
+            "original_target_sha256": "8d6d4f2a53107dcf19af053225be62d7a78ee763b0c262b6bd4c70c6767e5f78",
+            "candidate_target_sha256": "9d41bceabb909470d7028eca76de686068892d0750bf5c644420175262988f2f"
+          },
+          {
+            "entry_index": 4,
+            "uid": "zhcn:17a1e1118a6b7857790d50b1",
+            "json_path": [
+              "63",
+              "319"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "004c8683b2bf15ccbc59c0015ef10117f6dcb3ae9a626341f9f881b1f1486efe",
+            "source_text": "开始挖掘前，要选择作为挖掘对象的源泉。\\n源泉由「沙」、「土」、「岩」3种<color=#ff9900>地层</color>构成，\\n并使用对应各地层的<color=#ff9900>挖掘装备</color>进行挖掘。\\n选择源泉时，可以强化装备，提升挖掘效率！\\n确认源泉的地层，进行装备强化吧！",
+            "decision": "revise",
+            "original_target": "Trước khi bắt đầu khai đào, hãy chọn nguồn suối làm mục tiêu.\\nNguồn suối gồm 3 loại <color=#ff9900>địa tầng</color> là 「Cát」, 「Đất」 và 「Đá」,\\nđược khai đào bằng <color=#ff9900>trang bị khai thác</color> tương ứng với từng địa tầng.\\nKhi chọn nguồn suối, bạn có thể cường hóa trang bị để tăng hiệu suất đào!\\nHãy kiểm tra địa tầng của nguồn suối rồi cường hóa trang bị nhé!",
+            "candidate_target": "Trước khi khai quật, hãy chọn mạch suối muốn khai quật.\\nMạch suối gồm 3 loại <color=#ff9900>địa tầng</color>: 「Cát」, 「Đất」, 「Đá」,\\nvà dùng <color=#ff9900>trang bị khai quật</color> tương ứng với từng địa tầng.\\nKhi chọn mạch suối, có thể cường hóa trang bị để tăng hiệu suất khai quật!\\nKiểm tra địa tầng của mạch suối rồi cường hóa trang bị nhé!",
+            "reason": "Identical source to entry1, preserve exact reviewed consistent target.",
+            "original_target_sha256": "4fa40d6bebde5352c2dcb13ecb7c9ec0d10619a53ee51bc1307c5c70b420308d",
+            "candidate_target_sha256": "5bd4550c12e6b3555c92ed4aebc00abe630b08c2bd07ba5b0874d01ea04977e2"
+          },
+          {
+            "entry_index": 5,
+            "uid": "zhcn:55818a08644f2ea1d8472710",
+            "json_path": [
+              "63",
+              "32"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "92848d2bc9bf2504b4c7b0c039e60712971a64173c5a6b0aff3577652268f02e",
+            "source_text": "可观看已获得<color=#ff9900>乐曲</color>的LIVE演出。\\n从育成赛马娘及已获得的服装中选择主唱和伴舞，\\n用自己喜欢的组合来进行LIVE。\\n若标有<color=#ff9900>「歌唱」</color>图标，则可听到此赛马娘的歌声。\\n乐曲可通过主线故事或育成等获取。",
+            "decision": "keep",
+            "original_target": "Có thể xem LIVE của các <color=#ff9900>ca khúc</color> đã nhận.\\nChọn hát chính và vũ công phụ từ các Trainee và trang phục đã sở hữu,\\nrồi biểu diễn LIVE với đội hình bạn thích.\\nNếu có biểu tượng <color=#ff9900>「Hát」</color>, bạn có thể nghe giọng hát của Mã Nương đó.\\nCa khúc nhận được qua cốt truyện chính, Career và nhiều nguồn khác.",
+            "candidate_target": "Có thể xem LIVE của các <color=#ff9900>ca khúc</color> đã nhận.\\nChọn hát chính và vũ công phụ từ các Trainee và trang phục đã sở hữu,\\nrồi biểu diễn LIVE với đội hình bạn thích.\\nNếu có biểu tượng <color=#ff9900>「Hát」</color>, bạn có thể nghe giọng hát của Mã Nương đó.\\nCa khúc nhận được qua cốt truyện chính, Career và nhiều nguồn khác.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "1b232b3383e364e4e4710ccd29ec1c7805e1e99950575ea66feff99d03040c4d",
+            "candidate_target_sha256": "1b232b3383e364e4e4710ccd29ec1c7805e1e99950575ea66feff99d03040c4d"
+          },
+          {
+            "entry_index": 6,
+            "uid": "zhcn:bbc9606119a8adae53e058b9",
+            "json_path": [
+              "63",
+              "320"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "004c8683b2bf15ccbc59c0015ef10117f6dcb3ae9a626341f9f881b1f1486efe",
+            "source_text": "开始挖掘前，要选择作为挖掘对象的源泉。\\n源泉由「沙」、「土」、「岩」3种<color=#ff9900>地层</color>构成，\\n并使用对应各地层的<color=#ff9900>挖掘装备</color>进行挖掘。\\n选择源泉时，可以强化装备，提升挖掘效率！\\n确认源泉的地层，进行装备强化吧！",
+            "decision": "revise",
+            "original_target": "Trước khi bắt đầu khai đào, hãy chọn nguồn suối làm mục tiêu.\\nNguồn suối gồm 3 loại <color=#ff9900>địa tầng</color> là 「Cát」, 「Đất」 và 「Đá」,\\nđược khai đào bằng <color=#ff9900>trang bị khai thác</color> tương ứng với từng địa tầng.\\nKhi chọn nguồn suối, bạn có thể cường hóa trang bị để tăng hiệu suất đào!\\nHãy kiểm tra địa tầng của nguồn suối rồi cường hóa trang bị nhé!",
+            "candidate_target": "Trước khi khai quật, hãy chọn mạch suối muốn khai quật.\\nMạch suối gồm 3 loại <color=#ff9900>địa tầng</color>: 「Cát」, 「Đất」, 「Đá」,\\nvà dùng <color=#ff9900>trang bị khai quật</color> tương ứng với từng địa tầng.\\nKhi chọn mạch suối, có thể cường hóa trang bị để tăng hiệu suất khai quật!\\nKiểm tra địa tầng của mạch suối rồi cường hóa trang bị nhé!",
+            "reason": "Identical source to entry1, preserve exact reviewed consistent target.",
+            "original_target_sha256": "4fa40d6bebde5352c2dcb13ecb7c9ec0d10619a53ee51bc1307c5c70b420308d",
+            "candidate_target_sha256": "5bd4550c12e6b3555c92ed4aebc00abe630b08c2bd07ba5b0874d01ea04977e2"
+          },
+          {
+            "entry_index": 7,
+            "uid": "zhcn:6a9109811e77f5c4c9addbfc",
+            "json_path": [
+              "63",
+              "321"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f7cc32a15dea0b3341a50da16ac05f3111f92f68c07ffb24eba74addeadf2332",
+            "source_text": "沐浴会结束后会发现新的源泉，\\n再次选择要挖掘的源泉吧！\\n从之后追加的源泉中获取强大的<color=#ff9900>温泉能量</color>吧！",
+            "decision": "revise",
+            "original_target": "Sau khi buổi tắm suối kết thúc, các nguồn suối mới sẽ được phát hiện,\\nhãy chọn lại nguồn suối muốn khai đào!\\nHãy lấy <color=#ff9900>Năng lượng Onsen</color> mạnh mẽ từ những nguồn suối mới thêm!",
+            "candidate_target": "Sau khi Buổi tắm kết thúc, sẽ phát hiện mạch suối mới.\\nHãy chọn mạch suối muốn khai quật tiếp theo!\\nNhận <color=#ff9900>Năng lượng Onsen</color> mạnh mẽ từ những mạch suối mới được thêm nhé!",
+            "reason": "Established Buổi tắm and khai quật wording, preserve added spring and Năng lượng Onsen.",
+            "original_target_sha256": "b662d5d51a73f327646a7e63390b484952792d6cd9159a415c08aee5c72bf820",
+            "candidate_target_sha256": "676bb1931a117ece386b58741f173e999c80b15b70db839e158481fc1051375e"
+          },
+          {
+            "entry_index": 8,
+            "uid": "zhcn:0eff6159327ac46f432f16ea",
+            "json_path": [
+              "63",
+              "322"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "004c8683b2bf15ccbc59c0015ef10117f6dcb3ae9a626341f9f881b1f1486efe",
+            "source_text": "开始挖掘前，要选择作为挖掘对象的源泉。\\n源泉由「沙」、「土」、「岩」3种<color=#ff9900>地层</color>构成，\\n并使用对应各地层的<color=#ff9900>挖掘装备</color>进行挖掘。\\n选择源泉时，可以强化装备，提升挖掘效率！\\n确认源泉的地层，进行装备强化吧！",
+            "decision": "revise",
+            "original_target": "Trước khi bắt đầu khai đào, hãy chọn nguồn suối làm mục tiêu.\\nNguồn suối gồm 3 loại <color=#ff9900>địa tầng</color> là 「Cát」, 「Đất」 và 「Đá」,\\nđược khai đào bằng <color=#ff9900>trang bị khai thác</color> tương ứng với từng địa tầng.\\nKhi chọn nguồn suối, bạn có thể cường hóa trang bị để tăng hiệu suất đào!\\nHãy kiểm tra địa tầng của nguồn suối rồi cường hóa trang bị nhé!",
+            "candidate_target": "Trước khi khai quật, hãy chọn mạch suối muốn khai quật.\\nMạch suối gồm 3 loại <color=#ff9900>địa tầng</color>: 「Cát」, 「Đất」, 「Đá」,\\nvà dùng <color=#ff9900>trang bị khai quật</color> tương ứng với từng địa tầng.\\nKhi chọn mạch suối, có thể cường hóa trang bị để tăng hiệu suất khai quật!\\nKiểm tra địa tầng của mạch suối rồi cường hóa trang bị nhé!",
+            "reason": "Identical source to entry1, preserve exact reviewed consistent target.",
+            "original_target_sha256": "4fa40d6bebde5352c2dcb13ecb7c9ec0d10619a53ee51bc1307c5c70b420308d",
+            "candidate_target_sha256": "5bd4550c12e6b3555c92ed4aebc00abe630b08c2bd07ba5b0874d01ea04977e2"
+          },
+          {
+            "entry_index": 9,
+            "uid": "zhcn:183737bd3a2e0f78c60155c2",
+            "json_path": [
+              "63",
+              "323"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "53161c6c942a3dbdbb7769ac0d914ae92a0273706a83d5cd6efd749d61666c3d",
+            "source_text": "挖掘量会受到名为<color=#ff9900>挖掘力</color>的加成影响。\\n每个地层都有<color=#ff9900>挖掘力</color>，其数值会根据「育成赛马娘的基础能力」、\\n「基础能力因子」、「挖掘装备的等级」而变动。\\n强化装备或选择源泉时，\\n也请确认<color=#ff9900>挖掘力</color>后再做选择！",
+            "decision": "revise",
+            "original_target": "Lượng đào chịu ảnh hưởng của hiệu ứng cộng thêm mang tên <color=#ff9900>Sức đào</color>.\\nMỗi địa tầng có <color=#ff9900>Sức đào</color> riêng, giá trị thay đổi theo 「chỉ số cơ bản của Trainee」,\\n「Spark chỉ số cơ bản」 và 「cấp trang bị khai thác」.\\nKhi cường hóa trang bị hoặc chọn nguồn suối,\\nhãy xem <color=#ff9900>Sức đào</color> rồi mới quyết định!",
+            "candidate_target": "Lượng khai quật chịu ảnh hưởng của chỉ số bổ trợ gọi là <color=#ff9900>Lực khai quật</color>.\\nMỗi địa tầng có <color=#ff9900>Lực khai quật</color> riêng, thay đổi dựa trên 「chỉ số cơ bản của Trainee」,\\n「Spark chỉ số cơ bản」 và 「cấp trang bị khai quật」.\\nKhi cường hóa trang bị hoặc chọn mạch suối,\\nhãy kiểm tra cả <color=#ff9900>Lực khai quật</color> trước khi quyết định nhé!",
+            "reason": "Prior reviewed source 挖掘力 rejects 'Sức đào' in favor of Lực khai quật (regression.026d35851433feca); precise Spark stats and gear level effects.",
+            "original_target_sha256": "57948c913caf1ac7727e230ef27fae7a8f06ed490a5e063d8da76d5982fe7dcd",
+            "candidate_target_sha256": "c743b9bdac70c8fd1a776432567c07d4cf8f00da7f44ceca915e84f598867e29"
+          },
+          {
+            "entry_index": 10,
+            "uid": "zhcn:e605799d7cd1eb941304d98a",
+            "json_path": [
+              "63",
+              "324"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f7cc32a15dea0b3341a50da16ac05f3111f92f68c07ffb24eba74addeadf2332",
+            "source_text": "沐浴会结束后会发现新的源泉，\\n再次选择要挖掘的源泉吧！\\n从之后追加的源泉中获取强大的<color=#ff9900>温泉能量</color>吧！",
+            "decision": "revise",
+            "original_target": "Sau khi buổi tắm suối kết thúc, các nguồn suối mới sẽ được phát hiện,\\nhãy chọn lại nguồn suối muốn khai đào!\\nHãy lấy <color=#ff9900>Năng lượng Onsen</color> mạnh mẽ từ những nguồn suối mới thêm!",
+            "candidate_target": "Sau khi Buổi tắm kết thúc, sẽ phát hiện mạch suối mới.\\nHãy chọn mạch suối muốn khai quật tiếp theo!\\nNhận <color=#ff9900>Năng lượng Onsen</color> mạnh mẽ từ những mạch suối mới được thêm nhé!",
+            "reason": "Identical source to entry7, consistent scenario translation.",
+            "original_target_sha256": "b662d5d51a73f327646a7e63390b484952792d6cd9159a415c08aee5c72bf820",
+            "candidate_target_sha256": "676bb1931a117ece386b58741f173e999c80b15b70db839e158481fc1051375e"
+          },
+          {
+            "entry_index": 11,
+            "uid": "zhcn:04e567a9fed89114946448dc",
+            "json_path": [
+              "63",
+              "325"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d46545c52340e80d35b964573b9765ce315c34288a548a2f3bd1a1b74b8fa587",
+            "source_text": "各指令推进的挖掘量是固定的，但在训练时\\n会根据<color=#ff9900>「一同训练的角色人数」</color>\\n追加挖掘量！\\n选择训练时，也请注意挖掘量！",
+            "decision": "revise",
+            "original_target": "Lượng đào tiến triển theo mỗi lệnh là cố định, nhưng khi huấn luyện,\\nlượng đào sẽ được cộng thêm tùy theo\\n<color=#ff9900>số nhân vật cùng huấn luyện</color>!\\nKhi chọn bài huấn luyện, hãy chú ý cả lượng đào!",
+            "candidate_target": "Lượng khai quật của mỗi lệnh là cố định, nhưng khi Training\\ntùy theo <color=#ff9900>「số nhân vật cùng Training」</color>\\nsẽ khai quật thêm!\\nKhi chọn Training, hãy chú ý cả lượng khai quật nhé!",
+            "reason": "Identical source to entry2; consistent highlighting and terminology.",
+            "original_target_sha256": "89620a632e62c80fd8965d849d19ed46d3bcb009a081ad45505274123eee44a0",
+            "candidate_target_sha256": "34c6fde1235e7fc16714d11dbe417ca13f360f08ebedf40c4a7ac84f2a381313"
+          },
+          {
+            "entry_index": 12,
+            "uid": "zhcn:c2854c28e4ba07102c0534c6",
+            "json_path": [
+              "63",
+              "326"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "21f3436095187c9df60dc66135918603ddf7996733e94d55ac26785952b1c9d9",
+            "source_text": "进行<color=#ff9900>宣传活动</color>可推进挖掘并获得基础能力。\\n挖掘量会和训练一样，根据一同进行<color=#ff9900>宣传活动</color>的\\n<color=#ff9900>「温泉伙伴」</color>的人数而变化。\\n此外，每进行1次<color=#ff9900>宣传活动</color>即可获得1张<color=#ff9900>入浴券</color>！",
+            "decision": "revise",
+            "original_target": "Thực hiện <color=#ff9900>hoạt động PR</color> sẽ giúp tiến độ đào và cho chỉ số cơ bản.\\nGiống như huấn luyện, lượng đào thay đổi theo số\\n<color=#ff9900>bạn đồng hành Onsen</color> cùng tham gia <color=#ff9900>hoạt động PR</color>.\\nNgoài ra, cứ 1 lần thực hiện <color=#ff9900>hoạt động PR</color> sẽ nhận 1 <color=#ff9900>vé tắm</color>!",
+            "candidate_target": "Thực hiện <color=#ff9900>hoạt động PR</color> để tiến hành khai quật và nhận chỉ số cơ bản.\\nTương tự Training, lượng khai quật thay đổi theo số người cùng thực hiện <color=#ff9900>hoạt động PR</color>\\ntrong nhóm <color=#ff9900>「bạn đồng hành Onsen」</color>.\\nNgoài ra, mỗi 1 lần thực hiện <color=#ff9900>hoạt động PR</color> sẽ nhận 1 <color=#ff9900>Vé tắm</color>!",
+            "reason": "Preserve tag order and exact highlighted partner group, established PR/Onsen/Vé tắm labels; correct scaling and 1:1 reward.",
+            "original_target_sha256": "88431d27de425f786999682f6a35c35b24bd33ab5d1a4ed985b98bb3886247ec",
+            "candidate_target_sha256": "ac035432792934236917eb3f92a3f631ba42dc2025a8de9a78775a8e519fb9dc"
+          },
+          {
+            "entry_index": 13,
+            "uid": "zhcn:4ae2809af3c9d7054506ecc5",
+            "json_path": [
+              "63",
+              "327"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7626ff0dd51c3c08c32e6146dcd61bf0c49fd00a4805bb07127594f9a61d625f",
+            "source_text": "夏季集训期间无法进行<color=#ff9900>挖掘</color>和<color=#ff9900>宣传活动</color>。\\n但可以发动<color=#ff9900>温泉能量</color>，所以请注意<color=#ff9900>入浴券</color>的数量！\\n活用<color=#ff9900>温泉能量</color>来高效地进行夏季集训吧！",
+            "decision": "revise",
+            "original_target": "Trong Trại huấn luyện mùa hè không thể <color=#ff9900>khai đào</color> và thực hiện <color=#ff9900>hoạt động PR</color>.\\nNhưng vẫn kích hoạt được <color=#ff9900>Năng lượng Onsen</color>, nên hãy chú ý số <color=#ff9900>vé tắm</color>!\\nTận dụng <color=#ff9900>Năng lượng Onsen</color> để trải qua Trại huấn luyện mùa hè hiệu quả!",
+            "candidate_target": "Trong kỳ trại hè không thể <color=#ff9900>khai quật</color> hay thực hiện <color=#ff9900>hoạt động PR</color>.\\nTuy nhiên vẫn có thể kích hoạt <color=#ff9900>Năng lượng Onsen</color>, nên hãy chú ý số lượng <color=#ff9900>Vé tắm</color>!\\nTận dụng <color=#ff9900>Năng lượng Onsen</color> để Training hiệu quả trong kỳ trại hè nhé!",
+            "reason": "Consistent scenario terms and Training; exact prohibition only excavation/PR during summer camp, Onsen still available.",
+            "original_target_sha256": "026f535d6a8ca0295a844803f4f2136a71be44bd4e5d3ccb231cc50f061ca129",
+            "candidate_target_sha256": "e6162b104a2f50931319c5c75c67480c80a1999e80217fa1b6f06b07016805d1"
+          },
+          {
+            "entry_index": 14,
+            "uid": "zhcn:ac6d8ca70fa661c2c9a25d3c",
+            "json_path": [
+              "63",
+              "328"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7626ff0dd51c3c08c32e6146dcd61bf0c49fd00a4805bb07127594f9a61d625f",
+            "source_text": "夏季集训期间无法进行<color=#ff9900>挖掘</color>和<color=#ff9900>宣传活动</color>。\\n但可以发动<color=#ff9900>温泉能量</color>，所以请注意<color=#ff9900>入浴券</color>的数量！\\n活用<color=#ff9900>温泉能量</color>来高效地进行夏季集训吧！",
+            "decision": "revise",
+            "original_target": "Trong Trại huấn luyện mùa hè không thể <color=#ff9900>khai đào</color> và thực hiện <color=#ff9900>hoạt động PR</color>.\\nNhưng vẫn kích hoạt được <color=#ff9900>Năng lượng Onsen</color>, nên hãy chú ý số <color=#ff9900>vé tắm</color>!\\nTận dụng <color=#ff9900>Năng lượng Onsen</color> để trải qua Trại huấn luyện mùa hè hiệu quả!",
+            "candidate_target": "Trong kỳ trại hè không thể <color=#ff9900>khai quật</color> hay thực hiện <color=#ff9900>hoạt động PR</color>.\\nTuy nhiên vẫn có thể kích hoạt <color=#ff9900>Năng lượng Onsen</color>, nên hãy chú ý số lượng <color=#ff9900>Vé tắm</color>!\\nTận dụng <color=#ff9900>Năng lượng Onsen</color> để Training hiệu quả trong kỳ trại hè nhé!",
+            "reason": "Identical source to entry13, consistent scenario terminology.",
+            "original_target_sha256": "026f535d6a8ca0295a844803f4f2136a71be44bd4e5d3ccb231cc50f061ca129",
+            "candidate_target_sha256": "e6162b104a2f50931319c5c75c67480c80a1999e80217fa1b6f06b07016805d1"
+          },
+          {
+            "entry_index": 15,
+            "uid": "zhcn:5a646fd51f316179a16553e2",
+            "json_path": [
+              "63",
+              "329"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f1fe6b59c362497f65754dc811cda4b85c2c517fc2bc1b1277898829321dde81",
+            "source_text": "<color=#ff9900>解放结晶</color>可以使用于可进行性能解锁的支援卡。\\n 交换获得的支援卡会自动进行<color=#ff9900>性能解锁</color>。\\n无法适用于未持有的支援卡或已达到最大性能解锁的支援卡。",
+            "decision": "revise",
+            "original_target": "<color=#ff9900>Release Crystal</color> dùng được cho Support Card có thể Limit Break.\\n Support Card nhận được khi đổi sẽ tự động <color=#ff9900>Limit Break</color>.\\nKhông áp dụng cho Support Card chưa sở hữu hoặc đã Limit Break tối đa.",
+            "candidate_target": "<color=#ff9900>Kết tinh mở khóa</color> dùng được cho Support Card có thể Performance Release.\\n Support Card nhận qua trao đổi sẽ tự động <color=#ff9900>Performance Release</color>.\\nKhông thể dùng cho Support Card chưa sở hữu hoặc đã Performance Release tối đa.",
+            "reason": "JP 4.5-anniversary support-card overhaul changed to Performance Release, not Limit Break; exact repository reviewed Kết tinh mở khóa resource wording.",
+            "original_target_sha256": "7b0e347222b67fb1a755125c0e5aaa607cf438056b8fe6889acb3007151ba077",
+            "candidate_target_sha256": "b15d4ec0652b645bd4d42a042a2dfa71f313bfe3da3ceae543eebfdf7b1543c1"
+          },
+          {
+            "entry_index": 16,
+            "uid": "zhcn:9eb9329ce4e1196872cd9f03",
+            "json_path": [
+              "63",
+              "33"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "da6f539ae981318b071e0d0b4b038fcdc37eedf5d9fd8ca225326181cab1b827",
+            "source_text": "可以进行训练员信息的确认和设置。\\n<color=#ff9900>生日</color>时可以在主页收到赛马娘的祝福，\\n改变<color=#ff9900>性別</color>的话部分剧本会发生改变。\\n（性别可以随时更改）",
+            "decision": "keep",
+            "original_target": "Có thể xem và thiết lập thông tin Trainer.\\nVào <color=#ff9900>sinh nhật</color>, bạn sẽ được các Mã Nương chúc mừng ở trang chủ,\\nđổi <color=#ff9900>giới tính</color> sẽ khiến một phần kịch bản thay đổi.\\n（Giới tính có thể đổi bất cứ lúc nào）",
+            "candidate_target": "Có thể xem và thiết lập thông tin Trainer.\\nVào <color=#ff9900>sinh nhật</color>, bạn sẽ được các Mã Nương chúc mừng ở trang chủ,\\nđổi <color=#ff9900>giới tính</color> sẽ khiến một phần kịch bản thay đổi.\\n（Giới tính có thể đổi bất cứ lúc nào）",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "2c6637fba3c51cf0ec2968b13dcd44b263951022b187833151d034cfa1fd9ac4",
+            "candidate_target_sha256": "2c6637fba3c51cf0ec2968b13dcd44b263951022b187833151d034cfa1fd9ac4"
+          },
+          {
+            "entry_index": 17,
+            "uid": "zhcn:3925eb844801327514549ba5",
+            "json_path": [
+              "63",
+              "330"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "eb5369f6ff9d8dbc2df1090301559ff72bf335b0fae4ff232243d7ba18f548f5",
+            "source_text": "在<color=#ff9900>育成赛马娘扭蛋</color>中，可获得育成赛马娘和碎片。\\n若抽到<color=#ff9900>已经拥有的育成赛马娘</color>，\\n则会转换为<color=#ff9900>与其★数相应的女神像</color>。",
+            "decision": "revise",
+            "original_target": "Trong <color=#ff9900>Gacha Trainee</color>, bạn có thể nhận Trainee và mảnh.\\nNếu quay trúng <color=#ff9900>Trainee đã sở hữu</color>,\\nsẽ được đổi thành <color=#ff9900>Tượng nữ thần tương ứng với số ★</color>.",
+            "candidate_target": "Trong <color=#ff9900>Scout Trainee</color>, bạn có thể nhận Trainee và mảnh.\\nNếu nhận <color=#ff9900>Trainee đã sở hữu</color>,\\nsẽ chuyển thành số <color=#ff9900>Goddess Statues tương ứng với số ★</color>.",
+            "reason": "Use established game Scout menu and Goddess Statues duplicate-Trainee resource (reviewed exact source context), source piece remains mảnh.",
+            "original_target_sha256": "75adcf4529aaa67aa41e297ff2b6bb9b9d3e96c1624afb7443472c1ca5d75e3e",
+            "candidate_target_sha256": "ff15480660aa9633b2535ead6812f8dfac2b12c09e6c3dd7f75543b91243a36f"
+          },
+          {
+            "entry_index": 18,
+            "uid": "zhcn:91d1da4ee021f9114b7c727d",
+            "json_path": [
+              "63",
+              "331"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9bda7608ba68f12a9eeb5eaed41347491ffe7abd6cdb6c3db63de6d76ac54846",
+            "source_text": "在<color=#ff9900>支援卡扭蛋</color>中，可获得支援卡。\\n若抽到<color=#ff9900>已经拥有的支援卡</color>，\\n会自动进行<color=#ff9900>性能解锁</color>。",
+            "decision": "revise",
+            "original_target": "Trong <color=#ff9900>Gacha Support Card</color>, bạn có thể nhận Support Card.\\nNếu quay trúng <color=#ff9900>Support Card đã sở hữu</color>,\\nsẽ tự động <color=#ff9900>Limit Break</color>.",
+            "candidate_target": "Trong <color=#ff9900>Scout Support Card</color>, bạn có thể nhận Support Card.\\nNếu nhận <color=#ff9900>Support Card đã sở hữu</color>,\\ncard sẽ tự động <color=#ff9900>Performance Release</color>.",
+            "reason": "Use Scout Support Card and correct automatic Performance Release, not obsolete Limit Break.",
+            "original_target_sha256": "bee71ac7f178a3a415958389fe09184af3775a05bf59f176063ef8396fa473e2",
+            "candidate_target_sha256": "675a2a1980233191d3ef338041c7ca8a1b491dfa756ee0b3882f3e2ac2ea32b7"
+          },
+          {
+            "entry_index": 19,
+            "uid": "zhcn:6f87afc5b2de8f526754b989",
+            "json_path": [
+              "63",
+              "332"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c5ef1a31e802dc50cd7f4018007ac22f9ae5f2257718c06ebc43f8edf4f29b80",
+            "source_text": "源泉有各种功效，完成挖掘即可强化\\n<color=#ff9900>温泉能量</color>！\\n<color=#ff9900>温泉能量</color>可使用<color=#ff9900>入浴券</color>入浴来发动！\\n此外，当体力消耗较多时，会触发<color=#ff9900>「超回复」</color>，\\n能<color=#ff9900>恢复超过体力上限的体力</color>，并获得属性值！",
+            "decision": "revise",
+            "original_target": "Nguồn suối có nhiều công dụng, đào xong sẽ cường hóa được\\n<color=#ff9900>Năng lượng Onsen</color>!\\n<color=#ff9900>Năng lượng Onsen</color> được kích hoạt bằng cách dùng <color=#ff9900>vé tắm</color> để tắm!\\nNgoài ra, khi Energy đã hao nhiều, <color=#ff9900>「Siêu hồi phục」</color> sẽ xảy ra,\\ngiúp <color=#ff9900>hồi Energy vượt quá giới hạn</color> và nhận thêm chỉ số!",
+            "candidate_target": "Mạch suối có nhiều công dụng, khi hoàn tất khai quật sẽ cường hóa\\n<color=#ff9900>Năng lượng Onsen</color>!\\nCó thể kích hoạt <color=#ff9900>Năng lượng Onsen</color> bằng cách dùng <color=#ff9900>Vé tắm</color> để tắm!\\nNgoài ra, khi tiêu hao nhiều Energy, <color=#ff9900>「Siêu hồi phục」</color> sẽ kích hoạt,\\ncho phép <color=#ff9900>hồi Energy vượt giới hạn</color>, đồng thời nhận chỉ số!",
+            "reason": "Consistent Onsen terminology, Vé tắm and Siêu hồi phục; exact Energy beyond cap and stats reward.",
+            "original_target_sha256": "c82e6e69f1ea5572b919203f66aa7c537d311bbbf56c4b37a6b828229096c90f",
+            "candidate_target_sha256": "2093e83e13f8359e8006db3081ce317333731fa161d561c7b1f5ac2b3701c393"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00971-s01.json",
+      "local_file_sha256": "3593148713798e9ba2053c94a229eafb3f81925f51aa51d18fd1441e4d1f2914",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00971-s01",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "744070f888c6c7eefaa6744cad554e8241d3441d",
+        "external_result_blob_sha": "b93b0569c676ff87261beb5b3e8b9a0705286242",
+        "external_completion_blob_sha": "4fc9befea101b7acce037932331ccf676ad06a3d",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00971-s01",
+          "batch": 971,
+          "shard": 1,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00971-s01.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:47.899473Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:48:26.974Z",
+        "raw_qa": {
+          "chunk_id": "7e48bd",
+          "wall_time_seconds": 0.302502953,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00971-s01: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "5006cb",
+          "wall_time_seconds": 0.369125624,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00971-s01: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 20,
+            "uid": "zhcn:c5777a37d50b019d22b4b625",
+            "json_path": [
+              "63",
+              "333"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c36ae7789f563f6f7a078cb5a8b57935ee254f2698d40635b55a9a2420a9b313",
+            "source_text": "在此育成剧本中可使用<color=#ff9900>自动育成</color>。\\n从育成主页的[自动]按钮选择方案并开始后，\\n系统将自动进行育成所需的操作。\\n也可以编辑各个方案的详情。\\n活用<color=#ff9900>自动育成</color>，轻松享受育成的乐趣吧！",
+            "decision": "revise",
+            "original_target": "Trong Scenario Career này có thể dùng <color=#ff9900>Career tự động</color>.\\nChọn kế hoạch từ nút [Tự động] ở trang chủ Career rồi bắt đầu,\\nhệ thống sẽ tự thực hiện các thao tác cần thiết.\\nBạn cũng có thể chỉnh sửa chi tiết từng kế hoạch.\\nTận dụng <color=#ff9900>Career tự động</color> để tận hưởng Career thật nhàn nhã!",
+            "candidate_target": "Trong kịch bản Career này có thể dùng <color=#ff9900>Auto Career</color>.\\nChọn phương án bằng nút [Tự động] trên trang chủ Career rồi bắt đầu,\\nhệ thống sẽ tự thực hiện các thao tác cần thiết cho Career.\\nBạn cũng có thể chỉnh sửa chi tiết từng phương án.\\nHãy tận dụng <color=#ff9900>Auto Career</color> để thoải mái tận hưởng Career nhé!",
+            "reason": "Consistent Auto Career and named Career kịch bản rather than redundant Scenario Career; all automation and edit instructions preserved.",
+            "original_target_sha256": "f731eef102921a03f875e5082853d12701098cd7e3e9a64c8c929076d16a5a26",
+            "candidate_target_sha256": "0ff1231712f82c1fb7e41357b04b7406899c22de70bd2fe6f20a016b88e6b5b5"
+          },
+          {
+            "entry_index": 21,
+            "uid": "zhcn:434d82abd1f9594c53de282b",
+            "json_path": [
+              "63",
+              "334"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7fb0ec2a5a88868a573f1809bab2cfde88a73ac4f7e6e54c7d22723afcb7774f",
+            "source_text": "在本育成剧本中，各育成赛马娘没有各自的特定目标，\\n而是将<color=#ff911c>称霸BC比赛</color>作为共同目标！\\n挑战BC比赛的机会仅有<color=#ff911c>古马级11月前半的1次</color>。\\n请与远征项目『DREAMS』的成员们\\n互相砥砺、共同成长，以称霸BC比赛为目标前进吧！",
+            "decision": "revise",
+            "original_target": "Trong Scenario Career này, các Trainee không có mục tiêu riêng,\\nmà cùng hướng tới mục tiêu chung là <color=#ff911c>thống trị các cuộc đua BC</color>!\\nCơ hội thách đấu cuộc đua BC <color=#ff911c>chỉ có 1 lần vào nửa đầu tháng 11 lớp Senior</color>.\\nHãy cùng các thành viên dự án viễn chinh 『DREAMS』\\nrèn giũa, cùng trưởng thành và tiến tới thống trị các cuộc đua BC!",
+            "candidate_target": "Trong kịch bản Career này, mỗi Trainee không có mục tiêu riêng,\\nmà cùng hướng tới mục tiêu <color=#ff911c>vô địch cuộc đua BC</color>!\\nChỉ có <color=#ff911c>1 cơ hội vào nửa đầu tháng 11 Senior Class</color> để thử sức tại BC.\\nHãy cùng các thành viên dự án viễn chinh 『DREAMS』\\nrèn luyện, trưởng thành và hướng tới chức vô địch BC nhé!",
+            "reason": "Natural BC championship objective (not 'thống trị'), exact single November Senior Class opportunity and project members.",
+            "original_target_sha256": "fa3146e109c823d50b8f714c2ae660b0e774929a3c1c78f79f3707c58621dc97",
+            "candidate_target_sha256": "488ac6a2a204fa8b546f1267749a74c985bae147fe56c5a77604dae06d5cf861"
+          },
+          {
+            "entry_index": 22,
+            "uid": "zhcn:b9c34cf94f12eeb501c7ea05",
+            "json_path": [
+              "63",
+              "335"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "eda1af55feda84ae970f93cd70fb6caa1f575bc97f6724fa9000e40680674cfc",
+            "source_text": "以称霸BC为目标，与<color=#ff911c>团队成员</color>共同开展活动。通过与成员们进行多次训练来增强团队实力。<color=#ff911c>团队整体的实力也会影响BC的胜负</color>，因此请积极地与成员们一起训练吧！",
+            "decision": "revise",
+            "original_target": "Với mục tiêu thống trị BC, hãy cùng hoạt động với <color=#ff911c>thành viên đội</color>. Huấn luyện nhiều lần cùng các thành viên để tăng thực lực của đội. <color=#ff911c>Thực lực toàn đội cũng ảnh hưởng đến thắng bại ở BC</color>, nên hãy tích cực huấn luyện cùng mọi người!",
+            "candidate_target": "Để hướng tới chức vô địch BC, hãy hoạt động cùng <color=#ff911c>thành viên đội</color>. Tăng cường sức mạnh đội bằng cách Training nhiều lần cùng các thành viên. <color=#ff911c>Sức mạnh của cả đội cũng ảnh hưởng đến thắng thua ở BC</color>, hãy tích cực Training cùng mọi người nhé!",
+            "reason": "Natural team strength and championship wording, align Training terminology.",
+            "original_target_sha256": "3a309400860d1bc46e60a37dc45a8f0f07b19c31f94d54737536dccf0a1b98e2",
+            "candidate_target_sha256": "c2ed30a0e4bd53a4c1adcf6134a8060df429a63bd4d4dd188fcd93df3f2c0cfc"
+          },
+          {
+            "entry_index": 23,
+            "uid": "zhcn:bc789c9bb4bbef61a04368e7",
+            "json_path": [
+              "63",
+              "336"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a80e3adf1b55e12fdd67e7ba796b413f6eae7626037a8237b33a69c12fd95477",
+            "source_text": "在<color=#ff911c>战术会议</color>中，可以强化3种<color=#ff911c>队伍参数的等级</color>。强化队伍参数后，<color=#ff911c>发动DREAMS训练时的效果也会随之增强</color>！强化队伍参数需要消耗<color=#ff911c>DP</color>。请注意，一旦消耗了DP将<color=#ff911c>无法重新分配</color>。",
+            "decision": "revise",
+            "original_target": "Tại <color=#ff911c>Họp chiến thuật</color>, bạn có thể nâng <color=#ff911c>cấp của 3 loại thông số đội</color>. Khi thông số đội được nâng, <color=#ff911c>hiệu quả khi kích hoạt huấn luyện DREAMS cũng mạnh lên</color>! Nâng thông số đội cần tiêu <color=#ff911c>DP</color>. Lưu ý, DP đã tiêu sẽ <color=#ff911c>không thể phân bổ lại</color>.",
+            "candidate_target": "Tại <color=#ff911c>họp chiến thuật</color>, có thể nâng cấp 3 loại <color=#ff911c>thông số đội</color>. Nâng thông số đội sẽ <color=#ff911c>tăng hiệu quả khi kích hoạt DREAMS Training</color>! Nâng thông số đội cần tiêu hao <color=#ff911c>DP</color>. Hãy lưu ý DP đã dùng <color=#ff911c>không thể phân bổ lại</color>.",
+            "reason": "Preserve 3-type numeric and DP nonredistribution, consistent DREAMS Training label.",
+            "original_target_sha256": "ea4e913b59e3c18f7526c2e98e94f8dbf0faf127cbed51201e837f9a88f51d8e",
+            "candidate_target_sha256": "1130b474d575161b1a27737f07ef6d74b0c55f98644adf21a8217a1d19217af8"
+          },
+          {
+            "entry_index": 24,
+            "uid": "zhcn:ff5eb3b9d07dd84e86b9b8d4",
+            "json_path": [
+              "63",
+              "337"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ea5694b23fb1b2f5d1da48c63e6a439695803b65e63130df306ad8163dc478a3",
+            "source_text": "在夏合宿期间，<color=#ff911c>每回合开始时成员都会获得梦想槽</color>。由于此时成员提升评价的机会将大大增加，请在关注<color=#ff911c>梦想槽</color>状态的同时迎接夏合宿吧！",
+            "decision": "revise",
+            "original_target": "Trong đợt trại hè, <color=#ff911c>đầu mỗi lượt, các thành viên đều nhận Thanh Giấc mơ</color>. Vì lúc này cơ hội nâng đánh giá thành viên tăng mạnh, hãy vừa theo dõi <color=#ff911c>Thanh Giấc mơ</color> vừa đón trại hè nhé!",
+            "candidate_target": "Trong kỳ trại hè, <color=#ff911c>các thành viên sẽ được cộng thanh Ước mơ vào đầu mỗi lượt</color>. Vì lúc này có nhiều cơ hội nâng đánh giá thành viên hơn hẳn, hãy chú ý trạng thái <color=#ff911c>thanh Ước mơ</color> khi bước vào trại hè nhé!",
+            "reason": "Clarify gauge accrual each turn and use consistent Thanh Ước mơ teaching wording.",
+            "original_target_sha256": "4f0ed0936bbff4e9c89647f4753ba90d17f4aa5e70601e05c4935d77f10b17d3",
+            "candidate_target_sha256": "2431da95a1fa7656721eb50ebea160626d13327a6f691d6aa3e2062324c38b8e"
+          },
+          {
+            "entry_index": 25,
+            "uid": "zhcn:4ff6898a9d7189395a3994a2",
+            "json_path": [
+              "63",
+              "338"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a0bd21a81516c0b359e965cd51bb99c488f9cb698d67fde5474b535a7d89b2cf",
+            "source_text": "可以确认或设置训练员信息。在<color=#ff9900>生日</color>当天，可以在主页收到赛马娘们的祝福，更改<color=#ff9900>性别</color>也会使部分剧本内容发生变化。（性别可随时更改）",
+            "decision": "keep",
+            "original_target": "Có thể xem hoặc thiết lập thông tin Trainer. Vào <color=#ff9900>sinh nhật</color>, bạn sẽ được các Mã Nương chúc mừng ở trang chủ; đổi <color=#ff9900>giới tính</color> cũng khiến một phần nội dung kịch bản thay đổi. (Giới tính có thể đổi bất cứ lúc nào)",
+            "candidate_target": "Có thể xem hoặc thiết lập thông tin Trainer. Vào <color=#ff9900>sinh nhật</color>, bạn sẽ được các Mã Nương chúc mừng ở trang chủ; đổi <color=#ff9900>giới tính</color> cũng khiến một phần nội dung kịch bản thay đổi. (Giới tính có thể đổi bất cứ lúc nào)",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "d6bfbcbed0ece19c1d707eb5788d24c0cfd5a3ae0afef75718dc71f1460e9f8c",
+            "candidate_target_sha256": "d6bfbcbed0ece19c1d707eb5788d24c0cfd5a3ae0afef75718dc71f1460e9f8c"
+          },
+          {
+            "entry_index": 26,
+            "uid": "zhcn:4c6a80fd5507aa666d5ef844",
+            "json_path": [
+              "63",
+              "339"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "50f0ba68efb2bcbb233e27828389f4d48ac04cab93acd23c65b258c9449112ee",
+            "source_text": "通过设置<color=#ff9900>代表赛马娘</color>和<color=#ff9900>支援卡</color>，可以帮助关注者的育成。根据次日的被租借次数，可以获得<color=#ff9900>训练员奖章</color>和<color=#ff9900>好友Pt</color>。（奖励将发放至礼物盒）",
+            "decision": "revise",
+            "original_target": "Thiết lập <color=#ff9900>Mã Nương đại diện</color> và <color=#ff9900>Support Card</color> để hỗ trợ Career của người theo dõi. Dựa trên số lần được mượn, ngày hôm sau bạn nhận được <color=#ff9900>huy chương Trainer</color> và <color=#ff9900>Pt bạn bè</color>. (Phần thưởng gửi vào hộp quà)",
+            "candidate_target": "Thiết lập <color=#ff9900>Mã Nương đại diện</color> và <color=#ff9900>Support Card</color> để hỗ trợ Career của người theo dõi. Tùy số lượt được mượn, ngày hôm sau sẽ nhận <color=#ff9900>Huy chương Trainer</color> và <color=#ff9900>Friend Points</color>.（Phần thưởng sẽ gửi vào Hộp quà）",
+            "reason": "Previously reviewed resource Friend Points (友情点数); consistent Huy chương Trainer and exact next-day reward.",
+            "original_target_sha256": "65e30dc898756dcc50d618d2472ecf3e096a775b01efa4d3f88e646eb0d0ca8f",
+            "candidate_target_sha256": "6ce3079f908e7046fbcbfc56c1c021ff34ae8ef9e51a664dc61ab5d31b99b0f5"
+          },
+          {
+            "entry_index": 27,
+            "uid": "zhcn:4a8f17a8234aa831c075fc0a",
+            "json_path": [
+              "63",
+              "34"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1713cd7e250dc2143a63618eefb4cf59281b9e2d18942eb6c58a4b4979cfbc4f",
+            "source_text": "通过设置<color=#ff9900>代表赛马娘</color>和<color=#ff9900>支援卡</color>，\\n可以为粉丝的育成提供帮助。\\n根据帮助次数可在<color=#ff9900>次日获得友情点数</color>。\\n（发送至礼物盒）",
+            "decision": "revise",
+            "original_target": "Bằng cách đặt <color=#ff9900>Mã Nương đại diện</color> và <color=#ff9900>Support Card</color>,\\nbạn có thể hỗ trợ Career của người hâm mộ.\\nTùy số lần hỗ trợ, <color=#ff9900>ngày hôm sau sẽ nhận điểm tình bạn</color>.\\n（Gửi vào hộp quà）",
+            "candidate_target": "Thiết lập <color=#ff9900>Mã Nương đại diện</color> và <color=#ff9900>Support Card</color>\\nđể hỗ trợ Career của fan.\\nTùy số lượt hỗ trợ, có thể <color=#ff9900>nhận Friend Points vào ngày hôm sau</color>.\\n（Gửi vào Hộp quà）",
+            "reason": "Use reviewed Friend Points resource (exact prior 友情点数), not literal điểm tình bạn.",
+            "original_target_sha256": "2008a225b6e7a843f4af5e03b01b7d674dd998f21626edc7132e4a667660ff9a",
+            "candidate_target_sha256": "79cb2da38d249404822dbc5e88fbce88a668dd074b9a4aae6ca250c795829db9"
+          },
+          {
+            "entry_index": 28,
+            "uid": "zhcn:269802be1283af15a8b05164",
+            "json_path": [
+              "63",
+              "340"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1294ffe3c68507bb4d80c6a9d0145f66a1a418f1619636a8d61de69bb10b64c1",
+            "source_text": "已<color=#ff9900>关注</color>好友的代表赛马娘和支援卡将会出现在育成的各个列表中供你选择。此外，帮助<color=#ff9900>互相关注</color>的好友进行育成，可以获得更多好友Pt。如果关注者较少，可以尝试从<color=#ff9900>推荐</color>中寻找。",
+            "decision": "revise",
+            "original_target": "Mã Nương đại diện và Support Card của bạn bè đã <color=#ff9900>theo dõi</color> sẽ xuất hiện trong các danh sách chọn khi Career. Ngoài ra, hỗ trợ Career cho bạn bè <color=#ff9900>theo dõi lẫn nhau</color> sẽ được nhiều Pt bạn bè hơn. Nếu ít người theo dõi, hãy thử tìm trong mục <color=#ff9900>Đề xuất</color>.",
+            "candidate_target": "Mã Nương đại diện và Support Card của bạn bè đã <color=#ff9900>theo dõi</color> sẽ xuất hiện trong các danh sách chọn của Career. Ngoài ra, hỗ trợ Career của bạn bè <color=#ff9900>theo dõi lẫn nhau</color> sẽ nhận nhiều Friend Points hơn. Nếu ít người theo dõi, hãy thử tìm trong <color=#ff9900>Đề xuất</color>.",
+            "reason": "Unify same Friend Points resource and clearer selection/follow semantics.",
+            "original_target_sha256": "759811e5418ce6f9eb982e9485395beff2c2bd71e79fd06e2393253e28b19fc5",
+            "candidate_target_sha256": "c76756cb408d5ca74f539134ee266435fd2b5a1146890ee5e199b62ad052912e"
+          },
+          {
+            "entry_index": 29,
+            "uid": "zhcn:7ab7c98f4d80e135e2e0a53d",
+            "json_path": [
+              "63",
+              "341"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "953fb7bc4568323dcca6933cae358bfb60fc6b612c4b40a0323c8c510ea294c0",
+            "source_text": "可以制作属于自己的<color=#ff9900>原创名片</color>，并将名片（图片）<color=#ff9900>在社交媒体分享</color>。除了训练员信息外，还可以<color=#ff9900>自定义显示</color>心仪的赛马娘、支援卡以及相片等图像。",
+            "decision": "revise",
+            "original_target": "Bạn có thể tạo <color=#ff9900>Trainer Card riêng</color> và <color=#ff9900>chia sẻ (ảnh) thẻ lên mạng xã hội</color>. Ngoài thông tin Trainer, còn có thể <color=#ff9900>tùy chỉnh hiển thị</color> hình Mã Nương, Support Card, ảnh chụp mà bạn yêu thích.",
+            "candidate_target": "Bạn có thể tạo <color=#ff9900>Danh thiếp Trainer riêng</color> và <color=#ff9900>chia sẻ danh thiếp (ảnh) lên mạng xã hội</color>. Ngoài thông tin Trainer, còn có thể <color=#ff9900>tùy chỉnh hiển thị</color> Mã Nương yêu thích, Support Card, ảnh chụp và các hình ảnh khác.",
+            "reason": "Prior approved regression uses Danh thiếp Trainer; maintain feature label and exact images.",
+            "original_target_sha256": "d337c893feed344557db731746ddbca1172d038699b7f1eef2d9fba22ea4a90e",
+            "candidate_target_sha256": "d99e28f25b13aba7c86dff316ca65cfc534fd808be345f04cf787789d93cb0ff"
+          },
+          {
+            "entry_index": 30,
+            "uid": "zhcn:bdaeee3eb2a8a1e6c5844f50",
+            "json_path": [
+              "63",
+              "342"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a059253041b55dede12c38a90be173f99d9e1e0c471703a503e44c8466353398",
+            "source_text": "关于代表赛马娘持有的<color=#ff9900>因子信息</color>，以及<color=#ff9900>主代表以外的赛马娘与育成支援卡</color>，也可以<color=#ff9900>在社交媒体分享</color>。通过名片功能展示你引以为傲的赛马娘吧。",
+            "decision": "revise",
+            "original_target": "<color=#ff9900>Thông tin Spark</color> của Mã Nương đại diện cùng <color=#ff9900>Mã Nương và Support Card hỗ trợ Career ngoài đại diện chính</color> cũng có thể <color=#ff9900>chia sẻ lên mạng xã hội</color>. Hãy dùng tính năng thẻ để khoe Mã Nương đáng tự hào của bạn.",
+            "candidate_target": "<color=#ff9900>Thông tin Spark</color> của Mã Nương đại diện, cũng như <color=#ff9900>các Mã Nương ngoài đại diện chính và Support Card dùng trong Career</color>, cũng có thể <color=#ff9900>chia sẻ trên mạng xã hội</color>. Hãy dùng Danh thiếp Trainer để khoe những Mã Nương bạn tự hào nhé.",
+            "reason": "Retain highlight order and source Spark/secondary representative scope; consistent Danh thiếp Trainer feature.",
+            "original_target_sha256": "80a89c1776c2ffffb00715bb159f53d211db5fb5951bda65ba6aaca8b2150d6d",
+            "candidate_target_sha256": "952ba95e5dc8288a1bd8ab345c604b8b04df3ff01d06208c5922f5074e5c87c9"
+          },
+          {
+            "entry_index": 31,
+            "uid": "zhcn:c009aa217c86411160200ff2",
+            "json_path": [
+              "63",
+              "343"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4bc59c80f44b17cdd762f270e8be393bfe4ae47adaff760bc9c346e61647d20e",
+            "source_text": "<color=#ff9900>继承专用赛马娘</color>可以<color=#ff9900>每日最多批量获得10人</color>。与育成相同，根据支援卡的编组以及出赛的比赛，可以使其持有各种因子。",
+            "decision": "revise",
+            "original_target": "<color=#ff9900>Mã Nương chuyên Kế thừa</color> có thể <color=#ff9900>nhận hàng loạt tối đa 10 người mỗi ngày</color>. Giống như Career, tùy đội hình Support Card và các cuộc đua tham gia mà họ có thể mang nhiều loại Spark.",
+            "candidate_target": "<color=#ff9900>Mã Nương chuyên Kế thừa</color> có thể được <color=#ff9900>nhận hàng loạt tối đa 10 Mã Nương mỗi ngày</color>. Tương tự Career, tùy đội hình Support Card và cuộc đua đã tham gia, họ có thể sở hữu nhiều Spark khác nhau.",
+            "reason": "Preserve exact feature and daily max 10, natural noun and source highlight order.",
+            "original_target_sha256": "6404bee2094cb051e15b656146c5702f0850162a28aadef21f50cc5d5f9c163e",
+            "candidate_target_sha256": "dc879e2b06fb839c93484297d7f4f3101757142cdc652e9d4d0207f2002ec8d1"
+          },
+          {
+            "entry_index": 32,
+            "uid": "zhcn:8d2d174cc5adaf587b67f08f",
+            "json_path": [
+              "63",
+              "344"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fe5a9fa3229e05d1eb41b07d4e106e6907365d6b79984d33e5d44477588cc65c",
+            "source_text": "执行<color=#ff9900>「批量获得」</color>后，<color=#ff9900>继承专用赛马娘</color>将会被保存。继承专用赛马娘虽然无法参加团队竞技场和各种比赛，但在育成时可以设置为继承赛马娘。为了培养更强大的赛马娘，请活用<color=#ff9900>继承专用赛马娘</color>吧！",
+            "decision": "revise",
+            "original_target": "Sau khi thực hiện <color=#ff9900>「Nhận hàng loạt」</color>, <color=#ff9900>Mã Nương chuyên Kế thừa</color> sẽ được lưu lại. Tuy không thể tham gia Team Trials hay các cuộc đua, họ có thể được đặt làm Mã Nương kế thừa khi Career. Hãy tận dụng <color=#ff9900>Mã Nương chuyên Kế thừa</color> để đào tạo Mã Nương mạnh hơn!",
+            "candidate_target": "Sau khi <color=#ff9900>「Nhận hàng loạt」</color>, <color=#ff9900>Mã Nương chuyên Kế thừa</color> sẽ được lưu. Tuy không thể tham gia Team Trials và các cuộc đua khác, họ có thể được đặt làm Mã Nương kế thừa trong Career. Hãy tận dụng <color=#ff9900>Mã Nương chuyên Kế thừa</color> để huấn luyện Mã Nương mạnh hơn nhé!",
+            "reason": "Natural Career syntax and exact restriction to both Team Trials and races; no invented eligibility.",
+            "original_target_sha256": "f83736ad72cefdac539a22b0827b4dae645a4ec0e3ea17cbc01cf3a9cc604416",
+            "candidate_target_sha256": "652d1d1a619ae7e3c5658dbceb672664106699a3f95dd00a9cd13f50f3ac84a0"
+          },
+          {
+            "entry_index": 33,
+            "uid": "zhcn:d3a93a90839a89b67d1afc6c",
+            "json_path": [
+              "63",
+              "345"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "726f7ff398b6d1c0d23915819b94a1d8555223ea8db3daff236295f01e5e2409",
+            "source_text": "设置<color=#ff9900>优先因子</color>后，会更容易获得目标因子。优先因子<color=#ff9900>最多可设置10个</color>。",
+            "decision": "keep",
+            "original_target": "Khi đặt <color=#ff9900>Spark ưu tiên</color>, bạn sẽ dễ nhận được Spark mong muốn hơn. Có thể đặt <color=#ff9900>tối đa 10 Spark ưu tiên</color>.",
+            "candidate_target": "Khi đặt <color=#ff9900>Spark ưu tiên</color>, bạn sẽ dễ nhận được Spark mong muốn hơn. Có thể đặt <color=#ff9900>tối đa 10 Spark ưu tiên</color>.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "3031e1335b469adffa72f67643eaef0f3cf5020d4f8ae3a90165c764219d43a7",
+            "candidate_target_sha256": "3031e1335b469adffa72f67643eaef0f3cf5020d4f8ae3a90165c764219d43a7"
+          },
+          {
+            "entry_index": 34,
+            "uid": "zhcn:d2c00dabc1d45b5cb6d51c74",
+            "json_path": [
+              "63",
+              "346"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e3bdc4fc37b9b18fcdb13444c7d5478d268a769f02bdf99b2f950f41f484f313",
+            "source_text": "执行<color=#ff9900>「批量获得」</color>后，<color=#ff9900>继承专用赛马娘</color>将会被保存。继承专用赛马娘虽然无法参加团队竞技场和各种比赛，但在育成时可以设置为继承赛马娘。此外请注意，一旦将其移籍，该赛马娘将会消失且无法恢复。",
+            "decision": "revise",
+            "original_target": "Sau khi thực hiện <color=#ff9900>「Nhận hàng loạt」</color>, <color=#ff9900>Mã Nương chuyên Kế thừa</color> sẽ được lưu lại. Tuy không thể tham gia Team Trials hay các cuộc đua, họ có thể được đặt làm Mã Nương kế thừa khi Career. Lưu ý, một khi chuyển nhượng, Mã Nương đó sẽ biến mất và không thể khôi phục.",
+            "candidate_target": "Sau khi <color=#ff9900>「Nhận hàng loạt」</color>, <color=#ff9900>Mã Nương chuyên Kế thừa</color> sẽ được lưu. Tuy không thể tham gia Team Trials và các cuộc đua khác, họ có thể được đặt làm Mã Nương kế thừa trong Career. Ngoài ra, hãy lưu ý Mã Nương đã chuyển nhượng sẽ biến mất và không thể khôi phục.",
+            "reason": "Natural Career syntax; preserve irreversible transfer warning exactly.",
+            "original_target_sha256": "8b9f0536c5565315d5a819994ba6d1f12b7780aab0332b58a4f9eceaa187e561",
+            "candidate_target_sha256": "49b2adb2141bbcf223f84fb8ef6d2d135cc706a31091194a89786c5f1a09b209"
+          },
+          {
+            "entry_index": 35,
+            "uid": "zhcn:668139449ce395195218e2f5",
+            "json_path": [
+              "63",
+              "347"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6e762ba77dd5c5d98c44da1025d8494bebcf06d547d15b8d18e785cbdb781a0d",
+            "source_text": "在主舞台排名靠前时，可以获得对应排名的<color=#ff9900>限定称号</color>！在顶级比赛中胜出，以更高的排名为目标前进吧！",
+            "decision": "keep",
+            "original_target": "Khi xếp hạng cao ở Main Stage, bạn có thể nhận <color=#ff9900>danh hiệu giới hạn</color> ứng với thứ hạng! Hãy giành chiến thắng ở các cuộc đua đỉnh cao và hướng tới thứ hạng cao hơn!",
+            "candidate_target": "Khi xếp hạng cao ở Main Stage, bạn có thể nhận <color=#ff9900>danh hiệu giới hạn</color> ứng với thứ hạng! Hãy giành chiến thắng ở các cuộc đua đỉnh cao và hướng tới thứ hạng cao hơn!",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "6fec7225ab6f2b6dfa65d8137567fdd33453df6629e1de2e23e6943c93c02419",
+            "candidate_target_sha256": "6fec7225ab6f2b6dfa65d8137567fdd33453df6629e1de2e23e6943c93c02419"
+          },
+          {
+            "entry_index": 36,
+            "uid": "zhcn:b557ae63bc95c5e0d43c9dd9",
+            "json_path": [
+              "63",
+              "348"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6d5263ca2ddd0605afbed1b5ec173b86cda5edb5c285d558a9655e6278ed3332",
+            "source_text": "最终排名在第1名至第96名的训练员，我们将为您邮寄<color=#ff9900>特别奖品</color>！活动结束后，符合条件的训练员主界面将显示申请用的横幅，请届时确认。",
+            "decision": "revise",
+            "original_target": "Trainer xếp hạng chung cuộc từ 1 đến 96 sẽ được chúng tôi gửi <color=#ff9900>phần thưởng đặc biệt</color> qua bưu điện! Sau khi sự kiện kết thúc, màn hình chính của Trainer đủ điều kiện sẽ hiện banner đăng ký, hãy kiểm tra khi đó.",
+            "candidate_target": "Chúng tôi sẽ gửi <color=#ff9900>giải thưởng đặc biệt</color> qua bưu điện cho các Trainer đạt hạng 1 đến hạng 96 chung cuộc! Sau sự kiện, banner đăng ký sẽ hiển thị trên trang chủ của Trainer đủ điều kiện, hãy chú ý kiểm tra nhé.",
+            "reason": "Clarify physical prize shipped by mail rather than generic in-game reward, exact ranks1–96.",
+            "original_target_sha256": "92839b2870b594af3d3265f2d5b304a28429aefb6282b249fa724b5024c5f474",
+            "candidate_target_sha256": "69289152c2f86af0a67f8d51384021619301581a1868e35ccefa1f92623f5640"
+          },
+          {
+            "entry_index": 37,
+            "uid": "zhcn:487e8562c3298b7eb5443424",
+            "json_path": [
+              "63",
+              "349"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ab43b8b1a46aa10ae1eb945760a349798541cdd02f1c6a0e79a48173d5bfca75",
+            "source_text": "通过选择赛马娘并报名出赛获得分数，即可参加<color=#ff9900>各育成赛马娘排行榜</color>。参加排行榜来赢取<color=#ff9900>特别称号</color>吧！\n※仅能选择1名育成赛马娘报名排行榜。\n※在更改期限内仅可更改1次报名赛马娘。",
+            "decision": "revise",
+            "original_target": "Chọn Mã Nương và đăng ký thi đấu để lấy điểm, bạn có thể tham gia <color=#ff9900>bảng xếp hạng theo Trainee</color>. Tham gia để giành <color=#ff9900>danh hiệu đặc biệt</color>!\n※Chỉ được chọn 1 Trainee để đăng ký bảng xếp hạng.\n※Trong thời hạn thay đổi, chỉ được đổi Mã Nương đăng ký 1 lần.",
+            "candidate_target": "Chọn Mã Nương và đăng ký đua để tích điểm, bạn có thể tham gia <color=#ff9900>bảng xếp hạng của từng Trainee</color>. Hãy tham gia bảng xếp hạng để giành <color=#ff9900>danh hiệu đặc biệt</color>!\n※Chỉ có thể chọn 1 Trainee đăng ký bảng xếp hạng.\n※Chỉ có thể đổi Mã Nương đăng ký 1 lần trong thời hạn cho phép.",
+            "reason": "More natural leaderboard phrasing; exact one Trainee and one change limit.",
+            "original_target_sha256": "b888a2ada76fbcd0a749984e84519302adc93e554969fa667990b417bb75d733",
+            "candidate_target_sha256": "c12c6474aed963063e2feacf387a1a9c1f4245c79bffbe26e1b82231f4aaa88e"
+          },
+          {
+            "entry_index": 38,
+            "uid": "zhcn:33749793f42cecf871d8bb2c",
+            "json_path": [
+              "63",
+              "35"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0c33c9e642a57aa5347e06434cb8344deac4bf1cdb439caeaef02a29c4769e8c",
+            "source_text": "<color=#ff9900>称号任务</color>或<color=#ff9900>活动</color>等可以获得称号。\\n已获得的称号随时都可以更改。",
+            "decision": "keep",
+            "original_target": "Có thể nhận danh hiệu từ <color=#ff9900>nhiệm vụ danh hiệu</color>, <color=#ff9900>sự kiện</color> và các nguồn khác.\\nDanh hiệu đã nhận có thể đổi bất cứ lúc nào.",
+            "candidate_target": "Có thể nhận danh hiệu từ <color=#ff9900>nhiệm vụ danh hiệu</color>, <color=#ff9900>sự kiện</color> và các nguồn khác.\\nDanh hiệu đã nhận có thể đổi bất cứ lúc nào.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a20f1d24faeea3908ad4d5483138cd5850d7d66496284f9def8fff6faa66ecbd",
+            "candidate_target_sha256": "a20f1d24faeea3908ad4d5483138cd5850d7d66496284f9def8fff6faa66ecbd"
+          },
+          {
+            "entry_index": 39,
+            "uid": "zhcn:7a46b889e565e0fc2750a407",
+            "json_path": [
+              "63",
+              "350"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f197aedd34efe8ffbf511ac79b14eb1a81f1e82950a4e359fdefcea16acc16a3",
+            "source_text": "请选择作为<color=#ff911c>育成最终目标</color>的BC比赛。途中的目标比赛也会根据BC比赛自动决定。对于所有育成目标比赛都具备资质的选项，会显示<color=#ff911c>「推荐！」</color>。犹豫不决时，就从带有「推荐！」标识的选项中选择吧！",
+            "decision": "revise",
+            "original_target": "Hãy chọn cuộc đua BC làm <color=#ff911c>mục tiêu cuối của Career</color>. Các cuộc đua mục tiêu dọc đường cũng được tự quyết định theo cuộc đua BC. Lựa chọn có đủ tố chất cho mọi cuộc đua mục tiêu sẽ hiện <color=#ff911c>「Đề xuất!」</color>. Nếu phân vân, hãy chọn trong các mục có nhãn 「Đề xuất!」.",
+            "candidate_target": "Hãy chọn cuộc đua BC làm <color=#ff911c>mục tiêu cuối của Career</color>. Các cuộc đua mục tiêu dọc đường cũng sẽ tự xác định theo cuộc đua BC. Lựa chọn có Aptitude phù hợp với mọi cuộc đua mục tiêu của Career sẽ hiển thị <color=#ff911c>「Đề xuất!」</color>. Nếu còn do dự, hãy chọn trong những mục có nhãn 「Đề xuất!」 nhé!",
+            "reason": "资质 means Aptitude for required races, not generic talent; preserve recommendation logic.",
+            "original_target_sha256": "3e073d4130b9db17175e85e5dbf92d6fc7106334f64850e122d653e2d36ecc67",
+            "candidate_target_sha256": "1451fc28ea3983287d1d154d74871152c47217532204b9cb18a3425dfe4565aa"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00971-s03.json",
+      "local_file_sha256": "8cd410cfc54745395f6e71ee6788721b31230387340f759e9bd1fa8bf5c7b328",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00971-s03",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "744070f888c6c7eefaa6744cad554e8241d3441d",
+        "external_result_blob_sha": "cdb3b383d434dc0dd002e3071204597791a61941",
+        "external_completion_blob_sha": "a5f83024da478a8b77b19bad15a17462051de110",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00971-s03",
+          "batch": 971,
+          "shard": 3,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00971-s03.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:48.133550Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:49:07.856Z",
+        "raw_qa": {
+          "chunk_id": "b1d6e4",
+          "wall_time_seconds": 0.414402191,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00971-s03: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "a58f80",
+          "wall_time_seconds": 0.403801558,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00971-s03: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 60,
+            "uid": "zhcn:1c2d5cd35302e6ff354b2817",
+            "json_path": [
+              "63",
+              "37"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "6f21efefa57e8aa9ea13624d885d45bf4345fc9d131b91ee7e74588c06ba2b74",
+            "source_text": "<color=#ff9900>关注</color>的好友的代表赛马娘和支援卡\\n可在育成里各自的列表中选择。\\n另外，帮助<color=#ff9900>互相关注</color>中的好友的育成\\n可以获得更多友情点数。\\n粉丝太少的话，去<color=#ff9900>推荐</color>里找找吧。",
+            "decision": "revise",
+            "original_target": "Mã Nương đại diện và Support Card của bạn bè đã <color=#ff9900>theo dõi</color>\\ncó thể được chọn trong từng danh sách khi Career.\\nNgoài ra, hỗ trợ Career của bạn bè <color=#ff9900>theo dõi lẫn nhau</color>\\nsẽ được nhiều điểm tình bạn hơn.\\nNếu quá ít người hâm mộ, hãy thử tìm trong <color=#ff9900>Đề xuất</color>.",
+            "candidate_target": "Mã Nương đại diện và Support Card của bạn bè đã <color=#ff9900>theo dõi</color>\\ncó thể được chọn trong các danh sách tương ứng của Career.\\nNgoài ra, hỗ trợ Career của bạn bè đang <color=#ff9900>theo dõi lẫn nhau</color>\\nsẽ nhận nhiều Friend Points hơn.\\nNếu ít fan, hãy thử tìm trong <color=#ff9900>Đề xuất</color> nhé.",
+            "reason": "Use prior reviewed Friend Points resource and natural Career selection wording.",
+            "original_target_sha256": "1fcbf39d5ca64f0e0a65874842e905155f1430051fdba6e9909820195969b485",
+            "candidate_target_sha256": "4bd423e07eb4b8862770e53ca9503bd7a932fd3b02960ea1f5349239a80495f1"
+          },
+          {
+            "entry_index": 61,
+            "uid": "zhcn:80ef0b27daaa36151550eed2",
+            "json_path": [
+              "63",
+              "370"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f5a72791ba81e11e62f8ae4ee3a7bc0f7a14b042da530c53fc142132d914e733",
+            "source_text": "在试吃会制作拉面时，若诀窍不足，可用<color=#ff911c>隐藏风味秘诀</color>\\n<color=#ff911c>代用不足诀窍</color>！\\n隐藏风味秘诀可<color=#ff911c>通过特定事件获得</color>，但<color=#ff911c>最多仅能持有4个</color>，\\n且<color=#ff911c>单次试吃会最多使用2个</color>，请看准时机使用吧！",
+            "decision": "revise",
+            "original_target": "Khi nấu ramen ở buổi thử món mà thiếu bí quyết, có thể dùng <color=#ff911c>Bí quyết Hương vị Ẩn</color>\\n<color=#ff911c>để thay cho bí quyết còn thiếu</color>!\\nBí quyết Hương vị Ẩn <color=#ff911c>nhận được qua một số sự kiện</color>, nhưng <color=#ff911c>chỉ giữ tối đa 4</color>,\\nvà <color=#ff911c>mỗi buổi thử món dùng tối đa 2</color>, hãy chọn đúng thời điểm!",
+            "candidate_target": "Nếu thiếu bí quyết khi làm Ramen trong Buổi nếm thử, có thể dùng <color=#ff911c>Bí quyết Hương vị Ẩn</color>\\nđể <color=#ff911c>thay bí quyết còn thiếu</color>!\\nBí quyết Hương vị Ẩn có thể <color=#ff911c>nhận qua sự kiện nhất định</color>, nhưng <color=#ff911c>chỉ giữ tối đa 4</color>,\\nvà <color=#ff911c>mỗi Buổi nếm thử dùng tối đa 2</color>, hãy chọn đúng lúc để sử dụng nhé!",
+            "reason": "Reviewed scenario Buổi nếm thử and Bí quyết Hương vị Ẩn; exact 4 max,2 per tasting.",
+            "original_target_sha256": "4e638bf40c5eb6dde2b9ddba66e5e9abc7bda8f6fcff12828deedf78994ecddd",
+            "candidate_target_sha256": "5586e37861ac187f25a1f228c1c3948e367758384fc93c2c19c286e8a3242cdf"
+          },
+          {
+            "entry_index": 62,
+            "uid": "zhcn:051ed7e5f3a7e451fc145984",
+            "json_path": [
+              "63",
+              "371"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a4a2cfa12f80b41cd270b548cd20387ec410d434aac5ebcb5835b97f52d5f1da",
+            "source_text": "<color=#ff911c>每年12月下半回合结束后</color>，为更新次年制作\\n拉面的知识，<color=#ff911c>诀窍持有数将全部重置</color>！\\n取而代之，会<color=#ff911c>根据重置的诀窍数恢复体力</color>！\\n另外，<color=#ff911c>隐藏风味秘诀的持有数不会重置</color>，\\n请仔细斟酌使用时机！",
+            "decision": "keep",
+            "original_target": "<color=#ff911c>Sau khi lượt nửa cuối tháng 12 hằng năm kết thúc</color>, để cập nhật kiến thức\\nlàm ramen cho năm sau, <color=#ff911c>toàn bộ số bí quyết đang giữ sẽ bị đặt lại</color>!\\nBù lại, bạn sẽ <color=#ff911c>hồi Energy theo số bí quyết bị đặt lại</color>!\\nNgoài ra, <color=#ff911c>số Bí quyết Hương vị Ẩn đang giữ không bị đặt lại</color>,\\nhãy cân nhắc kỹ thời điểm sử dụng!",
+            "candidate_target": "<color=#ff911c>Sau khi lượt nửa cuối tháng 12 hằng năm kết thúc</color>, để cập nhật kiến thức\\nlàm ramen cho năm sau, <color=#ff911c>toàn bộ số bí quyết đang giữ sẽ bị đặt lại</color>!\\nBù lại, bạn sẽ <color=#ff911c>hồi Energy theo số bí quyết bị đặt lại</color>!\\nNgoài ra, <color=#ff911c>số Bí quyết Hương vị Ẩn đang giữ không bị đặt lại</color>,\\nhãy cân nhắc kỹ thời điểm sử dụng!",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "e276f356c328d68fa76e63a2a5fff6a9e57a44a1f3c91bd2ebb559a269eb4a3e",
+            "candidate_target_sha256": "e276f356c328d68fa76e63a2a5fff6a9e57a44a1f3c91bd2ebb559a269eb4a3e"
+          },
+          {
+            "entry_index": 63,
+            "uid": "zhcn:c7b73dd61f5c7026e7ee39f9",
+            "json_path": [
+              "63",
+              "372"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "67c2724e7ac9924b81482e5835a5b210b6ae69db1dc69ff9a8b5c175b5ac8bb7",
+            "source_text": "<color=#ff911c>拉面嘉年华</color>，通称<color=#ff911c>RMJ</color>，是赛马娘们将期间内\\n研究的各地拉面招待给大家的活动！\\n<color=#ff911c>盛况度</color>越高，活动就<color=#ff911c>越热闹</color>，根据盛况度，\\n赛马娘也能获得更好的成长！",
+            "decision": "revise",
+            "original_target": "<color=#ff911c>Lễ hội Ramen</color>, gọi tắt là <color=#ff911c>RMJ</color>, là sự kiện các Mã Nương đãi mọi người\\nramen các vùng đã nghiên cứu trong thời gian qua!\\n<color=#ff911c>Độ náo nhiệt</color> càng cao, sự kiện <color=#ff911c>càng sôi động</color>, và tùy độ náo nhiệt\\nmà Mã Nương cũng trưởng thành tốt hơn!",
+            "candidate_target": "<color=#ff911c>Lễ hội Ramen</color>, thường gọi là <color=#ff911c>RMJ</color>, là sự kiện các Mã Nương đem\\nRamen đã nghiên cứu từ khắp các vùng ra chiêu đãi mọi người!\\n<color=#ff911c>Mức độ náo nhiệt</color> càng cao thì sự kiện càng <color=#ff911c>tưng bừng</color>, và tùy mức độ náo nhiệt,\\ncác Mã Nương cũng sẽ trưởng thành tốt hơn!",
+            "reason": "Reviewed Mức độ náo nhiệt term, precise growth scaling and Lễ hội Ramen/RMJ.",
+            "original_target_sha256": "76c8d22a7f0b4bc4646c58da306ed734253f1f5c95bdf305156e88e2edf2e9df",
+            "candidate_target_sha256": "f5837d3c050f8b88c254022af56f53c15157ea452ea880cb0a2a175b78fa408c"
+          },
+          {
+            "entry_index": 64,
+            "uid": "zhcn:55c3152dbc2b3c44dda08685",
+            "json_path": [
+              "63",
+              "373"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "38dd2c523e03a5e4d6a4f8d830f8c98031559dc11b755c8eeb7fb29c5475087f",
+            "source_text": "开始夏季合宿时，可获得<color=#ff911c>2个隐藏风味秘诀</color>！\\n此外，夏季合宿期间<color=#ff911c>每回合可额外获得1个</color>隐藏风味秘诀，\\n期间请积极执行试吃会，\\n从而让训练变得更高效吧！",
+            "decision": "revise",
+            "original_target": "Khi trại hè bắt đầu, bạn nhận được <color=#ff911c>2 Bí quyết Hương vị Ẩn</color>!\\nTrong đợt trại hè còn <color=#ff911c>nhận thêm 1 mỗi lượt</color>,\\nhãy tích cực tổ chức buổi thử món trong thời gian này,\\nđể việc huấn luyện hiệu quả hơn!",
+            "candidate_target": "Khi bắt đầu trại hè, có thể nhận <color=#ff911c>2 Bí quyết Hương vị Ẩn</color>!\\nNgoài ra, trong kỳ trại hè <color=#ff911c>mỗi lượt có thể nhận thêm 1</color> Bí quyết Hương vị Ẩn,\\nhãy tích cực tổ chức Buổi nếm thử trong thời gian này\\nđể Training hiệu quả hơn nhé!",
+            "reason": "Restore explicit 1 additional Bí quyết Hương vị Ẩn each turn, consistent Buổi nếm thử/Training.",
+            "original_target_sha256": "718126577e20b2883b257759bbcda3aace55d56ce04862ad6867b089b2082ca7",
+            "candidate_target_sha256": "8588bd505659e77b4fd76f07cebac5a360fd5368ee840f52b034bc6449e41a98"
+          },
+          {
+            "entry_index": 65,
+            "uid": "zhcn:52d23a8c341dccc5564e183e",
+            "json_path": [
+              "63",
+              "374"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0a68bc35ff25a76cff4484a3e1e4ba8ab7c2115a1bc6de4673a0f4816ce5f9c7",
+            "source_text": "通过消耗专用道具<color=#ff911c>能力Pt</color>，\\n可以发动具有各种对育成有益效果的<color=#ff911c>训练员能力</color>，\\n并在<color=#ff911c>一定时间内</color>生效。\\n配合育成目的发动合适的能力，\\n来培育赛马娘吧！",
+            "decision": "revise",
+            "original_target": "Bằng cách tiêu vật phẩm chuyên dụng <color=#ff911c>Pt Năng lực</color>,\\nbạn có thể kích hoạt <color=#ff911c>Năng lực Trainer</color> với nhiều hiệu quả có lợi cho Career,\\ncó tác dụng trong <color=#ff911c>một khoảng thời gian nhất định</color>.\\nHãy kích hoạt năng lực phù hợp với mục đích Career,\\nđể đào tạo Mã Nương!",
+            "candidate_target": "Tiêu hao vật phẩm chuyên dụng <color=#ff911c>Ability Pt</color>\\nđể kích hoạt <color=#ff911c>Năng lực Trainer</color> có nhiều hiệu ứng có lợi cho Career,\\nvà duy trì hiệu lực trong <color=#ff911c>một khoảng thời gian</color>.\\nHãy kích hoạt năng lực phù hợp với mục tiêu Career\\nđể huấn luyện Mã Nương nhé!",
+            "reason": "Use Ability Pt and Năng lực Trainer consistently, precise duration and Career benefit.",
+            "original_target_sha256": "2c3f9fbd592f195b17a3283a77b95f9635af93aeb54c3d1a812d445f2c2ba8f7",
+            "candidate_target_sha256": "459c9b93840f54561f74f4a79e825f524a965f9d6b685eb74ba92da6a24acc12"
+          },
+          {
+            "entry_index": 66,
+            "uid": "zhcn:3b32e065afd4b7195fc76354",
+            "json_path": [
+              "63",
+              "378"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "381f3d9a687dcb8faaa35a14990a0ab3a003de008111e275bc3f5a70d984d14c",
+            "source_text": "可以在最终确认弹窗的标签页中，切换「常规育成」与「自主训练育成」！",
+            "decision": "revise",
+            "original_target": "Có thể chuyển giữa 「Career thường」 và 「Career tự luyện」 ở các tab của cửa sổ xác nhận cuối!",
+            "candidate_target": "Có thể chuyển giữa 「Career thông thường」 và 「Career huấn luyện tự động」 ở tab trong cửa sổ xác nhận cuối!",
+            "reason": "Natural distinction Career thông thường vs Career huấn luyện tự động, consistent scenario UI.",
+            "original_target_sha256": "fc3c02ec89e0c5f6f8fb14f1f956d674843028ce2841258d0ffd9a6cc631fcf8",
+            "candidate_target_sha256": "02a36243c3737a0c7b5eb1e40e04d427d8f4ff1b27b66ed562a48ad3624c0085"
+          },
+          {
+            "entry_index": 67,
+            "uid": "zhcn:f7dd420b60a4cc1901563a90",
+            "json_path": [
+              "63",
+              "38"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e19e71a3bb7989a0b6c8e756a4db76aad3626bbd860cdc953baaa83d93147e8a",
+            "source_text": "收集与赛马娘有关的记录，提升<color=#ff9900>名鉴Lv</color>吧。\\n根据育成中的历代评价点、阅览过的故事等\\n可以积累名鉴Exp，名鉴Lv上升后可以获得报酬。",
+            "decision": "revise",
+            "original_target": "Thu thập ghi chép về Mã Nương để nâng <color=#ff9900>Archive Lv</color>.\\nArchive Exp được tích lũy từ điểm đánh giá các lần Career,\\nnhững cốt truyện đã xem và nhiều thứ khác; Archive Lv tăng sẽ nhận phần thưởng.",
+            "candidate_target": "Thu thập các ghi chép liên quan tới Mã Nương để tăng <color=#ff9900>Archive Level</color> nhé.\\nTích lũy Archive Exp dựa trên điểm đánh giá qua các lần Career, những cốt truyện đã xem, v.v.\\nKhi Archive Level tăng, bạn sẽ nhận phần thưởng.",
+            "reason": "Exact approved Archive Level; 历代 evaluation points means across Career history rather than only highest record; preserve story evidence.",
+            "original_target_sha256": "75d9fc49dd5570fa63f82fb14839d5b5367b75ddb376771258323c8b930a7a41",
+            "candidate_target_sha256": "71b31a067192caf2c858fcbdc7c3cbc55ff2bc72569202c3335c2facb180325c"
+          },
+          {
+            "entry_index": 68,
+            "uid": "zhcn:0dc739c126759fa4c22a1b95",
+            "json_path": [
+              "63",
+              "383"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4b71bcd060920d2e00c0bfca01e32e4b3d58f59de85697f2362d0a1b2d594bda",
+            "source_text": "能力Pt除了训练通行证外，还可通过各类活动\\n获得。\\n此外，在训练通行证中购买高级通行证，\\n将能够获得更多的能力Pt。",
+            "decision": "revise",
+            "original_target": "Ngoài Thông hành Huấn luyện, Pt Năng lực còn có thể nhận từ\\nnhiều sự kiện.\\nHơn nữa, nếu mua Premium Pass trong Thông hành Huấn luyện,\\nbạn sẽ nhận được nhiều Pt Năng lực hơn.",
+            "candidate_target": "Ngoài Training Pass, Ability Pt còn có thể nhận qua nhiều sự kiện\\nkhác nhau.\\nNgoài ra, mua Premium Pass trong Training Pass\\nsẽ giúp nhận được nhiều Ability Pt hơn.",
+            "reason": "Consistent Ability Pt, Training Pass and Premium Pass labels; accurate access via event or paid pass.",
+            "original_target_sha256": "ee83de3aac81f151d626a87ae038d61cceca8359eec7e76df22e20d1879c8a95",
+            "candidate_target_sha256": "96c92c4a26f9818784eaf671322b58fa65dcd1848a30bd978b2ae3dfae937286"
+          },
+          {
+            "entry_index": 69,
+            "uid": "zhcn:733131b54ad91d487152d295",
+            "json_path": [
+              "63",
+              "39"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "57d7bd70792f2cc7da8760b401beabb7b39a767ac159ffdb611c050485a2cf94",
+            "source_text": "瞄准目标抓取嘚嘚玩偶（ぱかプチ）吧！\\n挑战次数<color=#ff9900>3次</color>内只要获得一个便为成功。\\n若成功，赛马娘将可能获得<color=#ff9900>新的折扣</color>！？",
+            "decision": "revise",
+            "original_target": "Ngắm kỹ rồi gắp thú bông Paka Petit nào!\\nChỉ cần gắp được một con trong <color=#ff9900>3 lần</color> thử là thành công.\\nNếu thành công, Mã Nương có thể nhận được <color=#ff9900>ưu đãi giảm giá mới</color>!?",
+            "candidate_target": "Hãy ngắm mục tiêu để gắp thú bông Paka Puchi（ぱかプチ） nhé!\\nChỉ cần lấy được một món trong <color=#ff9900>3 lần</color> thử là thành công.\\nNếu thành công, Mã Nương có thể nhận <color=#ff9900>Hint mới</color>！？",
+            "reason": "Critical source 折扣 is Skill Hint, NOT shop discount: adjacent pinned 63/54,57,58 explicit Hint Lv reduces Skill Pt; actual crane game success confirmed https://kamigame.jp/umamusume/page/146407792159257608.html and https://gamewith.jp/uma-musume/article/show/259145, source ぱかプチ romanized Paka Puchi with original in parentheses. Preserve 3 attempts and possibility, not invent named Skill.",
+            "original_target_sha256": "0c7d0027dd45bf57ab423e9327fc8c6e33a32d45879ce1e86fc34bcc7d873aeb",
+            "candidate_target_sha256": "aaf26be342cce0531f6017df295c21824bb0f94f7a6da748eba4d87d5447c9fe"
+          },
+          {
+            "entry_index": 70,
+            "uid": "zhcn:7d1a1648a489535d2e062279",
+            "json_path": [
+              "63",
+              "4"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1d768b43b72f744b7257ecd53fd3d58f4d918bfa1b15f6be687ac78a24ba26da",
+            "source_text": "继承<color=#ff9900>心意（因子）</color>吧。\\n育成开始时能力或适性将提高，\\n育成时的<color=#ff9900>继承事件</color>中赛马娘也将成长。\\n被继承的殿堂赛马娘不会消失，\\n所以为了育成出更强大的赛马娘，活用继承吧！",
+            "decision": "keep",
+            "original_target": "Hãy kế thừa <color=#ff9900>tâm ý (Spark)</color> nhé.\\nKhi bắt đầu Career, chỉ số hoặc Aptitude sẽ tăng,\\nvà ở <color=#ff9900>sự kiện kế thừa</color> trong Career, Mã Nương cũng sẽ trưởng thành.\\nVeteran Umamusume được kế thừa sẽ không biến mất,\\nnên hãy tận dụng kế thừa để đào tạo Mã Nương mạnh hơn!",
+            "candidate_target": "Hãy kế thừa <color=#ff9900>tâm ý (Spark)</color> nhé.\\nKhi bắt đầu Career, chỉ số hoặc Aptitude sẽ tăng,\\nvà ở <color=#ff9900>sự kiện kế thừa</color> trong Career, Mã Nương cũng sẽ trưởng thành.\\nVeteran Umamusume được kế thừa sẽ không biến mất,\\nnên hãy tận dụng kế thừa để đào tạo Mã Nương mạnh hơn!",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "3acfe5df5e1b7ac37d910d2850b764eef1eb4ac2170f360699dfb580ff956771",
+            "candidate_target_sha256": "3acfe5df5e1b7ac37d910d2850b764eef1eb4ac2170f360699dfb580ff956771"
+          },
+          {
+            "entry_index": 71,
+            "uid": "zhcn:cd6852dfa5473d653a67471f",
+            "json_path": [
+              "63",
+              "40"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f108a4052a08bfbff2f5c99377787ca2068032b267dcdbc22509ebdb975023c1",
+            "source_text": "恭喜升级至<color=#ff9900>CLASS2</color>！\\n队伍编组的<color=#ff9900>第2行</color>已解锁。\\n可以编入更多殿堂赛马娘了。",
+            "decision": "keep",
+            "original_target": "Chúc mừng bạn đã lên <color=#ff9900>CLASS2</color>!\\n<color=#ff9900>Hàng thứ 2</color> của đội hình đã được mở khóa.\\nGiờ bạn có thể xếp thêm Veteran Umamusume.",
+            "candidate_target": "Chúc mừng bạn đã lên <color=#ff9900>CLASS2</color>!\\n<color=#ff9900>Hàng thứ 2</color> của đội hình đã được mở khóa.\\nGiờ bạn có thể xếp thêm Veteran Umamusume.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "d87da0fef19939f1da27e95a1a9ad5ebc2176d2e381e9a9fc96ce879a6ccd143",
+            "candidate_target_sha256": "d87da0fef19939f1da27e95a1a9ad5ebc2176d2e381e9a9fc96ce879a6ccd143"
+          },
+          {
+            "entry_index": 72,
+            "uid": "zhcn:682b2a66b053d972078f8199",
+            "json_path": [
+              "63",
+              "41"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "51f2e2f6f338bff51a65e966e4cf4591705b8e2bdddbc27afe852741aa4e3c5e",
+            "source_text": "恭喜升级至<color=#ff9900>CLASS3</color>！\\n队伍编组的<color=#ff9900>第3行</color>已解锁。\\n可以编入更多殿堂赛马娘了。",
+            "decision": "keep",
+            "original_target": "Chúc mừng bạn đã lên <color=#ff9900>CLASS3</color>!\\n<color=#ff9900>Hàng thứ 3</color> của đội hình đã được mở khóa.\\nGiờ bạn có thể xếp thêm Veteran Umamusume.",
+            "candidate_target": "Chúc mừng bạn đã lên <color=#ff9900>CLASS3</color>!\\n<color=#ff9900>Hàng thứ 3</color> của đội hình đã được mở khóa.\\nGiờ bạn có thể xếp thêm Veteran Umamusume.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "13edba575730078757829c510dd377b01b0e15aa7b9b23111911fb2afd349b73",
+            "candidate_target_sha256": "13edba575730078757829c510dd377b01b0e15aa7b9b23111911fb2afd349b73"
+          },
+          {
+            "entry_index": 73,
+            "uid": "zhcn:53e494715a9d7a13a8a73aaf",
+            "json_path": [
+              "63",
+              "42"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8f950fcebaa3f4d7a7725aa43ced226cc85e382060a825ec7be34ffd1cb0f969",
+            "source_text": "育成中，在每名赛马娘设定的<color=#ff9900>目标比赛</color>中\\n努力取得好成绩。要在比赛中取得优异的成绩\\n需要通过<color=#ff9900>训练</color>来<color=#ff9900>提高基础能力</color>！",
+            "decision": "revise",
+            "original_target": "Trong Career, hãy cố đạt thành tích tốt ở <color=#ff9900>cuộc đua mục tiêu</color>\\nđược đặt ra cho từng Mã Nương. Muốn đạt thành tích xuất sắc\\ntrong cuộc đua thì cần <color=#ff9900>nâng chỉ số cơ bản</color> qua <color=#ff9900>huấn luyện</color>!",
+            "candidate_target": "Trong Career, hãy cố gắng đạt kết quả tốt tại <color=#ff9900>cuộc đua mục tiêu</color>\\nđã đặt cho từng Mã Nương. Để đạt thành tích xuất sắc trong cuộc đua,\\ncần <color=#ff9900>Training</color> nhằm <color=#ff9900>tăng chỉ số cơ bản</color>!",
+            "reason": "Keep highlighted terms in original semantic order and consistent Training label.",
+            "original_target_sha256": "c5c8ef03c737d718b756d7f9b34edd394914af63bdfadf1ed3c2f2ef145a670c",
+            "candidate_target_sha256": "20b48b698a73b48f50441db5a61342677b5cee74871a492d6108b28c80c67f97"
+          },
+          {
+            "entry_index": 74,
+            "uid": "zhcn:67fc74a83a1c029fca34df79",
+            "json_path": [
+              "63",
+              "43"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "25b0e93c60383cf86598b565b1707ac013e9aff188333fdd7d4e92a3126f9885",
+            "source_text": "获取的<color=#ff9900>技能</color>，可在<color=#ff9900>比赛</color>中产生<color=#ff9900>各种效果</color>\\n获取技能所需的<color=#ff9900>技能点数</color>主要通过参加比赛获得，\\n在部分事件中也可获得技能点数。",
+            "decision": "keep",
+            "original_target": "<color=#ff9900>Skill</color> đã học có thể tạo ra <color=#ff9900>nhiều hiệu quả</color> trong <color=#ff9900>cuộc đua</color>.\\n<color=#ff9900>Skill Pt</color> cần để học Skill chủ yếu nhận được khi tham gia cuộc đua,\\nmột số sự kiện cũng cho Skill Pt.",
+            "candidate_target": "<color=#ff9900>Skill</color> đã học có thể tạo ra <color=#ff9900>nhiều hiệu quả</color> trong <color=#ff9900>cuộc đua</color>.\\n<color=#ff9900>Skill Pt</color> cần để học Skill chủ yếu nhận được khi tham gia cuộc đua,\\nmột số sự kiện cũng cho Skill Pt.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "ce6b0359e58a6da59d5b33f7f6b7577c5a8a35a23408f6767419455ff8dd9968",
+            "candidate_target_sha256": "ce6b0359e58a6da59d5b33f7f6b7577c5a8a35a23408f6767419455ff8dd9968"
+          },
+          {
+            "entry_index": 75,
+            "uid": "zhcn:09ddee5acaf5753ac6685d0c",
+            "json_path": [
+              "63",
+              "44"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b18ccb27b6d4a8478670a4bf003dc60162ea63200b6ce0d5f4a29391e05028c3",
+            "source_text": "<color=#ff9900>体力过少</color>、<color=#ff9900>干劲低下</color>时，训练和\\n比赛都将无法正常发挥。\\n选择<color=#ff9900>休息</color>来回复体力，选择<color=#ff9900>外出</color>来提升干劲，\\n要多多关注马娘的身体状况哦。",
+            "decision": "revise",
+            "original_target": "Khi <color=#ff9900>Energy quá thấp</color> hoặc <color=#ff9900>Mood xuống</color>, cả huấn luyện lẫn\\ncuộc đua đều không thể phát huy bình thường.\\nChọn <color=#ff9900>Nghỉ ngơi</color> để hồi Energy, chọn <color=#ff9900>Đi chơi</color> để cải thiện Mood,\\nhãy để ý nhiều đến thể trạng của Mã Nương nhé.",
+            "candidate_target": "Khi <color=#ff9900>Energy quá thấp</color> hoặc <color=#ff9900>Mood thấp</color>, Training và\\ncuộc đua đều sẽ không đạt hiệu quả bình thường.\\nChọn <color=#ff9900>Nghỉ ngơi</color> để hồi Energy, chọn <color=#ff9900>Đi chơi</color> để tăng Mood,\\nhãy chú ý tình trạng sức khỏe của Mã Nương nhé.",
+            "reason": "Training vs huấn luyện UI label consistent, low Mood and Energy, rest/outing effects retained.",
+            "original_target_sha256": "2747585e23d40a7320d07918798bcbcf184e232a61909f28382617f872e20c00",
+            "candidate_target_sha256": "78cd71bb907d726e435c94eb67fc0f62c577eaee7153a3afa05f75002a49fcd9"
+          },
+          {
+            "entry_index": 76,
+            "uid": "zhcn:adf36e4950007c38fa1600a2",
+            "json_path": [
+              "63",
+              "45"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "d6068adacc9389563a268e2bfc2173cc0a94c13c579f71cc7ce5832097714940",
+            "source_text": "育成中，有时会出现能对赛马娘训练和身体状况\\n产生负面影响的<color=#ff9900>状态</color>。\\n在<color=#ff9900>保健室</color>中可以解除负面状态，\\n因此出现负面状态时要尽早前往保健室。",
+            "decision": "revise",
+            "original_target": "Trong Career, đôi khi xuất hiện các <color=#ff9900>Condition</color> gây ảnh hưởng xấu\\nđến việc huấn luyện và thể trạng của Mã Nương.\\nCondition xấu có thể được giải trừ ở <color=#ff9900>phòng y tế</color>,\\nnên khi gặp phải hãy đến đó sớm.",
+            "candidate_target": "Trong Career, đôi khi xuất hiện các <color=#ff9900>Condition</color> ảnh hưởng tiêu cực\\nđến Training và sức khỏe của Mã Nương.\\nCó thể xóa Condition tiêu cực tại <color=#ff9900>Phòng y tế</color>,\\nnên hãy đến Phòng y tế sớm khi xuất hiện Condition tiêu cực.",
+            "reason": "Preserve named Condition mechanic (raw correctly used it) with established Training and medical facility terminology.",
+            "original_target_sha256": "4622ce596fe5b5aab39409bf0a34756b9d36042fbd4f22cf01c91e1a66c99dca",
+            "candidate_target_sha256": "6d1f6b24f845d640803787cdf9250b84eac9c63e4bcb690536cae54bebb66b64"
+          },
+          {
+            "entry_index": 77,
+            "uid": "zhcn:cae1972495da59839713dd8a",
+            "json_path": [
+              "63",
+              "46"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b13cc82d57996f61214d3b15901707816d2cb67c7f241596bda7d4502b0359d8",
+            "source_text": "进行赛马娘育成时可以执行各种指令！\\n均衡地执行各种指令，将您的赛马娘\\n培育为知名赛马娘吧！",
+            "decision": "revise",
+            "original_target": "Khi Career Mã Nương, bạn có thể thực hiện nhiều lệnh khác nhau!\\nHãy thực hiện cân đối các lệnh để đào tạo Mã Nương của bạn\\nthành Mã Nương nổi tiếng nhé!",
+            "candidate_target": "Khi thực hiện Career cho Mã Nương, có thể chọn nhiều lệnh khác nhau!\\nHãy cân bằng các lệnh và huấn luyện Mã Nương của bạn\\nthành một Mã Nương nổi tiếng nhé!",
+            "reason": "Natural Career sentence without verb misuse 'Career Mã Nương'; preserve balanced action tutorial.",
+            "original_target_sha256": "9940802b4fa42ac599861b7d4ad3aadeed0c3c9a117bf19fb383453d0e3d7869",
+            "candidate_target_sha256": "10d986e0ebf2d6abd9997cadcd7a78d5a7d8d02d7dbc0dbdbc859594b0da6d01"
+          },
+          {
+            "entry_index": 78,
+            "uid": "zhcn:33a3a7e9a38f7a73ad791211",
+            "json_path": [
+              "63",
+              "47"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b169a0db7578154d5d97867dabe3e29631da73407dde51b4adf1fef70d359945",
+            "source_text": "新马级6月后半开始可以参加<color=#ff9900>比赛</color>。\\n好好锻炼你负责的赛马娘，朝着<color=#ff9900>第1名</color>努力吧！\\n根据比赛名次可获得学习技能所需的<color=#ff9900>技能点数</color>和\\n参加大型比赛所需的<color=#ff9900>粉丝数</color>。\\n另外，根据名次和名次差距可随机获得物品。",
+            "decision": "revise",
+            "original_target": "Từ nửa cuối tháng 6 lớp Junior có thể tham gia <color=#ff9900>cuộc đua</color>.\\nHãy rèn luyện Mã Nương bạn phụ trách và cố giành <color=#ff9900>hạng 1</color>!\\nTùy thứ hạng, bạn nhận được <color=#ff9900>Skill Pt</color> để học Skill và\\n<color=#ff9900>số fan</color> cần để tham gia các cuộc đua lớn.\\nNgoài ra, còn có thể nhận vật phẩm ngẫu nhiên theo thứ hạng và khoảng cách.",
+            "candidate_target": "Từ nửa cuối tháng 6 của Junior Class, có thể tham gia <color=#ff9900>cuộc đua</color>.\\nHãy rèn luyện Mã Nương bạn phụ trách và cố gắng đạt <color=#ff9900>hạng 1</color> nhé!\\nTùy thứ hạng cuộc đua, có thể nhận <color=#ff9900>Skill Pt</color> cần để học Skill,\\nvà <color=#ff9900>số fan</color> cần thiết để tham gia các cuộc đua lớn.\\nNgoài ra, tùy thứ hạng và cách biệt, có thể nhận vật phẩm ngẫu nhiên.",
+            "reason": "Junior Class established, exact first race turn, fan and Skill Pt rewards, rank gap rather than generic distance.",
+            "original_target_sha256": "4531ab96c874674e4eab0132b2f86455e0fcbf3a4a4bbb92c92eb4cad7ab1726",
+            "candidate_target_sha256": "1b5efd40b46991ba43efc17028615752009f43af2755c1b9efc3ba368e214ed2"
+          },
+          {
+            "entry_index": 79,
+            "uid": "zhcn:e9f9b122d3fab4e917a7e03f",
+            "json_path": [
+              "63",
+              "48"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ae3abc4a6e4a508803c6865dfb936d6aa45e00bf7f0ff38ff2d5796ac73ca335",
+            "source_text": "赛马娘们将在<color=#ff9900>出道战</color>中首次登上比赛舞台。\\n在出道战获得第1名之后，便可以参加各式\\n比赛。\\n若在出道战中没有获得第1名，那就以其次回合开始的\\n<color=#ff9900>未冠赛</color>的胜利为目标努力吧！",
+            "decision": "revise",
+            "original_target": "Các Mã Nương sẽ lần đầu bước lên sân khấu cuộc đua ở <color=#ff9900>trận ra mắt</color>.\\nGiành hạng 1 ở trận ra mắt rồi thì có thể tham gia nhiều\\ncuộc đua.\\nNếu không giành được hạng 1, hãy cố gắng hướng tới chiến thắng ở\\n<color=#ff9900>Maiden Race</color> mở từ lượt kế tiếp!",
+            "candidate_target": "Các Mã Nương sẽ lần đầu bước lên trường đua tại <color=#ff9900>Make Debut</color>.\\nSau khi đạt hạng 1 tại Make Debut, họ có thể tham gia nhiều\\ncuộc đua khác nhau.\\nNếu không đạt hạng 1 tại Make Debut, hãy hướng tới chiến thắng ở\\n<color=#ff9900>cuộc đua Chưa đăng quang</color> bắt đầu từ lượt kế tiếp nhé!",
+            "reason": "Prior reviewed exact 出道战=Make Debut and 未冠赛=cuộc đua Chưa đăng quang. Preserve first win and next-turn fallback.",
+            "original_target_sha256": "f6432e24d5abc798e2b53e6f2a9e8ca2a75a9d04b9efa8d30848e559b1b4096e",
+            "candidate_target_sha256": "e6d952c73ab64411a44dc0f1f18bf6bfe1aaa38d39c5bb9f372fddb3fadd8ede"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00973-s00.json",
+      "local_file_sha256": "3718c8e71ef5a38e1a425338eb10f9433a327d77d7cd37c03420fef2c08ccf36",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00973-s00",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "744070f888c6c7eefaa6744cad554e8241d3441d",
+        "external_result_blob_sha": "b51012a249976bce489dd9af9098f0abc2aa34ae",
+        "external_completion_blob_sha": "f4087e8d9e5d31ecaf9af72d6b1cd18285e6c90f",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00973-s00",
+          "batch": 973,
+          "shard": 0,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00973-s00.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:48.250111Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:49:32.682Z",
+        "raw_qa": {
+          "chunk_id": "0781ff",
+          "wall_time_seconds": 0.27214927,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00973-s00: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "015d17",
+          "wall_time_seconds": 0.325884315,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00973-s00: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 0,
+            "uid": "zhcn:9eededeca4f40a0a06754d88",
+            "json_path": [
+              "64",
+              "10028"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ecb529ee0ee05f445de1fdbe1cc465523a4e62d5513cd3510bbe8eaa9f9d72fe",
+            "source_text": "WINNING LIVE 09 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 09.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 09.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "4df2bf46fe2ae2a7ffd60e98895357db6bc722a429a55da7da253bd5b47d8fe9",
+            "candidate_target_sha256": "a853d3190575862618c0c56bf2aa95fdff7792642056d45cb2ea1074da78a723"
+          },
+          {
+            "entry_index": 1,
+            "uid": "zhcn:62a955d0b59547fda4de7143",
+            "json_path": [
+              "64",
+              "10029"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e4747751f3f56c37224aede0322cbd3a99fc975ee521ad8485c51c701b024c3a",
+            "source_text": "WINNING LIVE 10 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 10.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 10.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "7f08ab1bee0a6fdba7b2d799f3e64a449b873896427b723331324bc34d3506e8",
+            "candidate_target_sha256": "f6a728edd2de6e779f768392be702dec037037993524fa20f8d78458df69a862"
+          },
+          {
+            "entry_index": 2,
+            "uid": "zhcn:346b1080cc74a9fe667b94c2",
+            "json_path": [
+              "64",
+              "10030"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "65e047bc1ae9fa6849a7a1c00619603b68e209c72035c5ac20109b65d419de32",
+            "source_text": "4th EVENT SPECIAL DREAMERS!! Blu-ray 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua 4th EVENT SPECIAL DREAMERS!! Blu-ray.",
+            "candidate_target": "Quà tặng kèm khi mua Blu-ray 4th EVENT SPECIAL DREAMERS!!",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "25b51d79b88fbf91735cedd5f198ebf69a9542b114144a634684777a35f37e96",
+            "candidate_target_sha256": "c937d0592b87b819fbced89cda21e153166bfd004f7057984c1a77b57ddd3581"
+          },
+          {
+            "entry_index": 3,
+            "uid": "zhcn:11200d0f1ee9ceb94e62e086",
+            "json_path": [
+              "64",
+              "10031"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "10cdb8454b7b71f9d30357b27cecb7f12d2e4c24089cfeab56b4d47bc1aa37ba",
+            "source_text": "WINNING LIVE 11 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 11.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 11.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "bf9b5484f92614c3bd3157afe8f673d4e307041d4d42b95b53a2554c91d9f57c",
+            "candidate_target_sha256": "662df4f57804d23f4f7d2aad01ed6a2997df0c9f417261608e5b1b0c783392f3"
+          },
+          {
+            "entry_index": 4,
+            "uid": "zhcn:4182b9cb90047bbbad72f942",
+            "json_path": [
+              "64",
+              "10032"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "ebf1ad418facad457771b91c104031c88ce9b7ecb3e2f7c629c1b91239ecc68b",
+            "source_text": "动画『うまゆる』专辑 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua album anime 『Umayuru』.",
+            "candidate_target": "Quà tặng kèm khi mua album anime 『Umayuru』.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "580ac919a969e9a9ea4d239799b9ab0b42f43665a0a8fac8a1dc5a9252e1a06f",
+            "candidate_target_sha256": "96ae35d58184282215850c0df141964527a6b01e64620afbf97cbfb35dc26e3a"
+          },
+          {
+            "entry_index": 5,
+            "uid": "zhcn:9ad18653e53bca2e9fcd8c1b",
+            "json_path": [
+              "64",
+              "10033"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "46da85bc100decac5e811debe464fe12e00df7dc3ef5701d4b79ffaa921b607d",
+            "source_text": "「ぱか☆アゲ↑ミックス」Vol.1 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua 「Paka Age Mix」 Vol.1.",
+            "candidate_target": "Quà tặng kèm khi mua 「Paka Age Mix」 Vol.1.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "dc28a2a43157d02fac2f6f2ba7942df6c8c8052919d9cd1b75068080b6ca381a",
+            "candidate_target_sha256": "74b009fbd64d5070a330e5fb0c0c644369261e74dcc6227799446bc091fcb0ae"
+          },
+          {
+            "entry_index": 6,
+            "uid": "zhcn:509fcea2e33292acd20a7acb",
+            "json_path": [
+              "64",
+              "10034"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "08ccfd5f26d4366fd62940ebf7270a47251be1ee3fcb4c7dabf84510b413dc75",
+            "source_text": "WINNING LIVE 12 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 12.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 12.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "0d14d8f309a029843c375652d38e60063a0498f70cfe0ff97107be75d0376a71",
+            "candidate_target_sha256": "09db09a8141e64ccb1021384d14982819bd05067f0babe3c2933d35c290c406f"
+          },
+          {
+            "entry_index": 7,
+            "uid": "zhcn:deb86ea71d44f4919c536545",
+            "json_path": [
+              "64",
+              "10035"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "cdf4eddca4392d3b59bc84c1f90b38d3ff6e7c2cea216ce5ec2405c9f89af7a6",
+            "source_text": "动画「ROAD TO THE TOP」专辑 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua album anime 「ROAD TO THE TOP」.",
+            "candidate_target": "Quà tặng kèm khi mua album anime 「ROAD TO THE TOP」.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "1e5fdbc905fcdcdc4263bc83b79675273e914af83b8a54672a6306a4aa81ea97",
+            "candidate_target_sha256": "1fa0c79a4d919ec1e145c529282b8c6557939f621c6d12ba9dcd353f500f241f"
+          },
+          {
+            "entry_index": 8,
+            "uid": "zhcn:89f7256ff2d56bf1de0a0fb6",
+            "json_path": [
+              "64",
+              "10036"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "a9504e5e62a74ea815168a8b91d0eb51f7a589cbd11d0a2c337eeec6cc55113f",
+            "source_text": "WINNING LIVE 13 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 13.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 13.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "41561b8baf0bd65e8cd2e64c6976404ecf4b525a472f898bbbb5a7a0ce2d8cc6",
+            "candidate_target_sha256": "41b807b7366d209d21e22a5c92c163473ebc07bc40ecd478fcf2ee2062abe735"
+          },
+          {
+            "entry_index": 9,
+            "uid": "zhcn:500bdef86ce2476d35028229",
+            "json_path": [
+              "64",
+              "10037"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "2090299ed1e891108f842aca9160e4c60059b83fea08c218c95d2fca8c6faff5",
+            "source_text": "WINNING LIVE 14 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 14.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 14.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "19f5930a7c69f0ee42614ab132ab37137b3515e40f82010f25ecab578524eb57",
+            "candidate_target_sha256": "9afb2ddfb6ab3f2a28149d100cd381147436659462c4c9a57727c7dfdac10d69"
+          },
+          {
+            "entry_index": 10,
+            "uid": "zhcn:9f01331e74b62c1727dff445",
+            "json_path": [
+              "64",
+              "10038"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "729963d1f73fe71f8de03087570f31b81bc910d3e25ff590f2a522e2dea3be2b",
+            "source_text": "ANIMATION DERBY Season 3 vol.1 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua ANIMATION DERBY Season 3 vol.1.",
+            "candidate_target": "Quà tặng kèm khi mua ANIMATION DERBY Season 3 vol.1.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "5ee7e8d787d1bb460be3c796bb559afc74faeff97820f4797618a4ebe87e748b",
+            "candidate_target_sha256": "81f37fda9e8873cc3e91f1c3b0c3a9aa9d2987caff88fabdbd383376a09862e5"
+          },
+          {
+            "entry_index": 11,
+            "uid": "zhcn:eb780404c7620b2b54fe01c0",
+            "json_path": [
+              "64",
+              "10039"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9e94ed604211ad7c1dada5707ece9747841939482ae424df0f52de9351406552",
+            "source_text": "ANIMATION DERBY Season 3 vol.2 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua ANIMATION DERBY Season 3 vol.2.",
+            "candidate_target": "Quà tặng kèm khi mua ANIMATION DERBY Season 3 vol.2.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "c844d98a633fd3eb0ac2b42c935a0bbd207ff1098566920091ffe829401f7a88",
+            "candidate_target_sha256": "118fdbbce481f2d509582936f41d85c2c7f17c9cf0c5cae1b4ea7dbdfcc94072"
+          },
+          {
+            "entry_index": 12,
+            "uid": "zhcn:0c1d30d942d404e3ba3befa5",
+            "json_path": [
+              "64",
+              "10040"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "b792e1dc527156fd9cf1755985b8c56403854ef822ae5633bc7da7a520b4c384",
+            "source_text": "4th EVENT EXTRA STAGE Blu-ray 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua 4th EVENT EXTRA STAGE Blu-ray.",
+            "candidate_target": "Quà tặng kèm khi mua Blu-ray 4th EVENT EXTRA STAGE.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "799ecf37871db1b348fa3cc20f53f3ceda96a1b0df036edc22af8e6f821f43b7",
+            "candidate_target_sha256": "400bbbadf8c8f458633678e36aa499bd18bf66a0e7a9c8d357b94970bda33ef0"
+          },
+          {
+            "entry_index": 13,
+            "uid": "zhcn:864016f1291fe0d7f69ac127",
+            "json_path": [
+              "64",
+              "10041"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "4ed4962f31f33aca885cec1ad101cb62e0bc4d3b3f1e9d0166e76128f9802ac9",
+            "source_text": "ANIMATION DERBY Season 3 vol.3 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua ANIMATION DERBY Season 3 vol.3.",
+            "candidate_target": "Quà tặng kèm khi mua ANIMATION DERBY Season 3 vol.3.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "c5e07b1f4688e0a81ffd1d0b01bc6ca69f80c33b3b3d5205da04b2750985e317",
+            "candidate_target_sha256": "1c5c89c6ed3b6760df8072e4761c65b0ea11de2770cc32eb852ebbc269d3dfbc"
+          },
+          {
+            "entry_index": 14,
+            "uid": "zhcn:6d8630d79efa3e1bd595b413",
+            "json_path": [
+              "64",
+              "10042"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "84f1cc6d962f8fd6ebe844388c569ce7487cc2cf84ac7d67b802db9c07d6854a",
+            "source_text": "『ウマ箱３』第１コーナー 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua 『UmaBako ３』 góc cua thứ １.",
+            "candidate_target": "Quà tặng kèm khi mua 『Uma Bako ３』 Góc cua thứ １.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "8977b7bc9a6a4eaf339ecad89c2fe4a28de5aea9203267e3b098572b247b7399",
+            "candidate_target_sha256": "69852a3eaa68412c32e8adb994447ef3a1458b274c66ea5c3762997f89cce787"
+          },
+          {
+            "entry_index": 15,
+            "uid": "zhcn:7f4f2fba69ceda20a9c7718a",
+            "json_path": [
+              "64",
+              "10043"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c32024faba23266fc38024cc34d5b3e9aca31bff9a906f53be38111601f5ba21",
+            "source_text": "『ウマ箱３』第２コーナー 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua 『UmaBako ３』 góc cua thứ ２.",
+            "candidate_target": "Quà tặng kèm khi mua 『Uma Bako ３』 Góc cua thứ ２.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "88b24178569f62852dc396c1e0dd251edd8cb527f882893772325213c1c8843b",
+            "candidate_target_sha256": "635e48da0de8a8011f544d6665b03e5c192ba47cca8c6ae76f39fbd9be8fefcb"
+          },
+          {
+            "entry_index": 16,
+            "uid": "zhcn:70731ed695c814fa98863747",
+            "json_path": [
+              "64",
+              "10044"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "09133a1a70274917df0060b2c0c3cc770eb474df23e4f7c690795ded0c8a5d98",
+            "source_text": "『ウマ箱３』第３コーナー 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua 『UmaBako ３』 góc cua thứ ３.",
+            "candidate_target": "Quà tặng kèm khi mua 『Uma Bako ３』 Góc cua thứ ３.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "b738adff49c83f7ef4ccbe2bf3ce36f1ad0ac4ba7ee4829871d04121a5e2abd9",
+            "candidate_target_sha256": "49bd1ad9745bed8125d105261412d177d92e9b850dc79cabf72078e5bc1f455c"
+          },
+          {
+            "entry_index": 17,
+            "uid": "zhcn:3001f69970af59cdf84478b5",
+            "json_path": [
+              "64",
+              "10045"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "c2aa257ff331d4b1b112805e5526d55959a418c3bb09de652a5b17ee94a230e4",
+            "source_text": "『ウマ箱３』第４コーナー 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua 『UmaBako ３』 góc cua thứ ４.",
+            "candidate_target": "Quà tặng kèm khi mua 『Uma Bako ３』 Góc cua thứ ４.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "e2a2306a8d8fa2bd4a0f0b87c425f1dec30838ff4e036ba674ce44f14ebb5d74",
+            "candidate_target_sha256": "280cb3fbbff5e6f5d49eb3ca5bfda2bd6cee880c322ab68aaf0a0b7f49bbbee3"
+          },
+          {
+            "entry_index": 18,
+            "uid": "zhcn:1ab5f03fb79e7660db21cb41",
+            "json_path": [
+              "64",
+              "10046"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "fd167ae069dec8a4ea6fe8b653fed6a583d8586a7b3785eb325682f07808677a",
+            "source_text": "『ウマ箱３』全卷购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua trọn bộ 『UmaBako ３』.",
+            "candidate_target": "Quà tặng kèm khi mua trọn bộ 『Uma Bako ３』.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "c060805f95d5a4b8921f9ae551b5291bddd89a4bb287e814c6ae79a9c00106ad",
+            "candidate_target_sha256": "c28664101361988a173e00eb67cb1081cc3fa54df7175c68cd478e338451ba18"
+          },
+          {
+            "entry_index": 19,
+            "uid": "zhcn:25ad4a30fc53e3bdd30a1e8c",
+            "json_path": [
+              "64",
+              "10047"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "927a27a2938cbed092e6c7e271582d66e62dab72b4d3ebd2d7eaab028c25fc71",
+            "source_text": "5th EVENT MEMORIAL RECORD -WISH- & -GAZE- 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua 5th EVENT MEMORIAL RECORD -WISH- & -GAZE-.",
+            "candidate_target": "Quà tặng kèm khi mua 5th EVENT MEMORIAL RECORD -WISH- & -GAZE-.",
+            "reason": "购买特典 is a bonus awarded with purchase, not the right/privilege to buy; use natural Quà tặng kèm khi mua. Preserve exact product title/volume metadata, no musical content.",
+            "original_target_sha256": "d115e00cf69b2fe59ffc4fe5ef4b2362fe14b483947b0f5ebca4caa28a9a3a44",
+            "candidate_target_sha256": "fbc15b4595fab7fbcfb9e1544fb0eea70929052bab2dd9c5686fb4936cc6109e"
+          }
+        ]
+      }
+    },
+    {
+      "filename": "external-review-batch-00973-s01.json",
+      "local_file_sha256": "e18e230eec44403654ec00b05112bcf23694870179f8d2d5b649a1f637550607",
+      "manifest": {
+        "schema_version": 1,
+        "status": "independent_review_draft_not_imported",
+        "task_id": "batch-00973-s01",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "qa_snapshot": "744070f888c6c7eefaa6744cad554e8241d3441d",
+        "external_result_blob_sha": "72a4a9aa8cb2ac61347d2ded2de73e9b5db618b3",
+        "external_completion_blob_sha": "6d113e674a010a979eb04ad932864a6d78921925",
+        "external_marker": {
+          "schema_version": 1,
+          "epoch": "zhcn-67f8551f7780",
+          "task_id": "batch-00973-s01",
+          "batch": 973,
+          "shard": 1,
+          "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+          "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+          "result_path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00973-s01.json",
+          "entry_count": 20,
+          "qa_passed": true,
+          "completed_at": "2026-12-27T11:19:48.364685Z",
+          "worker_id": "claude-code-20261227"
+        },
+        "external_claim_state": "NOT_FOUND",
+        "external_aggregate_state": "NOT_FOUND",
+        "reviewer": "sol62-translate2-20261227T055009324Z",
+        "reviewed_at": "2026-12-27T11:50:05.227Z",
+        "raw_qa": {
+          "chunk_id": "b8b8cc",
+          "wall_time_seconds": 0.269369495,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00973-s01: 20 operations, 0 errors\n\n"
+        },
+        "candidate_qa": {
+          "chunk_id": "cda219",
+          "wall_time_seconds": 0.262113566,
+          "exit_code": 0,
+          "original_token_count": 11,
+          "output": "batch-00973-s01: 20 operations, 0 errors\n\n"
+        },
+        "rows": [
+          {
+            "entry_index": 20,
+            "uid": "zhcn:2a66911f49d4d2a829e41f52",
+            "json_path": [
+              "64",
+              "10048"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "18dad22d7ccf7d5262b1140de8b349faf3bbe3e3b3089b0c9e2feb87e1a28182",
+            "source_text": "WINNING LIVE 15 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 15.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 15.",
+            "reason": "购买特典 is purchase bonus, not privilege to purchase; use Quà tặng kèm khi mua, preserve exact product title and part number.",
+            "original_target_sha256": "e88739ddf148effcb7fc95e46d28ea345cfbdcb11bcb5a7e407b396812ce2a31",
+            "candidate_target_sha256": "499303d201812907654413f6f65a7dddf944be5b58e68c106798f440d35de541"
+          },
+          {
+            "entry_index": 21,
+            "uid": "zhcn:fb3357b531faf1da7e693fa2",
+            "json_path": [
+              "64",
+              "10049"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "de43c3946fafbb40f0da5d4042ffe3439d1f174a142d23e983e02f0c2f7c223d",
+            "source_text": "WINNING LIVE 16 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 16.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 16.",
+            "reason": "购买特典 is purchase bonus, not privilege to purchase; use Quà tặng kèm khi mua, preserve exact product title and part number.",
+            "original_target_sha256": "864cedee07792f4b39969dd49799a6171dd80d0db88f4570488333a51bed0cc7",
+            "candidate_target_sha256": "6718cd789beb2b255af3694526b071810a3f8c7d0c942152ce4a89c62c7a2c4b"
+          },
+          {
+            "entry_index": 22,
+            "uid": "zhcn:68aa3feea49df845cf10f43c",
+            "json_path": [
+              "64",
+              "1005"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7f73ba309e20a4c4393f57e9dbb387203ce9bacf8c382a6b76c1fc8cdca00965",
+            "source_text": "超过了上限\\n的物品。",
+            "decision": "keep",
+            "original_target": "Vật phẩm vượt quá\\ngiới hạn.",
+            "candidate_target": "Vật phẩm vượt quá\\ngiới hạn.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "1b94a85fa9c03f60bd6efc5937a6b6f55a629095d4e52be3345dbc5b005d3d4c",
+            "candidate_target_sha256": "1b94a85fa9c03f60bd6efc5937a6b6f55a629095d4e52be3345dbc5b005d3d4c"
+          },
+          {
+            "entry_index": 23,
+            "uid": "zhcn:fc64edfc25dcfdbebe1be6e4",
+            "json_path": [
+              "64",
+              "10050"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5bd5b82e769daf4cc00fde36fb7918a212b80e3ae1ee214469b76b6c33941696",
+            "source_text": "WINNING LIVE 17 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 17.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 17.",
+            "reason": "购买特典 is purchase bonus, not privilege to purchase; use Quà tặng kèm khi mua, preserve exact product title and part number.",
+            "original_target_sha256": "5ae306b0612e16d196eda74e7575e93cb7281c8534a9e60e5add6cd8e7a1a3ac",
+            "candidate_target_sha256": "289f2283f5a69779c01ac27e5d6cc56457dceeb3ed03f31b91bcdabe30e78970"
+          },
+          {
+            "entry_index": 24,
+            "uid": "zhcn:cd232b7b5dbbbf238d402535",
+            "json_path": [
+              "64",
+              "10051"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "0a158b87b9b617b3ce3b62bded02a8314d8a6238dd42d28bfdfc0f9d2ea9703d",
+            "source_text": "「ぱか☆アゲ↑ミックス」Vol.2 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua 「Paka Age Mix」 Vol.2.",
+            "candidate_target": "Quà tặng kèm khi mua 「Paka Age Mix」 Vol.2.",
+            "reason": "购买特典 is purchase bonus, not privilege to purchase; use Quà tặng kèm khi mua, preserve exact product title and part number.",
+            "original_target_sha256": "ae794d8229aa83ba41e89e19dfec8ade7af5f2f7b3b6e3df7c788aeed46719ca",
+            "candidate_target_sha256": "7d912b8135a9770d213835df053a681a56be3c2d4401d21ba11a9b620f09b964"
+          },
+          {
+            "entry_index": 25,
+            "uid": "zhcn:29fca63eba7f2dca72c105e0",
+            "json_path": [
+              "64",
+              "10052"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "231dd73a980199c04d5616a7391d7c8f5ace47a9534c30d87f586ede713958e8",
+            "source_text": "WINNING LIVE 18 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 18.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 18.",
+            "reason": "购买特典 is purchase bonus, not privilege to purchase; use Quà tặng kèm khi mua, preserve exact product title and part number.",
+            "original_target_sha256": "881398ccc40d49b0f09189487d50d43536b6862010c0e7269797e9469fd0eea2",
+            "candidate_target_sha256": "ee689b04d8101766f97d8218a627a495211dd397aa97f9df2ac3e81846dd0ea8"
+          },
+          {
+            "entry_index": 26,
+            "uid": "zhcn:a91b03682eb06bcc00be0323",
+            "json_path": [
+              "64",
+              "10053"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "49138c50c1f9cab1ac9abbde8092fb4b2aa46bc7f3dfcd7f5447d579ad543e03",
+            "source_text": "剧场再编辑版『赛马娘 Pretty Derby ROAD TO THE TOP』 入场者礼物。",
+            "decision": "revise",
+            "original_target": "Quà cho khán giả đến rạp bản biên tập lại chiếu rạp 『Umamusume: Pretty Derby ROAD TO THE TOP』.",
+            "candidate_target": "Quà tặng khán giả đến rạp xem bản biên tập lại 『Umamusume: Pretty Derby ROAD TO THE TOP』.",
+            "reason": "Natural theater-attendee gift for theatrical re-edited version, remove repeated chiếu rạp; official ROAD TO THE TOP identity preserved.",
+            "original_target_sha256": "039f2d885a05e18b5ae31686e5319e35f151e3a64d8807f82b0ff7d5d4b2b4b1",
+            "candidate_target_sha256": "ef5ac3747214cc7782132eeec7fb084cb29ffbf08cdcdf8a13d62971be7e559f"
+          },
+          {
+            "entry_index": 27,
+            "uid": "zhcn:3b16e0159a808b25e07cb2ad",
+            "json_path": [
+              "64",
+              "10054"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "7b101165173465d56d15005529a6ba03ddbd8964b29a7335f42eabc264133e8e",
+            "source_text": "『赛马娘 Pretty Derby 新时代之门』原声带 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua album nhạc phim 『Umamusume: Pretty Derby: Beginning of a New Era』.",
+            "candidate_target": "Quà tặng kèm khi mua nhạc phim 『Umamusume: Pretty Derby – Beginning of a New Era』.",
+            "reason": "Official Cygames English work title Umamusume: Pretty Derby – Beginning of a New Era https://www.cygames.co.jp/en/works/animation/. Preserve exact purchase bonus vs theater-attendee gift distinction and wave number.",
+            "original_target_sha256": "b020fc2ab900bb7aa6fa9e15aa8cbdf8ec253d00ae6daddc45a091bc588e06b5",
+            "candidate_target_sha256": "ca5857bd19462735e9f656ac07afc6e1506d5d289cc370a1686526e86e258b22"
+          },
+          {
+            "entry_index": 28,
+            "uid": "zhcn:f80b7ae617531757f5d24736",
+            "json_path": [
+              "64",
+              "10055"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "1972781a89e8dcaf7f5c673ef5908048f49c40570fa33a6fd076275cd52b2ee2",
+            "source_text": "『赛马娘 Pretty Derby 新时代之门』预售券 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua vé đặt trước 『Umamusume: Pretty Derby: Beginning of a New Era』.",
+            "candidate_target": "Quà tặng kèm khi mua vé đặt trước 『Umamusume: Pretty Derby – Beginning of a New Era』.",
+            "reason": "Official Cygames English work title Umamusume: Pretty Derby – Beginning of a New Era https://www.cygames.co.jp/en/works/animation/. Preserve exact purchase bonus vs theater-attendee gift distinction and wave number.",
+            "original_target_sha256": "fae60c48f352c688d0c1cf3cf1483f82f37a0759e6c16961b756a5d4f7f0917c",
+            "candidate_target_sha256": "ac475bc0bc478f684b0b787f573e9d915852f480b6c04a4c6cf8aeb4f6dde8e5"
+          },
+          {
+            "entry_index": 29,
+            "uid": "zhcn:fbc11c1836f107f396369c4f",
+            "json_path": [
+              "64",
+              "10056"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "18ef6790740254967592b4ac0bf05f1cbca40f968c7dc63f0e74bfff497ff25f",
+            "source_text": "『赛马娘 Pretty Derby 新时代之门』入场者礼物第1弹。",
+            "decision": "revise",
+            "original_target": "Quà cho khán giả 『Umamusume: Pretty Derby: Beginning of a New Era』 đợt 1.",
+            "candidate_target": "Quà tặng khán giả đến rạp xem 『Umamusume: Pretty Derby – Beginning of a New Era』 đợt 1.",
+            "reason": "Official Cygames English work title Umamusume: Pretty Derby – Beginning of a New Era https://www.cygames.co.jp/en/works/animation/. Preserve exact purchase bonus vs theater-attendee gift distinction and wave number.",
+            "original_target_sha256": "b0e0950749af5b561592cfb24b2c02f5b90b3fe37122d303f6e4d1af73a90d77",
+            "candidate_target_sha256": "62032ffd0778f60a8c20412c1c500f5407b43493482746b01fe42eba880adacb"
+          },
+          {
+            "entry_index": 30,
+            "uid": "zhcn:66dbf87f23a27ab4fbc1617f",
+            "json_path": [
+              "64",
+              "10057"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "047153ec03549e7d33bea4e45ace72252d46f1cc826d6819e1ebe02d1578c587",
+            "source_text": "游戏『赛马娘 Pretty Derby』特别道具套装 序列号奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng mã serial của bộ vật phẩm đặc biệt game 『Umamusume: Pretty Derby』.",
+            "candidate_target": "Phần thưởng mã serial của bộ vật phẩm đặc biệt game 『Umamusume: Pretty Derby』.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "37ae237eb3499da6385092d2928cd67f7de5c41d4daab9f32b229905c37efc71",
+            "candidate_target_sha256": "37ae237eb3499da6385092d2928cd67f7de5c41d4daab9f32b229905c37efc71"
+          },
+          {
+            "entry_index": 31,
+            "uid": "zhcn:bf9163138e4d0e162c73454e",
+            "json_path": [
+              "64",
+              "10058"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "34de9b5dae8b02a57ef344b254688bc710cc2dd39fe16aa130ee244dd21d77b0",
+            "source_text": "『赛马娘 Pretty Derby 新时代之门』入场者礼物第2弹。",
+            "decision": "revise",
+            "original_target": "Quà cho khán giả 『Umamusume: Pretty Derby: Beginning of a New Era』 đợt 2.",
+            "candidate_target": "Quà tặng khán giả đến rạp xem 『Umamusume: Pretty Derby – Beginning of a New Era』 đợt 2.",
+            "reason": "Official Cygames English work title Umamusume: Pretty Derby – Beginning of a New Era https://www.cygames.co.jp/en/works/animation/. Preserve exact purchase bonus vs theater-attendee gift distinction and wave number.",
+            "original_target_sha256": "c698456441076272b2e3f89f58febd29f87626151e6127332ed6d6a6612012b2",
+            "candidate_target_sha256": "c89c0855e69cbec9163a05921b2a526c34c96d584898906609f16c4306f90dce"
+          },
+          {
+            "entry_index": 32,
+            "uid": "zhcn:e33078f12bb1aede57dcadf4",
+            "json_path": [
+              "64",
+              "10059"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8537c34859f8c1dc0a327e564ff59b5eaff6905635581f70a320d13d263adec7",
+            "source_text": "『赛马娘 Pretty Derby 新时代之门』入场者礼物第3弹。",
+            "decision": "revise",
+            "original_target": "Quà cho khán giả 『Umamusume: Pretty Derby: Beginning of a New Era』 đợt 3.",
+            "candidate_target": "Quà tặng khán giả đến rạp xem 『Umamusume: Pretty Derby – Beginning of a New Era』 đợt 3.",
+            "reason": "Official Cygames English work title Umamusume: Pretty Derby – Beginning of a New Era https://www.cygames.co.jp/en/works/animation/. Preserve exact purchase bonus vs theater-attendee gift distinction and wave number.",
+            "original_target_sha256": "3d94080aaa871e734a2a759f13d26ac214d4bf132e78e30b626019eeae7714b1",
+            "candidate_target_sha256": "02b9a0d42b69a1f1b94a4f61d442e75ec1c429aff0bf933b0ad52db6c71c9510"
+          },
+          {
+            "entry_index": 33,
+            "uid": "zhcn:3bdb11dbe15a113663e3100a",
+            "json_path": [
+              "64",
+              "1006"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "9627fa6a6c1c6d6569a2acd3bf520c9ca044407990fb506bada5ab30ce5df045",
+            "source_text": "称号「{0}」的奖励",
+            "decision": "keep",
+            "original_target": "Phần thưởng danh hiệu 「{0}」",
+            "candidate_target": "Phần thưởng danh hiệu 「{0}」",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "a99ded32e73c1713381342cc03471e01fde2b50f6dc96f07ccf934406119a001",
+            "candidate_target_sha256": "a99ded32e73c1713381342cc03471e01fde2b50f6dc96f07ccf934406119a001"
+          },
+          {
+            "entry_index": 34,
+            "uid": "zhcn:2dd9a0d3df4163956663a3bf",
+            "json_path": [
+              "64",
+              "10060"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "5ef005ead05c2105076276f7fa5cdb135d02e9bb3c27c67c5e1779deef99452e",
+            "source_text": "『赛马娘 Pretty Derby 新时代之门』入场者礼物第4弹。",
+            "decision": "revise",
+            "original_target": "Quà cho khán giả 『Umamusume: Pretty Derby: Beginning of a New Era』 đợt 4.",
+            "candidate_target": "Quà tặng khán giả đến rạp xem 『Umamusume: Pretty Derby – Beginning of a New Era』 đợt 4.",
+            "reason": "Official Cygames English work title Umamusume: Pretty Derby – Beginning of a New Era https://www.cygames.co.jp/en/works/animation/. Preserve exact purchase bonus vs theater-attendee gift distinction and wave number.",
+            "original_target_sha256": "13c9c09497dc91f6ceb9d0843f5e24bd22e79ccdf2c80cc89e522ecf77d24afb",
+            "candidate_target_sha256": "43b6ab01b4afd396b80e52572cefa7857e89942b64912624b3c4fc1a5862ea30"
+          },
+          {
+            "entry_index": 35,
+            "uid": "zhcn:5d8adf567ca0560e05241a0d",
+            "json_path": [
+              "64",
+              "10061"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "f843525ef1a54f51dfb3e7b938432197352fae7e7c54eaea873e0fdbdebbfba5",
+            "source_text": "WINNING LIVE 19 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 19.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 19.",
+            "reason": "购买特典 is purchase bonus, not privilege to purchase; use Quà tặng kèm khi mua, preserve exact product title and part number.",
+            "original_target_sha256": "f72224970e0726ddef127fbd7775cf8c997fec52ee98b85ebf1bec7b55afe660",
+            "candidate_target_sha256": "d667797990d4841161765ae4f310093934bb30d18d1712349056dc64489dcbe9"
+          },
+          {
+            "entry_index": 36,
+            "uid": "zhcn:4d2c40469d425ad24d9d475b",
+            "json_path": [
+              "64",
+              "10062"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "914dc3b6986b4dbee24cf90cbc3b186cc6c69a4a9a3c76daa7f47c9f0669ade5",
+            "source_text": "『赛马娘 Pretty Derby 新时代之门』入场者礼物第5弹。",
+            "decision": "revise",
+            "original_target": "Quà cho khán giả 『Umamusume: Pretty Derby: Beginning of a New Era』 đợt 5.",
+            "candidate_target": "Quà tặng khán giả đến rạp xem 『Umamusume: Pretty Derby – Beginning of a New Era』 đợt 5.",
+            "reason": "Official Cygames English work title Umamusume: Pretty Derby – Beginning of a New Era https://www.cygames.co.jp/en/works/animation/. Preserve exact purchase bonus vs theater-attendee gift distinction and wave number.",
+            "original_target_sha256": "8cef072b73b72bed76d830e09f8dc94ea575a08ba33003e0cb2c0a54556e6f51",
+            "candidate_target_sha256": "a02de8a65cb624c5add0a478ae96aafc1f3bde3aae58cfff2a5c3f4cb44df037"
+          },
+          {
+            "entry_index": 37,
+            "uid": "zhcn:d8baf9cc7a9246231b02640a",
+            "json_path": [
+              "64",
+              "10063"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "8b6734b7ac446340515cc780942fda6d96d1987a9533da788aec889a766fea62",
+            "source_text": "WINNING LIVE 20 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 20.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 20.",
+            "reason": "购买特典 is purchase bonus, not privilege to purchase; use Quà tặng kèm khi mua, preserve exact product title and part number.",
+            "original_target_sha256": "183466c6fcce49f745afb601c33ff717e354325d02e6545e2897f66e4ead587c",
+            "candidate_target_sha256": "62ac803f56365ae02b828032fc012272635032c540df50ac77924d8d4d73a3f6"
+          },
+          {
+            "entry_index": 38,
+            "uid": "zhcn:418af45dda6405e1e8831a14",
+            "json_path": [
+              "64",
+              "10064"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "10cd2f129429b36ba1b720593c09cbc394f877ccc52384cf5352279484931aa6",
+            "source_text": "『今天，和赛马娘一起去肯德基吧？特别套装』 序列号奖励。",
+            "decision": "keep",
+            "original_target": "Phần thưởng mã serial 『Hôm nay cùng Mã Nương đi KFC nhé? Bộ đặc biệt』.",
+            "candidate_target": "Phần thưởng mã serial 『Hôm nay cùng Mã Nương đi KFC nhé? Bộ đặc biệt』.",
+            "reason": "Semantically correct source identity, mechanical conditions, values and effect; acceptable wording, retain existing target.",
+            "original_target_sha256": "63f0a9124a914757291bd0a91d0e603bff94689ec6058b6dd48f66e85f84b0c4",
+            "candidate_target_sha256": "63f0a9124a914757291bd0a91d0e603bff94689ec6058b6dd48f66e85f84b0c4"
+          },
+          {
+            "entry_index": 39,
+            "uid": "zhcn:285bcd1dadeb4e46ca17a7e6",
+            "json_path": [
+              "64",
+              "10065"
+            ],
+            "source_path": "text_data_dict.json",
+            "source_fingerprint": "e0e10e8e0571fbf1b18001f1cf836af95e3b1096a7c6144240daf3ba01e214f7",
+            "source_text": "WINNING LIVE 21 购买特典。",
+            "decision": "revise",
+            "original_target": "Đặc quyền mua WINNING LIVE 21.",
+            "candidate_target": "Quà tặng kèm khi mua WINNING LIVE 21.",
+            "reason": "购买特典 is purchase bonus, not privilege to purchase; use Quà tặng kèm khi mua, preserve exact product title and part number.",
+            "original_target_sha256": "6e8cce3198c0e2855a132ba05a185d14240b83338de44f2587cbe0323459aaf9",
+            "candidate_target_sha256": "910d3f54f2dd9dd9d22dab1b8df649bfa0ed46c261ba082af0912f6a7c4c726c"
+          }
+        ]
+      }
+    }
+  ]
+}
