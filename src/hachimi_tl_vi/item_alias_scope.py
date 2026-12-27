@@ -50,6 +50,11 @@ _VERIFIED_ITEM_ALIAS_SPANS = {
     ('48', '210042'): ('a771ce1837fa8fb6b3326c4f2a61fd592cf4dd3df6e903ab50c180e4dd8a6d8f', '为脚部注入力量', ('stat.power', 'common.stat.power')),
     ('48', '300021'): ('f5e688099e81845bf8da72b403f55b1a0d26b5eb541e4ccefd922e806e78361d', '原先的跑法', ('style.generic', 'common.style')),
     ('48', '300091'): ('38095beabdae8748731cbcb2410c40ccdfb3859d394868eab9daf3a214a24ae3', '独属于自己的跑法', ('style.generic', 'common.style')),
+    ('163', '1007'): ('e15a26ee2ed0584df4cb27f59703d710a3915fa243f1ffe06fd849830dcda36c', '草地中', ('surface.turf', 'common.surface.turf')),
+    ('163', '1010'): ('aa2187dbc6ecfe06f92fdd2cc6dd664cf10a52eaa873314044f33252a80a62fd', '力量感', ('stat.power', 'common.stat.power')),
+    ('484', '2'): ('fc2be97313de296eaa5985168ada22f1f8537992e99d4fd740ee271400b3e446', '充满力量', ('stat.power', 'common.stat.power')),
+    ('4', '105602'): ('991f25df15b800b137d278e9074713fb28b005cecb94975222133fe066c4f66b', '吉兆', ('character.symboli_kris_s', 'character.identity.1083')),
+    ('5', '105602'): ('dbc094f6f2588535cbce95813d818a2cbdd914163fe3a756db4732cd4d32d98c', '吉兆', ('character.symboli_kris_s', 'character.identity.1083')),
 }
 
 

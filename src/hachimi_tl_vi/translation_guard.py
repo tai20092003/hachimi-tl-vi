@@ -317,7 +317,14 @@ class TranslationQualityGuard:
                 if not canonical:
                     continue
                 aliases = _strings(raw.get("zh_cn"))
-                if not any(_alias_matches(mask_alias_occurrences(source, raw), alias) for alias in aliases):
+                # Identity aliases may also have an independently verified
+                # item-scoped non-name occurrence (e.g. a costume epithet).
+                # Preserve the canonical character-map rule everywhere else.
+                rule = dict(raw, id=f"character.identity.{char_id}")
+                alias_source = mask_alias_occurrences(
+                    source, rule, source_path=source_path, json_path=json_path,
+                )
+                if not any(_alias_matches(alias_source, alias) for alias in aliases):
                     continue
                 if not _contains_any(target, [canonical]):
                     errors.append(f"character_name_required:{char_id}")
