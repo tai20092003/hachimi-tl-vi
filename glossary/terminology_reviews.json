@@ -8688,7 +8688,18 @@
       "term_id": "skill.203421",
       "ja": [
         "正々堂々"
-      ]
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203421"
+        ]
+      ],
+      "match_mode": "exact",
+      "invalidation_scope": "item"
     },
     {
       "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0027.16",
@@ -21671,7 +21682,42 @@
       "target_vi": "Rèn luyện không ngừng",
       "ja": [
         "精進"
-      ]
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203612"
+        ],
+        [
+          "147",
+          "2036101"
+        ],
+        [
+          "147",
+          "2036102"
+        ],
+        [
+          "147",
+          "2036103"
+        ],
+        [
+          "172",
+          "2036101"
+        ],
+        [
+          "172",
+          "2036102"
+        ],
+        [
+          "172",
+          "2036103"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
     },
     {
       "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0071.18",
@@ -71756,7 +71802,46 @@
       "note": "Verified JP identity 至上であれ resolves the earlier curation uncertainty. Preserve the explicit exhortative であれ rather than retaining the compressed noun-only zh-CN sense.",
       "exclude_alias_occurrences_within": [
         "至高无上的爱"
-      ]
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100851"
+        ],
+        [
+          "47",
+          "900851"
+        ],
+        [
+          "147",
+          "10850101"
+        ],
+        [
+          "147",
+          "10850102"
+        ],
+        [
+          "147",
+          "10850103"
+        ],
+        [
+          "172",
+          "10850101"
+        ],
+        [
+          "172",
+          "10850102"
+        ],
+        [
+          "172",
+          "10850103"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
     },
     {
       "decision_id": "audit.finding.skill-abyss-terpsichore",
@@ -74728,7 +74813,10 @@
       "target_vi": "Stamp",
       "kind": "system_label",
       "category": "gacha",
-      "note": "Canonicalize the recurring gacha 印章 resource/mechanic as Stamp across localize_dict UI."
+      "note": "Canonicalize the recurring gacha 印章 resource/mechanic as Stamp across localize_dict UI.",
+      "exclude_alias_occurrences_within": [
+        "签名印章"
+      ]
     },
     {
       "decision_id": "audit.finding.song-how-far-must-i-run",

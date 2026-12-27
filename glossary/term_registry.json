@@ -329,7 +329,9 @@
         "赛事加成",
         "传奇比赛",
         "传奇赛事",
-        "レジェンドレース"
+        "レジェンドレース",
+        "运动比赛",
+        "体育赛事"
       ]
     },
     {
@@ -505,7 +507,10 @@
         "追马"
       ],
       "target_vi": "End Closer",
-      "locked": true
+      "locked": true,
+      "exclude_alias_occurrences_within": [
+        "追い込みかける"
+      ]
     },
     {
       "id": "style.dai_nige",
@@ -4777,7 +4782,17 @@
         "正々堂々"
       ],
       "note": "Exact ID verifies 正々堂々; the established Vietnamese idiom is a close semantic and stylistic match.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203421"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "skill.111302111",
@@ -7454,7 +7469,41 @@
         "精進"
       ],
       "note": "Public JP skill data maps ID 203612 to 精進. ‘Rèn luyện không ngừng’ conveys diligent continued effort more naturally than forcing a literary Sino-Vietnamese calque.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203612"
+        ],
+        [
+          "147",
+          "2036101"
+        ],
+        [
+          "147",
+          "2036102"
+        ],
+        [
+          "147",
+          "2036103"
+        ],
+        [
+          "172",
+          "2036101"
+        ],
+        [
+          "172",
+          "2036102"
+        ],
+        [
+          "172",
+          "2036103"
+        ]
+      ],
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.skill_name.de2fa61cf530",
@@ -37779,7 +37828,45 @@
       "note": "Verified JP identity 至上であれ resolves the earlier curation uncertainty. Preserve the explicit exhortative であれ rather than retaining the compressed noun-only zh-CN sense.",
       "exclude_alias_occurrences_within": [
         "至高无上的爱"
-      ]
+      ],
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100851"
+        ],
+        [
+          "47",
+          "900851"
+        ],
+        [
+          "147",
+          "10850101"
+        ],
+        [
+          "147",
+          "10850102"
+        ],
+        [
+          "147",
+          "10850103"
+        ],
+        [
+          "172",
+          "10850101"
+        ],
+        [
+          "172",
+          "10850102"
+        ],
+        [
+          "172",
+          "10850103"
+        ]
+      ],
+      "match_mode": "contains"
     },
     {
       "id": "reviewed.skill_name.459b82fc6ba6",
@@ -40491,7 +40578,10 @@
         "decision_id": "audit.finding.gacha-stamp",
         "source": "glossary/terminology_reviews.json"
       },
-      "note": "Canonicalize the recurring gacha 印章 resource/mechanic as Stamp across localize_dict UI."
+      "note": "Canonicalize the recurring gacha 印章 resource/mechanic as Stamp across localize_dict UI.",
+      "exclude_alias_occurrences_within": [
+        "签名印章"
+      ]
     },
     {
       "id": "reviewed.proper_name.a7ead87b7c22",

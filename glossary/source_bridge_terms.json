@@ -1200,7 +1200,10 @@
         "localize_dict.json"
       ],
       "match_mode": "contains",
-      "note": "Paid-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured."
+      "note": "Paid-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured.",
+      "exclude_source_exact": [
+        "将先使用免费宝石\n按购买顺序使用付费宝石"
+      ]
     },
     {
       "id": "currency.jewel.free",
@@ -1227,7 +1230,10 @@
         "localize_dict.json"
       ],
       "match_mode": "contains",
-      "note": "Free-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured."
+      "note": "Free-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured.",
+      "exclude_source_exact": [
+        "将先使用免费宝石\n按购买顺序使用付费宝石"
+      ]
     },
     {
       "id": "gacha.exchange_points",
@@ -1519,6 +1525,50 @@
       ],
       "match_mode": "exact",
       "basis": "Tanino Gimlet's JP profile lists 神話、哲学、ヴ行の発音、日曜大工. The zh-CN bridge corrupted ヴ行 into mixed-script Vu行. Here ヴ行 means the Japanese V-series sounds, not a literal 'Vu row'; 日曜大工 is hobbyist DIY woodworking. Keep this correction scoped to the exact profile item."
+    },
+    {
+      "id": "currency.jewel.free.shop0136_coexistence",
+      "ja": [
+        "無償ジュエル"
+      ],
+      "zh_cn": [
+        "将先使用免费宝石\n按购买顺序使用付费宝石"
+      ],
+      "preferred": "free Jewels",
+      "accepted": [
+        "free Jewel",
+        "free Jewels",
+        "Jewel miễn phí"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "match_mode": "exact",
+      "note": "Verified exact Shop0136 source requires both free and paid Jewel identities. This same complete source must retain both terms, without cross-forbidding the other required concept."
+    },
+    {
+      "id": "currency.jewel.paid.shop0136_coexistence",
+      "ja": [
+        "有償ジュエル"
+      ],
+      "zh_cn": [
+        "将先使用免费宝石\n按购买顺序使用付费宝石"
+      ],
+      "preferred": "paid Jewels",
+      "accepted": [
+        "paid Jewel",
+        "paid Jewels",
+        "Jewel trả phí"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "match_mode": "exact",
+      "note": "Verified exact Shop0136 source requires both free and paid Jewel identities. This same complete source must retain both terms, without cross-forbidding the other required concept."
     }
   ],
   "untrusted_sources": [],
