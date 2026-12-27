@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "plan_id": "tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5",
   "batch_id": "tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5-b0114",
   "claim_id": "trc-sol62-review1-20261227T054937921Z-b0114-055242065",
   "worker_id": "sol62-review1-20261227T054937921Z",
-  "reviewed_at": "2026-12-27T05:53:24.055Z",
-  "completed_count": 15,
+  "reviewed_at": "2026-12-27T05:53:36.894Z",
+  "completed_count": 20,
   "decisions": [
     {
       "uid": "zhcn:5ffd8946001f01192995d127",
@@ -165,6 +165,73 @@
       "action": "keep",
       "reason": "Đủ giới hạn chỉ số, điều kiện giảm giá Skill và tên Skill khóa; không có sai nghĩa.",
       "terminology_basis": "Power, Guts, Spark, Skill và tên khóa Kết nối・Gắn kết × Ước mơ・Tương lai."
+    },
+    {
+      "uid": "zhcn:99a74f602fcaaf7a1b53db1f",
+      "current_fingerprint": "023e88113997d8c5a08e841fbbdbadf837e2bb96b2b12fafe86b893e774ff612",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Đủ giới hạn chỉ số, điều kiện giảm giá Skill và tên Skill khóa; không có sai nghĩa.",
+      "terminology_basis": "Power, Guts, Spark, Skill và tên khóa Kết nối・Gắn kết × Ước mơ・Tương lai."
+    },
+    {
+      "uid": "zhcn:1c4b504504733ef16c6a84da",
+      "current_fingerprint": "023e88113997d8c5a08e841fbbdbadf837e2bb96b2b12fafe86b893e774ff612",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Đủ giới hạn chỉ số, điều kiện giảm giá Skill và tên Skill khóa; không có sai nghĩa.",
+      "terminology_basis": "Power, Guts, Spark, Skill và tên khóa Kết nối・Gắn kết × Ước mơ・Tương lai."
+    },
+    {
+      "uid": "zhcn:dbb32ef16bb6ca91eba130b7",
+      "current_fingerprint": "9240e343c9385f714188dfc77a95a1fd320ebc64c3c6f50eacb465476f0359b3",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "Dạng tiêu đề được yêu cầu và dạng bị cấm chỉ khác chữ hoa/thường; bộ kiểm tra casefold khiến hai điều kiện đồng thời bất khả thi.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "永远闪耀下去",
+        "match_mode": "contains",
+        "scope": "category",
+        "concept": "skill-title capitalization guard collision",
+        "suggested_target_vi": "Mãi Mãi Tỏa Sáng",
+        "reason": "Accepted and forbidden title differ only by case; contains_any casefolds and rejects canonical target. Retain canonical spelling, remove contradictory case-only forbidden form or enforce title case separately.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:c912af2e55dd11b011aa2f86",
+      "current_fingerprint": "9240e343c9385f714188dfc77a95a1fd320ebc64c3c6f50eacb465476f0359b3",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "Dạng tiêu đề được yêu cầu và dạng bị cấm chỉ khác chữ hoa/thường; bộ kiểm tra casefold khiến hai điều kiện đồng thời bất khả thi.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "永远闪耀下去",
+        "match_mode": "contains",
+        "scope": "category",
+        "concept": "skill-title capitalization guard collision",
+        "suggested_target_vi": "Mãi Mãi Tỏa Sáng",
+        "reason": "Accepted and forbidden title differ only by case; contains_any casefolds and rejects canonical target. Retain canonical spelling, remove contradictory case-only forbidden form or enforce title case separately.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:b752bcbaaaad00f2e62e5bd4",
+      "current_fingerprint": "9240e343c9385f714188dfc77a95a1fd320ebc64c3c6f50eacb465476f0359b3",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "Dạng tiêu đề được yêu cầu và dạng bị cấm chỉ khác chữ hoa/thường; bộ kiểm tra casefold khiến hai điều kiện đồng thời bất khả thi.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "永远闪耀下去",
+        "match_mode": "contains",
+        "scope": "category",
+        "concept": "skill-title capitalization guard collision",
+        "suggested_target_vi": "Mãi Mãi Tỏa Sáng",
+        "reason": "Accepted and forbidden title differ only by case; contains_any casefolds and rejects canonical target. Retain canonical spelling, remove contradictory case-only forbidden form or enforce title case separately.",
+        "confidence": "high"
+      }
     }
   ]
 }
