@@ -77,10 +77,28 @@ def _mission_target_matches_value(target: str, expected: int) -> bool:
     return value==expected
 
 
+# Exact e7776e4 standalone named Skill IDs. The previously reviewed titles
+# intentionally localize Japanese number words / unit magnitude into digits.
+# Never accept this equivalence for another source, key or a different target.
+_VERIFIED_NUMERIC_SKILL_TITLES = {
+    "103502111": ("千万马力！！！", "10.000.000 mã lực!!!"),
+    "105003111": ("零延迟", "Độ trễ bằng 0"),
+    "106601111": ("输出1000万%！！", "Công suất 10.000.000%!!"),
+}
+
+
+def _verified_skill_title_target(source: str, source_path: str | None, json_path: list[Any] | None) -> str | None:
+    path = tuple(map(str, json_path or []))
+    if source_path != "text_data_dict.json" or len(path) != 2 or path[0] != "47":
+        return None
+    row = _VERIFIED_NUMERIC_SKILL_TITLES.get(path[1])
+    return row[1] if row is not None and source == row[0] else None
+
+
 def is_verified_unit_scope(
     source: str, *, source_path: str | None = None, json_path: list[Any] | None = None,
 ) -> bool:
-    return verified_mission_threshold_value(source, source_path=source_path, json_path=json_path) is not None or (
+    return _verified_skill_title_target(source, source_path, json_path) is not None or verified_mission_threshold_value(source, source_path=source_path, json_path=json_path) is not None or (
         source_path == "localize_dict.json" and source in _HISTORICAL_JRA_CLASSES
     ) or (
         source == _TITLE and source_path == "text_data_dict.json"
@@ -98,6 +116,9 @@ def verified_unit_equivalence(
     亿 = 100,000,000; the pinned 15亿 years are 1.5 billion years.
     万 = 10,000; the verified historical JRA class amounts are yen.
     """
+    title_target = _verified_skill_title_target(source, source_path, json_path)
+    if title_target is not None:
+        return target.strip().casefold() == title_target.casefold()
     mission_value=verified_mission_threshold_value(source, source_path=source_path, json_path=json_path)
     if mission_value is not None:
         return _mission_target_matches_value(target, mission_value)

@@ -25,6 +25,8 @@ except ModuleNotFoundError:
 
 
 ROOT = Path(__file__).resolve().parents[1]
+# Same pinned support effect 150/20044 reported in the regenerated plan.
+REGENERATED_SUPPORT_TITLE_FINDING_ID = "cf-f260f3b9c8816da4"
 
 
 def _load(path: Path) -> dict[str, Any]:
@@ -45,7 +47,7 @@ def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> 
     before = json.dumps(payload, ensure_ascii=False, sort_keys=True)
 
     for finding in payload.get("findings", []):
-        if not isinstance(finding, dict) or str(finding.get("finding_id") or "") != SUPPORT_TITLE_FINDING_ID:
+        if not isinstance(finding, dict) or str(finding.get("finding_id") or "") not in {SUPPORT_TITLE_FINDING_ID, REGENERATED_SUPPORT_TITLE_FINDING_ID}:
             continue
         if isinstance(finding.get("canonical_resolution"), dict):
             continue
@@ -56,7 +58,10 @@ def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> 
         clean = True
         for item in evidence:
             source = str(item.get("source_text") or "")
-            if source != SUPPORT_TITLE_EXCLUSION:
+            if (source != SUPPORT_TITLE_EXCLUSION
+                or (finding.get("finding_id") == REGENERATED_SUPPORT_TITLE_FINDING_ID
+                    and (item.get("source_path") != "text_data_dict.json"
+                         or list(map(str, item.get("json_path") or [])) != ["150", "20044"]))):
                 clean = False
                 break
             matches = locked_term_matches(

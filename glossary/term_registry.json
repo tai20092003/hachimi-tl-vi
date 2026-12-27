@@ -227,7 +227,8 @@
       "exclude_alias_occurrences_within": [
         "不轻言放弃的毅力",
         "充满毅力",
-        "展现出毅力的大阪少女"
+        "展现出毅力的大阪少女",
+        "日本第一的超毅力"
       ]
     },
     {
@@ -481,7 +482,10 @@
         "领跑"
       ],
       "target_vi": "Front Runner",
-      "locked": true
+      "locked": true,
+      "exclude_alias_occurrences_within": [
+        "夏风领跑者"
+      ]
     },
     {
       "id": "style.senko",
@@ -3490,7 +3494,17 @@
         "千万バリキ！！！"
       ],
       "note": "Game8/GameWith xác minh evolution skill JP là 千万バリキ！！！. 数量 千万 = 10.000.000 và バリキ = mã lực; giữ ba dấu cảm thán để bảo toàn nhịp nhấn của title.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "103502111"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.3693411ee4ae",
@@ -4947,7 +4961,17 @@
         "夏風フロントランナー"
       ],
       "note": "Current JP skill references verify 夏風フロントランナー; translate the title naturally without confusing the loanword Front Runner with the locked Nige running-style term.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "102003211"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.fc5b1b0d9ef0",
@@ -5765,7 +5789,7 @@
       "zh_cn": [
         "弧线教授"
       ],
-      "target_vi": "Giáo sư đường cong",
+      "target_vi": "Giáo Sư Cung Tuyến",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0037.04",
@@ -5774,7 +5798,7 @@
       "ja": [
         "弧線のプロフェッサー"
       ],
-      "note": "Current Japanese references verify 弧線のプロフェッサー; the Vietnamese title preserves its distinctive professor/curvature image.",
+      "note": "Current Japanese references verify 弧線のプロフェッサー; the Vietnamese title preserves its distinctive professor/curvature image. Exact verified skill_name_style title takes precedence for this same JP identity; prior curation rendering was Giáo sư đường cong.",
       "invalidation_scope": "item"
     },
     {
@@ -5819,7 +5843,7 @@
       "zh_cn": [
         "弯道回复×"
       ],
-      "target_vi": "Khúc cua hồi phục×",
+      "target_vi": "Hồi Phục Khúc Cua×",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0037.08",
@@ -5828,7 +5852,7 @@
       "ja": [
         "コーナー回復×"
       ],
-      "note": "Current Japanese references verify コーナー回復×; use the established Khúc cua pattern and preserve ×.",
+      "note": "Current Japanese references verify コーナー回復×; use the established Khúc cua pattern and preserve ×. Exact verified skill_name_style title takes precedence for this same JP identity; prior curation rendering was Khúc cua hồi phục×.",
       "invalidation_scope": "item"
     },
     {
@@ -5891,7 +5915,7 @@
       "zh_cn": [
         "强攻策"
       ],
-      "target_vi": "Chiến thuật cường công",
+      "target_vi": "Cường Công Kế",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0037.13",
@@ -5900,7 +5924,7 @@
       "ja": [
         "強攻策"
       ],
-      "note": "Current Japanese references verify 強攻策; Chiến thuật cường công is a concise tactical rendering.",
+      "note": "Current Japanese references verify 強攻策; Chiến thuật cường công is a concise tactical rendering. Exact verified skill_name_style title takes precedence for this same JP identity; prior curation rendering was Chiến thuật cường công.",
       "invalidation_scope": "item"
     },
     {
@@ -6179,7 +6203,8 @@
       "context_note": "心动 is a locked Skill title only in Skill context. Do not match it inside the category-128 song description where 心动的预感 is ordinary prose, or inside the distinct category-150 support unique-effect title 怦然心动的记忆♪.",
       "exclude_alias_occurrences_within": [
         "#心动不已？",
-        "☆闪亮★心动☆雀跃∞美妙∞"
+        "☆闪亮★心动☆雀跃∞美妙∞",
+        "怦然心动"
       ]
     },
     {
@@ -6474,7 +6499,17 @@
       "exclude_source_contains": [
         "怦然心动的记忆♪"
       ],
-      "context_note": "怦然心动 is a locked Skill title (JP トキメキハート), but the longer category-150 support unique-effect title 怦然心动的记忆♪ is a distinct title and must not inherit the Skill matcher by substring."
+      "context_note": "怦然心动 is a locked Skill title (JP トキメキハート), but the longer category-150 support unique-effect title 怦然心动的记忆♪ is a distinct title and must not inherit the Skill matcher by substring.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203041"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.31567e20345b",
@@ -6744,7 +6779,17 @@
         "日之本一のド根性"
       ],
       "note": "Skill 100103211 is verified as 日之本一のド根性; 'Ý chí thép số một Nhật Bản' captures the emphatic super-guts sense naturally.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "100103211"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.29bd34cab80c",
@@ -6752,7 +6797,7 @@
       "zh_cn": [
         "日本第一赛马娘"
       ],
-      "target_vi": "Uma Musume số một Nhật Bản",
+      "target_vi": "Mã Nương số một Nhật Bản",
       "locked": true,
       "review": {
         "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0048.09",
@@ -6761,8 +6806,18 @@
       "ja": [
         "日本一のウマ娘"
       ],
-      "note": "Skill 202061 is verified as 日本一のウマ娘; use the project's canonical world term Uma Musume rather than literal horse-racing wording.",
-      "invalidation_scope": "item"
+      "note": "Skill 202061 is verified as 日本一のウマ娘; use the project's canonical world term Uma Musume rather than literal horse-racing wording. Verified JP 日本一のウマ娘; align the old Uma Musume rendering to current established Mã Nương terminology, with named-title scope only.",
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "202061"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.760bea641466",
@@ -7069,7 +7124,17 @@
         "吉兆です！"
       ],
       "note": "Current Japanese skill data verifies 吉兆です！; the Vietnamese title preserves the concise exclamatory statement rather than the more literary Chinese bridge.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "105601111"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "skill.race_essence_stamina",
@@ -8321,7 +8386,17 @@
         "出力1000万%！！"
       ],
       "note": "JP skill ID 106601111 là 出力1000万%！！, evolution trực tiếp của 出力1000％！. Dùng cùng family 'Công suất'; 1000万 = 10.000.000 và giữ % cùng hai dấu cảm thán.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "106601111"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.836628019c9d",
@@ -8702,7 +8777,17 @@
         "ゼロレイテンシ"
       ],
       "note": "Locator 47:105003111 is verified as JP ゼロレイテンシ (zero latency). 'Độ trễ bằng 0' is the standard Vietnamese technical meaning and fits the character's system-like naming without borrowing an English localization.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "105003111"
+        ]
+      ],
+      "match_mode": "exact"
     },
     {
       "id": "reviewed.skill_name.8e0e3b12710b",
@@ -9154,7 +9239,10 @@
         "トップランナー"
       ],
       "note": "Locator 47:201271 is verified as JP トップランナー. 'Người dẫn đầu' is the direct natural Vietnamese concept and remains distinct from 先頭プライド.",
-      "invalidation_scope": "item"
+      "invalidation_scope": "item",
+      "exclude_alias_occurrences_within": [
+        "夏风领跑者"
+      ]
     },
     {
       "id": "reviewed.skill_name.94c38d2292d7",
@@ -29314,7 +29402,10 @@
       "ja": [
         "シンボリクリスエス"
       ],
-      "note": "characters.json identifies Symboli Kris S / シンボリクリスエス; observed_terms.json confirms the project uses a normal space in the Roman name."
+      "note": "characters.json identifies Symboli Kris S / シンボリクリスエス; observed_terms.json confirms the project uses a normal space in the Roman name.",
+      "exclude_alias_occurrences_within": [
+        "此乃吉兆！"
+      ]
     },
     {
       "id": "character.meisho_doto",
