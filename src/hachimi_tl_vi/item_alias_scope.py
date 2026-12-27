@@ -59,6 +59,18 @@ _VERIFIED_ITEM_ALIAS_SPANS = {
     ('63', '359'): ('7285ac8da19ff85684d988e821e43b3a5c4a73e67eec071b8c52e249c8cbee24', '殿堂级赛马娘', ('world.umamusume', 'common.world.umamusume')),
     ('64', '10010'): ('6c364f855f5be78a98b70b577b2bba193d5490fd3f96a7177822afdf4618f78e', 'ウマ娘プリティ\\nーダービー', ('world.umamusume', 'common.world.umamusume')),
     ('64', '10013'): ('e3ef84330b23e798370982c489537fd03d8aa3766f9baf20532ad5ea757457d1', 'ウマ娘プリティ\\nーダービー', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10082'): ('3375dd07e98d4648acb35e2ed25dfefa09b76e2c7b7e88bd7f393b360cebbb11', 'BOSS×赛马娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10086'): ('f26f3d10a68c2f031f652fb807e80f0b8d852717eb45d583398782fb8d88b8fa', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10087'): ('97b2075bffb39b40b0a6ba6680c94b1c3c680f8947b9dabf561dd98a78a1ed3f', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10088'): ('f9da5f325b97121cebd9337b5d049068abe7e7f158d4f9b588aee98e231de76e', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10089'): ('60181a5a483bade0b7651e6673b3cd88e673e78351364bf17db1e569856160f4', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10090'): ('f048abd5ff6f68547b6da2bc6d72149503210f30cd11d18bffaf0780f2057682', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10091'): ('d1f731829648163eb1ef5e9f0371eb7ef5ff18f5c91b8d3e3900278cc67b1750', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10092'): ('f54252e89122a7d2ce3a5b2adc694c5688c71d80fff26f926ac056f3706c3514', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10093'): ('c2157e9652f1f6ba8595d7eceb273f247cb59187bcad9cd621e6677ac9590af6', '赛马娘 芦娘灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10094'): ('2ce75e12c053f1f10a24c8829c24247f9644a511ba055caaf7ba49f016ffd64d', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10099'): ('7fa6d409b7a37261b83e87c45276cb1f6057464163a197d04872bc050c62fa16', "COCO'S×赛马娘", ('world.umamusume', 'common.world.umamusume')),
+    ('64', '10103'): ('77de1ddcf45c7de707e7708d94e63a281784e063c785c0575ee476bda7b7a6e5', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
 }
 
 
