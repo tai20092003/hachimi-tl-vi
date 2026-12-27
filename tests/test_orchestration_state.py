@@ -17,7 +17,7 @@ def test_universal_entrypoint_and_spawn_prompt_are_persistent() -> None:
     assert state["entrypoint"] == "WORKER_START.md"
     assert state["autopilot_protocol"] == "AUTOPILOT.md"
     assert state["canonical_parallel_protocol"] == "CANONICAL_PARALLEL.md"
-    assert state["short_spawn_prompt"] == "Run tailolicon/hachimi-tl-vi/WORKER_START.md from main."
+    assert state["short_spawn_prompt"] == "Run tai20092003/hachimi-tl-vi/WORKER_START.md from main."
     assert (ROOT / state["entrypoint"]).is_file()
     assert (ROOT / state["autopilot_protocol"]).is_file()
     assert (ROOT / state["canonical_parallel_protocol"]).is_file()
@@ -148,4 +148,4 @@ def test_mass_review_canonical_findings_use_one_nonblocking_maintenance_lane() -
 def test_legacy_next_session_file_redirects_to_universal_entrypoint() -> None:
     text = (ROOT / "NEXT_SESSION.md").read_text(encoding="utf-8")
     assert "WORKER_START.md" in text
-    assert "Run `tailolicon/hachimi-tl-vi/WORKER_START.md` from `main`." in text
+    assert "Run `tai20092003/hachimi-tl-vi/WORKER_START.md` from `main`." in text

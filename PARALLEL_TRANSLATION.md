@@ -271,11 +271,15 @@ For a normal 20-entry shard, the completion marker must therefore include at lea
 
 `translated_count` may remain on older markers or be included as redundant metadata, but new completion markers must write `entry_count`. The aggregator accepts the historical `translated_count` alias so already-durable valid work is not stranded. If both count fields are present, they must agree.
 
-Completion marker is authoritative.
+Completion marker is authoritative only while present under the active completed root. If central aggregation rejects a deterministically invalid completion, it preserves both the original completion and result under the task quarantine path and removes that invalid active marker in the same published integration commit. Only a stale/released claim is re-eligible. On takeover revalidate every carried target for exact pinned UID, fingerprint, path, index, terminology and structural QA; use the current queue commit for new metadata. Do not reuse invalid entries or erase quarantine evidence.
+
+For this restored repository, `work/source_queue_recovery.json` records the exact verified regenerated source queue. Historical results may carry the lost queue Git commit; preserve valid entries only after comparison with the restored immutable batch. Do not try to fetch the lost SHA or modify the old repo.
+
+Before checkpointing a task-stable result, refreshing a lease or creating a completion marker, re-read the current claim and verify your worker ID, current active ownership and current blob SHA. If a successor has taken over, stop making writes to that unit immediately. Use the latest result SHA on each update; if CAS conflicts, reload, preserve safe saved progress and verify ownership again.
 
 ## Session-end handoff
 
-At `handoff_start_minutes`, stop optional research and new task acquisition.
+Only on an actual platform/runtime termination signal, stop optional research and new task acquisition.
 
 If current task is incomplete:
 

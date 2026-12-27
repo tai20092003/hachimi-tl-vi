@@ -5,7 +5,7 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 <!-- AUTO_PROGRESS_START -->
 ## Live project control
 
-**Spawn worker (the only prompt you need):** `Run tailolicon/hachimi-tl-vi/WORKER_START.md from main.`
+**Spawn worker (the only prompt you need):** `Run tai20092003/hachimi-tl-vi/WORKER_START.md from main.`
 
 | Metric | Live state |
 | --- | --- |
@@ -203,8 +203,10 @@ GitHub Actions chạy context/speech sync định kỳ nhưng luôn đọc exact
 ## Repo selector của Hachimi
 
 ```text
-https://raw.githubusercontent.com/tailolicon/hachimi-tl-vi/release/index.json
+https://github.com/tai20092003/hachimi-tl-vi/blob/release/index.json
 ```
+
+Repo hiện private; cần quyền GitHub phù hợp để đọc release. Không tự công khai repo hoặc phát hành sang account cũ.
 
 ## Trạng thái kỹ thuật
 

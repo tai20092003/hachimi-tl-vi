@@ -118,7 +118,7 @@ def build_block(progress: dict[str, Any], state: dict[str, Any]) -> str:
     task_title = str(active.get("title") or active.get("task_id") or "none")
     task_branch = str(active.get("branch") or "main")
     task_stage = maintenance_stage(active)
-    spawn = str(state.get("short_spawn_prompt") or "Run tailolicon/hachimi-tl-vi/WORKER_START.md from main.")
+    spawn = str(state.get("short_spawn_prompt") or "Run tai20092003/hachimi-tl-vi/WORKER_START.md from main.")
 
     return "\n".join(
         [

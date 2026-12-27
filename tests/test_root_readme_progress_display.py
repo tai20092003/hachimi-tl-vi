@@ -37,7 +37,7 @@ def test_audit_progress_is_not_hidden_when_plan_regenerates_or_decisions_defer()
     }
     state = {
         "phase": "retrospective_translation_review",
-        "short_spawn_prompt": "Run tailolicon/hachimi-tl-vi/WORKER_START.md from main.",
+        "short_spawn_prompt": "Run tai20092003/hachimi-tl-vi/WORKER_START.md from main.",
         "canonical_parallelism": {"enabled": True},
         "active_task": {
             "title": "Retrospective translation Audit Round 1",

@@ -1,6 +1,6 @@
 # Continuous stateless mass-work protocol
 
-`WORKER_START.md` is the universal top-level entrypoint for every fresh ChatGPT worker session on `tailolicon/hachimi-tl-vi`.
+`WORKER_START.md` is the universal top-level entrypoint for every fresh ChatGPT worker session on `tai20092003/hachimi-tl-vi`.
 
 Use this file **only after `WORKER_START.md` delegates the session to ordinary mass work** because no blocking repository-maintenance/canonical-hardening task requires this worker. This protocol then selects exactly one of retrospective translation review, retrospective UI review, or new translation from live state.
 

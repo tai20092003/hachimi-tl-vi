@@ -96,7 +96,7 @@ For a released or expired claim, fetch its current blob SHA and replace it atomi
 
 When taking over a released claim, preserve the old `partial_result_path` long enough to fetch the handoff result before replacing the claim. For an expired claim without a pointer, inspect `work/translation_review/results/<batch_id>/` for the newest partial result that matches the current `plan_id` and batch fingerprints.
 
-Never overwrite another non-expired active claim.
+Never overwrite another non-expired active claim. Before checkpointing, refreshing or completing, re-read the current claim and validate your claim_id, worker_id, active ownership, current plan and current blob SHA. If another worker has taken over, stop writing that batch.
 
 ## Resuming partial work
 
@@ -272,7 +272,7 @@ The merge workflow independently validates fingerprint freshness, terminology, S
 
 ## Session-end handoff
 
-At `handoff_start_minutes`, stop optional research and new work acquisition.
+Only on an actual platform/runtime termination signal, stop optional research and new task acquisition.
 
 If the batch is complete, finish result + completion normally.
 

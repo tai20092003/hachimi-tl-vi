@@ -56,6 +56,11 @@ except ModuleNotFoundError:
         write_json,
     )
 
+try:
+    from scripts.source_queue_recovery import resolve_restored_queue_ref
+except ModuleNotFoundError:
+    from source_queue_recovery import resolve_restored_queue_ref
+
 TRANSLATION_REVIEW_POLICY_VERSION = 3
 PRIORITY_HEAD_SIZE = 64
 INCOMPLETE_GATE_REASON = "Retrospective translation review is incomplete; review continues in parallel with new translation claims."
@@ -332,7 +337,7 @@ def build_plan(repo_root: Path, batch_size: int) -> dict[str, Any]:
 
     for marker in merged_markers:
         batch_number = int(marker["batch"])
-        source_ref = str(marker["source_batch_ref"])
+        source_ref = resolve_restored_queue_ref(repo_root, str(marker["source_batch_ref"]), str(marker.get("source_commit", "")))
         source_path = f"work/source_batches/batch-{batch_number:05d}.json"
         source_batch = git_show_json(repo_root, source_ref, source_path)
         source_commits.add(str(source_batch.get("source_commit", marker.get("source_commit", ""))))

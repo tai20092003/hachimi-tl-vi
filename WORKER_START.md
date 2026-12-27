@@ -2,9 +2,9 @@
 
 This is the only human prompt required for fresh workers:
 
-> Run `tailolicon/hachimi-tl-vi/WORKER_START.md` from `main`.
+> Run `tai20092003/hachimi-tl-vi/WORKER_START.md` from `main`.
 
-A fresh worker MUST NOT rely on chat history, private memory, copied handoffs, or stale SHA assumptions. Repository state is the handoff.
+A fresh worker MUST NOT rely on chat history, private memory, copied handoffs, or stale SHA assumptions. Repository state is the handoff. Work only in this restored repository, `tai20092003/hachimi-tl-vi`, not the historical repository. The pinned queue Git commit must resolve here before starting new translation; if it does not, do not translate from the moving upstream branch.
 
 ## 1. Read the router first
 

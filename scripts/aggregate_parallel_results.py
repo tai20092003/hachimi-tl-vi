@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 from datetime import datetime, timezone
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -9,6 +10,11 @@ from typing import Any
 
 from hachimi_tl_vi.parallel import set_json_path, structural_qa, task_id, task_slice
 from hachimi_tl_vi.translation_guard import TranslationQualityGuard
+
+try:
+    from scripts.source_queue_recovery import accepted_recovered_queue_refs
+except ModuleNotFoundError:
+    from source_queue_recovery import accepted_recovered_queue_refs
 
 
 def load_json(path: Path) -> Any:
@@ -47,6 +53,7 @@ def validate_result(
     result: dict[str, Any],
     source_batch: dict[str, Any],
     quality_guard: TranslationQualityGuard | None = None,
+    recovered_source_refs: tuple[str, ...] = (),
 ) -> tuple[list[dict[str, Any]], list[str]]:
     errors: list[str] = []
     batch = int(result.get("batch", -1))
@@ -60,7 +67,7 @@ def validate_result(
             errors.append(f"{obj_name}: task_id mismatch")
         if obj.get("source_commit") != epoch["source_commit"]:
             errors.append(f"{obj_name}: source_commit mismatch")
-        if obj.get("source_queue_git_commit") != epoch["source_queue_git_commit"]:
+        if obj.get("source_queue_git_commit") not in (epoch["source_queue_git_commit"], *recovered_source_refs):
             errors.append(f"{obj_name}: source_queue_git_commit mismatch")
 
     if marker.get("qa_passed") is not True:
@@ -175,6 +182,61 @@ def validate_result(
     return operations, errors
 
 
+def quarantine_invalid_completion(
+    epoch_dir: Path, marker_path: Path, result_path: Path, errors: list[str]
+) -> bool:
+    """Preserve invalid completed evidence, then make only its stale unit reclaimable.
+
+    Called only after the pinned source was successfully loaded and validated.
+    An active unexpired/malformed claim is left untouched. The normal Git
+    publication commits archive, marker removal and stale-claim release together.
+    """
+    group, name = marker_path.parent.name, marker_path.name
+    claim_path = epoch_dir / "claims" / group / name
+    claim: dict[str, Any] | None = None
+    if claim_path.exists():
+        try:
+            claim = load_json(claim_path)
+            if not isinstance(claim, dict):
+                return False
+            if claim.get("status") not in {"active", "released", "complete"}:
+                return False
+            if claim.get("status") == "active":
+                expiry = datetime.fromisoformat(str(claim["lease_expires_at"]).replace("Z", "+00:00"))
+                if expiry.tzinfo is None or expiry > datetime.now(timezone.utc):
+                    return False
+        except (OSError, KeyError, ValueError, TypeError):
+            return False
+    marker_bytes, result_bytes = marker_path.read_bytes(), result_path.read_bytes()
+    evidence_id = hashlib.sha256(marker_bytes + b"\\0" + result_bytes).hexdigest()
+    archive = epoch_dir / "quarantine" / group / marker_path.stem / evidence_id
+    archive.mkdir(parents=True, exist_ok=True)
+    for name_, data in (("completion.json", marker_bytes), ("result.json", result_bytes)):
+        dst = archive / name_
+        if dst.exists() and dst.read_bytes() != data:
+            raise ValueError("quarantine evidence collision")
+        if not dst.exists():
+            dst.write_bytes(data)
+    if claim is not None:
+        prior_claim = archive / "claim.json"
+        if not prior_claim.exists():
+            prior_claim.write_bytes(claim_path.read_bytes())
+        claim.update({
+            "status": "released",
+            "released_at": datetime.now(timezone.utc).isoformat(),
+            "partial_result_path": result_path.relative_to(epoch_dir.parents[2]).as_posix(),
+            "requeue_reason": "deterministic completion validation failure",
+        })
+        write_json(claim_path, claim)
+    write_json(archive / "rejection.json", {
+        "schema_version": 1,
+        "errors": errors,
+        "source": "strict aggregation validation",
+    })
+    marker_path.unlink()
+    return True
+
+
 def aggregate(repo_root: Path) -> dict[str, Any]:
     parallel_root = repo_root / "work" / "parallel"
     localized_root = repo_root / "localized_data"
@@ -186,6 +248,7 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
         "skipped_already_aggregated": [],
         "pending_tasks": [],
         "invalid_tasks": [],
+        "requeued_invalid_tasks": [],
         "aggregated_entries": 0,
     }
     docs: dict[Path, Any] = {}
@@ -231,9 +294,13 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
             result=result,
             source_batch=source_batch,
             quality_guard=quality_guard,
+            recovered_source_refs=accepted_recovered_queue_refs(repo_root, epoch["source_queue_git_commit"], epoch["source_commit"]),
         )
         if errors:
             report["invalid_tasks"].append({"task_id": marker.get("task_id"), "errors": errors})
+            if source_batch.get("source_commit") == epoch["source_commit"] and int(source_batch.get("batch", -1)) == batch:
+                if quarantine_invalid_completion(epoch_dir, marker_path, result_path, errors):
+                    report["requeued_invalid_tasks"].append(marker.get("task_id"))
             continue
 
         blocked: list[str] = []
@@ -282,6 +349,7 @@ def aggregate(repo_root: Path) -> dict[str, Any]:
         "already_aggregated": len(report["skipped_already_aggregated"]),
         "pending": len(report["pending_tasks"]),
         "invalid": len(report["invalid_tasks"]),
+        "requeued_invalid": len(report["requeued_invalid_tasks"]),
     }
     write_json(repo_root / "work" / "aggregation_report.json", report)
     return report

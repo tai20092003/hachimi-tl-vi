@@ -161,7 +161,7 @@ Never blind-rewrite the corpus from a finding.
 Use `WORKER_CONTINUOUS.md` + `TRANSLATION_REVIEW.md`.
 
 - review all already-merged canonical translations under hardened context;
-- do not open normal translation claims while the translation-review gate is enabled;
+- open normal translation claims only when the live gate says claims_allowed=true and the configured review cap is already staffed; otherwise review is exclusive;
 - completing one review batch is a continuation trigger;
 - systemic discoveries use the canonical-finding loop;
 - transition only when the live production gate clears.
@@ -233,4 +233,4 @@ Parallel domain workers may update only their own claim/checkpoint and their own
 
 The desired human workflow remains one line forever:
 
-> Run `tailolicon/hachimi-tl-vi/WORKER_START.md` from `main`.
+> Run `tai20092003/hachimi-tl-vi/WORKER_START.md` from `main`.

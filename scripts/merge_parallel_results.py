@@ -10,6 +10,11 @@ from typing import Any
 from hachimi_tl_vi.qa import qa_pair
 from hachimi_tl_vi.translation_guard import TranslationQualityGuard
 
+try:
+    from scripts.source_queue_recovery import accepted_recovered_queue_refs
+except ModuleNotFoundError:
+    from source_queue_recovery import accepted_recovered_queue_refs
+
 
 def _git_show(ref: str, path: str) -> str:
     proc = subprocess.run(
@@ -122,6 +127,7 @@ def _validate_and_complete(
     source_ref: str,
     result_payloads: list[dict[str, Any]],
     quality_guard: TranslationQualityGuard | None = None,
+    recovered_source_refs: tuple[str, ...] = (),
 ) -> tuple[dict[str, str] | None, list[str], set[str]]:
     diagnostics: list[str] = []
     blocking_errors: list[str] = []
@@ -137,7 +143,7 @@ def _validate_and_complete(
         if payload.get("source_commit") != source_commit:
             diagnostics.append(f"{result_path}:ignored_source_commit_mismatch")
             continue
-        if payload.get("source_batch_ref") != source_ref:
+        if payload.get("source_batch_ref") not in (source_ref, *recovered_source_refs):
             diagnostics.append(f"{result_path}:ignored_source_ref_mismatch")
             continue
 
@@ -259,6 +265,7 @@ def main() -> int:
             args.source_ref,
             results[batch],
             quality_guard=quality_guard,
+            recovered_source_refs=accepted_recovered_queue_refs(Path("."), args.source_ref, str(source.get("source_commit", ""))),
         )
         if resolved is None:
             diagnostics[str(batch)] = batch_diagnostics

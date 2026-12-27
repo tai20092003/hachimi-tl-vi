@@ -71,3 +71,20 @@ def test_validator_rejects_disagreeing_completion_count_fields():
         epoch=epoch, marker=marker, result=result, source_batch=source_batch
     )
     assert "marker count fields disagree" in errors
+
+def test_validator_accepts_only_explicitly_recovered_source_ref():
+    epoch, marker, result, source_batch = _valid_payloads()
+    marker["source_queue_git_commit"] = result["source_queue_git_commit"] = "lost-sha"
+    _, errors = validate_result(epoch=epoch, marker=marker, result=result, source_batch=source_batch)
+    assert "marker: source_queue_git_commit mismatch" in errors
+    operations, errors = validate_result(
+        epoch=epoch, marker=marker, result=result, source_batch=source_batch,
+        recovered_source_refs=("lost-sha",),
+    )
+    assert len(operations) == 1 and not errors
+    result["entries"][0]["source_fingerprint"] = "bad-fingerprint"
+    _, errors = validate_result(
+        epoch=epoch, marker=marker, result=result, source_batch=source_batch,
+        recovered_source_refs=("lost-sha",),
+    )
+    assert "entry 0: source_fingerprint mismatch" in errors
