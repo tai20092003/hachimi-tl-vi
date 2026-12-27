@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-79aaed8c5226-b5c0bcb3bd-fb2961b636",
+  "batch_id": "tr-p3-67f8551f7780-79aaed8c5226-b5c0bcb3bd-fb2961b636-b0061",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:7488a22ddb99455e749b2071",
+      "source_batch": 88,
+      "entry_index": 12,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioMecha194089"
+      ],
+      "key": "SingleModeScenarioMecha194089",
+      "source_text": "机械\n赛马娘",
+      "source_fingerprint": "07168f3d361bfe2a0135f99015c204552c1b6f03797ab2ee8b6d84f9b1be354d",
+      "current_text": "Mecha\nMã Nương",
+      "current_fingerprint": "e6548d64ef5ae8db06cd5ad1044356f89d9b8d61c01bf19d43b27e8c9954bc33",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:dfe3f4d009ec6444cb1723cc",
+      "source_batch": 88,
+      "entry_index": 13,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioMecha194090"
+      ],
+      "key": "SingleModeScenarioMecha194090",
+      "source_text": "育成\n赛马娘",
+      "source_fingerprint": "5fc97846355625fbf3b68348ca65825f4b312eba609983600441970ca2b134e7",
+      "current_text": "Uma Musume\nhuấn luyện",
+      "current_fingerprint": "d40403b0f8adbb83841fa6da312c60ee9e03b51f76bd42ace75c9f30b3f2b14d",
+      "risk_flags": [
+        "very_long_target",
+        "locked_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [
+        {
+          "id": "career.ui.trainee",
+          "target_vi": "Trainee",
+          "matched_aliases": [
+            "育成\n赛马娘"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "62a41c3c2e4fe5cf56d31684dbf9ec0fa4ad739dcce9a0e6f166be8fc8930b2f"
+    },
+    {
+      "uid": "zhcn:c8a3546f3a60fee6ae9646d4",
+      "source_batch": 88,
+      "entry_index": 68,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioOnsen194047"
+      ],
+      "key": "SingleModeScenarioOnsen194047",
+      "source_text": "大量消耗体力后，\n有时就会触发超回复哦！",
+      "source_fingerprint": "629d0010aafbd2a41f38a4f79021cdbad7a3712e46907dcdb68208fc740240b9",
+      "current_text": "Sau khi tiêu hao nhiều Thể lực,\nđôi khi Siêu hồi phục sẽ được kích hoạt!",
+      "current_fingerprint": "90538e8a72493f734b2a29655561bbee63fb5883f4e29fa2799211439ab1a283",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 19,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.energy.verified_training_consumption",
+          "preferred": "Energy",
+          "accepted": [
+            "Energy"
+          ],
+          "forbidden": [
+            "Thể lực",
+            "thể lực"
+          ],
+          "matched_aliases": [
+            "体力"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "Pinned explicit training Energy consumption UI, including identical localize SingleModeScenarioFree419099 and hashed 4140499507176178648. Only eleven verified keys; racing stamina deductions and everyday heat/fatigue remain unaffected."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "e32a1c76aaf2ea7eea91eeae20d486605dab2f370c6f8a32630c94a58132f11d"
+    },
+    {
+      "uid": "zhcn:5864b4c058617c93ee1ad5e3",
+      "source_batch": 90,
+      "entry_index": 28,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioPioneer585026"
+      ],
+      "key": "SingleModeScenarioPioneer585026",
+      "source_text": "赛马娘们作为计划参与者<color=#ff6d26>加入了！</color>",
+      "source_fingerprint": "638abb1f34cedf75479605b8640436335cb82a9e1f8b450e924e1506c8cb149f",
+      "current_text": "Các Mã Nương đã <color=#ff6d26>tham gia với tư cách thành viên kế hoạch!</color>",
+      "current_fingerprint": "dbc80dbee275fbf01aec0c2185c9a0edf97b6fd07e3dbcbb8e793f69c37d5ed8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:453fab537bf08fafcd3205d6",
+      "source_batch": 90,
+      "entry_index": 62,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioPioneer585060"
+      ],
+      "key": "SingleModeScenarioPioneer585060",
+      "source_text": "以速度为主进行强化",
+      "source_fingerprint": "34795f2fff6df0140919a86fdef0067da2b7dfdbdb77a296e67b867919018d4c",
+      "current_text": "Ưu tiên tăng Speed",
+      "current_fingerprint": "12320ee0a91483a6909dee2474079e906389315bd0906d12711059e11f0f5463",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:1ea11e56e500edede89bb10c",
+      "source_batch": 90,
+      "entry_index": 64,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioPioneer585062"
+      ],
+      "key": "SingleModeScenarioPioneer585062",
+      "source_text": "以力量为主进行强化",
+      "source_fingerprint": "7b75cbd64bab7272c076f20bfa174f218bba36f815bd6c1a401111141bc099ba",
+      "current_text": "Ưu tiên tăng Power",
+      "current_fingerprint": "2450f3f9ebb1e39c686ea95e83fbe061c9c801e31f658c93fc3611cae35830ca",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "e9d191a18a6f224bd598141d5b2f83c4e9572199ef3c99ae976bb361c3614356"
+    },
+    {
+      "uid": "zhcn:29ee0c87c7445eec96830043",
+      "source_batch": 90,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioPioneer585063"
+      ],
+      "key": "SingleModeScenarioPioneer585063",
+      "source_text": "以毅力为主进行强化",
+      "source_fingerprint": "fc0ed2bd00f11d139711027a8f222ed226a0491c9c41a0dec28191465dc94dc0",
+      "current_text": "Ưu tiên tăng Guts",
+      "current_fingerprint": "372436315ddced8f03b792ed3d018858555b410c4ff4ac27166054d10496d7e1",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "毅力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "f537e92bdf31cd4f426ef23000dce7aadb332046f72fe195735ff34f99fcdcaa"
+    },
+    {
+      "uid": "zhcn:fb162a6c4f64e096fdfd0bf4",
+      "source_batch": 90,
+      "entry_index": 66,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioPioneer585064"
+      ],
+      "key": "SingleModeScenarioPioneer585064",
+      "source_text": "以智力为主进行强化",
+      "source_fingerprint": "afee4ed666a84ebf524bdef42ce5393c676c2b36a1b59997d8ec372cd2cfe6e9",
+      "current_text": "Ưu tiên tăng Wit",
+      "current_fingerprint": "fce25692a7d286e696b92d928cc938e9fb0e87d21e0a13fb06ec577861a19457",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "baa168b1c471740d2ad6391810997f8d01042426ae81c8c6b0a1a2881fb33e43"
+    },
+    {
+      "uid": "zhcn:ec298a34e75afcf22ab25ead",
+      "source_batch": 92,
+      "entry_index": 36,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619044"
+      ],
+      "key": "SingleModeScenarioRamen619044",
+      "source_text": "当前选择的地区关联了\n未编成支援卡类型的效果\n\n部分地区效果将不会触发\n确定要选择这些地区吗？",
+      "source_fingerprint": "3aee11aabba56158df3c041f8f1301d3a12fbbd9bdf17ffde7744d060ace65f2",
+      "current_text": "Khu vực đang chọn có hiệu ứng của loại Support Card\nkhông có trong đội hình\n\nMột số hiệu ứng khu vực sẽ không kích hoạt\nBạn có chắc muốn chọn các khu vực này không?",
+      "current_fingerprint": "6471b732f3faf20165c173a03af4a122f1a5001d563f9c7ebc8115c9640f5c2e",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term",
+        "not_yet_risk"
+      ],
+      "risk_score": 13,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:960e01ad53c6f93b15b1972e",
+      "source_batch": 92,
+      "entry_index": 66,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619076"
+      ],
+      "key": "SingleModeScenarioRamen619076",
+      "source_text": "习得槽",
+      "source_fingerprint": "b0e5bc1d6839902845c3433e647b7bed18f88b9c0abb44c1a173620104af34c6",
+      "current_text": "Thanh lĩnh hội",
+      "current_fingerprint": "8db5ea022d15cdb6c99c7de661c896d5304f44d0b74d6ed6ad6711d96f311d12",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "scenario.ramen.acquisition_gauge",
+          "preferred": "Thanh bí quyết",
+          "accepted": [
+            "Thanh bí quyết"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "习得槽"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames official scenario mechanics https://umamusume.jp/contents/game/scenario/toresenken/ identifies 習得ゲージ as the meter accumulated to acquire Ramen Tips (ラーメンのコツ). This compact Vietnamese UI term describes its actual role without claiming an official Global label. All seven pinned e7776e4 occurrences verified, including tutorial."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "eb7404dc212fe2fa6a791a8de570a1a3b03dd9b6e68e71d69579f4ca0da3494e"
+    },
+    {
+      "uid": "zhcn:98fca310fcfc42aa8796bb9e",
+      "source_batch": 92,
+      "entry_index": 67,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619077"
+      ],
+      "key": "SingleModeScenarioRamen619077",
+      "source_text": "根据所选地区，<color=#FF911C>习得槽获取量</color>将获得加成",
+      "source_fingerprint": "d3d29f2284c3268859e9eaeec6e4250f32eacbbee0726d5c63d61bdc70dad719",
+      "current_text": "Dựa trên khu vực đã chọn, <color=#FF911C>lượng nhận Thanh lĩnh hội</color> sẽ được tăng cường",
+      "current_fingerprint": "0d52b844c99d568211f9e4a4ddcf81d7d6ab93d9f87672e14063a9f4faaf7c5d",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "scenario.ramen.acquisition_gauge",
+          "preferred": "Thanh bí quyết",
+          "accepted": [
+            "Thanh bí quyết"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "习得槽"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames official scenario mechanics https://umamusume.jp/contents/game/scenario/toresenken/ identifies 習得ゲージ as the meter accumulated to acquire Ramen Tips (ラーメンのコツ). This compact Vietnamese UI term describes its actual role without claiming an official Global label. All seven pinned e7776e4 occurrences verified, including tutorial."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "eb7404dc212fe2fa6a791a8de570a1a3b03dd9b6e68e71d69579f4ca0da3494e"
+    },
+    {
+      "uid": "zhcn:02e0650768c8c5953b0ced56",
+      "source_batch": 92,
+      "entry_index": 68,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619078"
+      ],
+      "key": "SingleModeScenarioRamen619078",
+      "source_text": "习得槽获取量",
+      "source_fingerprint": "27832c14d5ce7bc469c15e940c62cee3c7516fc5a6273f0d3bbe4d649ea08069",
+      "current_text": "Lượng nhận Thanh lĩnh hội",
+      "current_fingerprint": "d42be3cda98327d1a549a697eb88a47b3c9272441f2ca26476f0b4143c650055",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "scenario.ramen.acquisition_gauge",
+          "preferred": "Thanh bí quyết",
+          "accepted": [
+            "Thanh bí quyết"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "习得槽"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames official scenario mechanics https://umamusume.jp/contents/game/scenario/toresenken/ identifies 習得ゲージ as the meter accumulated to acquire Ramen Tips (ラーメンのコツ). This compact Vietnamese UI term describes its actual role without claiming an official Global label. All seven pinned e7776e4 occurrences verified, including tutorial."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "eb7404dc212fe2fa6a791a8de570a1a3b03dd9b6e68e71d69579f4ca0da3494e"
+    },
+    {
+      "uid": "zhcn:9790174a952abc5a4b520a10",
+      "source_batch": 93,
+      "entry_index": 4,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619095"
+      ],
+      "key": "SingleModeScenarioRamen619095",
+      "source_text": "编成支援卡",
+      "source_fingerprint": "f57921c0ce0dbfb57a38856de8a84004e8969a1b4ccc1de86ac993b6d6961a75",
+      "current_text": "Support Card trong đội hình",
+      "current_fingerprint": "8e3bd95d15e3db893b300982b8207be910d454b86317cd8fa582b6230791e953",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:a6f70a3c5cfa3e66d381ff2d",
+      "source_batch": 93,
+      "entry_index": 6,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619097"
+      ],
+      "key": "SingleModeScenarioRamen619097",
+      "source_text": "这是根据当前所选地区而获得的习得槽获取量加成",
+      "source_fingerprint": "27e98f579163a9f1efa8122e4aca5a97c0652702338ae35c92273b168d247d21",
+      "current_text": "Đây là mức tăng lượng nhận Thanh lĩnh hội dựa trên khu vực hiện đang chọn",
+      "current_fingerprint": "43543c5288a20965246726a89aae0de53965e9b8a3d46ea834e8dd195a02b87b",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "scenario.ramen.acquisition_gauge",
+          "preferred": "Thanh bí quyết",
+          "accepted": [
+            "Thanh bí quyết"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "习得槽"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames official scenario mechanics https://umamusume.jp/contents/game/scenario/toresenken/ identifies 習得ゲージ as the meter accumulated to acquire Ramen Tips (ラーメンのコツ). This compact Vietnamese UI term describes its actual role without claiming an official Global label. All seven pinned e7776e4 occurrences verified, including tutorial."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "eb7404dc212fe2fa6a791a8de570a1a3b03dd9b6e68e71d69579f4ca0da3494e"
+    },
+    {
+      "uid": "zhcn:102770be43545cf792e3611c",
+      "source_batch": 93,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619098"
+      ],
+      "key": "SingleModeScenarioRamen619098",
+      "source_text": "当前习得槽获取量加成",
+      "source_fingerprint": "7667ff8ea4295831457473a2457cee4746c1a77cbace96a9cfcc2f0a6ed7b1e0",
+      "current_text": "Mức tăng lượng nhận Thanh lĩnh hội hiện tại",
+      "current_fingerprint": "4c0aa21088ca56ece36b2f80c4774825a2cb96f287962653c27b276da0b79bd7",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "scenario.ramen.acquisition_gauge",
+          "preferred": "Thanh bí quyết",
+          "accepted": [
+            "Thanh bí quyết"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "习得槽"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames official scenario mechanics https://umamusume.jp/contents/game/scenario/toresenken/ identifies 習得ゲージ as the meter accumulated to acquire Ramen Tips (ラーメンのコツ). This compact Vietnamese UI term describes its actual role without claiming an official Global label. All seven pinned e7776e4 occurrences verified, including tutorial."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "eb7404dc212fe2fa6a791a8de570a1a3b03dd9b6e68e71d69579f4ca0da3494e"
+    },
+    {
+      "uid": "zhcn:ba5596a87197532553ac6b94",
+      "source_batch": 93,
+      "entry_index": 8,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619099"
+      ],
+      "key": "SingleModeScenarioRamen619099",
+      "source_text": "包含了与未编成支援卡类型\n相关的效果，确定要继续吗？",
+      "source_fingerprint": "3b8cdbfbbffa2a458a284d781435b6c9136714e4847d62a4147ce4c896c9dba2",
+      "current_text": "Có hiệu ứng liên quan đến loại Support Card chưa được đưa vào đội hình\nBạn có chắc muốn tiếp tục không?",
+      "current_fingerprint": "126f7c96c986f7cead9d9754ae344f1f68e815fe4914f18692a279fcd0760694",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:ebd264b21129e4780899697b",
+      "source_batch": 93,
+      "entry_index": 19,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619110"
+      ],
+      "key": "SingleModeScenarioRamen619110",
+      "source_text": "超盛况",
+      "source_fingerprint": "f210f04b9d78385179abdc8f3094e39a201ad5cdd10b4504083084a587e2e07b",
+      "current_text": "Siêu đông khách",
+      "current_fingerprint": "c75f4bdc01324f866d717590aae83669f7d442c2f43656958d152e9a5880943d",
+      "risk_flags": [
+        "very_long_target",
+        "canonical_finding"
+      ],
+      "risk_score": 43,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [
+        {
+          "finding_id": "cf-5ecc43bad2d7a505",
+          "status": "open",
+          "source_zh_cn": "超盛况",
+          "match_mode": "exact",
+          "source_paths": [
+            "localize_dict.json"
+          ],
+          "key_exact": [],
+          "json_path_prefixes": [],
+          "suggested_targets_vi": [],
+          "concepts": [
+            "Ramen scenario system label 超盛况"
+          ],
+          "kinds": [
+            "system_label"
+          ],
+          "review_action": "defer",
+          "review_target_vi": ""
+        }
+      ],
+      "item_context_sha256": "60e5124fb9f1d7f0db7493421a79d841238e5faa6c83867f30cd566bf4268ae5"
+    },
+    {
+      "uid": "zhcn:f293bf6759fd5f032b31b622",
+      "source_batch": 93,
+      "entry_index": 22,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619114"
+      ],
+      "key": "SingleModeScenarioRamen619114",
+      "source_text": "{0}的习得槽<color=#FF6D26>获得了{1}</color>",
+      "source_fingerprint": "c82a9fea1e0651cb179ff34f644ee8f7034eeef3c4c2e0b0b94d0ea0394b6d32",
+      "current_text": "Thanh lĩnh hội của {0}<color=#FF6D26> đã nhận {1}</color>",
+      "current_fingerprint": "da6cfc7bac1153b053c7f60d65fda25d1d249b6980de7f1dcb1607931fd657da",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "scenario.ramen.acquisition_gauge",
+          "preferred": "Thanh bí quyết",
+          "accepted": [
+            "Thanh bí quyết"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "习得槽"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames official scenario mechanics https://umamusume.jp/contents/game/scenario/toresenken/ identifies 習得ゲージ as the meter accumulated to acquire Ramen Tips (ラーメンのコツ). This compact Vietnamese UI term describes its actual role without claiming an official Global label. All seven pinned e7776e4 occurrences verified, including tutorial."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "eb7404dc212fe2fa6a791a8de570a1a3b03dd9b6e68e71d69579f4ca0da3494e"
+    },
+    {
+      "uid": "zhcn:e2c9012c1fdba51fbe57a159",
+      "source_batch": 93,
+      "entry_index": 50,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen619142"
+      ],
+      "key": "SingleModeScenarioRamen619142",
+      "source_text": "赛马娘们作为队伍特雷森轩<color=#FF6D26>加入了！</color>",
+      "source_fingerprint": "aba570196195faf5e7da2d55cc2fd0ecd3cdb9f1f7922154b25b52d962b92656",
+      "current_text": "Các Mã Nương đã <color=#FF6D26>gia nhập!</color> với tư cách đội Tracen-ken",
+      "current_fingerprint": "3a620415727934279a7b0368bd7c73a6df6ea05651d72d53701d44209aea422a",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.system_label.099580929e12",
+          "target_vi": "Tracen-ken",
+          "matched_aliases": [
+            "特雷森轩"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6f3501144fb05e7602fed85fe89789756a84069893cce0cc5e381feaeca3c235"
+    },
+    {
+      "uid": "zhcn:a121954919b636e0c25eb667",
+      "source_batch": 93,
+      "entry_index": 61,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioRamen699002"
+      ],
+      "key": "SingleModeScenarioRamen699002",
+      "source_text": "效果发动条件：编成支援卡类型达4种以上",
+      "source_fingerprint": "c13d233464dc0f5e3106bb34b182ae0faa9936dbe5a07943c9321d9fca4e7b29",
+      "current_text": "Điều kiện kích hoạt hiệu ứng: có từ 4 loại Support Card trở lên trong đội hình",
+      "current_fingerprint": "92734eb0d9e660f98b1c9eb047b84232e8e584b9303e18451834a8b086c7e6a0",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 13,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    }
+  ]
+}

@@ -1,0 +1,1216 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-79aaed8c5226-b5c0bcb3bd-fb2961b636",
+  "batch_id": "tr-p3-67f8551f7780-79aaed8c5226-b5c0bcb3bd-fb2961b636-b0076",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:713964da301925fa55b387d0",
+      "source_batch": 118,
+      "entry_index": 54,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "190"
+      ],
+      "key": null,
+      "source_text": "解开与马娘间的回忆的钥匙。\\n可用于解锁赛马娘名鉴中的内容。",
+      "source_fingerprint": "5ed4166cae35e30e6b9bb21109a088b316c4afe5a365af8773ece37955e211e4",
+      "current_text": "Chìa khóa mở lại ký ức với Mã Nương.\\nCó thể dùng để mở khóa nội dung trong Danh bạ Mã Nương.",
+      "current_fingerprint": "4242e21a10f5e97847eb5406f34236f1a11d31ccb1ad7a3d44415f0911ba8a66",
+      "risk_flags": [
+        "very_long_target",
+        "locked_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [
+        {
+          "id": "reviewed.system_label.203e204d9ccb",
+          "target_vi": "Archive",
+          "matched_aliases": [
+            "赛马娘名鉴"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "68dfd00d1faad28e149c6a066762fc82b7909f06c119856ce3d9ce1c22bc4719"
+    },
+    {
+      "uid": "zhcn:dd760447de31e240b036b4af",
+      "source_batch": 118,
+      "entry_index": 55,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "191"
+      ],
+      "key": null,
+      "source_text": "可用于抽取2023/1/30为止，奖池中出现过的\\n育成赛马娘的抽奖券。\\n可在奖池一览中使用。",
+      "source_fingerprint": "ac00396e39c5ff380866be9bc4f593c654fe17d70fb65155f5125de17f1dc2ac",
+      "current_text": "Vé quay dùng để quay các Mã Nương huấn luyện\\nđã từng xuất hiện trong banner đến hết 2023/1/30.\\nCó thể dùng trong Danh sách banner.",
+      "current_fingerprint": "bedfbe5079922b507cf80e4cc560c94099d0e87346f7daf064bd61b2743984ee",
+      "risk_flags": [
+        "locked_term_mismatch",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 29,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "career.ui.trainee.text_data",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện"
+          ],
+          "matched_aliases": [
+            "育成赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "The repository already defines the full compound 育成赛马娘 / 育成ウマ娘 as the player-facing Trainee concept and explicitly excludes it from generic Umamusume matching. Extend that same full-compound identity to text_data descriptions. This does not map bare 育成 or bare 赛马娘 and therefore avoids the ambiguity that required the original localize_dict key scoping."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "81efda938a04e85333f69bf58cdba140be6f31485028a2c0488282abb9b23077"
+    },
+    {
+      "uid": "zhcn:d6b1f746d7347e3ff90c9ee2",
+      "source_batch": 118,
+      "entry_index": 56,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "192"
+      ],
+      "key": null,
+      "source_text": "可用于抽取2023/1/30为止，奖池中出现过的\\n支援卡的抽奖券。\\n可在奖池一览中使用。",
+      "source_fingerprint": "5aa73f83df7eee15c411a18344204fc1e7a6629b487f749a6023efadaeb74ac2",
+      "current_text": "Vé Chiêu mộ dùng để quay các Support Card\\nđã từng xuất hiện đến hết 2023/1/30.\\nCó thể dùng trong Danh sách Chiêu mộ.",
+      "current_fingerprint": "5caf5eb0e4d7731d3aa28e1b740ea79fd7a06b86a232e8d6b9bd4830220b1c35",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:a38a8bb5cf7ee016e2f3ef44",
+      "source_batch": 118,
+      "entry_index": 58,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "194"
+      ],
+      "key": null,
+      "source_text": "可用于抽取2023/1/30为止，奖池中出现过的\\n支援卡的抽奖券。\\n可在奖池一览中使用。",
+      "source_fingerprint": "5aa73f83df7eee15c411a18344204fc1e7a6629b487f749a6023efadaeb74ac2",
+      "current_text": "Vé Chiêu mộ dùng để quay các Support Card\\nđã từng xuất hiện đến hết 2023/1/30.\\nCó thể dùng trong Danh sách Chiêu mộ.",
+      "current_fingerprint": "5caf5eb0e4d7731d3aa28e1b740ea79fd7a06b86a232e8d6b9bd4830220b1c35",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:ceff14bd8b96af8957bca52d",
+      "source_batch": 118,
+      "entry_index": 61,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "197"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Vé đổi cho phép chọn Support Card yêu thích trong danh sách\\nvà đổi lấy Support Card SSR.",
+      "current_fingerprint": "112d81eed548cf48bd712158ec814ce2c591f5e47d3e13f47f531605db0667b5",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:b1c6147eae8ee0c19fa4923a",
+      "source_batch": 118,
+      "entry_index": 65,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "2001"
+      ],
+      "key": null,
+      "source_text": "参加「目标是！最强队伍」的签约赛\\n所必须的入场券。\\n※不可在下次活动中使用。",
+      "source_fingerprint": "22ef25ae2694a1756647658053c407df370d0f360bbe6a88f67c8abf4b4d14cd",
+      "current_text": "Vé vào cửa cần thiết để tham gia cuộc đua Scout\\ncủa「Aim for the Stars!」.\\n※Không thể dùng trong sự kiện lần sau.",
+      "current_fingerprint": "b19dc0f1aa652dac7be3f4dc1a9798b9d5a5963f3a1f9b534c5200cbb828e7e9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.aim_for_the_stars",
+          "preferred": "Aim for the Stars!",
+          "accepted": [
+            "Aim for the Stars!"
+          ],
+          "forbidden": [
+            "Hướng tới! Đội mạnh nhất",
+            "Mục tiêu là! Đội mạnh nhất"
+          ],
+          "matched_aliases": [
+            "目标是！最强队伍"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named JP event 目指せ！最強チーム. Current established English community reference GameTora uses Aim for the Stars!; scope is restricted to item/ticket text in text_data category 10."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a11e51b3f1786607a2c8d4f7343b6bc5a64cbd9c00fd829a666c7920fb321516"
+    },
+    {
+      "uid": "zhcn:123de544d3c1e5fbdb230bf6",
+      "source_batch": 118,
+      "entry_index": 66,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "2002"
+      ],
+      "key": null,
+      "source_text": "参加「目标是！最强队伍」的签约赛\\n所必须的入场券。\\n※不可在下次活动中使用。",
+      "source_fingerprint": "22ef25ae2694a1756647658053c407df370d0f360bbe6a88f67c8abf4b4d14cd",
+      "current_text": "Vé vào cửa cần thiết để tham gia cuộc đua Scout\\ncủa「Aim for the Stars!」.\\n※Không thể dùng trong sự kiện lần sau.",
+      "current_fingerprint": "b19dc0f1aa652dac7be3f4dc1a9798b9d5a5963f3a1f9b534c5200cbb828e7e9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.aim_for_the_stars",
+          "preferred": "Aim for the Stars!",
+          "accepted": [
+            "Aim for the Stars!"
+          ],
+          "forbidden": [
+            "Hướng tới! Đội mạnh nhất",
+            "Mục tiêu là! Đội mạnh nhất"
+          ],
+          "matched_aliases": [
+            "目标是！最强队伍"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named JP event 目指せ！最強チーム. Current established English community reference GameTora uses Aim for the Stars!; scope is restricted to item/ticket text in text_data category 10."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a11e51b3f1786607a2c8d4f7343b6bc5a64cbd9c00fd829a666c7920fb321516"
+    },
+    {
+      "uid": "zhcn:dcb06c6286f9477a8724ad14",
+      "source_batch": 118,
+      "entry_index": 67,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "2003"
+      ],
+      "key": null,
+      "source_text": "参加「目标是！最强队伍」的签约赛\\n所必须的入场券。\\n※不可在下次活动中使用。",
+      "source_fingerprint": "22ef25ae2694a1756647658053c407df370d0f360bbe6a88f67c8abf4b4d14cd",
+      "current_text": "Vé vào cửa cần thiết để tham gia cuộc đua Scout\\ncủa「Aim for the Stars!」.\\n※Không thể dùng trong sự kiện lần sau.",
+      "current_fingerprint": "b19dc0f1aa652dac7be3f4dc1a9798b9d5a5963f3a1f9b534c5200cbb828e7e9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.aim_for_the_stars",
+          "preferred": "Aim for the Stars!",
+          "accepted": [
+            "Aim for the Stars!"
+          ],
+          "forbidden": [
+            "Hướng tới! Đội mạnh nhất",
+            "Mục tiêu là! Đội mạnh nhất"
+          ],
+          "matched_aliases": [
+            "目标是！最强队伍"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named JP event 目指せ！最強チーム. Current established English community reference GameTora uses Aim for the Stars!; scope is restricted to item/ticket text in text_data category 10."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a11e51b3f1786607a2c8d4f7343b6bc5a64cbd9c00fd829a666c7920fb321516"
+    },
+    {
+      "uid": "zhcn:6ff356d63c3f4f29160919a9",
+      "source_batch": 118,
+      "entry_index": 68,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "2004"
+      ],
+      "key": null,
+      "source_text": "参加「目标是！最强队伍」的签约赛\\n所必须的入场券。\\n※不可在下次活动中使用。",
+      "source_fingerprint": "22ef25ae2694a1756647658053c407df370d0f360bbe6a88f67c8abf4b4d14cd",
+      "current_text": "Vé vào cửa cần thiết để tham gia cuộc đua Scout\\ncủa「Aim for the Stars!」.\\n※Không thể dùng trong sự kiện lần sau.",
+      "current_fingerprint": "b19dc0f1aa652dac7be3f4dc1a9798b9d5a5963f3a1f9b534c5200cbb828e7e9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.aim_for_the_stars",
+          "preferred": "Aim for the Stars!",
+          "accepted": [
+            "Aim for the Stars!"
+          ],
+          "forbidden": [
+            "Hướng tới! Đội mạnh nhất",
+            "Mục tiêu là! Đội mạnh nhất"
+          ],
+          "matched_aliases": [
+            "目标是！最强队伍"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named JP event 目指せ！最強チーム. Current established English community reference GameTora uses Aim for the Stars!; scope is restricted to item/ticket text in text_data category 10."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a11e51b3f1786607a2c8d4f7343b6bc5a64cbd9c00fd829a666c7920fb321516"
+    },
+    {
+      "uid": "zhcn:0569579d2204873b6a13fed0",
+      "source_batch": 118,
+      "entry_index": 69,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "2005"
+      ],
+      "key": null,
+      "source_text": "参加「目标是！最强队伍」的签约赛\\n所必须的入场券。\\n※不可在下次活动中使用。",
+      "source_fingerprint": "22ef25ae2694a1756647658053c407df370d0f360bbe6a88f67c8abf4b4d14cd",
+      "current_text": "Vé vào cửa cần thiết để tham gia cuộc đua Scout\\ncủa「Aim for the Stars!」.\\n※Không thể dùng trong sự kiện lần sau.",
+      "current_fingerprint": "b19dc0f1aa652dac7be3f4dc1a9798b9d5a5963f3a1f9b534c5200cbb828e7e9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.aim_for_the_stars",
+          "preferred": "Aim for the Stars!",
+          "accepted": [
+            "Aim for the Stars!"
+          ],
+          "forbidden": [
+            "Hướng tới! Đội mạnh nhất",
+            "Mục tiêu là! Đội mạnh nhất"
+          ],
+          "matched_aliases": [
+            "目标是！最强队伍"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named JP event 目指せ！最強チーム. Current established English community reference GameTora uses Aim for the Stars!; scope is restricted to item/ticket text in text_data category 10."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a11e51b3f1786607a2c8d4f7343b6bc5a64cbd9c00fd829a666c7920fb321516"
+    },
+    {
+      "uid": "zhcn:d33481f756a5d0ed459dc7bf",
+      "source_batch": 118,
+      "entry_index": 70,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "2006"
+      ],
+      "key": null,
+      "source_text": "参加「目标是！最强队伍」的签约赛\\n所必须的入场券。\\n※不可在下次活动中使用。",
+      "source_fingerprint": "22ef25ae2694a1756647658053c407df370d0f360bbe6a88f67c8abf4b4d14cd",
+      "current_text": "Vé vào cửa cần thiết để tham gia cuộc đua Scout\\ncủa「Aim for the Stars!」.\\n※Không thể dùng trong sự kiện lần sau.",
+      "current_fingerprint": "b19dc0f1aa652dac7be3f4dc1a9798b9d5a5963f3a1f9b534c5200cbb828e7e9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.aim_for_the_stars",
+          "preferred": "Aim for the Stars!",
+          "accepted": [
+            "Aim for the Stars!"
+          ],
+          "forbidden": [
+            "Hướng tới! Đội mạnh nhất",
+            "Mục tiêu là! Đội mạnh nhất"
+          ],
+          "matched_aliases": [
+            "目标是！最强队伍"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named JP event 目指せ！最強チーム. Current established English community reference GameTora uses Aim for the Stars!; scope is restricted to item/ticket text in text_data category 10."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a11e51b3f1786607a2c8d4f7343b6bc5a64cbd9c00fd829a666c7920fb321516"
+    },
+    {
+      "uid": "zhcn:1d8ef5b272bd01c61bd8e298",
+      "source_batch": 118,
+      "entry_index": 75,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "205"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Vé đổi cho phép chọn Support Card yêu thích trong danh sách\\nvà đổi lấy Support Card SSR.",
+      "current_fingerprint": "112d81eed548cf48bd712158ec814ce2c591f5e47d3e13f47f531605db0667b5",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:e5c67f27f46ec3c6594dbbd7",
+      "source_batch": 118,
+      "entry_index": 77,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "207"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Vé đổi cho phép chọn Support Card yêu thích trong danh sách\\nvà đổi lấy Support Card SSR.",
+      "current_fingerprint": "112d81eed548cf48bd712158ec814ce2c591f5e47d3e13f47f531605db0667b5",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:3708fc7dba340020bb1529a1",
+      "source_batch": 119,
+      "entry_index": 1,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "211"
+      ],
+      "key": null,
+      "source_text": "可在商店中兑换各种支援卡的兑换券。",
+      "source_fingerprint": "1e17a22be0b10a446b2561743ff4184de8df8d951155a91c95a2ee9800f835c8",
+      "current_text": "Vé có thể dùng tại Cửa hàng để đổi nhiều loại Support Card.",
+      "current_fingerprint": "92636bcae92d3a1f785d1c81979ba2a39dadbae9d36d8a5f32a83bbc5ca670ad",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:5a96046db6575759277d6b3d",
+      "source_batch": 119,
+      "entry_index": 4,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "214"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Từ danh sách, chọn Support Card bạn thích\\nVé dùng để đổi lấy Support Card SSR.",
+      "current_fingerprint": "780acaf98266cdf38e96e33dcaf0000c2d5166a1186b2feca1782e148d1f141e",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:ec5791e9fb420080f028a747",
+      "source_batch": 119,
+      "entry_index": 9,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "219"
+      ],
+      "key": null,
+      "source_text": "可用于抽取2024/1/31为止，奖池中出现过的\\n支援卡的抽奖券。\\n可在奖池一览中使用。",
+      "source_fingerprint": "7fe40ecbb9f6115c8c9a206186792b6b87497132c45d7a9986525002a90dfcb8",
+      "current_text": "Vé Chiêu mộ dùng để quay các Support Card\\nđã từng xuất hiện đến hết 2024/1/31.\\nCó thể dùng trong Danh sách Chiêu mộ.",
+      "current_fingerprint": "f6373f97cc5fe92633d9e28904ec5cedd3069a61cc5bee9573048139df4f2722",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:fae47c5ffd1514c983cd6282",
+      "source_batch": 119,
+      "entry_index": 11,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "221"
+      ],
+      "key": null,
+      "source_text": "可用于抽取2024/1/31为止，奖池中出现过的\\n支援卡的抽奖券。\\n可在奖池一览中使用。",
+      "source_fingerprint": "7fe40ecbb9f6115c8c9a206186792b6b87497132c45d7a9986525002a90dfcb8",
+      "current_text": "Vé Chiêu mộ dùng để quay các Support Card\\nđã từng xuất hiện đến hết 2024/1/31.\\nCó thể dùng trong Danh sách Chiêu mộ.",
+      "current_fingerprint": "f6373f97cc5fe92633d9e28904ec5cedd3069a61cc5bee9573048139df4f2722",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:d07b1b672c5a2aa42b8b1cd4",
+      "source_batch": 119,
+      "entry_index": 25,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "255"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Chọn Support Card yêu thích trong danh sách;\\nvé này dùng để đổi lấy Support Card SSR.",
+      "current_fingerprint": "a259cd75787079abd1ba403e7cce7aaf12922d68c08c46e087ed0014c56e9d4a",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "3e5f1de130ddc286ec90e90f4135c76d16e27aa5b1fc9000b78f4a1a62e4487a",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:673eb92f7cd6579eb5be4ac3",
+      "source_batch": 119,
+      "entry_index": 26,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "256"
+      ],
+      "key": null,
+      "source_text": "每位进入殿堂的赛马娘都有自己的故事！\\n使用30个宝石，可增加5个\\n进入殿堂的赛马娘的登记数。",
+      "source_fingerprint": "6d6e99452fe0ce8fe46c852686fd9bce975f518438815072ae403427330e72d5",
+      "current_text": "Mỗi Mã Nương đã vào Điện Danh Vọng đều có câu chuyện riêng!\\nDùng 30 Jewel để tăng thêm 5\\nsuất đăng ký Mã Nương vào Điện Danh Vọng.",
+      "current_fingerprint": "8d4eb63c82f1bbcd8993129c7dc7e36aa1fa136da587885d8edc8e4e9bfbc8f7",
+      "risk_flags": [
+        "community_term",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "846687c2da4960f56e752b6b02359feff09996701fe7dae86a164ab6bac3ea61"
+    },
+    {
+      "uid": "zhcn:96fd0b300848a43d92ba620c",
+      "source_batch": 119,
+      "entry_index": 42,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "282"
+      ],
+      "key": null,
+      "source_text": "赛马娘想要去散步的心情。\\n每有一个，就可以进行一次马娘散步。",
+      "source_fingerprint": "de618b1833d948918f1e25a428ecc0ee98267b37223c5de4419a2265e6f0b0d6",
+      "current_text": "Tâm trạng muốn đi dạo của Mã Nương.\\nMỗi một đơn vị cho phép đi dạo với Mã Nương một lần.",
+      "current_fingerprint": "a5e4f39a47dd79f88edad5780eee9187ae7eaa857ed503922e7d1e2dcbaf3a22",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    }
+  ]
+}
