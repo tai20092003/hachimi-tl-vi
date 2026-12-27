@@ -5,7 +5,7 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 <!-- AUTO_PROGRESS_START -->
 ## Live project control
 
-**Verified internal-only serial-integration snapshot (2026-12-27 06:43 UTC).** Verified merged entries only, no pending markers counted. Externally supplied unconfirmed completion artifacts remain untouched and unaggregated.
+**Verified internal-only serial-integration snapshot (2026-12-27 06:43 UTC).** Verified merged entries only, no pending markers counted. Owner-confirmed external Claude completion artifacts remain untouched and unaggregated pending semantic audit.
 
 **Spawn worker:** `Run tai20092003/hachimi-tl-vi/WORKER_START.md from main.`
 
