@@ -5,8 +5,8 @@
   "batch_id": "tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5-b0085",
   "claim_id": "trc-sol62-review1-20261227T054937921Z-b0085-054946497",
   "worker_id": "sol62-review1-20261227T054937921Z",
-  "reviewed_at": "2026-12-27T05:51:02.777Z",
-  "completed_count": 5,
+  "reviewed_at": "2026-12-27T05:51:16.393Z",
+  "completed_count": 10,
   "decisions": [
     {
       "uid": "zhcn:927c20f33e8e0d8ae427410a",
@@ -52,6 +52,71 @@
       "proposed_text": "Tôi là Tsurumaru Tsuyoshi! Tôi sẽ hướng tới danh hiệu\\n“Mã Nương Triple Crown”! Trước hết, dốc hết sức nào—khụ?!\\n…Ch-chỉ sặc chút thôi! Tôi khỏe lắm, đừng lo!",
       "reason": "Sửa thuật ngữ và giọng tự giới thiệu cho tự nhiên; giữ nguyên ý, danh xưng, ba dòng và các tên chính thức.",
       "terminology_basis": "Dùng từ khóa bắt buộc trong ngữ cảnh (Mã Nương, Triple Crown, Trainer, Style, Power và tên registry); giữ source bridge chính xác."
+    },
+    {
+      "uid": "zhcn:837dfc7b8e8a707c06c332be",
+      "current_fingerprint": "233a12756f9fdfe9cfd3410919ef11ceaf0af521c133c33f534c4e681593c86d",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Giữ đúng giọng chậm, nhẹ nhàng và tên chính thức.",
+      "terminology_basis": "Mejiro Bright theo registry."
+    },
+    {
+      "uid": "zhcn:8000bca260849022c06be772",
+      "current_fingerprint": "fb214ae3409e6fe93469d2383c597c9bfaa996cbed8f9b4e7a7c70fc06e10777",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "Lời giới thiệu nói về khát vọng tối cao, không nhắc Skill Hãy Là Tối Thượng; khóa skill đang đè lên cụm thông thường.",
+      "canonical_finding": {
+        "source_zh_cn": "至高无上",
+        "concept": "ordinary adjective vs named skill",
+        "reason": "Lời giới thiệu nói về khát vọng tối cao, không nhắc Skill Hãy Là Tối Thượng; khóa skill đang đè lên cụm thông thường.",
+        "kind": "context_rule",
+        "scope": "item",
+        "match_mode": "contains",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:d283a8858523a0d1bcd52f5d",
+      "current_fingerprint": "5d288d934959a630549f5ddb2f8cbe9c6975b4a3f0c9fba7321fc3e665e9d9ec",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "Câu 化逆境为力量 nghĩa là biến nghịch cảnh thành sức mạnh, không phải chỉ số Power.",
+      "canonical_finding": {
+        "source_zh_cn": "力量",
+        "concept": "ordinary metaphorical strength vs Power stat",
+        "reason": "Câu 化逆境为力量 nghĩa là biến nghịch cảnh thành sức mạnh, không phải chỉ số Power.",
+        "kind": "context_rule",
+        "scope": "item",
+        "match_mode": "contains",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:916c6952c3e44fa9aa0d663d",
+      "current_fingerprint": "e78618448660afe4bc46dc082dd67885d88dc98ce47f4c9a71688295e4f92768",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Tôi chỉ có một ước nguyện: giành được danh hiệu “mạnh nhất”!\\nTôi muốn trở thành Mã Nương khắc sâu trong ký ức mọi người!\\nĐể đạt mục tiêu ấy, thứ không thể thiếu… đúng rồi, là thể hiện bản thân!",
+      "reason": "Sửa thuật ngữ và giọng tự giới thiệu cho tự nhiên; giữ nguyên ý, danh xưng, ba dòng và các tên chính thức.",
+      "terminology_basis": "Dùng từ khóa bắt buộc trong ngữ cảnh (Mã Nương, Triple Crown, Trainer, Style, Power và tên registry); giữ source bridge chính xác."
+    },
+    {
+      "uid": "zhcn:cea3f4bcc6cccb938efbec4c",
+      "current_fingerprint": "27afc08cf8111525fb90683e8c1e0befafe069b3812399942c9b5b002df6c20a",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "后冠 là thuật ngữ đua Tiara, câu hiện tại dịch literal đội vương miện; chưa xác nhận nhãn đã chốt cho lời giới thiệu Rhein Kraft.",
+      "canonical_finding": {
+        "source_zh_cn": "后冠赛马娘",
+        "concept": "Tiara Umamusume proper racing category",
+        "reason": "后冠 là thuật ngữ đua Tiara, câu hiện tại dịch literal đội vương miện; chưa xác nhận nhãn đã chốt cho lời giới thiệu Rhein Kraft.",
+        "kind": "context_rule",
+        "scope": "item",
+        "match_mode": "contains",
+        "confidence": "high"
+      }
     }
   ]
 }
