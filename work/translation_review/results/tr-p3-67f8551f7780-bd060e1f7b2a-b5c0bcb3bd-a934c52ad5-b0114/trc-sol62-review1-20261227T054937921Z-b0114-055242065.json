@@ -5,8 +5,8 @@
   "batch_id": "tr-p3-67f8551f7780-bd060e1f7b2a-b5c0bcb3bd-a934c52ad5-b0114",
   "claim_id": "trc-sol62-review1-20261227T054937921Z-b0114-055242065",
   "worker_id": "sol62-review1-20261227T054937921Z",
-  "reviewed_at": "2026-12-27T05:53:13.645Z",
-  "completed_count": 10,
+  "reviewed_at": "2026-12-27T05:53:24.055Z",
+  "completed_count": 15,
   "decisions": [
     {
       "uid": "zhcn:5ffd8946001f01192995d127",
@@ -97,6 +97,74 @@
       "proposed_text": "Spark tăng giới hạn Speed, Power và Guts,\\ngiúp giảm chi phí học Skill 「Billions of stars」",
       "reason": "Thay tên Skill bằng nhãn chuẩn, làm rõ Spark tăng trần chỉ số và giảm chi phí học Skill.",
       "terminology_basis": "Giữ tên Skill canonical, Spark và chỉ số gameplay đã chốt."
+    },
+    {
+      "uid": "zhcn:38d4e42dfc172cf19a4523cd",
+      "current_fingerprint": "25841e49a86ad0bb484245fcdaf362ed55d048a0e7187350f9e297eed7cf6a64",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Spark tăng giới hạn Speed, Power và Guts,\\ngiúp giảm chi phí học Skill 「Billions of stars」",
+      "reason": "Thay tên Skill bằng nhãn chuẩn, làm rõ Spark tăng trần chỉ số và giảm chi phí học Skill.",
+      "terminology_basis": "Giữ tên Skill canonical, Spark và chỉ số gameplay đã chốt."
+    },
+    {
+      "uid": "zhcn:3364747ceea44f8fc2178098",
+      "current_fingerprint": "f42c82bf60c6ea3f741a341656ad5451523f4fc0a2fd477e7093077540a9cd8e",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "Dạng tiêu đề được yêu cầu và dạng bị cấm chỉ khác chữ hoa/thường; bộ kiểm tra casefold khiến hai điều kiện đồng thời bất khả thi.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "赤翼罗刹越九天",
+        "match_mode": "contains",
+        "scope": "category",
+        "concept": "skill-title capitalization guard collision",
+        "suggested_target_vi": "Xích Dực La Sát Vượt Cửu Thiên",
+        "reason": "Accepted and forbidden title differ only by case; contains_any casefolds and rejects canonical target. Retain canonical spelling, remove contradictory case-only forbidden form or enforce title case separately.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:5b180bb42e751cf1e2d02ce9",
+      "current_fingerprint": "f42c82bf60c6ea3f741a341656ad5451523f4fc0a2fd477e7093077540a9cd8e",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "Dạng tiêu đề được yêu cầu và dạng bị cấm chỉ khác chữ hoa/thường; bộ kiểm tra casefold khiến hai điều kiện đồng thời bất khả thi.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "赤翼罗刹越九天",
+        "match_mode": "contains",
+        "scope": "category",
+        "concept": "skill-title capitalization guard collision",
+        "suggested_target_vi": "Xích Dực La Sát Vượt Cửu Thiên",
+        "reason": "Accepted and forbidden title differ only by case; contains_any casefolds and rejects canonical target. Retain canonical spelling, remove contradictory case-only forbidden form or enforce title case separately.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:7fcfbc7023ba896450662320",
+      "current_fingerprint": "f42c82bf60c6ea3f741a341656ad5451523f4fc0a2fd477e7093077540a9cd8e",
+      "confidence": "high",
+      "action": "defer",
+      "reason": "Dạng tiêu đề được yêu cầu và dạng bị cấm chỉ khác chữ hoa/thường; bộ kiểm tra casefold khiến hai điều kiện đồng thời bất khả thi.",
+      "canonical_finding": {
+        "kind": "terminology",
+        "source_zh_cn": "赤翼罗刹越九天",
+        "match_mode": "contains",
+        "scope": "category",
+        "concept": "skill-title capitalization guard collision",
+        "suggested_target_vi": "Xích Dực La Sát Vượt Cửu Thiên",
+        "reason": "Accepted and forbidden title differ only by case; contains_any casefolds and rejects canonical target. Retain canonical spelling, remove contradictory case-only forbidden form or enforce title case separately.",
+        "confidence": "high"
+      }
+    },
+    {
+      "uid": "zhcn:0679dc4fbf57ba61d8c9acdf",
+      "current_fingerprint": "023e88113997d8c5a08e841fbbdbadf837e2bb96b2b12fafe86b893e774ff612",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Đủ giới hạn chỉ số, điều kiện giảm giá Skill và tên Skill khóa; không có sai nghĩa.",
+      "terminology_basis": "Power, Guts, Spark, Skill và tên khóa Kết nối・Gắn kết × Ước mơ・Tương lai."
     }
   ]
 }
