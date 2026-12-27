@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "plan_id": "tr-p3-67f8551f7780-0c5d3ca3c3d2-b5c0bcb3bd-3f4b956882",
   "batch_id": "tr-p3-67f8551f7780-0c5d3ca3c3d2-b5c0bcb3bd-3f4b956882-b0014",
   "claim_id": "trc-sol62-review1-20261227T054937921Z-b0014-111526805",
   "worker_id": "sol62-review1-20261227T054937921Z",
-  "reviewed_at": "2026-12-27T11:16:15.400Z",
-  "completed_count": 15,
+  "reviewed_at": "2026-12-27T11:16:28.578Z",
+  "completed_count": 20,
   "decisions": [
     {
       "uid": "zhcn:02640fd02d2b69c1e9d16c5f",
@@ -160,6 +160,58 @@
       "action": "keep",
       "reason": "Bản hiện tại đúng nguồn và glossary, giữ nguyên.",
       "terminology_basis": "Nguồn CN/JP, current corrective projection and explicit locks, prior draft manually rechecked.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:46b899bd15091b5e64cc745e",
+      "source_fingerprint": "fc73b2664594db64a60cdeb9f48904fd30a64f30941a35040e3f6e2068204948",
+      "current_fingerprint": "d4d45220bd16983d62588f8772398171e4e8078960fc9688b35f8b64d1ee773a",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "revise",
+      "proposed_text": "Cuộc đua sẽ diễn ra sau {0} giờ",
+      "reason": "Sau khi đối chiếu lại source/current và khóa W9, chỉnh câu UI/điều kiện/metadata ngắn rõ, bảo toàn ý nghĩa, số và formatting.",
+      "terminology_basis": "Nguồn CN/JP, current active plan and glossary; prior draft only reused after manual live-context check.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:21b278408c27edb484d9e06c",
+      "source_fingerprint": "e69ceada4b0cabb7b7150857ae9cc70c51b38745eb8f4bcd2367d753b8769974",
+      "current_fingerprint": "addf68e2250caf742bef84c7d9fecb92643324b5d9eb65efff07238cc0a815f9",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "revise",
+      "proposed_text": "Cuộc đua sẽ diễn ra sau {0} phút",
+      "reason": "Sau khi đối chiếu lại source/current và khóa W9, chỉnh câu UI/điều kiện/metadata ngắn rõ, bảo toàn ý nghĩa, số và formatting.",
+      "terminology_basis": "Nguồn CN/JP, current active plan and glossary; prior draft only reused after manual live-context check.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:aaa09fc97f17c3d7ad7a4be6",
+      "source_fingerprint": "74eb7ca95d01c2182fb7cccb4f33d5939853dc16ce900da2c9a5e0efcab0cdac",
+      "current_fingerprint": "02741fdd25892a4253a058b327a04a65c7c4a508459fbffca520b166c4b43d36",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Bản hiện tại chính xác, đúng active W9 terms và source; giữ nguyên.",
+      "terminology_basis": "Nguồn CN/JP, current active plan and glossary; prior draft only reused after manual live-context check.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:8a129d043744265654e09f99",
+      "source_fingerprint": "29fac2a119f068bc19b629803b77625489c8460f0e3aa1c16d9013d1b9993db7",
+      "current_fingerprint": "9c145b012a620a9b226a6dc6d7d069477327288ce0b7c5800093845e9ac81719",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Bản hiện tại chính xác, đúng active W9 terms và source; giữ nguyên.",
+      "terminology_basis": "Nguồn CN/JP, current active plan and glossary; prior draft only reused after manual live-context check.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:515c44227431e6b94f0b3fb0",
+      "source_fingerprint": "a366356526694977103a1fd670b94c772c293c73704188879f448ddc4bcea878",
+      "current_fingerprint": "548f4d3592a954ed46f576019196b8ccaaf895e4f28fc79b15e7deb53e81064e",
+      "item_context_sha256": "79eafc8ac73653243628e4a57b38d52b724f6c85698434fbff15018127d4ccfc",
+      "action": "keep",
+      "reason": "Bản hiện tại chính xác, đúng active W9 terms và source; giữ nguyên.",
+      "terminology_basis": "Nguồn CN/JP, current active plan and glossary; prior draft only reused after manual live-context check.",
       "confidence": "high"
     }
   ]
