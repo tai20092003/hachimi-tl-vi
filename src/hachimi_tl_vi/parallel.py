@@ -4,6 +4,8 @@ from collections import Counter
 import re
 from typing import Any
 
+from .bridge_credit import normalize_verified_bridge_credit
+
 _BRACE_PLACEHOLDER_RE = re.compile(r"\{[^{}\r\n]+\}")
 _PRINTF_PLACEHOLDER_RE = re.compile(r"%(?:\d+\$)?[-+0 #]*\d*(?:\.\d+)?[sdif]")
 _TAG_RE = re.compile(r"<[^<>\r\n]+>")
@@ -19,10 +21,18 @@ def runtime_token_counters(text: str) -> dict[str, Counter[str]]:
     }
 
 
-def structural_qa(source: str, target: str) -> dict[str, Any]:
+def structural_qa(
+    source: str,
+    target: str,
+    *,
+    source_path: str | None = None,
+    json_path: list[Any] | None = None,
+) -> dict[str, Any]:
+    source, errors = normalize_verified_bridge_credit(
+        source, target, source_path=source_path, json_path=json_path,
+    )
     source_tokens = runtime_token_counters(source)
     target_tokens = runtime_token_counters(target)
-    errors: list[str] = []
     for key in source_tokens:
         if source_tokens[key] != target_tokens[key]:
             errors.append(f"{key} differ")

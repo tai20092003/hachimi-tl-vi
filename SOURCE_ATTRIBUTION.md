@@ -43,3 +43,16 @@ The current bootstrap flow is:
 When a sufficiently recent direct Japanese corpus becomes available, Japanese is preferred and the same stable locators/fingerprints are used to migrate entries incrementally.
 
 Generated Vietnamese material derived from CC BY-NC-SA source material must retain the applicable attribution, non-commercial and share-alike obligations. This file is provenance documentation, not legal advice.
+
+## Credit for source bridge translation
+
+The source records listed below contain the translator credit `译：yingyingyingqwq`. We credit **yingyingyingqwq** for this zh-CN bridge contribution to all six entries, retain the original source text/fingerprint and upstream attribution, and distinguish it from the official original song-creator credits in Vietnamese localized metadata. The independently verified official credits match the preceding source lines only. Do not infer permission to omit any other credit.
+
+| Pinned source record in text_data_dict.json | SHA-256 of original source text | Official metadata |
+| --- | --- | --- |
+| 17/1155 | `fc0d1e7d9067b395a00d472f1174a86934e3d4d83c0dabf3b6f0dc71617af186` | [WINNING LIVE 29 #5](https://umamusume.lantis.jp/discography/ウマ娘-プリティーダービー-winning-live-29/) / [label-supplied Roman credit metadata](https://www.youtube.com/watch?v=BjhfIDTNElE) |
+| 17/1156 | `35c37f4209ddfac1a096efaf335371818cf87a0e4371ba7b5ddaabd1f725b53f` | [WINNING LIVE 29 #1](https://umamusume.lantis.jp/discography/ウマ娘-プリティーダービー-winning-live-29/) |
+| 17/1175 | `596b35b5ae921a64b1c7110ee1258ce59ac287dc2cac722bca6c5ff594b33e30` | [WINNING LIVE 33 #4](https://umamusume.lantis.jp/discography/winning-live-33/) / [label-supplied Roman credit metadata](https://www.youtube.com/watch?v=8lwcCzzxm40) |
+| 17/1176 | `7f9eabdf6721a06ec481d09adabdd00a9496e49122267bfaa3ad2f8abda61934` | [WINNING LIVE 31](https://umamusume.jp/contents/music/detail?id=jix5ogcmyadz) / [label-supplied Roman credit metadata](https://www.youtube.com/watch?v=ff8cVl9JBLM) |
+| 17/1177 | `48e2db97f61235501e912ca5f3677b963588008473a8f9cd993300a4fdef8d26` | [WINNING LIVE 33 #1](https://umamusume.lantis.jp/discography/winning-live-33/) |
+| 17/1181 | `f5809cf8cbf51849b419183a96f93548f24d576224cb33c84ff40ba5e8f99c56` | [WINNING LIVE 34](https://umamusume.lantis.jp/discography/winning-live-34【通常盤】/) / [label-supplied Roman credit metadata](https://www.youtube.com/watch?v=qvFRf_LuwUA) |

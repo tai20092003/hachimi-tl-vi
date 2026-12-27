@@ -269,7 +269,10 @@ def _validate_result(
         elif proposed is not None and str(decision.get("action", "")) != "revise":
             errors.append(f"{uid}: proposed_text is only allowed for revise")
 
-        qa = structural_qa(str(item.get("source_text", "")), candidate)
+        qa = structural_qa(
+            str(item.get("source_text", "")), candidate,
+            source_path=item.get("source_path"), json_path=item.get("json_path"),
+        )
         auto_defer: list[str] = []
         if action in {"keep", "revise"} and not qa["passed"]:
             auto_defer.append("structural_qa_failed")

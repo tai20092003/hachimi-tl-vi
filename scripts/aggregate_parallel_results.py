@@ -129,7 +129,11 @@ def validate_result(
             errors.append(f"entry {idx}: reviewed is not true")
 
         source_text = str(source.get("source_text", ""))
-        qa = structural_qa(source_text, target)
+        qa = structural_qa(
+            source_text, target,
+            source_path=source.get("source_path"),
+            json_path=source.get("json_path"),
+        )
         if not qa["passed"]:
             errors.append(f"entry {idx}: structural QA failed: {', '.join(qa['errors'])}")
 
