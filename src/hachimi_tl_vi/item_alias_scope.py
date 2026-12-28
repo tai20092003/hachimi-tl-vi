@@ -41,6 +41,13 @@ _VERIFIED_ITEM_ALIAS_SPANS = {
     ('143', '17'): ('1328f47ef30f3089a90d9c1ed04ff759e3b0408a85891bfef4e3bd89608856fb', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
     ('143', '18'): ('db7afb64a52c9dbcb779af8041c080cfc2265323d0c058c44c6ff5ca87245c1d', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
     ('143', '22'): ('3904790e8a2ab159f80e8d57e97323ab101b756899ac193c5cdd45854aae780c', '能够与粉丝再会，获得力量', ('stat.power', 'common.stat.power')),
+    # Biko's sunset promise describes 力をもらえる after reuniting, not the Power stat.
+    # Exact JP conditions: noccu/umamusu-translate@508193a1d62340dac7ef70e8c774312e6b59d7fc
+    # translations/mdb/conditions-desc.json. Game reward includes Speed and Power.
+    ('143', '27'): ('47c22e6cb4c63e5208a69759c73f35fdea63e4dbb0a9429abfd09cc052de3385', '获得力量', ('stat.power', 'common.stat.power')),
+    ('143', '28'): ('4c06bebc99b20479725fc82fd1cbebf962a7ffcc4022eea754053a1095f2d23a', '获得力量', ('stat.power', 'common.stat.power')),
+    ('143', '29'): ('fd47fca4546a6e45946bd7f2c5da38846feb83b6f7d3d12525180d3531f852c5', '获得力量', ('stat.power', 'common.stat.power')),
+    ('143', '30'): ('ccea8e6d2cee80b14bce291e659975a0f5eee547cc27cc8e02ee897b75ce18db', '获得力量', ('stat.power', 'common.stat.power')),
     ('48', '200521'): ('9e83b2c14bf734b3d865660158ad02f24ffdf17c990d41d15638a64762aa3494', '领跑过头', ('style.nige', 'common.style.front_runner')),
     ('48', '200981'): ('85abe706d6164ffe9b2db52528225795e25f55a363d27c7c0e620bfef2d6279e', '大幅度领跑', ('style.nige', 'common.style.front_runner')),
     ('48', '200982'): ('217a3adea08e68ae3d0a8f36575609ce5016543d71508d64a26f2a01bce5f4d0', '大幅度领跑', ('style.nige', 'common.style.front_runner')),
