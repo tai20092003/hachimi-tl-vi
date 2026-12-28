@@ -161,6 +161,22 @@ class TranslationQualityGuard:
                 matches.append({"term": term, "aliases": matched})
         return matches
 
+    def _without_quoted_skill_titles(self, source: str, target: str) -> str:
+        """Hide a locked Skill title from forbidden-word checks only where it is quoted.
+
+        A stat word banned as a label ("Thể lực" for Stamina) can be part of a
+        reviewed title. Only the exact 「title」 whose source title is quoted in
+        this source is hidden; every other occurrence is still checked.
+        """
+        for term in self.term_registry.get("terms", []):
+            if not isinstance(term, dict) or not term.get("locked") or term.get("category") != "skill_name":
+                continue
+            title = str(term.get("target_vi", "")).strip()
+            quoted = f"「{title}」"
+            if title and quoted in target and any(f"「{alias}」" in source for alias in _strings(term.get("zh_cn"))):
+                target = target.replace(quoted, "「」")
+        return target
+
     def _exact_skill_target(self, source: str) -> str | None:
         stripped = source.strip()
         for item in self.skill_style.get("canonical_examples", []):
@@ -221,6 +237,7 @@ class TranslationQualityGuard:
             errors.append("numeric_token_mismatch")
 
         community_matches = self._community_matches(source, key, source_path, json_path)
+        forbidden_view = self._without_quoted_skill_titles(source, target)
         community_aliases = {
             alias
             for match in community_matches
@@ -231,7 +248,7 @@ class TranslationQualityGuard:
             accepted = list(dict.fromkeys(_strings(term.get("accepted")) + _strings(term.get("compact"))))
             forbidden = _strings(term.get("forbidden"))
             term_id = str(term.get("id", "unknown"))
-            if forbidden and _contains_any(target, forbidden):
+            if forbidden and _contains_any(forbidden_view, forbidden):
                 errors.append(f"community_forbidden:{term_id}")
             if bool(term.get("require_accepted", True)) and accepted and not _contains_any(target, accepted):
                 errors.append(f"community_required:{term_id}")

@@ -166,11 +166,642 @@ _VERIFIED_CHARACTER_SYSTEM_ALIAS_SPANS = {
                       '丑毛衣比赛', ('race.generic',)),
 }
 
+# Independently double-read prose occurrences in the last open entries of the current wave.
+# Key: (source file, *json path). One record may hold several exact spans, each with its own
+# rule ids; every span must occur exactly once in the fingerprinted source.
+_VERIFIED_PROSE_ALIAS_SPANS = {
+    ("character_system_text_dict.json", "1044", "10000"): (
+        "468a1df3837ae96753ae80da60fc1c600c7fc6f26b829612cd5b263602ef6fc6",
+        (("真是莫名其妙", ("character.identity.1096", "character.no_reason",)),),
+    ),
+    ("character_system_text_dict.json", "1045", "91216"): (
+        "fac8ffdd6c62fe010f4fecf5e03f917c72a63a36c25d06d9823d2f8c03ced8f1",
+        (("差し足", ("common.style.late_surger",)),),
+    ),
+    ("character_system_text_dict.json", "1045", "91224"): (
+        "801d31f0c6195439f2ed3e95891878ebe1e6c3e37f5daf3dc8b99151a29d8411",
+        (("日差し", ("common.style.late_surger",)),),
+    ),
+    ("character_system_text_dict.json", "1048", "40004"): (
+        "c9c5e969aa83e6c0969f8543bce7e4b101d242c9b1a663232bd04ca7793f6cb8",
+        (("追踪者们", ("reviewed.skill_name.40cce25e1bad",)),),
+    ),
+    ("character_system_text_dict.json", "1054", "92005"): (
+        "cc21a598f27ef2c674a230ab97e535baae6c67a3f9cda72d18373418b4919fb8",
+        (("悪を差し", ("common.style.late_surger",)),),
+    ),
+    ("character_system_text_dict.json", "1056", "140004"): (
+        "06da5fbab402fa534c97a1420e9e22a5d8b0450ba5555c38a465d2be32e5c07b",
+        (("这是吉兆", ("character.identity.1083", "character.symboli_kris_s",)),),
+    ),
+    ("character_system_text_dict.json", "1056", "140007"): (
+        "06da5fbab402fa534c97a1420e9e22a5d8b0450ba5555c38a465d2be32e5c07b",
+        (("这是吉兆", ("character.identity.1083", "character.symboli_kris_s",)),),
+    ),
+    ("character_system_text_dict.json", "1058", "91016"): (
+        "aa343a7fdabf783cfca3101a53d1210e68e588a0b506c6276d6822b2a6591bfa",
+        (("宝石商人", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1065", "91001"): (
+        "0ba95814fc835c76c5095f79b8a68c27fb4041c577c9651ce46dfd3ca65ea2f4",
+        (("红宝石", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1067", "81000"): (
+        "61fcc19807cd4c57ad6980fbedcc7544d75efda3e55b7c7ae4a92050e2c03445",
+        (("とても硬い宝石", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1067", "92005"): (
+        "b563f7b4c3a0fe3b6af6f0894907907523f7bff0a637a670af717649730d7c3d",
+        (("喜欢的宝石", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1068", "91023"): (
+        "b3a91fc38981feb9ffe98cf65d1674e79627da00d1242e99d7db6839e386c7a9",
+        (("明天的吉兆", ("character.identity.1083", "character.symboli_kris_s",)),),
+    ),
+    ("character_system_text_dict.json", "1069", "10003"): (
+        "b6b490db27ff311c043c913df902485aec1d0f856253b0d719d31fd1eeabc632",
+        (("梦见了吉兆", ("character.identity.1083", "character.symboli_kris_s",)), ("做梦三吉兆", ("character.identity.1083", "character.symboli_kris_s",)),),
+    ),
+    ("character_system_text_dict.json", "1074", "90011"): (
+        "abb02a14805b8f321b88883a47023ec3f7917cebfc253fcd5cfc49519a805caa",
+        (("直して差し上げます", ("common.style.late_surger",)),),
+    ),
+    ("character_system_text_dict.json", "1074", "91025"): (
+        "91cfb844f98354b710a9f5db84c4eccfd1745e1e601cbd0b56c876d58b0aa452",
+        (("日差し", ("common.style.late_surger",)),),
+    ),
+    ("character_system_text_dict.json", "1078", "91019"): (
+        "6d3944dbeacc90594032ec2a715d18a188dfe2d85344242e4db32e73103bf22c",
+        (("红宝石同学", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1082", "10004"): (
+        "5e102a524381ddda15827b55481bb09f89e8a54c7405fecd2276f89f62beb75d",
+        (("宝石だって", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1084", "90004"): (
+        "f70c72d91e50a586b101c85164eceb4e3b039587deef352d7842cfdad0e30b30",
+        (("追赶上月亮", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("character_system_text_dict.json", "1085", "70015"): (
+        "80058c4a3628584ae635f0196a49bbd428e91df75f5dc5beb797d0b9a3ae364f",
+        (("红宝石加以点缀", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1085", "71015"): (
+        "80058c4a3628584ae635f0196a49bbd428e91df75f5dc5beb797d0b9a3ae364f",
+        (("红宝石加以点缀", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1085", "90017"): (
+        "ba70ff4c8b2ec4f0fdf965300dc5a4379d309222f8b9d585f1d6ed86d6166c1e",
+        (("红宝石", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1086", "91002"): (
+        "603441555b7993cc48cf748d1dc01f076596aa33af397f5cb2d4bed0d0492324",
+        (("眼差し", ("common.style.late_surger",)),),
+    ),
+    ("character_system_text_dict.json", "1087", "91003"): (
+        "ff490e582ca1d3d6e6cd048e310b9d46b80f13b64ed675fecf95ea9c51293b66",
+        (("被某人追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("character_system_text_dict.json", "1094", "90003"): (
+        "f2f4cdef647dfe0a67bcb482b5eb807f1207aedf5a446b77f89e6aa6ee140454",
+        (("センコーからの逃げ方", ("common.style.front_runner",)),),
+    ),
+    ("character_system_text_dict.json", "1105", "400003"): (
+        "7d99a9951cdb269996cb06223a508d866ac715054f3b90d90eea0594475a67d1",
+        (("差し入れ", ("common.style.late_surger",)),),
+    ),
+    ("character_system_text_dict.json", "1107", "10009"): (
+        "34520bec762e3e270bfd68f0ce95281cd911b044417766d1df071d922d04b775",
+        (("色とりどりの宝石", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1107", "91009"): (
+        "7310332f6688891c98cce97047d8b70c9b47c37b15de2a27ea0428f36c89341a",
+        (("眠気もヒュンと逃げていく", ("common.style.front_runner",)),),
+    ),
+    ("character_system_text_dict.json", "1116", "140017"): (
+        "8fa61c7a0ed8c6966990f9d7b3ccdbd33c15349ca7af10b79122b7a753ae7a54",
+        (("逃げるのがお上手", ("common.style.front_runner",)),),
+    ),
+    ("character_system_text_dict.json", "1116", "90007"): (
+        "d49c0684d44a63f28bdb915281788ec6d26fda1f07d07486ddec755dcc8d0627",
+        (("日差しのもとへ", ("common.style.late_surger",)),),
+    ),
+    ("character_system_text_dict.json", "1135", "91002"): (
+        "18aaa19b5eacf22a92f3709247c356ebaa89cec9c06bbaec3f38a05dfed739ba",
+        (("追赶她", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("character_system_text_dict.json", "1143", "10013"): (
+        "f2169fd1babc136383ca4e98b21e3fb4d846bd5afbcc47d4511d08f43bf3b74b",
+        (("仿宝石的蛋糕", ("currency.jewel",)),),
+    ),
+    ("character_system_text_dict.json", "1143", "91003"): (
+        "5964a51af13f077e4a06dc1b7f55a608987f436dfad3db30ecb5f424dffc6bcd",
+        (("在宝石之中", ("currency.jewel",)),),
+    ),
+    ("hashed_dict.json", "14749468478487129461"): (
+        "fc979342e4e2e8f0d31976adc7fb885c558d290c2f1c297c5c6049b7a2e33ca7",
+        (("坚定信念", ("character.identity.1095",)),),
+    ),
+    ("hashed_dict.json", "15086619626629870060"): (
+        "d332a3ec9662f2658f9e5b0a23958c68def95ff30a46e6fe741d573b3b9cd705",
+        (("赛马娘 芦毛灰姑娘", ("common.world.umamusume", "world.umamusume",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "2014"): (
+        "900a0ec92e3750fd20478c8d68181e2038d1a25988e071b8aca0c9f36d62de86",
+        (("第三冠", ("reviewed.system_label.1e2d530a6eb9",)), ("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3026"): (
+        "7ff3be78e634b06504e5baa8a576df72f0f467e744710b90a0cfb7a6bd0153bd",
+        (("宝石般闪耀", ("currency.jewel",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3056"): (
+        "1b9d5fb3e9cb7689ee52e590fc8bf27b1ee3e8f8e462431c944b98a3daad5825",
+        (("强烈的信念", ("character.identity.1095",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3076"): (
+        "7445401c3d1e8d55b533997e839d8ed8146f87fe5511916d4fa2d343cba37fce",
+        (("那出色的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3078"): (
+        "343103ec28a5e6b5d537f61e8fb79bf68fbae8f5e63ea777093ff0f6e3a59c62",
+        (("天真烂漫的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3091"): (
+        "2586a65a9b525585e9ab845c81a4e2c8148d43af0697fe4751a0cd271b0bc38a",
+        (("最强跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3100"): (
+        "1eda0bcbb29b00897dac15b8a1fe78b1e527f2e71c5e205be59d6ad019306d5a",
+        (("精彩跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3102"): (
+        "fd8308d05ce6d388b26f994f7ab5cd43def23a98717807cfe16a4246c2ed52a8",
+        (("超常跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3103"): (
+        "95cbe10ed5fbeea3ed0d2718a4884ae752a3183463fdd61c0acef9f96a79865f",
+        (("奇迹般的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3104"): (
+        "cafd9b029e207949be1727fb85ff149b454b96c8bf447a5af9f795517821a557",
+        (("速度与力量的最强跑法", ("common.stat.power", "common.style", "stat.power", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3105"): (
+        "f465f8664a1758a815b015685b90bee6c3fb7808f6212d84f725ca51fb9b3b1d",
+        (("气势昂扬的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3107"): (
+        "d5be8a74a0e426ed9bc6283dc3c43d7e0b16759e4a62ff2ace6a688c219be9c3",
+        (("触及灵魂的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3108"): (
+        "3587b59ea2e8349e55f770be5083cab3a446aef250b732435abe15f921ed6089",
+        (("令人印象深刻的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3109"): (
+        "2b7e69b3473dd33f8fb5943654bab0496c7ed7ab2d8f2346643f3c47ae7e6b6f",
+        (("饱含自己信念以及理运的跑法", ("character.identity.1095", "common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3111"): (
+        "e6224242da527d1a9858badb5dc698099ed22a63730486468a0357ce7c62a741",
+        (("坚忍不拔的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3112"): (
+        "37199bb1b0d55de0cd034ea100b5f97846f2ea16f7d4163e9fbc59b5a97ca96e",
+        (("英雄之名的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3115"): (
+        "be551b16a2ab8fd4abe2305c884ad9e956c86435d8050e406015f7ac05c7d110",
+        (("自己的跑法与心意", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3116"): (
+        "4d210a54303aa723b8f35e38d776ceefafd4ab03ee1168065e71d58555baa0d4",
+        (("主角的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3120"): (
+        "48c0c584c6b2b3d87a75304d92adaf9f10b0520a863ea6f7b5ffdcef25359611",
+        (("无人能敌的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3122"): (
+        "e3e16ec6f2b6763620eef2c169da678050d1f55e17c54678ada12367c6f8ff60",
+        (("魅惑跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3136"): (
+        "aa7c0213958e54bb1ed15989f12125b0a0366f9c7f5f9dd362815f5264b2738f",
+        (("爱化作力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3138"): (
+        "3738febd51e29ed4c2f4617a6e3840f6a785c995b68e6126e73e82c5b8f1702d",
+        (("魅惑的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "3140"): (
+        "12a4f666382f05d442078e02b1c89327598289b9a4b55dd0259fe87d20192d02",
+        (("踏实与诚实跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "117"): (
+        "617fc09090eea480c6bd8aa6142d789bbb2aaeb539bd2c6a7290751518aeec6e",
+        (("从后方追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "120"): (
+        "8760ca3a10f8456e3c0906a3849800ec53ed725949e1ad062b1f4ea66537d1ea",
+        (("从后方开始追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "1298"): (
+        "205f2eeb08f29ee71922564f69f3fec191532459db3395b2cc0300d86dd79151",
+        (("正在追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "1331"): (
+        "197cdd6cb8df5c09683b145d83e8624a20a4542c41ca4894f615b9dc8a31aabd",
+        (("激烈的追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "1335"): (
+        "6bf4e8fab59543b94c3cecd1e781d50713e95a259275f274381d45f30e1adbc2",
+        (("朝着领先行进", ("common.style.pace_chaser", "style.senko",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "4127"): (
+        "73ca67739f52297810880c6b6100fb56a08d8faa7f772a40c580d2a6ba93e2d1",
+        (("未曾亮出过底牌", ("reviewed.skill_name.46ce9dcd16db",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "4171"): (
+        "f98996b18311d6dcebe7438e8f5d85c51cdf619790aad049924bc4c7f44c9e8d",
+        (("一气呵成冲上来", ("skill.ikki_kasei",)), ("不同次元的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "4183"): (
+        "9db14647707ccab60f5f3f0b041a86ee627ebe79279a47f2e7640ed4f10cfe73",
+        (("正在追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "5043"): (
+        "75e2bb0037c0421a36e4cc7637140078fa426a5fce40b139d9071bd7a2aff16f",
+        (("拿出了底牌", ("reviewed.skill_name.46ce9dcd16db",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "5056"): (
+        "63063641719887c736224d6eac2869406b5726d380d9139c2783c92a052be8b9",
+        (("赌上了底牌", ("reviewed.skill_name.46ce9dcd16db",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "5066"): (
+        "85460357c148bd78c62a1a22654bc2d61204831a8f0c77bd3bef98352bab6882",
+        (("拿出了底牌", ("reviewed.skill_name.46ce9dcd16db",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "591"): (
+        "bd67eca252f31d4f79fcf5d0ec729e5a863a59ec8f2fa55f5f3eb0f335b9dce0",
+        (("正在追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6026"): (
+        "45b50bddd2f65d83e4d9ff002b28c6e949e91b4db36ae513d05ec34152e94daa",
+        (("从后方开始追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6076"): (
+        "d7cd46830140fb4702ba0203ba00ccfe5ecf1cea4741241af653bc76fad339c0",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6081"): (
+        "cec161832eb0aeeac3b80b0a7093ee0e35eafcab2a3243c88fb260393f44122b",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6083"): (
+        "ca42e62594f0424400549965ed384349ab87ed66ea9fd04aa50890991c36f178",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6143"): (
+        "96edf3854ad4a144d5e7216fa885eb6e74bc0a277a6eff5abafcbf27786bfb93",
+        (("奋力追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6151"): (
+        "bea49fa14f0fe92a099fe6ac5f59d14e5a0061e847bf179834bd35c5bb80b57a",
+        (("拼命追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6298"): (
+        "06d1964f67203d8afe4242f8888e80fbb7f2cf336125096ae6b7d5f655d687fb",
+        (("追赶能力", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6352"): (
+        "205f2eeb08f29ee71922564f69f3fec191532459db3395b2cc0300d86dd79151",
+        (("正在追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "916"): (
+        "e6e86b0b4120455cb2f720a1e1ef2e591e54904bb076dc529780abbf0d6e62bf",
+        (("追赶能力", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "928"): (
+        "b5fba9f367577421d70ec13ff0a1ba4fe9cf1865b8bbf894388b08cb0cd51fe9",
+        (("奋力追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "976"): (
+        "6e68378a3087f25db022fd9ac584502e2747bd4d9e9cdcc6571f3538154315e3",
+        (("激烈的追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("text_data_dict.json", "181", "400010317"): (
+        "86040b85f0dc9cc0d5d2061957c9734fb6e0a7cc00bada0e8ebbaad35a1b7bf8",
+        (("照亮大家的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "181", "501002520"): (
+        "189c8f3199d80c3902949ce5e432254dd463b2c7d79a49a0fddcb1aadbde109a",
+        (("在背后追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("text_data_dict.json", "181", "501003516"): (
+        "b04eef3535d4ce188651985f33f116a38016dee4b65dd84ba3115f183d97f7fd",
+        (("力量的秘密", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "181", "501009307"): (
+        "2d8bacb38c004ae67b9bade10daa12fa57b938f1d2236fd8afcbf2c02f9a0713",
+        (("最初的宝石", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "181", "501009409"): (
+        "2d8bacb38c004ae67b9bade10daa12fa57b938f1d2236fd8afcbf2c02f9a0713",
+        (("最初的宝石", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "181", "501015515"): (
+        "551465675961a6ff9d53c10442d8d1de7427c042f505792ebf1c6178f12d3ec9",
+        (("意志的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "181", "501032513"): (
+        "d7b94547da524590a881c3a254dad24dc6d46a9e86fa288b3410c7b5b47ef495",
+        (("表现信念之物", ("character.identity.1095",)),),
+    ),
+    ("text_data_dict.json", "181", "501037517"): (
+        "b6a1d8fa4d4d8d063bc82859e953d0c8fbe6d41cb21c1b7bd1834bde6a9d110a",
+        (("黑色宝石", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "181", "501085702"): (
+        "fe7a1f401f395e22f925ac993ae2005f3e766297467d885b44d69c9e88e61cda",
+        (("红宝石", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "181", "501085703"): (
+        "604f2537c27fc660f40e8ddd214972960a70ea7cf4f5bff7f5a6a01d6be4c18d",
+        (("红宝石", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "181", "501085704"): (
+        "9c48eaa52d35b31f8e019c6e89d3f29ec18c4908b77ac99b7b6bdcca7e5fe2e8",
+        (("红宝石", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "181", "501110117"): (
+        "1c0270531680ea28ea041c55120b5110d1972942fcc4b5c01880c0e4bd020060",
+        (("展现你的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "181", "501118116"): (
+        "16670240f394852363e5e618412b2df265a58f651ec98dd6d9fb393b3dfba6fa",
+        (("“现在”的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "181", "501118304"): (
+        "6a68bca8b28f89f058b26b07d08e3c2f23d2a0dc8952e94f8c84e6bb168d824c",
+        (("因孤高而获得的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "181", "501121310"): (
+        "7562f534162db709bccb3068d257b4fc486ebb3692dc83b6cc3bab10bbdeb323",
+        (("信念に屈して", ("character.identity.1095",)),),
+    ),
+    ("text_data_dict.json", "204", "1308"): (
+        "5e18e29c2964d6c5f79d54d9fdb871c3fb0d3890c8e30b57efa71c67ec73d07d",
+        (("どんな追い込みを", ("common.style.end_closer",)),),
+    ),
+    ("text_data_dict.json", "204", "1311"): (
+        "5e18e29c2964d6c5f79d54d9fdb871c3fb0d3890c8e30b57efa71c67ec73d07d",
+        (("どんな追い込みを", ("common.style.end_closer",)),),
+    ),
+    ("text_data_dict.json", "204", "1314"): (
+        "5e18e29c2964d6c5f79d54d9fdb871c3fb0d3890c8e30b57efa71c67ec73d07d",
+        (("どんな追い込みを", ("common.style.end_closer",)),),
+    ),
+    ("text_data_dict.json", "231", "1579"): (
+        "0ba384e7ce5364cf74b543b16a9d949d46a5fa1da68d2f24e65e7f6733489ea1",
+        (("圣女的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "1579"): (
+        "7c3860ce0c6f9910a12fa07e43037b360b971385ff7dbd38f33dbbe426e688d7",
+        (("带来神圣光芒的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "759"): (
+        "626f145d18b82919f9c6e858902cb46491bc558b82ed2b010935a957896ddbf8",
+        (("储蓄力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "797"): (
+        "7be33cfa97a922e3bc448105a6a87273e8d9374a708e96a50cb0a4a5e3459b75",
+        (("力量加持", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "260", "1072"): (
+        "112baa6ee57ecaa3b067eb856cb6f232e207edba1888d98c1b4d1a4d2edfb706",
+        (("先行一礼", ("common.style.pace_chaser", "style.senko",)),),
+    ),
+    ("text_data_dict.json", "29", "411801"): (
+        "248dbe80b1b420166d10640825b394bb5f11794ea8ed9e38097609eda71b6b7e",
+        (("北九州短距离锦标", ("common.distance.sprint", "distance.sprint",)),),
+    ),
+    ("text_data_dict.json", "290", "11070203"): (
+        "36ce91df234a95d5d774cc254ef40a82bfedad7e1db4f4cd47841373306f830c",
+        (("大领放", ("common.style.front_runner",)),),
+    ),
+    ("text_data_dict.json", "290", "11160108"): (
+        "da7fba8de2a5cdc010943772b3a3a3f286bfbadda17c852964b1110782fe7117",
+        (("“力量”的跑法", ("common.stat.power", "common.style", "stat.power", "style.generic",)),),
+    ),
+    ("text_data_dict.json", "3", "22"): (
+        "37990cd6c9f6bffce23c6620f0490f8e427212ce6193e47677bdbd3d48fe4959",
+        (("预测印章", ("reviewed.system_label.6ccd7ac70ee8",)), ("印章按照", ("reviewed.system_label.6ccd7ac70ee8",)),),
+    ),
+    ("text_data_dict.json", "3", "41"): (
+        "691f68643cf126cb8dffb47f216a14872d01dc084bf3a8fe9fa667473eb11616",
+        (("三个印章", ("reviewed.system_label.6ccd7ac70ee8",)),),
+    ),
+    ("text_data_dict.json", "315", "1400031"): (
+        "15b52d87a0219e0caa202fdadecc4a254ee820feaa421c2e4eca7f2f14a0d064",
+        (("长距离移动", ("common.distance.long", "distance.long",)),),
+    ),
+    ("text_data_dict.json", "339", "53"): (
+        "eedb7b69b2982e4ede4b98f58954ecb6e7fbb850a0cc1bd34769a585ad280a3e",
+        (("体力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "464", "173"): (
+        "924cbeab5e193720bcd0e3c86156947af2eeb3f5b00c9a28c49e371b4b53264b",
+        (("全马力全开的干劲", ("common.state.mood", "state.mood", "state.motivation",)),),
+    ),
+    ("text_data_dict.json", "59", "8277"): (
+        "16f4c557ed283c72184ac5f2477eebeca3486a41db8282b672c17d8569efd372",
+        (("长距离跑者", ("common.distance.long", "distance.long",)),),
+    ),
+    ("text_data_dict.json", "59", "9100"): (
+        "80f90705f6099e4bd89700e4825aecca213070ad2b47409c2c49ffa7bffd9acf",
+        (("宝石之眼", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "59", "9137"): (
+        "cd47f289d8e737c674f5f235e6a313449307f0c9547a2a0937714fa6684f25ac",
+        (("黄金红宝石", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "59", "9180"): (
+        "c2ba3018d3fa61f77847dfd6bd837d9aac7a503bc0974a8e30da38b424f37e24",
+        (("荣誉先驱", ("reviewed.skill_name.a280593f3925",)),),
+    ),
+    ("text_data_dict.json", "69", "8004"): (
+        "77b28a9f520b9397c2952ca96efcb3146e2de90dab625fd0ee43ae52f4f4f2dc",
+        (("终盘追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("text_data_dict.json", "75", "30286"): (
+        "9adba16eda945f18a1399598f7a6e756d9bdb319e50c35920293a8d3019d41df",
+        (("吉兆招福", ("character.identity.1083", "character.symboli_kris_s",)),),
+    ),
+    ("text_data_dict.json", "76", "30236"): (
+        "0b8668b704405c4c3268c2b3c1ee54e87c68e4df5625a61c4e386ebfd849e670",
+        (("飞翔的强击", ("character.identity.1091", "character.vivlos",)),),
+    ),
+    ("text_data_dict.json", "88", "20046"): (
+        "6ec8f1bdb5ebe9ff0a5ba66e76a57c41fe24c2474c343037f67d65a72951d666",
+        (("掉落在草地上", ("surface.turf",)),),
+    ),
+    ("text_data_dict.json", "88", "20078"): (
+        "679ecbd90907462e66c0f3efeeb63c877413f8962d1cff99b1358673ed4d5c11",
+        (("スピリチュアルパワー", ("common.stat.power",)), ("逃げないよう", ("common.style.front_runner",)),),
+    ),
+    ("text_data_dict.json", "88", "20087"): (
+        "ebfef732425aa984774ddad82e975497996e193aebe628dee118007e44a22f14",
+        (("给人力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "20089"): (
+        "46f0c4cfc4930a7063c3b0b1dadf18c9b32d4caceb9c2832fc44bef33763f8b4",
+        (("你们的力量", ("common.stat.power", "stat.power",)), ("力量被夺走", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "20091"): (
+        "d64fc561024b62c2c518f175cd38dda1acbd8cd08a7a671b22023bba01502b3b",
+        (("奔跑的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30008"): (
+        "fc7d9e89e36aa5bf4942441e2625048e3ca9fd39b470deb67562b3844f00aba2",
+        (("发起追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("text_data_dict.json", "88", "30012"): (
+        "57060a725d66ab9d0f18a6b04423c2cbe148cbba8f44e65fe4b8f2fc385f5dbf",
+        (("热意追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("text_data_dict.json", "88", "30027"): (
+        "063f4ecc23e259d702bf920fda5f8bc5e17ff51938e10ae59b1f780bc400992e",
+        (("充满力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30032"): (
+        "28aabb7eda604b88f91e958e54b14dd80e9be3d36e94eb3f5a82405ebfd9d580",
+        (("将力量凝聚", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30039"): (
+        "1fdebf20326aa6749a7fb157de704c52022b8e4981f48702a361bbd12648a893",
+        (("自己的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30065"): (
+        "437b17c34ca2a4ed4e54f39d3d7cdcb539c65a7ae2a9c88dd259345634eec51d",
+        (("你的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30084"): (
+        "e6bd76b87f0b16cbf3f72ecbdfb5bb2d41472effbb651c5d87533a9a10329740",
+        (("先行动", ("common.style.pace_chaser", "style.senko",)),),
+    ),
+    ("text_data_dict.json", "88", "30085"): (
+        "2e08ab0e98c6406e943cb0076834ca086271950eca69f3dae91bc1d37b07bc57",
+        (("充满力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30096"): (
+        "aea6fe096407632e50de09834affbce0615191bcae941dcc5f5a8eb706007472",
+        (("转化为力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30102"): (
+        "35a177d4d5a83b48114e27fa79be0f4c23470f610a9ada95d1646cfaf46cd389",
+        (("比赛开始", ("race.generic",)), ("比赛规则", ("race.generic",)),),
+    ),
+    ("text_data_dict.json", "88", "30109"): (
+        "978bbae95155d4da93f4b0b194605e52747a55336d05e2d6a706d82757950002",
+        (("崇拜对象的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30121"): (
+        "2ecd69dab03602cf75bdaa5d06685d5214e86514b9fa324b0bc235e2901f5058",
+        (("保存的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30139"): (
+        "74d096aa0bd5e136e0b11cf843f29c2e0f5d5777155df5d2b29846ba3b30a416",
+        (("小跑追赶着", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("text_data_dict.json", "88", "30143"): (
+        "105a8e4727734b5fb25f44fdbc3c12c20a47a08cf6b516fb56a1473fb816ff53",
+        (("自己的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30154"): (
+        "0f2a9e7ac47e2867862b7c700ed44d26a65db73fca16c63232cea53308f91027",
+        (("像宝石一样", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "88", "30160"): (
+        "9e457c3e24e910f74dc742e3118d23336cb3178a65d1ba998e90fa37bda7f8d4",
+        (("当代赛马娘的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30176"): (
+        "e0b9b6e230cebdb9249fd958d529d1c5d4e77377c72b620a00fcdf26a64ee0d3",
+        (("差し上げたい", ("common.style.late_surger",)),),
+    ),
+    ("text_data_dict.json", "88", "30177"): (
+        "b89da89c63c649ee9240817bf106bcc3b74eca9e03c775edb0b96a5a2a0c6a9c",
+        (("勝負根性", ("common.stat.guts",)),),
+    ),
+    ("text_data_dict.json", "88", "30179"): (
+        "d84469ff6f1940fd6b42b65e4db72431167008fe372102a515e0eca200dd4d0d",
+        (("日差し", ("common.style.late_surger",)),),
+    ),
+    ("text_data_dict.json", "88", "30188"): (
+        "21472b3a7cff29cbeca33ff42a98d3481ea6a36a649d3a5a66f2c92d1cf6a47e",
+        (("私のやる気", ("common.state.mood",)), ("パワーを与える", ("common.stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30199"): (
+        "e76383ec6eba19205e57b10d7b601db660b15d39bd6b7533ebea3b7710da0db7",
+        (("差し入れ", ("common.style.late_surger",)),),
+    ),
+    ("text_data_dict.json", "88", "30223"): (
+        "433472474e0c459ba3c56f9d194426854f34cc8df74ea8e3b4d3be37377abfe8",
+        (("差し出した", ("common.style.late_surger",)),),
+    ),
+    ("text_data_dict.json", "88", "30291"): (
+        "ce0f0c57c4340972bdfc4408e79f479ad841373a7c413bf26e9bbfa29d2da430",
+        (("斑斓的宝石", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "88", "30302"): (
+        "b9d772d0d0a49c6c06ef62837365f9a985ce65510253748d00617b6dbcb486ac",
+        (("宝石一样的马娘", ("currency.jewel",)), ("拿起宝石", ("currency.jewel",)),),
+    ),
+    ("text_data_dict.json", "88", "30304"): (
+        "5b1890f36723d29f8c8ff690e1317adb7729f764fdea341e673f5b0103908c48",
+        (("被她追赶", ("common.style.end_closer", "style.oikomi",)), ("去追赶她", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("text_data_dict.json", "88", "30311"): (
+        "2b2dfd36370994a1e67bae7ab51aed93b74f6c88bbb45a622c9b32a5964c06e8",
+        (("自身的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30313"): (
+        "7c83183cd85f39bb8a688e16f5a0f11b089a56612905e97a84ea098e255299b8",
+        (("亮出底牌", ("reviewed.skill_name.46ce9dcd16db",)),),
+    ),
+    ("text_data_dict.json", "9", "1131"): (
+        "4aaebb5a3569fdfcd85336f38ba345582b65a5b478d42fac0e7925eaa71dc5e2",
+        (("10英里", ("common.distance.mile", "distance.mile",)),),
+    ),
+    ("text_data_dict.json", "92", "41040007"): (
+        "4cc4d7e98990117851118c570a3e15a7ef08c8563aecf8dc75d6a1ab715281d5",
+        (("我的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "92", "41053003"): (
+        "3156dfb40d9844950988ddaefa0d73432c8da0bd524c4edd395fbfd1376553a1",
+        (("梦想的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "92", "41067004"): (
+        "f535bdf20452464a7998689428f849fe2b20f3aaa235dfb01f51f8911add3e9f",
+        (("与宝石的差距", ("currency.jewel",)),),
+    ),
+}
+
+
 def verified_item_alias_spans(
     source: str, term_id: str, *,
     source_path: str | None = None, json_path: list[Any] | None = None,
 ) -> tuple[str, ...]:
     path = tuple(map(str, json_path or []))
+    prose = _VERIFIED_PROSE_ALIAS_SPANS.get((str(source_path), *path))
+    if prose is not None and hashlib.sha256(source.encode("utf-8")).hexdigest() == prose[0]:
+        spans = tuple(
+            span for span, rule_ids in prose[1]
+            if term_id in rule_ids and source.count(span) == 1
+        )
+        if spans:
+            return spans
     if len(path) != 2:
         return ()
     if source_path == "text_data_dict.json":
