@@ -14,6 +14,7 @@ from hachimi_tl_vi.numeric_unit_identity import (
     is_verified_unit_scope,
     numeric_token_counts,
     verified_unit_equivalence,
+    verified_mission_threshold_value,
 )
 
 try:
@@ -114,7 +115,21 @@ def item_scoped_policy_hash(repo_root: Path) -> str:
             [term for term in terms if isinstance(term, dict)],
             key=lambda term: str(term.get("id", "")),
         )
-    encoded = json.dumps(semantic, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    # Exact code-based guard registrations change only item policy, not the
+    # global context. Native carry compares each item's effective context;
+    # unaffected items retain their original decision hashes.
+    scope_files = (
+        "src/hachimi_tl_vi/item_alias_scope.py",
+        "src/hachimi_tl_vi/numeric_unit_identity.py",
+        "src/hachimi_tl_vi/verified_mission66_values.py",
+        "src/hachimi_tl_vi/verified_mission67_values.py",
+    )
+    scope_hashes = {
+        rel: hashlib.sha256((repo_root / rel).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+        for rel in scope_files if (repo_root / rel).is_file()
+    }
+    payload = {"terms": semantic, "exact_guard_scope_files": scope_hashes} if scope_hashes else semantic
+    encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return hashlib.sha256(encoded).hexdigest()
 
 
@@ -282,6 +297,16 @@ def item_scoped_context_hash(
             if not _matched_aliases(source, aliases, term, source_path, json_path):
                 continue
             matched.append({"layer": layer, "term": item_term_policy_view(term, source_path)})
+    # The newly exact single-amount scopes are not terminology rows. Bind
+    # their semantic magnitude to the item's own hash, so only matching
+    # sources reopen. Pre-existing category 190/67 policies remain unchanged.
+    path = tuple(map(str, json_path or []))
+    if (source_path == "hashed_dict.json" and len(path) == 1) or (
+        source_path == "text_data_dict.json" and len(path) == 2 and path[0] == "66"
+    ):
+        amount = verified_mission_threshold_value(source, source_path=source_path, json_path=json_path)
+        if amount is not None:
+            matched.append({"layer": "exact_numeric_unit", "term": {"id": "verified_single_amount", "value": amount}})
     for finding in canonical_findings or []:
         matched.append({"layer": "canonical_finding", "term": finding_semantic_view(finding)})
     if not matched:

@@ -8,6 +8,7 @@ from decimal import Decimal
 from typing import Any
 
 from .verified_mission67_values import CATEGORY67_SINGLE_AMOUNT
+from .verified_mission66_values import CATEGORY66_SINGLE_AMOUNT
 
 # Share the original native extractor verbatim. Unicode \w incorrectly
 # hides numbers adjacent to Han characters, e.g. 最多60个.
@@ -72,13 +73,54 @@ _MISSION_AMOUNT = re.compile(r"(?<![0-9.,+\-])([0-9]+(?:[.,][0-9]{1,2})?)\s*(ngh
 _MISSION_INTEGER = re.compile(r"(?<![0-9.,+\-])(?:[0-9]{1,3}(?P<sep>[., \u00a0\u202f])[0-9]{3}(?:(?P=sep)[0-9]{3})*|[0-9]+)(?![0-9.,])")
 
 
+# Exact pinned single-amount hashed labels; no general suffix relaxation.
+_VERIFIED_HASHED_SINGLE_AMOUNTS = {
+    '256451356929979286': ('8c91643fe88c12d9d1f020531fdd4c543a3c443dee012fd67d666a5601c9fbd9', 1500000),
+    '2595747813912394814': ('24e776d6d5d74c30a080256f19a09eff2652d2d506de8b1199be17ee750bb2f4', 100000000),
+    '2780187828472423296': ('de77713b66a2b88d9d271d3658987ed50db58781f0f9fd7db9da26529a3d1f36', 200000),
+    '2742481109549752851': ('2441a10efdbfe3e4230de25bbfc52d2ca6d55e6362df126f1829a60c83186557', 100000000),
+    '2902552492985171363': ('e381c63c176ed3bbb846726ebc767c869a3ff0b4ada8fea8dc5aebd0367ae4fa', 100000000),
+    '2903592187826416574': ('4787a188b5e5110d158ca4c60bf3d56dc40388d019678fcd12ca6bd9a3a32566', 100000000),
+    '2908096568180181323': ('a2107d3077089be6229377092c69861e065b3bb2673bdb6fd974924dced0b50c', 100000000),
+    '2909021343478351371': ('1f58f78284f57766004802d164a97d4cada2b64d54a6dd928dcf524ad5ed9221', 10000000),
+    '2919983239326686522': ('e1e62c8819b5face3769ea702f3c3345b5bf6c82b72b0ba549c9082bb5890ef7', 10000000),
+    '2930494645931945487': ('f2f568b3a60f6d6c888813eb13548970a8e3bd7ef1ccfbd068ab0d84a56b5b12', 50000000),
+    '1007360296055097805': ('94b9f2a786801584eca1b51d116617400f6b2e9c9b0d7c6291583440cbf88bcd', 100000000),
+    '10147395717604535348': ('3dcb5bcc953e59ac3fe43b9695941094d6f6f0dd6f84979806ad2a0b1bae1393', 50000000),
+    '10246648874759623066': ('7daf0cf85262e6250b07f14943942a1bedd7d2816b4005d42638d4084022410d', 50000000),
+    '10260917040162861599': ('666d8406aa5e29c7e3b0eb88587b87d0fc7116da241286bb893ccb15207397e3', 50000000),
+    '10263120123450549353': ('ee8c0600fc46805c14da65d479e8ed7d4c0774408607106de3dd8f82d48fb26e', 320000),
+    '10448851729012192223': ('ddb616112e2bfc60ca5e975ade9446e59cfe3b57d6dffd14f9e56eaecbb0249d', 10000000),
+    '10494210037989848232': ('e8c9f1b1b6a4aa339ee58a4c50ccbea6a549f8d1a157f874fd7af394c208503c', 100000000),
+    '10535928298571316864': ('409bb1da7907603b8948b207dfb164cda039437d6b3b382e09614dd1064c4938', 10000000),
+    '10633589886562749347': ('79eb9c4ac1a62d24e4b9199dc65d1243caa31a20cb60f5b45eb0188f7d9f6c06', 50000000),
+    '10740300759233963806': ('caa8ffb5edf3d0b94288159974768574f51d4012f1a3044ea3721040a1937e1f', 500000),
+    '1078967113362713656': ('9bfbcc9e3ddd381806d8deecb523ffe18f77a3b2e2fff5ed8021610fc66c8802', 50000000),
+    '10894258285608239603': ('c986de88a8785da5c437a41de5f7ba3c9e04a92915104c68d10e03f4201da577', 10000000),
+    '10919074365904386229': ('0bb6dd50487cff2bf9d7f402f82c8fa4eda9d061b77f1d2da5e2caee0ace3d22', 10000000),
+    '11041603184394866742': ('7d296dce78040b69263561028eb536fdbf3dc4e844e4667b9e45c1be3d25dbb5', 150000),
+    '11067224485487117353': ('6fd7e998d71d138cfe5553ab830bffa628becaa4dd960396249ef749cb5a343e', 100000000),
+    '11104007059929227644': ('92a88197145350139508d2ddf1e6add7f59373d95cee260b9645c5a15f33297d', 10000000),
+    '11643874785480067844': ('7af967a494c33f94d648690c1d6628e0e0abca5496dbe5024c482d93cfb20cb8', 10000000),
+    '11730562119978200974': ('1bb026e5bb708adb46adccb4055c72423c7c55f11fa858892510f57727fdf8a9', 50000000),
+}
+
 def verified_mission_threshold_value(
     source: str, *, source_path: str | None = None, json_path: list[Any] | None = None,
 ) -> int | None:
     path=tuple(map(str,json_path or []))
+    if source_path=="hashed_dict.json" and len(path)==1:
+        record=_VERIFIED_HASHED_SINGLE_AMOUNTS.get(path[0])
+        if record is not None and hashlib.sha256(source.encode("utf-8")).hexdigest()==record[0]:
+            return record[1]
+        return None
     if source_path!="text_data_dict.json" or len(path)!=2:return None
     if path[0]=="190":
         return _MISSION_VALUES.get(source)
+    if path[0]=="66":
+        record=CATEGORY66_SINGLE_AMOUNT.get(path[1])
+        if record is not None and hashlib.sha256(source.encode("utf-8")).hexdigest()==record[0]:
+            return record[1]
     if path[0]=="67":
         record=CATEGORY67_SINGLE_AMOUNT.get(path[1])
         if record is not None and hashlib.sha256(source.encode("utf-8")).hexdigest()==record[0]:

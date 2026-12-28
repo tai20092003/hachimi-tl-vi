@@ -53,6 +53,10 @@ on:
       - "scripts/merge_parallel_results.py"
       - "scripts/aggregate_parallel_results.py"
       - "src/hachimi_tl_vi/translation_guard.py"
+      - "src/hachimi_tl_vi/item_alias_scope.py"
+      - "src/hachimi_tl_vi/numeric_unit_identity.py"
+      - "src/hachimi_tl_vi/verified_mission66_values.py"
+      - "src/hachimi_tl_vi/verified_mission67_values.py"
       - "src/hachimi_tl_vi/context_categories.py"
       - "src/hachimi_tl_vi/term_alias_mask.py"
       - "tests/test_translation_review.py"
@@ -279,6 +283,10 @@ jobs:
                 ':(glob)scripts/harden_*_finding.py' \
                 scripts/translation_review_common.py \
                 src/hachimi_tl_vi/term_alias_mask.py \
+                src/hachimi_tl_vi/item_alias_scope.py \
+                src/hachimi_tl_vi/numeric_unit_identity.py \
+                src/hachimi_tl_vi/verified_mission66_values.py \
+                src/hachimi_tl_vi/verified_mission67_values.py \
                 scripts/build_translation_review_plan.py \
                 scripts/review_alias_prefilter.py \
                 scripts/refresh_translation_review_batch_findings.py \
