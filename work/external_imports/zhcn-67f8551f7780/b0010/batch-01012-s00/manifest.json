@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01012-s00",
+  "snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0010/batch-01012-s00.json",
+    "git_blob": "4a986d5a0bdfc67c23050594844a1e002d10f9e1"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0010/batch-01012-s00.json",
+    "git_blob": "77cc5d0f4c0cfde5ed8add534ed6cca95b1d05ac"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01012.json",
+    "git_blob": "b9d48af1ff76d5eccfd1318d02153a5076409b49"
+  },
+  "policy_snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "glossary_tree": "ea67d3dfa9d02cdc0c9a4a2c526224bb228a8976",
+  "guard_source_tree": "fd3661f2f0a28a9dc6682280aa9f41c05e8affa1",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "dc103ee6ddcdbb1dda6ab4caf75ae2c9b72406f8b18e0704ba46316605a39fd3",
+  "reviewer_id": "sol-translate-cheap-independent-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:4d0b05ce1f7317015f33e69d",
+      "entry_index": 0,
+      "source_fingerprint": "b1c576fdab332b12c192ab41e55a749739876db2386e18653150bd01f90523fd",
+      "original_target_sha256": "1b0378b629cd9dbe42cc6f8744c5f0ff177d08364f401549b90b5ea4c96fbf5b",
+      "candidate_target_sha256": "788f3fbb540de876b5c210037d7cb1a83b4138f79c3f1d4c4024d18db55458ef",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Both the number of Career runs and the requirement to reach every goal in each run are explicit."
+    },
+    {
+      "uid": "zhcn:2fa6e6ca3009fef27c466f13",
+      "entry_index": 1,
+      "source_fingerprint": "5968eff1995e8aad04de251ad717dac88bc1a55614658d19925456e6a5284e24",
+      "original_target_sha256": "68291b24030eb2033ea73b1176b53819c3c0b1ac606583315a9751190f6e306c",
+      "candidate_target_sha256": "68291b24030eb2033ea73b1176b53819c3c0b1ac606583315a9751190f6e306c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independent source comparison: effect, relative strength, phase/conditions and terminology preserved; no substantive change required."
+    },
+    {
+      "uid": "zhcn:9e27e9c5578fe4cbffa44b92",
+      "entry_index": 2,
+      "source_fingerprint": "b02fb2e09bca91752bd6e7c1cf9f6ecda50844fcd22564cb85d330e0f21bd3ed",
+      "original_target_sha256": "f40babc00d30765394d4a98ce798f8a803905a6fdbf6a426b2e08a874224ba92",
+      "candidate_target_sha256": "f40babc00d30765394d4a98ce798f8a803905a6fdbf6a426b2e08a874224ba92",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independent source comparison: effect, relative strength, phase/conditions and terminology preserved; no substantive change required."
+    },
+    {
+      "uid": "zhcn:02be380ed7d68572bf29aaff",
+      "entry_index": 3,
+      "source_fingerprint": "d501b080635bd3dbd521fba1d44563c6d51e2ffc2ea9497e0f498993d7ec14d3",
+      "original_target_sha256": "3a59dbaee1207b2ab909b4b5ae868e0b1c59f116006b0ec72e225dc0cca884cd",
+      "candidate_target_sha256": "3a59dbaee1207b2ab909b4b5ae868e0b1c59f116006b0ec72e225dc0cca884cd",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independent source comparison: effect, relative strength, phase/conditions and terminology preserved; no substantive change required."
+    },
+    {
+      "uid": "zhcn:7b6ee67c98b465df9c08ac31",
+      "entry_index": 4,
+      "source_fingerprint": "cc04262d7254e8e903e549f72bc023be3f2de2bd9d86260fc19d3f8521f8bb19",
+      "original_target_sha256": "d6cf2f76db08ac457b78c335bb566d9e4cab62739924960033416d87f58b44f2",
+      "candidate_target_sha256": "5e6770fcd44740c9fa8776223b6f7456b25bc9ecc7503e2a9808d16755049d99",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Limited-time missions; clarify the restriction naturally."
+    },
+    {
+      "uid": "zhcn:aa9a049c83614fb5323aea09",
+      "entry_index": 5,
+      "source_fingerprint": "36976820bdc25f51542652b40c011c6d22ecf28b7753ff274b8e6b6d215212e5",
+      "original_target_sha256": "a1d8332cc276e8bcb3d1aee2bc9e79bd0961f476127b8e07a98348bd36417c0e",
+      "candidate_target_sha256": "13e4e5b4a64459cc4c2848dd43b3150014676c2abc0dc248b1e8b85c84e9bc1e",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Remove redundant double mention of mission, retaining campaign and wave number."
+    },
+    {
+      "uid": "zhcn:1b8d3e15c246edfd822257b9",
+      "entry_index": 6,
+      "source_fingerprint": "65f203b7e344de9e4bee79f4df4730b35fdfb0b243d6141c6b91b9780516193d",
+      "original_target_sha256": "910ff8daceeb9b37d08fbaf715e4c39cdf18803f7b8963ff9050d02471c4e61e",
+      "candidate_target_sha256": "f174fcd8a854558a5a21e4259e0e8bb085aca3b8c54d582858c0ec2925744cac",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Distinguish the event count from the Daily Race mode; preserve the exact cumulative amount."
+    },
+    {
+      "uid": "zhcn:5b839b6cbe49dd5f62fbb8a0",
+      "entry_index": 7,
+      "source_fingerprint": "1c2b227e26e22b4191ac76333208783a0ce995f8b71618ae0f428df02aee17ca",
+      "original_target_sha256": "2c83d9bffd94d475f9709453e31ac7266c8b073eea894de14e5299c63968d1cc",
+      "candidate_target_sha256": "dc91b02d417514f91ba25ccb6b227e76e192a957f9843368d6f76047de8f236b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Distinguish the event count from the Daily Race mode; preserve the exact cumulative amount."
+    },
+    {
+      "uid": "zhcn:8718c0ff5530c2b0c524bcb4",
+      "entry_index": 8,
+      "source_fingerprint": "825b7cebc2d4888a4b1059fa7d6c978e57002595ed50c4222d444967d1ac9620",
+      "original_target_sha256": "46f333087997e57f67bdee1a59df1a8e1a5e3845a5d3bcf8b8b7901c715b65bf",
+      "candidate_target_sha256": "6d640b87cd0eb23d15b4402a8f64dab4bc876a3073fbc32365083be23106efea",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Distinguish the event count from the Daily Race mode; preserve the exact cumulative amount."
+    },
+    {
+      "uid": "zhcn:ec3092e53399a11aef69bc83",
+      "entry_index": 9,
+      "source_fingerprint": "0963da09cd512dc35ac6a5b1a01bdd43ed3096571cfad7c99a533a9edfaf36bb",
+      "original_target_sha256": "8e5d424392f99de9aea349c0be9249a4cd21f8d90e70cb8587250a66efa94cdf",
+      "candidate_target_sha256": "28db79f08e98f3d08e474a74ca6061f84e6d40b582569e5b1f51d3b4ad26e504",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Distinguish the event count from the Daily Race mode; preserve the exact cumulative amount."
+    },
+    {
+      "uid": "zhcn:9ae42338592ee2e16bf63270",
+      "entry_index": 10,
+      "source_fingerprint": "4df175152c893ce525eaf441486ad24183a104e8571185a7680e64a570dbc468",
+      "original_target_sha256": "ae4c4b535435f2777159804b1b3f4205ebfbae041e6499927b2b8b89f44f9040",
+      "candidate_target_sha256": "78fe8e95d85146d0ce0e0298dc584be5d6a95d4a7abba9715135625664db10b0",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Distinguish the event count from the Daily Race mode; preserve the exact cumulative amount."
+    },
+    {
+      "uid": "zhcn:e1097313d4d8adf54e3021fa",
+      "entry_index": 11,
+      "source_fingerprint": "e4ca2c48751562ae3bb9229cd1b0c4bebffb7bf02f088f592a60e48c843ac45e",
+      "original_target_sha256": "1fcb5df9366785b7cdd0fd59035133183499e60ddc888eb72a2b4f85b938770f",
+      "candidate_target_sha256": "42e308a41fb3dfdab930028de21a90b9e1b61f0cc3663744a05bbee0d4b15586",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert Chinese myriads to exact Vietnamese-format points; preserve cumulative Team Trials requirement."
+    },
+    {
+      "uid": "zhcn:22cf79828ac20bdf1edb7068",
+      "entry_index": 12,
+      "source_fingerprint": "eea5013c3e318deb21c35744f436af829822ac9e79aa410833c74d490ef3ee98",
+      "original_target_sha256": "a834c455ccb2b2a0d8caa0f38b63dd3ec12e28d91bfaa2acc56ec453f00d2247",
+      "candidate_target_sha256": "f794134d1417ad23f40ceaf6d00e521b7067074bcc84693408633c35f5e09ff8",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert Chinese myriads to exact Vietnamese-format points; preserve cumulative Team Trials requirement."
+    },
+    {
+      "uid": "zhcn:f397525ef45492f6ce240c54",
+      "entry_index": 13,
+      "source_fingerprint": "44d99b7a158783cfe7306f74c41ae6fc3d046f8686bc1a4778af420ad7fa2e27",
+      "original_target_sha256": "16e8713a5e12138607fd9d6ee0da6fa5db599e78c40fe288a54e76f7421ae0bb",
+      "candidate_target_sha256": "d46b4e3a26fb4b69cc66b4d49deb6bd4bfa000ba6e23cacf5a5f75d72794871b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert Chinese myriads to exact Vietnamese-format points; preserve cumulative Team Trials requirement."
+    },
+    {
+      "uid": "zhcn:6b78be2d52d026a3810ab888",
+      "entry_index": 14,
+      "source_fingerprint": "d9d25c78e665f7c6c9c9a86be6b015e70cc97094f4fa95be368dae18922a012e",
+      "original_target_sha256": "732cea3d9f15180f7acc100855ae017c209559005624a2abdeb6504a604b4d39",
+      "candidate_target_sha256": "757941ca04824b8720345d73f75d046e8801f7a522eeba0992a1bbc89bf44088",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert Chinese myriads to exact Vietnamese-format points; preserve cumulative Team Trials requirement."
+    },
+    {
+      "uid": "zhcn:26be220d340357c289c4b4c2",
+      "entry_index": 15,
+      "source_fingerprint": "ae48580dc58941883d2977e7c2da3d545b05ba44d906be2535289508addb5b11",
+      "original_target_sha256": "9590100bbc9ec838de7e8a66a2d08e6b6086bd2bbe4f68177a7ef534c15b5bf7",
+      "candidate_target_sha256": "563430efed9b2e86282eba376d422138ff46c09d60a137f190bf767467609179",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert Chinese myriads to exact Vietnamese-format points; preserve cumulative Team Trials requirement."
+    },
+    {
+      "uid": "zhcn:fae9b96a75dc24dd4a9539c6",
+      "entry_index": 16,
+      "source_fingerprint": "12ef6d8c1be7ff702d4e678a28ce933f585c48bb6ffc3538764af0871d1e1a27",
+      "original_target_sha256": "384b345b053236f1a58e01517dd306869f9c322ed9489d30ff0d0a11349a2d95",
+      "candidate_target_sha256": "0f11b7897ea667ee8011fc6a19e6a92e1d0c6f14b29e98253c9050b865579841",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Remove redundant double mention of mission, retaining campaign and wave number."
+    },
+    {
+      "uid": "zhcn:049ebc2933f7e0c92b388d00",
+      "entry_index": 17,
+      "source_fingerprint": "6aa6c5f64ce8d0efb6dcb37224e4a2ab11954640687fd9d93e3686bcde3f5ed8",
+      "original_target_sha256": "34c39ae94b352f87f8aba9b8ce6cb2d08c446de87a1d56dbe8bb3618e27807c0",
+      "candidate_target_sha256": "34c39ae94b352f87f8aba9b8ce6cb2d08c446de87a1d56dbe8bb3618e27807c0",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independent source comparison: effect, relative strength, phase/conditions and terminology preserved; no substantive change required."
+    },
+    {
+      "uid": "zhcn:8c913ea770738d7dfc2dda7d",
+      "entry_index": 18,
+      "source_fingerprint": "0f5161001c449aa4b352a8bc216c4321c6eab3c9106366d8d1d66021b0390ee7",
+      "original_target_sha256": "67844dee34c4a9e797c661d1305d507420d6f5a03c024a3e7e5654c2f7fdaefb",
+      "candidate_target_sha256": "67844dee34c4a9e797c661d1305d507420d6f5a03c024a3e7e5654c2f7fdaefb",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independent source comparison: effect, relative strength, phase/conditions and terminology preserved; no substantive change required."
+    },
+    {
+      "uid": "zhcn:512a348c4ad4a8cd772e2a81",
+      "entry_index": 19,
+      "source_fingerprint": "a5b59866a441cc50ccee1692d610646d9420c369856964e198ba89461c67157c",
+      "original_target_sha256": "774d025ae6b67f628cae428054ae9b5216a44e1c70dca8b45b22b3597e390b5a",
+      "candidate_target_sha256": "774d025ae6b67f628cae428054ae9b5216a44e1c70dca8b45b22b3597e390b5a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independent source comparison: effect, relative strength, phase/conditions and terminology preserved; no substantive change required."
+    }
+  ],
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z."
+}

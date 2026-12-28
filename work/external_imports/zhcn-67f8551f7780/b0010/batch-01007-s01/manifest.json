@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01007-s01",
+  "snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0010/batch-01007-s01.json",
+    "git_blob": "d72906accbb440c53fe409bcbc630b5923c10a70"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0010/batch-01007-s01.json",
+    "git_blob": "f2540c77220afff611fa26ce04eef7e90be2bca4"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01007.json",
+    "git_blob": "b45b4250f3f31df885054755f32984c9794a1240"
+  },
+  "policy_snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "glossary_tree": "ea67d3dfa9d02cdc0c9a4a2c526224bb228a8976",
+  "guard_source_tree": "fd3661f2f0a28a9dc6682280aa9f41c05e8affa1",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "33a452295b59925ce39077a1a7518f665d1296f39bdf7b6415a6234934aa8ebd",
+  "reviewer_id": "sol-translate1-independent-cat66-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:f92f223ac89939ecda5d7b27",
+      "entry_index": 20,
+      "source_fingerprint": "2ab39fb31263c11b6ccce13a21e90796962333f61013e5ef9c971759661f17d5",
+      "original_target_sha256": "ce4a3fab93db6e9f810ba9fe052aa545a8e07843791306aa49830e0ce6a2ca43",
+      "candidate_target_sha256": "ce4a3fab93db6e9f810ba9fe052aa545a8e07843791306aa49830e0ce6a2ca43",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:b2a936fdda1210853721e4ae",
+      "entry_index": 21,
+      "source_fingerprint": "6b1a309d8b9046d2a00b4cba373bc715cfce1510f8967377602b3f60e37089c2",
+      "original_target_sha256": "06a60852b34a122eb7d6331fb6fef732500932aea6f0feb20d9f3a918a5b540c",
+      "candidate_target_sha256": "06a60852b34a122eb7d6331fb6fef732500932aea6f0feb20d9f3a918a5b540c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:227a7f9abadafe250ba81520",
+      "entry_index": 22,
+      "source_fingerprint": "934a38b154dca1f308866a3685b4b0570f42134f5609ac9363dc6026f593adce",
+      "original_target_sha256": "742dcf8c13d23ea166f312543c7ba604aeb6552038dc2f7d28a9dd832ee86faf",
+      "candidate_target_sha256": "742dcf8c13d23ea166f312543c7ba604aeb6552038dc2f7d28a9dd832ee86faf",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:cc8838d3b81441affac0e575",
+      "entry_index": 23,
+      "source_fingerprint": "113785d06a735672a0c0a8e37d551817c843e64f0d4b8e6d810b46ec255b2169",
+      "original_target_sha256": "44df6a69cfe98a1dfb03f65b4fb8178e668c5488d18f7ac95897970db623cc73",
+      "candidate_target_sha256": "cee31181cf2792739920c7f736463917c16d7449f2533f1534cd391287f3a9f8",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert exact Chinese fan amount to natural Vietnamese unit (150万=1,5 triệu;50万=500 nghìn)"
+    },
+    {
+      "uid": "zhcn:e854e855a6a1490a16cd2302",
+      "entry_index": 24,
+      "source_fingerprint": "0918d6edf8f269202ebd0c1754c5ee83c5348d13f335757766f0d6c7f29ffba7",
+      "original_target_sha256": "2e4f4eee380dc2e8cc3ee0e66d0360e3045f63c82006d16700afc810c1e1bd9a",
+      "candidate_target_sha256": "6d1f3a4c924880473aa2e3ba6184deb1e2fc2d275137f1d7554de2c26fcd8b26",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert exact Chinese fan amount to natural Vietnamese unit (150万=1,5 triệu;50万=500 nghìn)"
+    },
+    {
+      "uid": "zhcn:1a420de3354775ce4e37a917",
+      "entry_index": 25,
+      "source_fingerprint": "ed27201ecb8f82f562ac1bd49b8a7de6ed36b0e44aec7109c1b728066caa7df3",
+      "original_target_sha256": "938b39d2deba306baf5f23a8ddd0c7b831ae926ca1aa56a838a1df81170f1c5c",
+      "candidate_target_sha256": "938b39d2deba306baf5f23a8ddd0c7b831ae926ca1aa56a838a1df81170f1c5c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:7270c53adad81b014964c2ef",
+      "entry_index": 26,
+      "source_fingerprint": "81301abf6293da4e3432611ed4a8737bda7ab2fb8acd9f20e1684f2620df8ed7",
+      "original_target_sha256": "8118175662db95c70041779ee891d7dfad83a6abd8b0cc2dabc5a5dc46bfc312",
+      "candidate_target_sha256": "8118175662db95c70041779ee891d7dfad83a6abd8b0cc2dabc5a5dc46bfc312",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:ece5fc32f941f35a8ed293aa",
+      "entry_index": 27,
+      "source_fingerprint": "2479a0a7e1355ad28e6edc7474423350f82801c5545e1589e9d1ff168bf447f0",
+      "original_target_sha256": "8a9a6a1135479a4b1bcc9b4c219be8de2ffd4892bf22445381095fe58411b38a",
+      "candidate_target_sha256": "8a9a6a1135479a4b1bcc9b4c219be8de2ffd4892bf22445381095fe58411b38a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:8a5e2e055c84cd157600466d",
+      "entry_index": 28,
+      "source_fingerprint": "3b28edf9c2e4bdfbfbcf7cd3428116b78cd6ee29c6346734f88766e06a206f1f",
+      "original_target_sha256": "46db031978a2468a9efff3ec4971200cf7810cb4c70451a63a6432898bd3f5df",
+      "candidate_target_sha256": "46db031978a2468a9efff3ec4971200cf7810cb4c70451a63a6432898bd3f5df",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:ea5999c58f9cd200f841bc34",
+      "entry_index": 29,
+      "source_fingerprint": "b6bc5e0d63b1887e117018743f91d5325a916fb61d0cadde677e232c2a4fe87b",
+      "original_target_sha256": "39d9ae75191ff184d05351f1a250938d645ecd5009c3585c5062b360058917fc",
+      "candidate_target_sha256": "39d9ae75191ff184d05351f1a250938d645ecd5009c3585c5062b360058917fc",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:6b0e948665545753521cba73",
+      "entry_index": 30,
+      "source_fingerprint": "6a6bda2b50f57e7a2c8cc1424ae631b30ca44c7cdf089cc5d280c42cde16730d",
+      "original_target_sha256": "734354e13e327c4f1a8b15dfa2a96100fd5005d00dd61a9238d8d9df118a0b23",
+      "candidate_target_sha256": "734354e13e327c4f1a8b15dfa2a96100fd5005d00dd61a9238d8d9df118a0b23",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:010b3e9f6cabccf8e0a5d457",
+      "entry_index": 31,
+      "source_fingerprint": "34330937a5d6d2f374cb468ae6d2180e208f0ee1e12201cd793ee36a0efce07d",
+      "original_target_sha256": "bee3f43fce0afa2fd00b7fea20d92dbc2395832db8f5a818b45a6bd171a1c60a",
+      "candidate_target_sha256": "45badab3cc08d5d8e13bf7a93ef2a7dd9981877e0f734ba4887127a5a473b29b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert exact Chinese fan amount to natural Vietnamese unit (150万=1,5 triệu;50万=500 nghìn)"
+    },
+    {
+      "uid": "zhcn:7e5b229f66d2bfea5476a19f",
+      "entry_index": 32,
+      "source_fingerprint": "12d09059f3ef5182ea3183195e26953f0019226a29785581b3bf3d31f13c17b8",
+      "original_target_sha256": "9b2f105e6ce19365be54311e65dae798da2ecb7433035ce0a05b996f3560e433",
+      "candidate_target_sha256": "beaf8313ee8e46a71cf0458b16d3a14b0aa859f1d485e9c0dde087b722d418af",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert exact Chinese fan amount to natural Vietnamese unit (150万=1,5 triệu;50万=500 nghìn)"
+    },
+    {
+      "uid": "zhcn:f638ae6589418ca78fd6ab4a",
+      "entry_index": 33,
+      "source_fingerprint": "a027b941a99c7da42f489a319f5f381d94ff996b86a0040a2d4b1540f9bbc84e",
+      "original_target_sha256": "5c1d1c7c367df2865fd182ee8b4b6b31318b421ed463a566b3f2b9f3ded5ad34",
+      "candidate_target_sha256": "5c1d1c7c367df2865fd182ee8b4b6b31318b421ed463a566b3f2b9f3ded5ad34",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:89b3b96b5e8f73b15d3d5b3e",
+      "entry_index": 34,
+      "source_fingerprint": "f5102059971b3559a3a6c1b2e8506a323c8f4788642f80771650f75332cf5fe0",
+      "original_target_sha256": "c41a4a0df84c2ede17ecc6550d849e057c5bb0d56396e6ca878636e5bd146497",
+      "candidate_target_sha256": "c41a4a0df84c2ede17ecc6550d849e057c5bb0d56396e6ca878636e5bd146497",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:1b01e9a69ac51c365b98aa20",
+      "entry_index": 35,
+      "source_fingerprint": "bb3b9d23047350294d06081ade9e965c1e7177a3e23744fbb250a5dea692e129",
+      "original_target_sha256": "8401d19b5aa1062189e413c01ed84e19a8ed54112d5e1c67150394862b3f8856",
+      "candidate_target_sha256": "8401d19b5aa1062189e413c01ed84e19a8ed54112d5e1c67150394862b3f8856",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:061641edd2d8fbcbcf26f315",
+      "entry_index": 36,
+      "source_fingerprint": "772deee83139d6b27b5bf4914030c7b2b78518ddf3771cc11922020312b9f374",
+      "original_target_sha256": "9f6db1cb8bfbe1a55f201787de056da1199b38a085a298dbe8abba0b34385139",
+      "candidate_target_sha256": "9f6db1cb8bfbe1a55f201787de056da1199b38a085a298dbe8abba0b34385139",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:c4c73319d8cb3a9ac5575a38",
+      "entry_index": 37,
+      "source_fingerprint": "c4305d12a7b9d94895a63c3064b02890cbfc76ab9ee60f1df42a4eea53d1d185",
+      "original_target_sha256": "c5932d4308d984ff7bf519f67378aa8078b69841e92787ab1651f0a9ca87ce04",
+      "candidate_target_sha256": "c5932d4308d984ff7bf519f67378aa8078b69841e92787ab1651f0a9ca87ce04",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:c62745c51efdaa14acfc1d69",
+      "entry_index": 38,
+      "source_fingerprint": "3179f6e14422f5ad64d1c3f6ce2ac47c77f6788763181f91970db7f7d94cc79a",
+      "original_target_sha256": "6058ff600a208bbcd0f72f185408fa6058e95b147360b62aed5b9441325f12df",
+      "candidate_target_sha256": "6058ff600a208bbcd0f72f185408fa6058e95b147360b62aed5b9441325f12df",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:57f14ed6a8a9f648095a52fb",
+      "entry_index": 39,
+      "source_fingerprint": "e9aff494485b1e9d49ba07e8dbdd702ef2a8795beb2c30fa96984778cbef23b6",
+      "original_target_sha256": "0fb1938ee6069c32d74f32f90dc6d153b620dc0a3722fa71af8f815730c031f5",
+      "candidate_target_sha256": "a1ddc44524797bfd8af7f1bd42371cfeb3a90cd6466c8d756be84c28d8056054",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Convert exact Chinese fan amount to natural Vietnamese unit (150万=1,5 triệu;50万=500 nghìn)"
+    }
+  ],
+  "deterministic_qa": {
+    "operations": 20,
+    "errors": [],
+    "passed": true
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z."
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00949-s01",
+  "snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0009/batch-00949-s01.json",
+    "git_blob": "5c859fd39e7e22a6eb680defcf9d8d22aeb91de4"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00949-s01.json",
+    "git_blob": "5ffa6d362fa7a32c11c6f191472db79f022464fe"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00949.json",
+    "git_blob": "071dc596095fd7d2275ca20ccec8165dbe4a8ad3"
+  },
+  "policy_snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "glossary_tree": "ea67d3dfa9d02cdc0c9a4a2c526224bb228a8976",
+  "guard_source_tree": "fd3661f2f0a28a9dc6682280aa9f41c05e8affa1",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "574f5392430a59848b4ad64bec3739637b2033bf070bf6528f77cb231aec5dc6",
+  "reviewer_id": "sol-review2-independent-costume-qa-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:67648c745c14e5982712fbbc",
+      "entry_index": 20,
+      "source_fingerprint": "7be02036e50d385f85c119771d4ec394c1994e3a6fbe0865352ed9476f24ebc5",
+      "reason": "JP Marguerite Latte original western title, explicit source transliteration; retain existing interpunct.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "56a237af9a369914cbe77497458ad596b78e62b973db5dc5b7ce11e7b0c06133",
+      "candidate_target_sha256": "56a237af9a369914cbe77497458ad596b78e62b973db5dc5b7ce11e7b0c06133",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:e14ee6e6639d640f2155b50c",
+      "entry_index": 21,
+      "source_fingerprint": "c1aa0248667166d227d78e9ac3a84cbae25195a777b86f8a6af89aa9aaa8d933",
+      "reason": "JP ボーノ☆アラモーダ exact Hishi Akebono title; Italian Buono Alla Moda, not dawn. Preserve star.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "c1f0376112f83d7c87689fe0922da43eef3adc0732096afe2b77fd9885ad0d33",
+      "candidate_target_sha256": "5c953e9a55fd151e15d3ed736d720264ebe456e70f10b55b47654d77b1040fdd",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:9446838cec4086d8796c9c9a",
+      "entry_index": 22,
+      "source_fingerprint": "090eeacc6b8c8d82e4d9c5d3ff41a8fbfa6d6182ebbcfa07c0f98dd1eb02f30b",
+      "reason": "JP マジックナイトガーランド exact foreign-language title; source literal garland of magic knight, retain original borrowed identity as Latin.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "a4e1bba72f147025badd2876dddcab593eafeb705cc9498b50d86aa0f911dfad",
+      "candidate_target_sha256": "57b74d23ffa1475df3ca0484969640fa8c3e900e38042a2d00ac51afff5e9c51",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:b340791f404f7d1dcfa8fb3c",
+      "entry_index": 23,
+      "source_fingerprint": "abfaf2f6c436e0fdde05ded19e7725d2843d8353c058c97ec17e930b7f44ba2a",
+      "reason": "JP めんこいめんこいむつのはな has repeated dialect cute and six-petal snowflake; Vietnamese repetition retains warmth.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "c5a1282cd127878ed685d6180fe05ff2749ec9b5685aa0277e9ca02074cd0d49",
+      "candidate_target_sha256": "9e679092a9a563d860724f775f866d497b6c689b2ee9f4a2a9dc6dc8fdde38f8",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:5ca29bd1cf0902f7a735b175",
+      "entry_index": 24,
+      "source_fingerprint": "e2b91fe04db5934f489266e89ff86b21d7c39489d54e274827322dc3625a421e",
+      "reason": "JP 茶の子雪ん子 exact 102902 https://gametora.com/ja/umamusume/characters/102902-yukino-bijin, tea snack and snow child pun; natural rather than literal Sino-Vietnamese.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "d6f6f2d139c634517956d336f742d1d16227fdaeaf0163cb382b30ff57738d97",
+      "candidate_target_sha256": "56b3f37eeffcdcc42b08bcc11529433e177c9f32f063eb3c7cda45959e4a5740",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:47e50324fe019f551329e329",
+      "entry_index": 25,
+      "source_fingerprint": "5374b372b16c213eb62c9aa27ca0bea5062a88a988a5a2ff904db73532cfef6e",
+      "reason": "JP ローゼスドリーム / Global Rosy Dreams exact existing title.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "ef0ff802333bdfd6661d2cf7e3a6d8cfb341f4f278f99e8ea9d3e518d0dbcf42",
+      "candidate_target_sha256": "ef0ff802333bdfd6661d2cf7e3a6d8cfb341f4f278f99e8ea9d3e518d0dbcf42",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:9508c369c1574046c08a15cd",
+      "entry_index": 26,
+      "source_fingerprint": "cfa58a801054b9227abbb9369d80a8bfbcc887a25543b18dafdf01c2bbf0642b",
+      "reason": "JP original Latin Make up Vampire! preserve instead of different Global Vampire Makeover.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "85a2f184c9823a7edb4eedcaa4d509ffeb408cf004e1f0325e5229b449184f4e",
+      "candidate_target_sha256": "85a2f184c9823a7edb4eedcaa4d509ffeb408cf004e1f0325e5229b449184f4e",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:3ee0ac5a9a98478e82621ca6",
+      "entry_index": 27,
+      "source_fingerprint": "360930cb783354dea765b981c90a9b3a206c4afb4585288c758df694cac99828",
+      "reason": "Explicit Latin Yummy Dreamy Fairy source preserved.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "360930cb783354dea765b981c90a9b3a206c4afb4585288c758df694cac99828",
+      "candidate_target_sha256": "360930cb783354dea765b981c90a9b3a206c4afb4585288c758df694cac99828",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:dc011853ae711263f24f7960",
+      "entry_index": 28,
+      "source_fingerprint": "e929e5db4ac4ea2340d911e41684d58a2fd686f924fa20a58dc85c1e1363d7b6",
+      "reason": "JP オールタイム・フィーバー, raw meaning appropriate; capitalize title without inventing additional effects.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "6dcd58a828f240b44d6f7fb87d411a571a095f0a3ebfa207a2052e92841d45a4",
+      "candidate_target_sha256": "725d82d7016e57deb5966e585db94aa714556cfdf76fa0534b002bb7ef021c59",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:cca59002ac7d131bcb0e21ba",
+      "entry_index": 29,
+      "source_fingerprint": "5ca710d598400229c49047ca5ab901872a7f07dc04d89d5564925181eca2aebe",
+      "reason": "Explicit Latin MELTY GIFT source maintained.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "5ca710d598400229c49047ca5ab901872a7f07dc04d89d5564925181eca2aebe",
+      "candidate_target_sha256": "5ca710d598400229c49047ca5ab901872a7f07dc04d89d5564925181eca2aebe",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:c590b63a14a2947ff169554c",
+      "entry_index": 30,
+      "source_fingerprint": "3b267a16c49bfbf2729fa24763b37cc827c1eb9b7c30f4af90572065cec2a940",
+      "reason": "Exact Latin Hello Hello Island matches source.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "3b267a16c49bfbf2729fa24763b37cc827c1eb9b7c30f4af90572065cec2a940",
+      "candidate_target_sha256": "3b267a16c49bfbf2729fa24763b37cc827c1eb9b7c30f4af90572065cec2a940",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:c408c6644e9a9c4777efd111",
+      "entry_index": 31,
+      "source_fingerprint": "de082b0fa25fa2d20f4ff44df6b8c8b9a452269ca43cb4824056a8bec345a722",
+      "reason": "JP actual stylized tach-nology wordplay, raw exact.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "25f4e983f1106e920259aaa373a67284429140c129d44d939770eac62129b54c",
+      "candidate_target_sha256": "25f4e983f1106e920259aaa373a67284429140c129d44d939770eac62129b54c",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:c0e8229764301c04be72cc09",
+      "entry_index": 32,
+      "source_fingerprint": "1d2cb10abdb3af050c3c9a455e7e2fee47e9b3b26c024fb43526754c57e7e9cf",
+      "reason": "Explicit Latin Lunatic Lab exact.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "1d2cb10abdb3af050c3c9a455e7e2fee47e9b3b26c024fb43526754c57e7e9cf",
+      "candidate_target_sha256": "1d2cb10abdb3af050c3c9a455e7e2fee47e9b3b26c024fb43526754c57e7e9cf",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:4aca919d2065ad7888f0b2a5",
+      "entry_index": 33,
+      "source_fingerprint": "6b033e6f2497be3a59fc7956004c46b62499d8d793b3750b3e8c344b1ffd28bf",
+      "reason": "Explicit Greek/Latin Σ Experiment exact.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "6b033e6f2497be3a59fc7956004c46b62499d8d793b3750b3e8c344b1ffd28bf",
+      "candidate_target_sha256": "6b033e6f2497be3a59fc7956004c46b62499d8d793b3750b3e8c344b1ffd28bf",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:cccb22d99ea0d1356e2e2f63",
+      "entry_index": 34,
+      "source_fingerprint": "b3cf6a29ce12df0aaf3d4a2263ff0a0d5f4aa5fdac1e1cb14c7fdfcc2549edd5",
+      "reason": "JP original Latin Starry Nocturne, raw exact.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "83604970f36ed17c768fff3b8776234b489515fd681762f80df71386274648df",
+      "candidate_target_sha256": "83604970f36ed17c768fff3b8776234b489515fd681762f80df71386274648df",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:5b2570e1b5457fbfb9ef3ac7",
+      "entry_index": 35,
+      "source_fingerprint": "aed285f7030148be3392129e108ab7f844cf20ca17c828fa932d7730788a152b",
+      "reason": "Explicit Latin Glacialis Vega source exact.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "aed285f7030148be3392129e108ab7f844cf20ca17c828fa932d7730788a152b",
+      "candidate_target_sha256": "aed285f7030148be3392129e108ab7f844cf20ca17c828fa932d7730788a152b",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:0c1e78a647bff68862429b03",
+      "entry_index": 36,
+      "source_fingerprint": "cf371c74c28466959c2fcd30603c2769609de84e8777096fa27a600140dc1849",
+      "reason": "JP 稲荷所縁江戸紫 indicates Edo purple associated with Inari; smoother Vietnamese than Duyên Inari.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "c0c87194b83081b0ea9fb3028cb0359cde18b6d6ff60fe0390424e13e083c18a",
+      "candidate_target_sha256": "64416910e45967d626784a41528e9a511cb0e0f5299a18a84f30a5eb6362620a",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:0264b3230557f92b68cd6072",
+      "entry_index": 37,
+      "source_fingerprint": "9cbe3faaa14cb99ab757e5f0bca6d6ac99df2d2ea99bebbb4b1026aed3e9856b",
+      "reason": "JP 夢ノ金原 golden field of dreams; raw meaning correct, title case.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "2510152cb3093e4fc436890fefa6d14fb77579aa0419535f3b5bc5a1868ddf38",
+      "candidate_target_sha256": "3e4ece1b4d3880fc59225d63696a65009b204a791bddff7bfdc8aa030c691365",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:9815df1f02324431d2cdd9e4",
+      "entry_index": 38,
+      "source_fingerprint": "1a40ffebe670cdb1c80c0f58a985f089a06b3009eee348f0306bf8aad7bd5afd",
+      "reason": "JP original Latin Go To Winning! preserve exact instead of different Global Get to Winning!.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "30234165f48e6235a0f8638997f9f2abc69c8c3c7532ade2c4bd984d1e96abdc",
+      "candidate_target_sha256": "30234165f48e6235a0f8638997f9f2abc69c8c3c7532ade2c4bd984d1e96abdc",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:e2c52a5dc2273b187dec36a5",
+      "entry_index": 39,
+      "source_fingerprint": "e6adf95d4804751f65fa5b4338692327938964e437c5e3da72361ad6f09ee4b9",
+      "reason": "Explicit Latin Dream Deliverer exact.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "e6adf95d4804751f65fa5b4338692327938964e437c5e3da72361ad6f09ee4b9",
+      "candidate_target_sha256": "e6adf95d4804751f65fa5b4338692327938964e437c5e3da72361ad6f09ee4b9",
+      "current_target_sha256": null
+    }
+  ],
+  "deterministic_qa": {
+    "operations": 20,
+    "errors": [],
+    "passed": true
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z."
+}
