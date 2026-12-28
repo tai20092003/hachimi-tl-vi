@@ -9,13 +9,13 @@
     "growth": "Every accepted retrospective translation revise and accepted UI revise is folded into this file automatically by both review merge workflows."
   },
   "summary": {
-    "merged_markers_scanned": 3933,
-    "translation_merged_markers_scanned": 3833,
+    "merged_markers_scanned": 3935,
+    "translation_merged_markers_scanned": 3835,
     "ui_merged_markers_scanned": 100,
-    "accepted_revision_events": 11566,
-    "accepted_translation_revision_events": 10077,
+    "accepted_revision_events": 11596,
+    "accepted_translation_revision_events": 10107,
     "accepted_ui_revision_events": 1489,
-    "regression_identity_count": 7374,
+    "regression_identity_count": 7381,
     "skipped_incomplete_markers": 0,
     "translation_skipped_incomplete_markers": 0,
     "ui_skipped_incomplete_markers": 0
@@ -12549,6 +12549,31 @@
       ]
     },
     {
+      "id": "review.regression.dbb5f1213e797855",
+      "uid": "zhcn:0ce883a82bf3431412dee961",
+      "scope": "uid",
+      "source_text": "无法在未冠状态下继续育成。\n在比赛中获胜来提高段位吧。",
+      "source_fingerprint": "5b2dfcfa6fd29cb3d4363fae51475bd6942f7624174efc2e40c31338ff74ef29",
+      "rejected_targets": [
+        "Không thể tiếp tục huấn luyện khi ở hạng Chưa đăng quang.\nHãy thắng cuộc đua để tăng hạng."
+      ],
+      "approved_target": "Không thể tiếp tục Career khi ở hạng Maiden (chưa thắng Cuộc đua nào).\nHãy thắng Cuộc đua để tăng hạng.",
+      "origins": [
+        "translation_review"
+      ],
+      "ui_contexts": [],
+      "evidence": [
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
+        }
+      ]
+    },
+    {
       "id": "review.regression.ba81fd7eae896018",
       "uid": "zhcn:0cec642f2d17d9d2bbe7f07f",
       "scope": "uid",
@@ -16711,9 +16736,10 @@
       "source_text": "吉兆招福巧克力来福",
       "source_fingerprint": "5c9bdf7b8b02846d3093a2e1bd31b8b7b86b12f0750b922e2f023c2f2ede0274",
       "rejected_targets": [
+        "Sô-cô-la chiêu phúc của Symboli Kris S",
         "Sô-cô-la cát tường chiêu phúc"
       ],
-      "approved_target": "Sô-cô-la chiêu phúc của Symboli Kris S",
+      "approved_target": "Sô-cô-la Điềm Lành Chiêu Phúc",
       "origins": [
         "translation_review"
       ],
@@ -16726,6 +16752,14 @@
           "claim_id": "trc-chatgpt-web-20260901T170100Z-b0204",
           "merged_at": "2026-09-01T17:08:21.128782Z",
           "reason": "The source uses the character alias 吉兆, which must retain the locked canonical character name."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Danh tính thẻ hỗ trợ xác minh JP/Cygames: Matikanefukukitaru, không phải Symboli Kris S; tên theo canon mới."
         }
       ]
     },
@@ -18423,9 +18457,10 @@
       "source_text": "将此项设为ON后，如果通过出赛比赛获得的碎片已可\n解锁或觉醒马娘，则在每日传奇赛跳过时会显示确认画面",
       "source_fingerprint": "d9b63545d0a791d134e55dab4cb05fa74c1429aa7185161aa8de47319986361e",
       "rejected_targets": [
+        "Khi đặt mục này thành ON, nếu mảnh nhận được từ cuộc đua đã đủ để\nmở khóa hoặc thức tỉnh Mã Nương, màn hình xác nhận sẽ hiển thị khi bỏ qua Đua Huyền Thoại Hằng Ngày",
         "Khi đặt mục này thành ON, nếu mảnh nhận được từ cuộc đua đã đủ để\nmở khóa hoặc thức tỉnh Uma Musume, màn hình xác nhận sẽ hiển thị khi bỏ qua Đua Huyền Thoại Hằng Ngày"
       ],
-      "approved_target": "Khi đặt mục này thành ON, nếu mảnh nhận được từ cuộc đua đã đủ để\nmở khóa hoặc thức tỉnh Mã Nương, màn hình xác nhận sẽ hiển thị khi bỏ qua Đua Huyền Thoại Hằng Ngày",
+      "approved_target": "Khi bật mục này, nếu số mảnh nhận được từ Cuộc đua đủ để\nmở khóa hoặc nâng sao Mã Nương, màn hình xác nhận sẽ hiện khi bỏ qua Daily Legend Races",
       "origins": [
         "translation_review"
       ],
@@ -18438,6 +18473,14 @@
           "claim_id": "trc-gpt56sol-auto11-20260906T070245Z-b0016",
           "merged_at": "2026-09-06T07:20:19.084719Z",
           "reason": "Sửa thuật ngữ shorthand 马娘 thành Mã Nương và giữ nguyên newline/cấu trúc còn lại."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -27642,9 +27685,10 @@
       "source_text": "※关于取消合约的详细步骤，请在应用内“购买宝石/其他”页面\n查看马娘订阅商品详情画面。",
       "source_fingerprint": "10554822c99a2ba8c2c338e32dc203301b7bcdd20909fdc8e13d124008af743a",
       "rejected_targets": [
+        "※Để biết chi tiết cách hủy hợp đồng, hãy xem màn hình chi tiết Gói đăng ký Mã Nương\ntrên trang “Mua Jewel/Khác” trong ứng dụng.",
         "※Để biết chi tiết cách hủy hợp đồng, hãy xem màn hình chi tiết Gói đăng ký Uma Musume\ntrên trang “Mua Jewel/Khác” trong ứng dụng."
       ],
-      "approved_target": "※Để biết chi tiết cách hủy hợp đồng, hãy xem màn hình chi tiết Gói đăng ký Mã Nương\ntrên trang “Mua Jewel/Khác” trong ứng dụng.",
+      "approved_target": "※Để biết chi tiết cách hủy đăng ký, hãy mở màn hình chi tiết Gói đăng ký Mã Nương\ntrên trang “Mua Jewel/Khác” trong ứng dụng.",
       "origins": [
         "translation_review"
       ],
@@ -27657,6 +27701,14 @@
           "claim_id": "trc-gpt56sol-20260830T230600Z-b0201",
           "merged_at": "2026-08-30T23:16:01.738288Z",
           "reason": "马娘 here is generic player-facing terminology, not the full franchise title, so Uma Musume should be Mã Nương."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -29838,10 +29890,11 @@
       "source_text": "目标比赛回合干劲上佳时与马娘对话",
       "source_fingerprint": "091fde585891d4f93814af1a63224c7ca54d57b6b53e9a068b4d02b8625e118c",
       "rejected_targets": [
+        "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Khá tốt",
         "Trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu khi Mood Khá tốt",
         "Trò chuyện với Uma Musume trong lượt đua mục tiêu khi tâm trạng Khá tốt"
       ],
-      "approved_target": "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Khá tốt",
+      "approved_target": "Khi trò chuyện với Mã Nương ở lượt có Cuộc đua mục tiêu, lúc Mood ở mức Good",
       "origins": [
         "translation_review"
       ],
@@ -29862,6 +29915,14 @@
           "claim_id": "trc-gpt56sol-auto11-20260906T005627Z-b0134",
           "merged_at": "2026-09-06T01:05:26.046236Z",
           "reason": "Category 171 is trigger metadata; make the trigger explicit while retaining the source-specific Mood descriptor."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Chuẩn hóa đúng tier Mood theo ngữ cảnh, giữ Mã Nương và Cuộc đua mục tiêu."
         }
       ]
     },
@@ -38282,9 +38343,10 @@
       "source_text": "加速领放架势",
       "source_fingerprint": "fef857dd47eb91e69786e7eb7b6213d17d55b6fe222432ee7c8e858ff4ba490a",
       "rejected_targets": [
-        "Tư thế tăng tốc Dẫn đầu"
+        "Tư thế tăng tốc Dẫn đầu",
+        "Tư thế tăng tốc Front Runner"
       ],
-      "approved_target": "Tư thế tăng tốc Front Runner",
+      "approved_target": "Thế bứt tốc Front Runner",
       "origins": [
         "translation_review"
       ],
@@ -38297,6 +38359,14 @@
           "claim_id": "trc-gpt56sol-hourly8-20260901T171200Z-b0184",
           "merged_at": "2026-09-01T16:48:47.220837Z",
           "reason": "Running-style terminology must use the accepted player-facing label."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Đồng nhất tên Skill203382 theo linked standalone và canon mới."
         }
       ]
     },
@@ -54033,9 +54103,10 @@
       "source_text": "每日传奇赛中最后获胜的比赛/马娘\n将被显示",
       "source_fingerprint": "1dd976fb7e6477bfbf9d9dfeb2ee76823245281bcf7d77c06631e48d9b56d65e",
       "rejected_targets": [
+        "Cuộc đua/Mã Nương thắng gần nhất trong Đua Huyền Thoại Hằng Ngày\nsẽ được hiển thị",
         "Cuộc đua/Uma Musume thắng gần nhất trong Đua Huyền Thoại Hằng Ngày\nsẽ được hiển thị"
       ],
-      "approved_target": "Cuộc đua/Mã Nương thắng gần nhất trong Đua Huyền Thoại Hằng Ngày\nsẽ được hiển thị",
+      "approved_target": "Cuộc đua/Mã Nương thắng gần nhất trong Daily Legend Races\nsẽ được hiển thị",
       "origins": [
         "translation_review"
       ],
@@ -54048,6 +54119,14 @@
           "claim_id": "trc-gpt56sol-hourly-20260901T102900Z-b0072",
           "merged_at": "2026-09-01T09:51:03.472873Z",
           "reason": "Generic shorthand 马娘 denotes the same world/species concept and should use Mã Nương rather than Uma Musume."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -57104,6 +57183,31 @@
       ]
     },
     {
+      "id": "review.regression.ad9cb7b669381d80",
+      "uid": "zhcn:3d6ce19baf68774314485d21",
+      "scope": "uid",
+      "source_text": "请选择要一键取消预约的比赛",
+      "source_fingerprint": "6e118ac6633f4e2bad2cf75aab7930d1b4e7fd185127711a8c2569f83621a24e",
+      "rejected_targets": [
+        "Hãy chọn các Cuộc đua muốn hủy đặt lịch một chạm"
+      ],
+      "approved_target": "Chọn các Cuộc đua cần Hủy hàng loạt lịch đã đặt",
+      "origins": [
+        "translation_review"
+      ],
+      "ui_contexts": [],
+      "evidence": [
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
+        }
+      ]
+    },
+    {
       "id": "review.regression.d876a7d21739ed39",
       "uid": "zhcn:3d7f24faec498f290a7873f2",
       "scope": "uid",
@@ -57738,9 +57842,10 @@
       "source_text": "川崎的比赛获胜的话\\n能够与粉丝再会，获得力量",
       "source_fingerprint": "3904790e8a2ab159f80e8d57e97323ab101b756899ac193c5cdd45854aae780c",
       "rejected_targets": [
+        "Nếu chiến thắng cuộc đua ở Kawasaki\\nCó thể gặp lại fan và nhận Power",
         "Nếu chiến thắng cuộc đua ở Kawasaki\\nCó thể gặp lại fan và nhận sức mạnh"
       ],
-      "approved_target": "Nếu chiến thắng cuộc đua ở Kawasaki\\nCó thể gặp lại fan và nhận Power",
+      "approved_target": "Nếu thắng Cuộc đua ở Kawasaki\\ncó thể gặp lại fan và được tiếp thêm sức mạnh",
       "origins": [
         "translation_review"
       ],
@@ -57753,6 +57858,14 @@
           "claim_id": "trc-sol-20260830T012941Z-b0606",
           "merged_at": "2026-08-30T01:32:58.140621Z",
           "reason": "Nội dung đúng nhưng '力量' là stat player-facing phải dùng nhãn canonical Power thay vì 'sức mạnh'."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -79836,9 +79949,10 @@
       "source_text": "加速领放架势",
       "source_fingerprint": "fef857dd47eb91e69786e7eb7b6213d17d55b6fe222432ee7c8e858ff4ba490a",
       "rejected_targets": [
-        "Tư thế tăng tốc Dẫn đầu"
+        "Tư thế tăng tốc Dẫn đầu",
+        "Tư thế tăng tốc Front Runner"
       ],
-      "approved_target": "Tư thế tăng tốc Front Runner",
+      "approved_target": "Thế bứt tốc Front Runner",
       "origins": [
         "translation_review"
       ],
@@ -79851,6 +79965,14 @@
           "claim_id": "trc-gpt56sol-hourly8-20260901T170200Z-b0183",
           "merged_at": "2026-09-01T16:48:47.213387Z",
           "reason": "The embedded running-style terminology requires the accepted player-facing Front Runner label instead of the current Vietnamese calque."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Đồng nhất tên Skill203382 theo linked standalone và canon mới."
         }
       ]
     },
@@ -92337,10 +92459,11 @@
       "source_text": "目标比赛回合干劲不佳时与马娘对话",
       "source_fingerprint": "93535066517c2d2dc16ee0d2eda1c0bfc6e95ac9bf2d8b0cfc0972586ef0cf4c",
       "rejected_targets": [
+        "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Kém",
         "Trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu khi Mood Kém",
         "Trò chuyện với Uma Musume trong lượt đua mục tiêu khi tâm trạng Kém"
       ],
-      "approved_target": "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Kém",
+      "approved_target": "Khi trò chuyện với Mã Nương ở lượt có Cuộc đua mục tiêu, lúc Mood ở mức Bad",
       "origins": [
         "translation_review"
       ],
@@ -92361,6 +92484,14 @@
           "claim_id": "trc-gpt56sol-auto11-20260906T005627Z-b0134",
           "merged_at": "2026-09-06T01:05:26.046236Z",
           "reason": "Category 171 is trigger metadata; make the condition explicit while preserving the source-specific Mood descriptor."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Chuẩn hóa đúng tier Mood theo ngữ cảnh, giữ Mã Nương và Cuộc đua mục tiêu."
         }
       ]
     },
@@ -94023,6 +94154,31 @@
           "claim_id": "trc-sol62-review1-20261227T054937921Z-b0125-081852102",
           "merged_at": "2026-12-27T09:16:51.927747Z",
           "reason": "Đồng bộ tên Mã Nương, Mecha và hiệu ứng riêng theo chính tắc."
+        }
+      ]
+    },
+    {
+      "id": "review.regression.7f0e1b5fb9458874",
+      "uid": "zhcn:669473beb3ac951f1fac8eb6",
+      "scope": "uid",
+      "source_text": "载歌载舞,喜乐无边",
+      "source_fingerprint": "72c5677a935977719d6057d85df32b5a390d4bbb892452a76bb12b39eae088ab",
+      "rejected_targets": [
+        "Ca Múa Tưng Bừng, Niềm Vui Vô Tận"
+      ],
+      "approved_target": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+      "origins": [
+        "translation_review"
+      ],
+      "ui_contexts": [],
+      "evidence": [
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Đồng nhất tên Skill Teio với cat47 và canon mới đã chốt."
         }
       ]
     },
@@ -104505,9 +104661,10 @@
       "source_text": "札幌・函馆的比赛获胜的话\\n能够与粉丝再会，获得力量",
       "source_fingerprint": "40ed1d40f67d8e893e3a72ad38979bbfe8c7198c4ad80b97196ae08cf46e1e78",
       "rejected_targets": [
+        "Nếu chiến thắng cuộc đua ở Sapporo・Hakodate\\nCó thể gặp lại fan và nhận Power",
         "Nếu chiến thắng cuộc đua ở Sapporo・Hakodate\\nCó thể gặp lại fan và nhận sức mạnh"
       ],
-      "approved_target": "Nếu chiến thắng cuộc đua ở Sapporo・Hakodate\\nCó thể gặp lại fan và nhận Power",
+      "approved_target": "Nếu thắng Cuộc đua ở Sapporo・Hakodate\\ncó thể gặp lại fan và được tiếp thêm sức mạnh",
       "origins": [
         "translation_review"
       ],
@@ -104520,6 +104677,14 @@
           "claim_id": "trc-chatgpt-20260830T0050Z-b0611",
           "merged_at": "2026-08-30T01:27:15.615574Z",
           "reason": "Sửa stat label Sức mạnh thành canonical Power; phần còn lại giữ nguyên nghĩa và cấu trúc."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -122841,9 +123006,10 @@
       "source_text": "小仓的比赛获胜的话\\n能够与粉丝再会，获得力量",
       "source_fingerprint": "db7afb64a52c9dbcb779af8041c080cfc2265323d0c058c44c6ff5ca87245c1d",
       "rejected_targets": [
+        "Nếu chiến thắng cuộc đua ở Kokura\\nCó thể gặp lại fan và nhận Power",
         "Nếu chiến thắng cuộc đua ở Kokura\\nCó thể gặp lại fan và nhận sức mạnh"
       ],
-      "approved_target": "Nếu chiến thắng cuộc đua ở Kokura\\nCó thể gặp lại fan và nhận Power",
+      "approved_target": "Nếu thắng Cuộc đua ở Kokura\\ncó thể gặp lại fan và được tiếp thêm sức mạnh",
       "origins": [
         "translation_review"
       ],
@@ -122856,6 +123022,14 @@
           "claim_id": "trc-chatgpt-20260830T0050Z-b0611",
           "merged_at": "2026-08-30T01:27:15.615574Z",
           "reason": "Sửa stat label Sức mạnh thành canonical Power."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -141475,9 +141649,10 @@
       "source_text": "加速领放架势",
       "source_fingerprint": "fef857dd47eb91e69786e7eb7b6213d17d55b6fe222432ee7c8e858ff4ba490a",
       "rejected_targets": [
-        "Tư thế tăng tốc Dẫn đầu"
+        "Tư thế tăng tốc Dẫn đầu",
+        "Tư thế tăng tốc Front Runner"
       ],
-      "approved_target": "Tư thế tăng tốc Front Runner",
+      "approved_target": "Thế bứt tốc Front Runner",
       "origins": [
         "translation_review"
       ],
@@ -141490,6 +141665,14 @@
           "claim_id": "trc-gpt56sol-hourly8-20260901T171200Z-b0184",
           "merged_at": "2026-09-01T16:48:47.220837Z",
           "reason": "Running-style terminology must use the accepted player-facing label."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Đồng nhất tên Skill203382 theo linked standalone và canon mới."
         }
       ]
     },
@@ -145406,6 +145589,31 @@
       ]
     },
     {
+      "id": "review.regression.f8fad67e29de8520",
+      "uid": "zhcn:9ba68bdd93366da2cffd102f",
+      "scope": "uid",
+      "source_text": "载歌载舞,喜乐无边",
+      "source_fingerprint": "72c5677a935977719d6057d85df32b5a390d4bbb892452a76bb12b39eae088ab",
+      "rejected_targets": [
+        "Ca Múa Tưng Bừng, Niềm Vui Vô Tận"
+      ],
+      "approved_target": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+      "origins": [
+        "translation_review"
+      ],
+      "ui_contexts": [],
+      "evidence": [
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Đồng nhất tên Skill Teio với cat47 và canon mới đã chốt."
+        }
+      ]
+    },
+    {
       "id": "review.regression.c4f27fa25348287d",
       "uid": "zhcn:9ba87a2b866c3d6e357bd59a",
       "scope": "uid",
@@ -146648,9 +146856,10 @@
       "source_text": "京都・阪神的比赛获胜的话\\n能够与粉丝再会，获得力量",
       "source_fingerprint": "1328f47ef30f3089a90d9c1ed04ff759e3b0408a85891bfef4e3bd89608856fb",
       "rejected_targets": [
+        "Nếu chiến thắng cuộc đua ở Kyoto・Hanshin\\nCó thể gặp lại fan và nhận Power",
         "Nếu chiến thắng cuộc đua ở Kyoto・Hanshin\\nCó thể gặp lại fan và nhận sức mạnh"
       ],
-      "approved_target": "Nếu chiến thắng cuộc đua ở Kyoto・Hanshin\\nCó thể gặp lại fan và nhận Power",
+      "approved_target": "Nếu thắng Cuộc đua ở Kyoto・Hanshin\\ncó thể gặp lại fan và được tiếp thêm sức mạnh",
       "origins": [
         "translation_review"
       ],
@@ -146663,6 +146872,14 @@
           "claim_id": "trc-chatgpt-20260830T0050Z-b0611",
           "merged_at": "2026-08-30T01:27:15.615574Z",
           "reason": "Sửa stat label Sức mạnh thành canonical Power."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -146812,9 +147029,10 @@
       "source_text": "中山・船桥的比赛获胜的话\\n能够与粉丝再会，获得力量",
       "source_fingerprint": "f57411bbb6f14a0cbc3706ad83dace14ac71e190ca435c499138b5c9502d5c93",
       "rejected_targets": [
+        "Nếu chiến thắng cuộc đua ở Nakayama・Funabashi\\nCó thể gặp lại fan và nhận Power",
         "Nếu chiến thắng cuộc đua ở Nakayama・Funabashi\\nCó thể gặp lại fan và nhận sức mạnh"
       ],
-      "approved_target": "Nếu chiến thắng cuộc đua ở Nakayama・Funabashi\\nCó thể gặp lại fan và nhận Power",
+      "approved_target": "Nếu thắng Cuộc đua ở Nakayama・Funabashi\\ncó thể gặp lại fan và được tiếp thêm sức mạnh",
       "origins": [
         "translation_review"
       ],
@@ -146827,6 +147045,14 @@
           "claim_id": "trc-chatgpt-20260830T0050Z-b0611",
           "merged_at": "2026-08-30T01:27:15.615574Z",
           "reason": "Sửa stat label Sức mạnh thành canonical Power."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -154627,6 +154853,31 @@
           "claim_id": "trc-gpt56sol-auto11-20260901T020300Z-b0288",
           "merged_at": "2026-09-01T02:28:09.304711Z",
           "reason": "Canonical race-state label is Rushed; preserve the one-second duration while replacing the noncanonical Vietnamese label."
+        }
+      ]
+    },
+    {
+      "id": "review.regression.d42e225147581d9c",
+      "uid": "zhcn:a67992f13915f974a5af91b3",
+      "scope": "uid",
+      "source_text": "载歌载舞,喜乐无边",
+      "source_fingerprint": "72c5677a935977719d6057d85df32b5a390d4bbb892452a76bb12b39eae088ab",
+      "rejected_targets": [
+        "Ca Múa Tưng Bừng, Niềm Vui Vô Tận"
+      ],
+      "approved_target": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+      "origins": [
+        "translation_review"
+      ],
+      "ui_contexts": [],
+      "evidence": [
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Đồng nhất tên Skill Teio với cat47 và canon mới đã chốt."
         }
       ]
     },
@@ -162494,9 +162745,10 @@
       "source_text": "福岛・新潟・盛岡的比赛获胜的话\\n能够与粉丝再会，获得力量",
       "source_fingerprint": "1fec347e91f5d8fb17f060a31e1bb1dbff2e7b99e6e0d6ef5866bf8adf579121",
       "rejected_targets": [
+        "Nếu chiến thắng cuộc đua ở Fukushima・Niigata・Morioka\\nCó thể gặp lại fan và nhận Power",
         "Nếu chiến thắng cuộc đua ở Fukushima・Niigata・Morioka\\nCó thể gặp lại fan và nhận sức mạnh"
       ],
-      "approved_target": "Nếu chiến thắng cuộc đua ở Fukushima・Niigata・Morioka\\nCó thể gặp lại fan và nhận Power",
+      "approved_target": "Nếu thắng Cuộc đua ở Fukushima・Niigata・Morioka\\ncó thể gặp lại fan và được tiếp thêm sức mạnh",
       "origins": [
         "translation_review"
       ],
@@ -162509,6 +162761,14 @@
           "claim_id": "trc-chatgpt-20260830T0050Z-b0611",
           "merged_at": "2026-08-30T01:27:15.615574Z",
           "reason": "Sửa stat label Sức mạnh thành canonical Power."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -165849,9 +166109,10 @@
       "source_text": "要一键取消以上比赛的预约吗？",
       "source_fingerprint": "7c5b1067571b70d90d57bd27207cf4207acf8be9f221bb57be2fe3508c7ecf1e",
       "rejected_targets": [
-        "Bạn có muốn hủy một chạm các cuộc đua đã đặt lịch ở trên không?"
+        "Bạn có muốn hủy một chạm các cuộc đua đã đặt lịch ở trên không?",
+        "Bạn có muốn hủy một chạm lịch của các Cuộc đua ở trên không?"
       ],
-      "approved_target": "Bạn có muốn hủy một chạm lịch của các Cuộc đua ở trên không?",
+      "approved_target": "Bạn có muốn Hủy hàng loạt lịch đã đặt của các Cuộc đua trên không?",
       "origins": [
         "translation_review"
       ],
@@ -165864,6 +166125,14 @@
           "claim_id": "trc-gpt56sol-auto11-20260904T062001Z-b0051",
           "merged_at": "2026-09-04T06:42:34.647657Z",
           "reason": "Giữ nghĩa hủy hàng loạt đặt lịch và chuẩn hóa locked term Cuộc đua thay cho dạng viết thường."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -180455,10 +180724,11 @@
       "source_text": "干劲稍差时与马娘对话",
       "source_fingerprint": "6b65704770a940936f02d40468ce8854e9c76f3c5d2d0cf6a605ec3a28515361",
       "rejected_targets": [
+        "Khi trò chuyện với Mã Nương lúc Mood Hơi kém",
         "Trò chuyện với Mã Nương khi Mood Hơi kém",
         "Trò chuyện với Uma Musume khi tâm trạng Hơi kém"
       ],
-      "approved_target": "Khi trò chuyện với Mã Nương lúc Mood Hơi kém",
+      "approved_target": "Khi trò chuyện với Mã Nương lúc Mood ở mức Bad",
       "origins": [
         "translation_review"
       ],
@@ -180479,6 +180749,14 @@
           "claim_id": "trc-gpt56sol-auto11-20260906T005627Z-b0134",
           "merged_at": "2026-09-06T01:05:26.046236Z",
           "reason": "Category 171 is trigger metadata; express it as a condition label rather than a fragment."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Chuẩn hóa đúng tier Mood theo ngữ cảnh, giữ Mã Nương và Cuộc đua mục tiêu."
         }
       ]
     },
@@ -182284,9 +182562,10 @@
       "source_fingerprint": "1f622e41ea285d7eb17e5760f5dd7388b43680472fb05db6b2a03997cdc89fa0",
       "rejected_targets": [
         "Giới hạn Speed, Stamina và Wit tăng,\\nnhân tố giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+        "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
         "Tăng giới hạn Tốc độ, Thể lực và Trí tuệ ,\\nNhân tố giúp nhận giảm giá kỹ năng 「Ca múa tưng bừng, niềm vui vô tận」"
       ],
-      "approved_target": "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+      "approved_target": "Tăng giới hạn Speed, Stamina và Wit,\\nSpark giúp giảm chi phí học Skill 「Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ」",
       "origins": [
         "translation_review"
       ],
@@ -182307,6 +182586,14 @@
           "claim_id": "trc-gpt56sol-20260830T0214Z-b0907",
           "merged_at": "2026-08-30T02:18:26.117214Z",
           "reason": "text_data 172 is inheritance description; 因子 must use canonical Spark instead of Nhân tố."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Đồng nhất tên Skill Teio và diễn đạt cơ chế Spark giảm chi phí học Skill; giữ 3 chỉ số, newline nguyên văn."
         }
       ]
     },
@@ -184950,6 +185237,31 @@
       ]
     },
     {
+      "id": "review.regression.731f53b1446ed11b",
+      "uid": "zhcn:c76f1fa91c0ee2eb7068399f",
+      "scope": "uid",
+      "source_text": "一键取消比赛预约",
+      "source_fingerprint": "cc4bd2bcafd515383ac914d442ad718a1c2441ec237f27d4c38721ea2e7df757",
+      "rejected_targets": [
+        "Hủy đặt lịch Cuộc đua một chạm"
+      ],
+      "approved_target": "Hủy hàng loạt lịch Cuộc đua đã đặt",
+      "origins": [
+        "translation_review"
+      ],
+      "ui_contexts": [],
+      "evidence": [
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
+        }
+      ]
+    },
+    {
       "id": "review.regression.0f567907764ee90e",
       "uid": "zhcn:c77320562fd58e5460a668eb",
       "scope": "uid",
@@ -187222,6 +187534,31 @@
           "claim_id": "trc-sol-20260830-b0421",
           "merged_at": "2026-08-30T13:19:08.446901Z",
           "reason": "Generic 赛马娘 uses Mã Nương."
+        }
+      ]
+    },
+    {
+      "id": "review.regression.7d25a86f7537f035",
+      "uid": "zhcn:c9b112ee46fd126a468320a1",
+      "scope": "uid",
+      "source_text": "处于未冠段位无法参加目标比赛。\n在比赛中获胜来提高段位吧。",
+      "source_fingerprint": "03d91739aedbbea780f0301479482235489c2387b1e0c2eac73efd2d18febafb",
+      "rejected_targets": [
+        "Không thể tham gia cuộc đua mục tiêu khi ở hạng Chưa đăng quang.\nHãy thắng cuộc đua để tăng hạng."
+      ],
+      "approved_target": "Không thể tham gia Cuộc đua mục tiêu khi ở hạng Maiden (chưa thắng Cuộc đua nào).\nHãy thắng Cuộc đua để tăng hạng.",
+      "origins": [
+        "translation_review"
+      ],
+      "ui_contexts": [],
+      "evidence": [
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -201195,10 +201532,11 @@
       "source_text": "干劲上佳时与马娘对话",
       "source_fingerprint": "5a52f9b70df430a6c6423b8a063fb13d17d1bced1298fdcfbdb53869f9c3e684",
       "rejected_targets": [
+        "Khi trò chuyện với Mã Nương lúc Mood Khá tốt",
         "Trò chuyện với Mã Nương khi Mood Khá tốt",
         "Trò chuyện với Uma Musume khi tâm trạng Khá tốt"
       ],
-      "approved_target": "Khi trò chuyện với Mã Nương lúc Mood Khá tốt",
+      "approved_target": "Khi trò chuyện với Mã Nương lúc Mood ở mức Good",
       "origins": [
         "translation_review"
       ],
@@ -201219,6 +201557,14 @@
           "claim_id": "trc-gpt56sol-auto11-20260906T005627Z-b0134",
           "merged_at": "2026-09-06T01:05:26.046236Z",
           "reason": "Category 171 is trigger metadata; express it as a condition label rather than a fragment."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Chuẩn hóa đúng tier Mood theo ngữ cảnh, giữ Mã Nương và Cuộc đua mục tiêu."
         }
       ]
     },
@@ -212040,9 +212386,10 @@
       "source_fingerprint": "1f622e41ea285d7eb17e5760f5dd7388b43680472fb05db6b2a03997cdc89fa0",
       "rejected_targets": [
         "Giới hạn Speed, Stamina và Wit tăng,\\nnhân tố giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+        "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
         "Tăng giới hạn Tốc độ, Thể lực và Trí tuệ ,\\nNhân tố giúp nhận giảm giá kỹ năng 「Ca múa tưng bừng, niềm vui vô tận」"
       ],
-      "approved_target": "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+      "approved_target": "Tăng giới hạn Speed, Stamina và Wit,\\nSpark giúp giảm chi phí học Skill 「Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ」",
       "origins": [
         "translation_review"
       ],
@@ -212063,6 +212410,14 @@
           "claim_id": "trc-gpt56sol-20260830T0214Z-b0907",
           "merged_at": "2026-08-30T02:18:26.117214Z",
           "reason": "text_data 172 is inheritance description; 因子 must use canonical Spark instead of Nhân tố."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Đồng nhất tên Skill Teio và diễn đạt cơ chế Spark giảm chi phí học Skill; giữ 3 chỉ số, newline nguyên văn."
         }
       ]
     },
@@ -215176,9 +215531,10 @@
       "source_fingerprint": "1f622e41ea285d7eb17e5760f5dd7388b43680472fb05db6b2a03997cdc89fa0",
       "rejected_targets": [
         "Giới hạn Speed, Stamina và Wit tăng,\\nnhân tố giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+        "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
         "Tăng giới hạn Tốc độ, Thể lực và Trí tuệ ,\\nNhân tố giúp nhận giảm giá kỹ năng 「Ca múa tưng bừng, niềm vui vô tận」"
       ],
-      "approved_target": "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+      "approved_target": "Tăng giới hạn Speed, Stamina và Wit,\\nSpark giúp giảm chi phí học Skill 「Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ」",
       "origins": [
         "translation_review"
       ],
@@ -215199,6 +215555,14 @@
           "claim_id": "trc-chatgpt-sol-20260830-1214-b0941",
           "merged_at": "2026-08-30T05:58:50.069049Z",
           "reason": "Replace forbidden nhân tố with canonical Spark while preserving Speed, Stamina, Wit, Skill, and the existing skill title."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Đồng nhất tên Skill Teio và diễn đạt cơ chế Spark giảm chi phí học Skill; giữ 3 chỉ số, newline nguyên văn."
         }
       ]
     },
@@ -219292,9 +219656,10 @@
       "source_fingerprint": "d784f874aeedf7dcbbb1cf5a0771661eca39e82b8f627fa32b2c2350c98fa0da",
       "rejected_targets": [
         "Chiến thắng Satsuki Sho khi có độ phổ biến cao hơn hạng 2, tham gia Kikuka Sho với độ phổ biến hạng 1, đồng thời chiến thắng Japanese Derby, Takarazuka Kinen (cấp Senior), Tenno Sho (Autumn) (cấp Senior) và Japan Cup (cấp Senior)",
+        "Chiến thắng Satsuki Sho khi là hạng 1 yêu thích, tham gia Kikuka Sho với hạng 1 yêu thích, đồng thời chiến thắng Japanese Derby, Takarazuka Kinen (Senior Class), Tenno Sho (Autumn) (Senior Class) và Japan Cup (Senior Class)",
         "Chiến thắng Satsuki Sho với độ phổ biến hạng 1, tham gia Kikuka Sho với độ phổ biến hạng 1, đồng thời chiến thắng Japan Derby, Takarazuka Kinen (cấp Senior), Tenno Sho (Autumn) (cấp Senior) và Japan Cup (cấp Senior)"
       ],
-      "approved_target": "Chiến thắng Satsuki Sho khi là hạng 1 yêu thích, tham gia Kikuka Sho với hạng 1 yêu thích, đồng thời chiến thắng Japanese Derby, Takarazuka Kinen (Senior Class), Tenno Sho (Autumn) (Senior Class) và Japan Cup (Senior Class)",
+      "approved_target": "Thắng Satsuki Sho khi xếp hạng 2 yêu thích trở xuống, tham gia Kikuka Sho với hạng 1 yêu thích, đồng thời thắng Japanese Derby, Takarazuka Kinen (Senior Class), Tenno Sho (Autumn) (Senior Class) và Japan Cup (Senior Class)",
       "origins": [
         "translation_review"
       ],
@@ -219315,6 +219680,14 @@
           "claim_id": "trc-chatgpt-sol-20260830-1132-b0580",
           "merged_at": "2026-08-30T05:58:49.899382Z",
           "reason": "Restore the locked Senior Class label and make the favorite-rank condition explicit while preserving all required wins."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0001",
+          "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
+          "merged_at": "2026-12-28T10:11:50.761783Z",
+          "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
         }
       ]
     },
@@ -227596,10 +227969,11 @@
       "source_text": "目标比赛回合干劲极差时与马娘对话",
       "source_fingerprint": "bbc3e6817bf971c2a7743baa50ab5c2c378e3dd2c1e18a0fd49a01a5623084cb",
       "rejected_targets": [
+        "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Cực tệ",
         "Trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu khi Mood Cực tệ",
         "Trò chuyện với Uma Musume trong lượt đua mục tiêu khi tâm trạng Cực tệ"
       ],
-      "approved_target": "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Cực tệ",
+      "approved_target": "Khi trò chuyện với Mã Nương ở lượt có Cuộc đua mục tiêu, lúc Mood ở mức Awful",
       "origins": [
         "translation_review"
       ],
@@ -227620,6 +227994,14 @@
           "claim_id": "trc-gpt56sol-auto11-20260906T005627Z-b0134",
           "merged_at": "2026-09-06T01:05:26.046236Z",
           "reason": "Category 171 is trigger metadata; make the condition explicit while preserving the source-specific Mood descriptor."
+        },
+        {
+          "origin": "translation_review",
+          "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+          "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+          "claim_id": "trc-sol-review2-20261228T0819Z-b0002",
+          "merged_at": "2026-12-28T10:11:50.936020Z",
+          "reason": "Chuẩn hóa đúng tier Mood theo ngữ cảnh, giữ Mã Nương và Cuộc đua mục tiêu."
         }
       ]
     },
