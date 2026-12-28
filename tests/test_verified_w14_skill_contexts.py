@@ -70,7 +70,9 @@ def test_nineteen_exact_title_contexts_not_collapsed_or_broadened():
         flags=q.validate(s,t.replace(r["title"],wrong),**c)
         assert any(f.startswith(("locked_term_required:","community_required:")) for f in flags),r["json_path"]
     assert not q.validate("『相信』“同调”","『Tin tưởng』“đồng điệu”",source_path="text_data_dict.json",json_path=["260","1105"])
-    assert not q.validate("...抓到你了。","...Bắt được bạn rồi.",source_path="text_data_dict.json",json_path=["181","999"])
+    # Rejected-target memory is uid scoped. The three reviewed titles sharing this
+    # source legitimately reject the literal wording, so the control names its own uid.
+    assert not q.validate("...抓到你了。","...Bắt được bạn rồi.",uid="zhcn:unrelated-control-181-999",source_path="text_data_dict.json",json_path=["181","999"])
     assert not harden(ROOT)
     order=checked_order(ROOT)
     assert order.index("harden_verified_lucky_seven_titles")<order.index("harden_verified_sympathy_found_you")
