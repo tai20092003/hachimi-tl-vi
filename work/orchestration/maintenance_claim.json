@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "task_id": "aggregate-reviewed-dec28-tranche3",
-  "stage": "finalizing",
-  "status": "active",
+  "stage": "ready_for_finalize",
+  "status": "released",
   "claim_id": "sol-audit-dec28t3-20261228082813896",
   "worker_id": "sol-auditor-20261228",
   "claimed_at": "2026-12-28T08:28:13.896Z",
@@ -14,5 +14,6 @@
   "progress_kind": "commit",
   "progress_ref": "audit/dec28-native-reviewed-3720-sol@0de1d238b790ce4749b04513181814fc1c8ed1e1",
   "last_progress_at": "2026-12-28T08:28:13.896Z",
-  "continuation": "Exact native code/data and reviewed-only plus owned UI QA preserved; ordinary translation integration only. No release."
+  "continuation": "Only relinquish my own lease. Aggregate main movement not performed; verified changes remain in the existing audit branch. No release, publish, or translation changes in this commit.",
+  "released_at": "2026-12-28T08:29:18.113Z"
 }
