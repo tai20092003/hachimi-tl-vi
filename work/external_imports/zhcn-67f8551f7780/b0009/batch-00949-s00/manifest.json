@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00949-s00",
+  "snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0009/batch-00949-s00.json",
+    "git_blob": "82b8ec7e36bba511edf1767a006314af53ce71b8"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00949-s00.json",
+    "git_blob": "da142a56ec310e4dc99d4650760d7ab91ad5dfe2"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00949.json",
+    "git_blob": "071dc596095fd7d2275ca20ccec8165dbe4a8ad3"
+  },
+  "policy_snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "glossary_tree": "ea67d3dfa9d02cdc0c9a4a2c526224bb228a8976",
+  "guard_source_tree": "fd3661f2f0a28a9dc6682280aa9f41c05e8affa1",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "ee6c50cf5ba34c31e03384a76e536419f19d1f6539704f26a6446073f6335873",
+  "reviewer_id": "sol-review2-independent-costume-qa-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:4465732b4f225022ae66bcfe",
+      "entry_index": 0,
+      "source_fingerprint": "71203c00d5a67f64f9013960d2c07187b9e468e9ecb926774bbe14d002528958",
+      "reason": "Official publisher exact English title https://www.youtube.com/watch?v=q-2EDcSvFms; JP actual あおぐもサミング, source transliteration Thumbing is fishing not cloud-thumbing.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "040b93e2a8e4215bc5ff338ce540a155d47c6ac665cffc3dd17d1d20d26f28ca",
+      "candidate_target_sha256": "cc807cef302315c1c0274adfdb9a47e1dfdd80df48b6af30102ee6549e1844af",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:0f15423f7b93edc2675de489",
+      "entry_index": 1,
+      "source_fingerprint": "85a11da27669b9f6bf0d9e1b91ee9e223f7edb7af0d6fa846785ebb8cbbacb07",
+      "reason": "JP ソワレ・ド・シャトン is French Soirée des Chatons; exact trainee 102002 GameTora and https://umamusu.wiki/Game:Seiun_Sky identify original foreign-language costume title.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "1a2b64ff4fab6f78ec3c25174a7b1b28b031bf77c3f4532a299a601c89fed557",
+      "candidate_target_sha256": "4aa059504809c270376cd01af7974584cdc572e2f1843a7ed0e8cddf7815823e",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:7e09a2cfe44ba28f07329f28",
+      "entry_index": 2,
+      "source_fingerprint": "305e87ed361bef2146257f2d166e1fdf5443ce5aa2f702fe1c397d61b6f8c689",
+      "reason": "JP 渚のきまぐれオランジュ exact 102003; preserves capricious orange shore and avoids unsupported sweetness.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "4c707b75b4e954ecf8819c0897fe3fe5dec09bf898956c26499370a93d7e067b",
+      "candidate_target_sha256": "93f0224f1810da74dd694d1a479176e9cd02cf83bc68feed3297a0d200fdab16",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:ff1e1465747423d3e8ecb390",
+      "entry_index": 3,
+      "source_fingerprint": "5205a4f64964364cf6702153fa0a1e6b9677f51e55a4ad555154835a20f0c2b6",
+      "reason": "JP exact 疾風迅雷; Sino-Vietnamese Tật Phong Tấn Lôi idiomatic title.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "bf0fe76c0784a33b557e9b39be1f3867b6d7196fbbb5f893a8a972939445c978",
+      "candidate_target_sha256": "bf0fe76c0784a33b557e9b39be1f3867b6d7196fbbb5f893a8a972939445c978",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:5b0b016ce7d0c5a3b364b8d8",
+      "entry_index": 4,
+      "source_fingerprint": "654d8cf35190b873253b32db283c80719e6293182655d544092eae37f864667e",
+      "reason": "JP 猛ル鳴神; raw vigorous thunder god preserves storm deity imagery.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "64b3f09984b3c424a82dab7d67346a158e274d6373150cc2ab04410c438a9ac8",
+      "candidate_target_sha256": "64b3f09984b3c424a82dab7d67346a158e274d6373150cc2ab04410c438a9ac8",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:328f4e318ade79c1d22f5532",
+      "entry_index": 5,
+      "source_fingerprint": "a4546ae094161d93b4b59de258aa3c02a45c8e88939167290d3bb31c73dfce47",
+      "reason": "JP/Global original Latin Noble Seamair at Fine Motion exact trainee family; do not erase Gaelic name.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "38ed8f24312ab6ce08d0e4ba9c715b4d933b622d258b4882c7a413c278e36f63",
+      "candidate_target_sha256": "26cf75535e990c498ea0f4e8dc645c418b6ea52f2e422862cab1a6f94da69e23",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:d2f6c737045f9a6da5cb16bc",
+      "entry_index": 6,
+      "source_fingerprint": "00b0df63a57aa8b696730e4522142b4df3e3603734ce18c1e768bbb0475d238d",
+      "reason": "Original Latin Titania exact.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "00b0df63a57aa8b696730e4522142b4df3e3603734ce18c1e768bbb0475d238d",
+      "candidate_target_sha256": "00b0df63a57aa8b696730e4522142b4df3e3603734ce18c1e768bbb0475d238d",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:f4d4049929e4004f29581721",
+      "entry_index": 7,
+      "source_fingerprint": "071c133e5c08c202ede50e7f71309433e97ebc81a04a86e611c5a41d461c1d58",
+      "reason": "JP exact 麺華煌彩伝・極 (Fine Motion) reveals noodles theme; CN 面 simplified noodle not face. Natural Vietnamese conveys noodle legend and superlative.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "c57e078cdbd5a7d7eb77444fa54e95e003b6370d314f51fc92ccae933468a0aa",
+      "candidate_target_sha256": "53f5da4f58768488143936b62b9c7ddc86e755b1d6a4c9e9ad24c534c3343a1f",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:8737c6fa6093fe50a4be935f",
+      "entry_index": 8,
+      "source_fingerprint": "b5f85ae4c12f906e39db4adc3ae81c4772c9266fb419fc6101760edce673c562",
+      "reason": "JP original stylized Latin pf.Victory formula...; preserve source foreign-language label, not Chinese semantic calque.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "e50dd6f2dc5eb9d5ba3a9676ac8ccad75899ec7b36418de808e4f8303ee17b6a",
+      "candidate_target_sha256": "74cca27de28f8f8572c538424ec04ce0c79e06112ef9af626ea458e45c29e16f",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:a4608ded42f3e2d3beed0987",
+      "entry_index": 9,
+      "source_fingerprint": "3412b53e15f827319ae40d71bd12079f9f70448764195792da3d604e1466e1f5",
+      "reason": "JP ノエルージュ・キャロル evokes Noel Rouge Carol; natural Vietnamese preserves Christmas/rouge/Carol, no unsupported proper-name substitution.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "3e877684d938ab6665bf20d6d590bdb565a0cd25bdb243d26ab0226fffdfe3e4",
+      "candidate_target_sha256": "dbae18c3f79e9735997612c227a5838b3b87c52373a2be1c1c353187bc6d2ab4",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:61621ba346ab3f72b5aab810",
+      "entry_index": 10,
+      "source_fingerprint": "8474be5cc433efff17aabdf4ccc59c884a32f3d639d59b430ea7bab94d0fcae7",
+      "reason": "Explicit Latin Engineered Victory source matches.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "8474be5cc433efff17aabdf4ccc59c884a32f3d639d59b430ea7bab94d0fcae7",
+      "candidate_target_sha256": "8474be5cc433efff17aabdf4ccc59c884a32f3d639d59b430ea7bab94d0fcae7",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:4cd960ff195709b544ad4dc0",
+      "entry_index": 11,
+      "source_fingerprint": "00018f984b3bf8e85fcd2ed8e342f00b6cdb8c0fda1ed060975147cf0c693135",
+      "reason": "JP すくらんぶる☆ゾーン actual global Scramble☆Zone; raw exact.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "e42b8b007fff2065c475648991a7519e39c34e1b577dbf32cafdb90c6d532eb0",
+      "candidate_target_sha256": "e42b8b007fff2065c475648991a7519e39c34e1b577dbf32cafdb90c6d532eb0",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:0125d29b2b70e073d3d67d04",
+      "entry_index": 12,
+      "source_fingerprint": "a92f81a8a4cc1e667a646012e478a5923ad461fd556408179d59501303caabe2",
+      "reason": "JP サンライト・ブーケ actual global Sunlight Bouquet, raw exact.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "ba311921075c18854bba33842f6f1c9288283edcc6179c59a1cfc8960ae0063f",
+      "candidate_target_sha256": "ba311921075c18854bba33842f6f1c9288283edcc6179c59a1cfc8960ae0063f",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:6a8c0527befc2b2e51b4a408",
+      "entry_index": 13,
+      "source_fingerprint": "f689babe37f249153fdea09b9c9ca55260418359ecf4dc10f30c6b04f8a0a60a",
+      "reason": "Explicit Latin source Rock in☆MewMeow preserved; maintain exact ☆.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "f689babe37f249153fdea09b9c9ca55260418359ecf4dc10f30c6b04f8a0a60a",
+      "candidate_target_sha256": "f689babe37f249153fdea09b9c9ca55260418359ecf4dc10f30c6b04f8a0a60a",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:81231c3e6a912109ca070d2a",
+      "entry_index": 14,
+      "source_fingerprint": "391508f7528fa2708f5db7eb30f2e2d94b8d00eb0584c07954bec7aca171afc5",
+      "reason": "JP original Latin Creeping Black, retain original rather than different Global Creeping Shadow.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "24d99863becdc2d52f755ff31c7e4848dd4ab4f825768e2a8285cafe68cc4d34",
+      "candidate_target_sha256": "24d99863becdc2d52f755ff31c7e4848dd4ab4f825768e2a8285cafe68cc4d34",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:f44bf1f04a3c1cf31b3ebd5e",
+      "entry_index": 15,
+      "source_fingerprint": "8c2e51ed314776b057b991382f10c730a7d81e163ab490d6e0e8f90934e26962",
+      "reason": "JP 柳緑小夜 poetic nocturnal willow imagery; preserve prior natural title and casing.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "341abda11b501292e98f0824aa3a7eebe6e92d9497f250885403f91ba91138ee",
+      "candidate_target_sha256": "937e25a79022fe86cf331f1f6d161490b9b989c0a97dcb9917a7d60f48cd8ee4",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:0d7c11d7769fee93d94ea73c",
+      "entry_index": 16,
+      "source_fingerprint": "96d50158db2088afefebb08051f51ea896d560f3c1e8c7c4e8e01278e19bde77",
+      "reason": "JP 幽玄薔薇, rose and occult depth; natural Hán-Việt title.",
+      "semantic_decision": "revise",
+      "original_target_sha256": "370c95310182e06b2e2eb3fe785f258f023c143e5ec4090cde8e1484ad42bfc5",
+      "candidate_target_sha256": "2422571e02a22d37869b7b0516a48754de4ed196a76f09fdfb007104e4c0b1a8",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:5c2c79fc14449ce8972feba9",
+      "entry_index": 17,
+      "source_fingerprint": "e563fe8f158a739cafae3b96454ca8575700d0c9aa40ee84d2d6b70526303fcf",
+      "reason": "Exact Latin alphanumeric MB-19890425; digits preserved.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "e563fe8f158a739cafae3b96454ca8575700d0c9aa40ee84d2d6b70526303fcf",
+      "candidate_target_sha256": "e563fe8f158a739cafae3b96454ca8575700d0c9aa40ee84d2d6b70526303fcf",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:f25cd02e39b277f1cbc783f4",
+      "entry_index": 18,
+      "source_fingerprint": "a76682363906db4ab520c24a7b75f9d35ec90666b10cf0ae4aa0742fd91256f1",
+      "reason": "JP CODE：グラサージュ, Glaçage exact French icing; raw preserves title punctuation.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "7798617b99c2a51ba2e4911f73be3d8f6b2313a5a9696f37574125e836fc7e28",
+      "candidate_target_sha256": "7798617b99c2a51ba2e4911f73be3d8f6b2313a5a9696f37574125e836fc7e28",
+      "current_target_sha256": null
+    },
+    {
+      "uid": "zhcn:712b81314a7ca502e979ef3b",
+      "entry_index": 19,
+      "source_fingerprint": "1b6a6d8ccf538ac4d466d0404a6da51c40fa413308943a89697d1f1e94cebcd8",
+      "reason": "Explicit Latin source Straight・Line exact with interpunct.",
+      "semantic_decision": "keep",
+      "original_target_sha256": "1b6a6d8ccf538ac4d466d0404a6da51c40fa413308943a89697d1f1e94cebcd8",
+      "candidate_target_sha256": "1b6a6d8ccf538ac4d466d0404a6da51c40fa413308943a89697d1f1e94cebcd8",
+      "current_target_sha256": null
+    }
+  ],
+  "deterministic_qa": {
+    "operations": 20,
+    "errors": [],
+    "passed": true
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z."
+}

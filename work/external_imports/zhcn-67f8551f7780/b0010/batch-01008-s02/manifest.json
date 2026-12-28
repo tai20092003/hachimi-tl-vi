@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01008-s02",
+  "snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0010/batch-01008-s02.json",
+    "git_blob": "e1ed9673a80a76afc65d16c08b66d02f5248f13f"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0010/batch-01008-s02.json",
+    "git_blob": "b3d60156bb663880d33a53017d253425a0efceb2"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01008.json",
+    "git_blob": "378256d6e73150b24a5567e67b8958935a9592c9"
+  },
+  "policy_snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "glossary_tree": "ea67d3dfa9d02cdc0c9a4a2c526224bb228a8976",
+  "guard_source_tree": "fd3661f2f0a28a9dc6682280aa9f41c05e8affa1",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "ca1dbb0046c394e5122679ff2967aaaac2141eb735c62b02782624625cf36715",
+  "reviewer_id": "sol-translate1-independent-cat66-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:f987f13bde81fe76530e5508",
+      "entry_index": 40,
+      "source_fingerprint": "82270f1be5dbc13e88ab971f6f8d05e63ab113dac6d6581945008c2e0db0cf3e",
+      "original_target_sha256": "1fdfd1cbf5df680f9376a81f50c5fe11e379f22a9ce024c3c07193c8a2876c61",
+      "candidate_target_sha256": "4b179b00fd2eedf5b5c733917cc7055284011303cfb22568c1681356d9bd2e58",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve generic race canonical label + grade condition, exact count"
+    },
+    {
+      "uid": "zhcn:75758b023dda796b7c5cc940",
+      "entry_index": 41,
+      "source_fingerprint": "12b8b497290af4f50a5f7f08c83fd474cad1c92541ceabcf15b12623c9e59dba",
+      "original_target_sha256": "87829f29e9078a0e07eb6f9fd367c5a0dc940d05f0be31a125d92150db0eaed7",
+      "candidate_target_sha256": "c3b9f8b9c98187ecd90a1c85cd8b93d2dec4f7300a4468c8cbe4c0016833cbbf",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve generic race canonical label + grade condition, exact count"
+    },
+    {
+      "uid": "zhcn:bf4fe091ae6d1fdbfe58477a",
+      "entry_index": 42,
+      "source_fingerprint": "03b85f85e66fbe11cc4e091ea4936a8a3ba1ceb48b0066c5c2f867e063c3d2ac",
+      "original_target_sha256": "0f6d429bcea8949863be6f0330fb6af7f067cc5ee499bf248418f087d1eddece",
+      "candidate_target_sha256": "0f6d429bcea8949863be6f0330fb6af7f067cc5ee499bf248418f087d1eddece",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:e37229fd6974711177d75ac9",
+      "entry_index": 43,
+      "source_fingerprint": "b63517b93f897d380c9ebeb26ae76e26f2f636ca04b8ada5a62f759faa5197f6",
+      "original_target_sha256": "c645e3a218f54947e5ce6aefc7b64766cc76d3dd315011df9f1cb23874c58141",
+      "candidate_target_sha256": "c645e3a218f54947e5ce6aefc7b64766cc76d3dd315011df9f1cb23874c58141",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:ea18fc04475a6918fae73608",
+      "entry_index": 44,
+      "source_fingerprint": "7b1c8aef13bc379663dd0959f5c0b0bd0ede303cd84e8f33c8fd434e36a4a875",
+      "original_target_sha256": "aef83e2f09018e5d9e4a2ee6ee2babeef2ab7a6d86305fa625b70ea34879d885",
+      "candidate_target_sha256": "aef83e2f09018e5d9e4a2ee6ee2babeef2ab7a6d86305fa625b70ea34879d885",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:6702e725f554d96c43426d9c",
+      "entry_index": 45,
+      "source_fingerprint": "08d8716a2d34b89b34f40b14bece720d323474ec59a86afb3da8fbbab892f48f",
+      "original_target_sha256": "f93e9c20ec2696c14630447391b047654fdc2f88ba74d9a160e75c3d76dce56e",
+      "candidate_target_sha256": "f93e9c20ec2696c14630447391b047654fdc2f88ba74d9a160e75c3d76dce56e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:f1d3ac8df392d0f252e4d6c2",
+      "entry_index": 46,
+      "source_fingerprint": "da060144c3578ed5f3b1a4f58330b3262be039ecf3594bba29ad34af59b9026e",
+      "original_target_sha256": "8e2ee4facc662e7fdf59d3c4dfc9f6506f6fbbb156e696f921862b04f3a78b9f",
+      "candidate_target_sha256": "8e2ee4facc662e7fdf59d3c4dfc9f6506f6fbbb156e696f921862b04f3a78b9f",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:8bf68bccc962ef0e05db56be",
+      "entry_index": 47,
+      "source_fingerprint": "e15357af7a78720cee07e564d75fe75850c618efcedfe903417cc1472e82ad62",
+      "original_target_sha256": "857d76c675f751e1238fe6c4356ad950bde895e152ea95e4c796858b3b128113",
+      "candidate_target_sha256": "857d76c675f751e1238fe6c4356ad950bde895e152ea95e4c796858b3b128113",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:7b1d6ee80449424e5ac6a510",
+      "entry_index": 48,
+      "source_fingerprint": "154bc6b0ef8b23d5c291bfda7efcf1b2c89dc36d4a7569e1e510469abf741085",
+      "original_target_sha256": "711c7369293bbab66d19ff0cb87efc117a2d6de7336a78128eb0adf3b29ebe38",
+      "candidate_target_sha256": "711c7369293bbab66d19ff0cb87efc117a2d6de7336a78128eb0adf3b29ebe38",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:0d31286c33586e8774d143bd",
+      "entry_index": 49,
+      "source_fingerprint": "aa295597946a25dc5826a485731050f8245963903fcdbdb38137238839db4494",
+      "original_target_sha256": "03290b855f1f4720a8d6a2ba6d4eb0f2404e72b0bc320f6e0b2d4b30790494e4",
+      "candidate_target_sha256": "03290b855f1f4720a8d6a2ba6d4eb0f2404e72b0bc320f6e0b2d4b30790494e4",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:863d7fe253c48ae878e988ee",
+      "entry_index": 50,
+      "source_fingerprint": "48efe05a729e8f410fd5f9917ff3e74b9e1609cf299dfcb3a8a6ebc5e8d01faa",
+      "original_target_sha256": "6b0551c7471bafbb52c010f6c9b5ce76ab7bfcb5e4d732ff1bde05c7c2c38a7b",
+      "candidate_target_sha256": "6b0551c7471bafbb52c010f6c9b5ce76ab7bfcb5e4d732ff1bde05c7c2c38a7b",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:9f8f418165429ba9d5b97bcc",
+      "entry_index": 51,
+      "source_fingerprint": "a4512bc3783e8ae8961b4f09f89664addbdb11ada2112412fe56f672651750d9",
+      "original_target_sha256": "e7022d8245c267965b9da9dd8f0e4ff8928ad24ba5b3c002c6babbbee9e03a5e",
+      "candidate_target_sha256": "e7022d8245c267965b9da9dd8f0e4ff8928ad24ba5b3c002c6babbbee9e03a5e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:6fd0cb1157ea95cc334d0bf8",
+      "entry_index": 52,
+      "source_fingerprint": "e54a2d115192894662be0225d4dd8a0a8f53f70e22197123f85505c3aeb88d0c",
+      "original_target_sha256": "194a54a2fd92e91a1e3f9d6554d8e29094110c40d6fe2b2cb8e7fca6e6cf3631",
+      "candidate_target_sha256": "42faadd44f946a38c45c5c62e14fb280a14d43c4d2af9acc414ada68b391c08d",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact locked Friendship Gauge"
+    },
+    {
+      "uid": "zhcn:a5ab98225c18ac17de79bccc",
+      "entry_index": 53,
+      "source_fingerprint": "ee3ed1b311ec9a468ef8c54182be9f0b86c628d73a2f75807f34bc5935043cb1",
+      "original_target_sha256": "3862d80bce9614e2cdb6804635a0c9c2bfe82c175c392c338e65589af4e346dc",
+      "candidate_target_sha256": "6c6819e204dba235b69a518a8dd47b624307199b01ddbc18d269494abd514f43",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Exact locked Friendship Gauge"
+    },
+    {
+      "uid": "zhcn:4056c3ae30d3902f92c612bb",
+      "entry_index": 54,
+      "source_fingerprint": "7d54e6a5891a49a25469fa2b01762c70e33a1a62c91b69826a37fbd8fa4f64bb",
+      "original_target_sha256": "4c1d779cd7219c980a8a1c5a8facb3e72d0243a85ac0d5340dcc18a38b39df25",
+      "candidate_target_sha256": "4c1d779cd7219c980a8a1c5a8facb3e72d0243a85ac0d5340dcc18a38b39df25",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:50ff411dd820fe6dbeceffee",
+      "entry_index": 55,
+      "source_fingerprint": "aa68ed3a937083a14d85bb4247be3565c0b2faabfe6ac5c0b15e04634a48dc70",
+      "original_target_sha256": "a955ade860a0f7367c7dea06a2f234286a59473c6c0c1306a80bdb3b1af482a1",
+      "candidate_target_sha256": "a955ade860a0f7367c7dea06a2f234286a59473c6c0c1306a80bdb3b1af482a1",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:45ee49010f940b2a9b6fc3d7",
+      "entry_index": 56,
+      "source_fingerprint": "2e1e3e715df16aaadc5e4eaeaaacf900706f911898a753496e462a1f81866073",
+      "original_target_sha256": "0b7ab2e8f0dbefe55d74458026eb74216a944230985c33a9bbdfbe263327f258",
+      "candidate_target_sha256": "0b7ab2e8f0dbefe55d74458026eb74216a944230985c33a9bbdfbe263327f258",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Exact pinned mission condition, proper identity, counts, template and line boundaries independently reviewed; preserve faithful wording."
+    },
+    {
+      "uid": "zhcn:30ae0218db85179340130c54",
+      "entry_index": 57,
+      "source_fingerprint": "e5986c49838046b0ef0fb33bbb7c59c3a67dfee5e0b910c16e280c608f5370b8",
+      "original_target_sha256": "a9ef727443ca1552e9fe073d4b301a6f3ee6dc8ecbdbac32fac19307e9c68db5",
+      "candidate_target_sha256": "eef939a3257068629ac2725f83bafea3180be90eb478078a83ad239f9082030c",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Consistent mission wording"
+    },
+    {
+      "uid": "zhcn:804c151a2aa301663d6c3c26",
+      "entry_index": 58,
+      "source_fingerprint": "3ea56c7fcfe2813f4d602fddd14cf6a518e19036cb4f8a39822583b05a223655",
+      "original_target_sha256": "238447ad43b2aa3301db1b5f6b171be31633defebccdc9754c5188ecb1f461a1",
+      "candidate_target_sha256": "8d957d1f59618b36679c2f3cb5d1d9a38883a75808cf8e4f2dc409f41589ce3d",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Consistent mission wording"
+    },
+    {
+      "uid": "zhcn:d153fe752e352b36213eb017",
+      "entry_index": 59,
+      "source_fingerprint": "c6d1de9c45d8623dd32ec30b0c9a68aa093c087366da26264b00a1983901b59f",
+      "original_target_sha256": "6c65076170dda0087e060f418ecd28ef296d94d60eaa95bebb3e8ed39816fbc5",
+      "candidate_target_sha256": "e7f2ce0e18a2b30b412b7bad3915588ce1254344b30623f6bc9a1c7003316a79",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Consistent mission wording"
+    }
+  ],
+  "deterministic_qa": {
+    "operations": 20,
+    "errors": [],
+    "passed": true
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z."
+}
