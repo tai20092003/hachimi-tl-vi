@@ -1,26 +1,296 @@
 {
   "schema_version": 1,
-  "status": "partial",
   "epoch": "zhcn-67f8551f7780",
   "task_id": "batch-00269-s03",
   "batch": 269,
   "shard": 3,
   "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
-  "source_queue_git_commit": "ba3815ed06a2a9bb3fddb38a6e1ea7ca64506da2",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "worker_id": "claude-cloud-20261228",
+  "status": "complete",
   "shard_start": 60,
   "shard_end_exclusive": 80,
-  "translated_count": 8,
+  "translated_count": 20,
   "entries": [
-    {"entry_index":60,"uid":"zhcn:5b683922093a699c69b7b477","kind":"text_data","source_text":"助训AI","source_fingerprint":"f97fe31fdff631b8f8592168f5e9c21c392d1025326b226270a09a167f22345b","source_path":"text_data_dict.json","json_path":["173","9042"],"target_text":"AI hỗ trợ huấn luyện","reviewed":true},
-    {"entry_index":61,"uid":"zhcn:e9a75fa04b61af7b9c884dfe","kind":"text_data","source_text":"L'Arc计划负责人","source_fingerprint":"8733696438b2e7d31c3c3ca5a4797729e02470e8e58f3b02ba0663ae904a741c","source_path":"text_data_dict.json","json_path":["173","9043"],"target_text":"Người phụ trách Dự án L'Arc","reviewed":true},
-    {"entry_index":62,"uid":"zhcn:a8dbd72078c83842f1de6426","kind":"text_data","source_text":"制作人","source_fingerprint":"531ab1593149ac89b29a79789fa59b43c6d90edc5e85e05a749bfc139b21a6f5","source_path":"text_data_dict.json","json_path":["173","9044"],"target_text":"Producer","reviewed":true},
-    {"entry_index":63,"uid":"zhcn:432a2bc8e52233b707e5d57d","kind":"text_data","source_text":"支持者","source_fingerprint":"bdeb680701016cbe763bbd57c2316be386c808a133cf1fd6fe1012312895d039","source_path":"text_data_dict.json","json_path":["173","9046"],"target_text":"Người ủng hộ","reviewed":true},
-    {"entry_index":64,"uid":"zhcn:4d8982bc97f276042d4dad30","kind":"text_data","source_text":"URA 海外事业部主管","source_fingerprint":"562b10fa1b717802407cf23c69e0ec526e8c0bd668b0c097b08e2fa7aebdbc03","source_path":"text_data_dict.json","json_path":["173","9047"],"target_text":"Trưởng bộ phận Đối ngoại URA","reviewed":true},
-    {"entry_index":65,"uid":"zhcn:526ea8b4ad8ae4b362032f19","kind":"text_data","source_text":"现役偶像","source_fingerprint":"43bf79115a8740c2cb15dfda2abb56268f081393fca7c46bab62bb5c33e448cb","source_path":"text_data_dict.json","json_path":["173","9048"],"target_text":"Idol đang hoạt động","reviewed":true},
-    {"entry_index":66,"uid":"zhcn:6688500fa48dd6607f3a1f58","kind":"text_data","source_text":"无人岛计划的负责人","source_fingerprint":"33837b37063a604507cb4cb29cc5e6355a3f002c23f541538ce04036875c0963","source_path":"text_data_dict.json","json_path":["173","9049"],"target_text":"Người phụ trách Dự án đảo hoang","reviewed":true},
-    {"entry_index":67,"uid":"zhcn:5ae4da9472ec233ab84ae063","kind":"text_data","source_text":"老板娘","source_fingerprint":"388a4286ecbc4b2794e4c5c151e37714d5b223192277e4d44766bc34ffc2d698","source_path":"text_data_dict.json","json_path":["173","9050"],"target_text":"Bà chủ","reviewed":true}
-  ],
-  "blocked_at_entry_index": 68,
-  "block_reason": "The next entries are unresolved source character identities 快乐米可, 苦涩糖衣 and 小小蚕茧; glossary/characters.json has no verified canonical target names.",
-  "block_evidence": "glossary/characters.json unresolved_source_characters lists 2001 快乐米可, 2002 苦涩糖衣 and 2003 小小蚕茧."
+    {
+      "entry_index": 60,
+      "uid": "zhcn:5b683922093a699c69b7b477",
+      "kind": "text_data",
+      "source_text": "助训AI",
+      "source_fingerprint": "f97fe31fdff631b8f8592168f5e9c21c392d1025326b226270a09a167f22345b",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "173",
+        "9042"
+      ],
+      "target_text": "AI hỗ trợ huấn luyện",
+      "reviewed": true
+    },
+    {
+      "entry_index": 61,
+      "uid": "zhcn:e9a75fa04b61af7b9c884dfe",
+      "kind": "text_data",
+      "source_text": "L'Arc计划负责人",
+      "source_fingerprint": "8733696438b2e7d31c3c3ca5a4797729e02470e8e58f3b02ba0663ae904a741c",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "173",
+        "9043"
+      ],
+      "target_text": "Người phụ trách Dự án L'Arc",
+      "reviewed": true
+    },
+    {
+      "entry_index": 62,
+      "uid": "zhcn:a8dbd72078c83842f1de6426",
+      "kind": "text_data",
+      "source_text": "制作人",
+      "source_fingerprint": "531ab1593149ac89b29a79789fa59b43c6d90edc5e85e05a749bfc139b21a6f5",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "173",
+        "9044"
+      ],
+      "target_text": "Producer",
+      "reviewed": true
+    },
+    {
+      "entry_index": 63,
+      "uid": "zhcn:432a2bc8e52233b707e5d57d",
+      "kind": "text_data",
+      "source_text": "支持者",
+      "source_fingerprint": "bdeb680701016cbe763bbd57c2316be386c808a133cf1fd6fe1012312895d039",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "173",
+        "9046"
+      ],
+      "target_text": "Người ủng hộ",
+      "reviewed": true
+    },
+    {
+      "entry_index": 64,
+      "uid": "zhcn:4d8982bc97f276042d4dad30",
+      "kind": "text_data",
+      "source_text": "URA 海外事业部主管",
+      "source_fingerprint": "562b10fa1b717802407cf23c69e0ec526e8c0bd668b0c097b08e2fa7aebdbc03",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "173",
+        "9047"
+      ],
+      "target_text": "Trưởng bộ phận Đối ngoại URA",
+      "reviewed": true
+    },
+    {
+      "entry_index": 65,
+      "uid": "zhcn:526ea8b4ad8ae4b362032f19",
+      "kind": "text_data",
+      "source_text": "现役偶像",
+      "source_fingerprint": "43bf79115a8740c2cb15dfda2abb56268f081393fca7c46bab62bb5c33e448cb",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "173",
+        "9048"
+      ],
+      "target_text": "Idol đang hoạt động",
+      "reviewed": true
+    },
+    {
+      "entry_index": 66,
+      "uid": "zhcn:6688500fa48dd6607f3a1f58",
+      "kind": "text_data",
+      "source_text": "无人岛计划的负责人",
+      "source_fingerprint": "33837b37063a604507cb4cb29cc5e6355a3f002c23f541538ce04036875c0963",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "173",
+        "9049"
+      ],
+      "target_text": "Người phụ trách Dự án đảo hoang",
+      "reviewed": true
+    },
+    {
+      "entry_index": 67,
+      "uid": "zhcn:5ae4da9472ec233ab84ae063",
+      "kind": "text_data",
+      "source_text": "老板娘",
+      "source_fingerprint": "388a4286ecbc4b2794e4c5c151e37714d5b223192277e4d44766bc34ffc2d698",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "173",
+        "9050"
+      ],
+      "target_text": "Bà chủ",
+      "reviewed": true
+    },
+    {
+      "entry_index": 68,
+      "uid": "zhcn:58b5be9c1b6525ee4c6f19fe",
+      "kind": "text_data",
+      "source_text": "快乐米可",
+      "source_fingerprint": "1fa3e82aa083237599c7722bd4d9c185ccaa232dd02841e1110420f898b1fbd9",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "174",
+        "9004"
+      ],
+      "target_text": "Happy Meek",
+      "reviewed": true
+    },
+    {
+      "entry_index": 69,
+      "uid": "zhcn:7af427dbe9a1fb108be251da",
+      "kind": "text_data",
+      "source_text": "苦涩糖衣、小小蚕茧",
+      "source_fingerprint": "71b4feaa20d53c9faa3d792d70d0a3efec4bc3e9a65ae5a7e06a65d7a248b3c5",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "174",
+        "9006"
+      ],
+      "target_text": "Bitter Glasse, Little Cocon",
+      "reviewed": true
+    },
+    {
+      "entry_index": 70,
+      "uid": "zhcn:ecfe188e2a1e875258d2ca33",
+      "kind": "text_data",
+      "source_text": "生日",
+      "source_fingerprint": "8f5ecd9fc26937ef19dc3c1232a0af309f3185627f9fa2d64eaf7a581ef48f50",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "157"
+      ],
+      "target_text": "Sinh nhật",
+      "reviewed": true
+    },
+    {
+      "entry_index": 71,
+      "uid": "zhcn:d5824bd157d3a136e6b3c947",
+      "kind": "text_data",
+      "source_text": "身高",
+      "source_fingerprint": "2763b73dd129f286bea3b5c9d80a84a6e36c3ae27082fec4592015438ca4ab6c",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "158"
+      ],
+      "target_text": "Chiều cao",
+      "reviewed": true
+    },
+    {
+      "entry_index": 72,
+      "uid": "zhcn:65d6ff1be85c7cc7d09e382d",
+      "kind": "text_data",
+      "source_text": "学年",
+      "source_fingerprint": "61fd2cb63d1850f7295b72d17667ce7cf19ffd9adfbe1d2c603e17827d7e7481",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "162"
+      ],
+      "target_text": "Khối lớp",
+      "reviewed": true
+    },
+    {
+      "entry_index": 73,
+      "uid": "zhcn:66e07768af827f5111c03753",
+      "kind": "text_data",
+      "source_text": "自我介绍",
+      "source_fingerprint": "eac36b80fcb2bc45d1cbc6ce5b836d06e382bc94124eb81c6493971323d18aca",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "163"
+      ],
+      "target_text": "Tự giới thiệu",
+      "reviewed": true
+    },
+    {
+      "entry_index": 74,
+      "uid": "zhcn:9aeed373e3aadcc7cc47f8f2",
+      "kind": "text_data",
+      "source_text": "关于擅长",
+      "source_fingerprint": "03dfe195f014faae51b85bb415df312bcce2db85a3de6fff4d8c24e6db882913",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "164"
+      ],
+      "target_text": "Về sở trường",
+      "reviewed": true
+    },
+    {
+      "entry_index": 75,
+      "uid": "zhcn:ff8a7bf93b8e3e13cd6a3ad2",
+      "kind": "text_data",
+      "source_text": "关于不擅长",
+      "source_fingerprint": "b7e4f5e320a4be5bedfd93ff3de8f3ca5d770c92fe802d8709c9e5eb5cd52087",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "165"
+      ],
+      "target_text": "Về sở đoản",
+      "reviewed": true
+    },
+    {
+      "entry_index": 76,
+      "uid": "zhcn:0b1d78d3fdc3bd72782068d5",
+      "kind": "text_data",
+      "source_text": "关于耳朵",
+      "source_fingerprint": "aa89b6a8686dfc8b9c7286865e0b599a0c7d98658d0f5ec3ce8993ab30ed911b",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "166"
+      ],
+      "target_text": "Về tai",
+      "reviewed": true
+    },
+    {
+      "entry_index": 77,
+      "uid": "zhcn:aa0345d239eb705617e0ecb8",
+      "kind": "text_data",
+      "source_text": "关于尾巴",
+      "source_fingerprint": "be89b4586044711d889e6122c974906ce9862e23be11c37d976bc1e5e127aba7",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "167"
+      ],
+      "target_text": "Về đuôi",
+      "reviewed": true
+    },
+    {
+      "entry_index": 78,
+      "uid": "zhcn:aef223fd3bbfcd6c2545b3c5",
+      "kind": "text_data",
+      "source_text": "鞋码",
+      "source_fingerprint": "da4c4591ebed4bfd878cf275575231c853770ea57bd3abce50acc65ef196ac13",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "168"
+      ],
+      "target_text": "Cỡ giày",
+      "reviewed": true
+    },
+    {
+      "entry_index": 79,
+      "uid": "zhcn:c816aa47277bd8434d845838",
+      "kind": "text_data",
+      "source_text": "关于家人",
+      "source_fingerprint": "d146765bad02cabe6d1cd402620c7c69b36f7e2551fd026ce0b20e6df661a89a",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "175",
+        "169"
+      ],
+      "target_text": "Về gia đình",
+      "reviewed": true
+    }
+  ]
 }
