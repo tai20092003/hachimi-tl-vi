@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "status": "partial",
+  "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+  "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0017",
+  "claim_id": "trc-claude-cloud-20261228-b0017-013232",
+  "worker_id": "claude-cloud-20261228",
+  "reviewed_at": "2026-12-28T01:32:33.070Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:39ca335587d8e53763698d31",
+      "source_fingerprint": "1dd976fb7e6477bfbf9d9dfeb2ee76823245281bcf7d77c06631e48d9b56d65e",
+      "current_fingerprint": "e22ed876a100110f719618ed316962f327e14392b30ea44ba8c5809e06a85eb1",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "defer",
+      "reason": "每日传奇赛 là cùng chế độ với 每日传奇比赛/赛事 (đã chốt Daily Legend Races, Race408002) nhưng dạng rút gọn này chưa có trong alias nên bản Việt vẫn là \"Đua Huyền Thoại Hằng Ngày\"; cần mở rộng alias rồi sửa cả nhóm.",
+      "terminology_basis": "race.generic: 比赛 = Cuộc đua",
+      "canonical_finding": {
+        "kind": "source_bridge",
+        "source_zh_cn": "每日传奇赛",
+        "suggested_target_vi": "Daily Legend Races",
+        "concept": "Chế độ Daily Legend Races, dạng viết gọn trong Sổ tay Trainer",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "event.daily_legend_races.verified mới có alias 每日传奇比赛 và 每日传奇赛事; ScheduleBook408020/408022/408078/408081 dùng 每日传奇赛 cho đúng chế độ đó và đang có hai cách dịch Việt khác nhau.",
+        "confidence": "high"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:5080d0dd7f2df0bc2f705a1c",
+      "source_fingerprint": "3e4309d95e80e4999f8fa8bdf3357a974914e661532a9073a33ce934f65f716b",
+      "current_fingerprint": "bedfe55afe4931b37b481fb3e7bedaac61acfa9ddfe9fa3de177b79808f99e22",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "revise",
+      "proposed_text": "Dữ liệu gián đoạn có Cuộc đua chưa mở khóa",
+      "reason": "中断数据 là dữ liệu của lượt bỏ qua bị gián đoạn, \"dữ liệu tạm\" làm sai thành dữ liệu tạm thời; nhóm ScheduleBook408048-408053 đều dùng \"gián đoạn\".",
+      "terminology_basis": "race.generic: 比赛 = Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:2c8b091a9c3d707daf2ccff7",
+      "source_fingerprint": "38faf6d314a5eaff6306f58356bd4156dc391e798914867772b0017d49f5aa43",
+      "current_fingerprint": "18bd45d57405f5a6ce180efba25632d82a8f68a3eb456fab660a0111382f47a3",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Đúng khả năng (có thể) mở cửa hàng giới hạn khi chơi các cuộc đua; giữ ngắt dòng.",
+      "terminology_basis": "race.generic: 比赛 = Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:621810c36900a8880a096087",
+      "source_fingerprint": "90f7a6bf7d2edb4adab086ad2790d6e3cfe0784d9de80788366a62755f81a772",
+      "current_fingerprint": "5c4a9d39febfa0ee2c441e39b72373f406f73acad903c351f0c134755cd45b82",
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457",
+      "action": "keep",
+      "reason": "Đủ thứ tự: dùng Jewel miễn phí trước, Jewel trả phí theo thứ tự mua; giữ hai dòng.",
+      "terminology_basis": "currency.jewel: 宝石 = Jewel (miễn phí / trả phí)",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c554da77a97f6560db80d7d3",
+      "source_fingerprint": "ca3363ba4676770c95c33bbc2561c531f3719ab38ff629656179fe3979293588",
+      "current_fingerprint": "e2e6ec9e812ce6a6ede3bea9316be06b73f398dfd8ed530ad0a6eb81fc9aea8b",
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457",
+      "action": "keep",
+      "reason": "Đúng phân biệt Jewel trả phí.",
+      "terminology_basis": "currency.jewel: 宝石 = Jewel (付费宝石 = Jewel trả phí)",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9ab40d3a4944e8a0766750d7",
+      "source_fingerprint": "f47ca05968d6360a5c8c40607fd7f83cd9a38e51f0d9035c453c400e2d55a312",
+      "current_fingerprint": "78456ad76aa060d4354f7b35d51c9eac0413c17f57f147df0321b6269a91a0c8",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đúng tên tài nguyên.",
+      "terminology_basis": "source bridge: 蹄铁 = Cleats",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:086f5ec2270ba1005cc9d601",
+      "source_fingerprint": "4a92948803a5f3c7b324824ffeaecb299519ae74f2e4d2db10f786a87776f49f",
+      "current_fingerprint": "edb9ea36632661c3558fc2a2f34b9fce15ee7267daef3345df55b8d0724c67ca",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đúng tên tài nguyên.",
+      "terminology_basis": "source bridge: 四叶草 = Clovers",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:abb71ff28a049c53f1c37634",
+      "source_fingerprint": "578ec17e06e8156e0dcd960c96455b9370a196c0f189de12ea3be6e240d825ac",
+      "current_fingerprint": "51cb444871c74bf8c312aadb7779bf8f204aef7f72b1809353add292cdf50e78",
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457",
+      "action": "keep",
+      "reason": "Đủ câu hỏi mua bằng điểm DMM, số dư {1} và cảnh báo Jewel chỉ dùng được trên bản DMM; thẻ màu đúng.",
+      "terminology_basis": "currency.jewel: 宝石 = Jewel",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d6631b9d5439f94d61e09538",
+      "source_fingerprint": "1066e2612ebd73d91954685216a3e9a6088c031e4b07b4775b3e33f5b8c7df88",
+      "current_fingerprint": "55f2b8a7c3544368e92149e3b20ada499b45cb9020c7ced28877cc7c49e08e77",
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457",
+      "action": "keep",
+      "reason": "Tiêu đề về việc huỷ mua Jewel và vật phẩm; rút gọn 关于 không mất nghĩa.",
+      "terminology_basis": "currency.jewel: 宝石 = Jewel",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9a733686497fc99c0d7671cd",
+      "source_fingerprint": "cbbfe11007ecb2a5e92792be0da586bb45c5fc1543c4928cecbb28ba725fc4b5",
+      "current_fingerprint": "3010a40cbb2487b890458efe65753301e4eb5673b699a14c104e5e821dbc4e44",
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457",
+      "action": "keep",
+      "reason": "Đúng chủ thể (bộ phận vận hành), trạng thái chưa phản hồi và điều kiện tiếp tục huỷ thì có thể bị hạn chế mua; đủ dòng.",
+      "terminology_basis": "currency.jewel: 宝石 = Jewel",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1f8276eb58cc73936ccea3b6",
+      "source_fingerprint": "b5c2bdf245fcdb21c30b84dcf048322cafe0aa1fed93818afdc3435ca1c9afa1",
+      "current_fingerprint": "16a63c5fbea15bbb8e5d6d9c38b619c5afd49f8210b5c7d8bff55dc9a0a1a41f",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đúng câu hỏi đổi vật phẩm đã chọn bằng Monies.",
+      "terminology_basis": "source bridge: 金币 = Monies",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c2b2a06b4d60227c2ee81bae",
+      "source_fingerprint": "ca87baaa1b3a256fe11f960fb0dd77069c45baabba46ac896dd45e3b19ba23f0",
+      "current_fingerprint": "c37628b4412d84ae38a6de9551ec5984f1c4604ec9738dbb423352e847a98c56",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đúng: thiếu Monies để đổi.",
+      "terminology_basis": "source bridge: 金币 = Monies",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9638fc933aa70883345d8ba7",
+      "source_fingerprint": "8bedfc06e2584a8e9ae33d5ddff448862c6174bc122a16ef6281262fa4d74432",
+      "current_fingerprint": "d0adc386d3be0f13dee0c226b3860ca256eef8992c6935ad5cc5fa4210e4c8b6",
+      "item_context_sha256": "17d0a84b5fd8a3638b300b93b5008bf9226f6618f39996dc82e69468a0b37457",
+      "action": "keep",
+      "reason": "Đúng nguồn nhận Google Play Points và giữ {0}.",
+      "terminology_basis": "currency.jewel: 宝石 = Jewel",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b91b90ae0b31f6cdef7d1484",
+      "source_fingerprint": "e1e8e45358819e17c702dd4115fe1cf90a644008d06fe3b1cc2773ba409b7f8e",
+      "current_fingerprint": "d46850970890882dd7af099bb6e575c9435f307617055039990e66ae83c57d70",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đúng tiêu đề đổi Crystal Shards.",
+      "terminology_basis": "source bridge: 结晶片 = Crystal Shards",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:548330bd7f30d5cee78ad676",
+      "source_fingerprint": "66d8e9efbf5c2ffed32232694bb6a1ff3d001599100e33af0f47cb8057cac174",
+      "current_fingerprint": "2c02dd6e02fd68a236c5829fd1b32574b1b9af9560e6514a898b9bba2052fae3",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đúng tên tài nguyên.",
+      "terminology_basis": "source bridge: 彩虹结晶片 = Rainbow Crystal Shards",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:7a8197ffcf5161479929d1d9",
+      "source_fingerprint": "41ae21dfbdc721c3773a10b53ce0a9b99d0b82e7f6609fea3c5c0ef4eca2595f",
+      "current_fingerprint": "89bb6aec52771753457663e19a33610d31246ff4ae1718d42078fdf1f9cc30b8",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đúng tên tài nguyên.",
+      "terminology_basis": "source bridge: 金色结晶片 = Gold Crystal Shards",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:218f9f3c631fbea5a4a9e64c",
+      "source_fingerprint": "e661a75e3ba179d66a11be5ee491506739d8b5c11bd938486edf169d6fb81de1",
+      "current_fingerprint": "01ac82e8b17c46907eb68a7f081eafd764c6bb45824b23ba905dcf641f643138",
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece",
+      "action": "keep",
+      "reason": "Đúng phủ định: không hiển thị được chi tiết.",
+      "terminology_basis": "支援卡 = Support Card",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c8b2d8bb82ac08bff608b421",
+      "source_fingerprint": "168959090c2aef15fda4b462114254a1f703812454085d0b71fb1bcce8803b79",
+      "current_fingerprint": "260198618793a4d1e5682158a47d5acd3ce6304bc87fb6ca55125c0faf4f9f7f",
+      "item_context_sha256": "7254c9060443f966392f1353b31fee15174ad20cab75995864cb7eca3cac6611",
+      "action": "keep",
+      "reason": "Đúng điều kiện đạt mức tối đa và nơi chuyển tới; \"kho lưu trữ\" khớp nhóm Gacha511003-511006.",
+      "terminology_basis": "支援卡 = Support Card; 性能解放 = Performance Release",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:cbd9954139b4d9d4fb6bb8be",
+      "source_fingerprint": "e0908a9291711c14bc6429fa7bdfb67ec50af10a8df11d30789912200477fe0b",
+      "current_fingerprint": "8d24d7143a3c93ce1e2c3017d57186ee5ef3071137aae1cdafacc9a643da85d1",
+      "item_context_sha256": "7254c9060443f966392f1353b31fee15174ad20cab75995864cb7eca3cac6611",
+      "action": "keep",
+      "reason": "Đúng phạm vi: chọn trong các thẻ còn thực hiện được Performance Release; thẻ atlas và màu giữ nguyên.",
+      "terminology_basis": "支援卡 = Support Card; 性能解放 = Performance Release",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:28f498a2a3860a8371ead064",
+      "source_fingerprint": "816a7057fffc2dec41f718bff2d7dfcab4689accabff870e13ac8f4f2c0b468c",
+      "current_fingerprint": "0cbf47f041873bb9c2e986630071c4cf15460b7bee40c248b5aff494cff83dd0",
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece",
+      "action": "keep",
+      "reason": "Đúng: chọn thẻ muốn đổi.",
+      "terminology_basis": "支援卡 = Support Card",
+      "confidence": "high"
+    }
+  ]
+}
