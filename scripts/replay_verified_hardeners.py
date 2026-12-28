@@ -58,6 +58,7 @@ ORDER = (
     "harden_verified_promo_brand_spark_scope",
     "harden_verified_linked_skill_titles",
     "harden_verified_race_mechanics",
+    "harden_dec28_exact_residual_scopes",
 )
 COMPILE_AFTER: frozenset[str] = frozenset({
     "harden_verified_jp_skill_identity",
