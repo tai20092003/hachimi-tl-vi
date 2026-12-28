@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "status": "draft_pending_exact_serial_revalidation",
+  "import_allowed": false,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01482-s01",
+  "snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0014/batch-01482-s01.json",
+    "git_blob": "c3875a85e1b03d4f52bfadcd2a0c80ab7f41d2fc"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0014/batch-01482-s01.json",
+    "git_blob": "7806466c4d65f701500de1223bb3ae4f0b9fe8dc"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01482.json",
+    "git_blob": "78c1eeb2317892ba85cd24ee462661203aed688d"
+  },
+  "policy_snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "glossary_tree": "ea67d3dfa9d02cdc0c9a4a2c526224bb228a8976",
+  "guard_source_tree": "fd3661f2f0a28a9dc6682280aa9f41c05e8affa1",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "fa3ef0acf809c507168918b6121347b6317ffb7b3f988049dc9d405f824ae363",
+  "reviewer_id": "sol-translate-cheap-independent-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:d2d7d0b7eb6c09ea0f2fc9e0",
+      "entry_index": 20,
+      "source_fingerprint": "d092d37435a78627c6bdf3729882652981d15841b187f5b6affe1de5b59a24be",
+      "original_target_sha256": "c90f9070da158b70d407ad16f66d752e69517e333b71d91e80bd247595084981",
+      "candidate_target_sha256": "51f72e1454dbe74fb89a900c2b2ba585f19f4eb98cb86a4abc99b6f22f596832",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "The numeric unit 垓 has verified Sino-Vietnamese reading cai (https://hvdic.thivien.net/whv/%E5%9E%93); preserve exact coefficient 100 and the source numerical unit, removing residual Han rather than guessing a decimal conversion."
+    },
+    {
+      "uid": "zhcn:79281cae5a2cd8867df20590",
+      "entry_index": 21,
+      "source_fingerprint": "d95a701b35119f604f26858b4012bd018f4374dc0edababdcf9d15b3b20fe20e",
+      "original_target_sha256": "53481e23855ff85ac506cbb20f59d1ef3d21743f3fad73eed164ffb2d75c0092",
+      "candidate_target_sha256": "53481e23855ff85ac506cbb20f59d1ef3d21743f3fad73eed164ffb2d75c0092",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:1a3b94c16a3950166eec5e2e",
+      "entry_index": 22,
+      "source_fingerprint": "0e2e4bb30cd34fde26ba2b666d042f01496ce10b6dcd9ae84f5c9ed943c7d046",
+      "original_target_sha256": "c0a22f89e794b8f0e689098febae4dbd6d92eaeb79508ed1deb5836b3477c9d3",
+      "candidate_target_sha256": "f84f3781d6fe2c317037a78a9c84ac8da8b80e1adcecce85faba3d72a8357a69",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent source review: preserve the source character voice and paired gender address (Neo Universe), exact meaning and line layout; repair stiff syntax or a nuance."
+    },
+    {
+      "uid": "zhcn:65b9a000478aec8ddc27410b",
+      "entry_index": 23,
+      "source_fingerprint": "b0260b46d39860cfec4a4c18605d385a285506997c807304aebf1cbc82618d77",
+      "original_target_sha256": "92c2d1332bab3a4b933a56f02b122aab19a01885be60d9c5116f2d5167e58706",
+      "candidate_target_sha256": "92c2d1332bab3a4b933a56f02b122aab19a01885be60d9c5116f2d5167e58706",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:751e60d3806c1bebca34fe40",
+      "entry_index": 24,
+      "source_fingerprint": "f7092aa59de04977bf21862b258e02b85a930f8ba6749199b956dce24b97dc30",
+      "original_target_sha256": "97fa122470bc455b2e9defd746762fdffc58c170a2821c7af41ce02c3ea63adc",
+      "candidate_target_sha256": "97fa122470bc455b2e9defd746762fdffc58c170a2821c7af41ce02c3ea63adc",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:ec61c6b192342b892f387ac6",
+      "entry_index": 25,
+      "source_fingerprint": "6a0e3180d998457436417a7ee2f1e7c9c0662304bd457c66973834207599d250",
+      "original_target_sha256": "d6928605d2347502dcc3ceeb5d518e61bd8a341c5ee25b103f2b77bc9ee58ced",
+      "candidate_target_sha256": "d6928605d2347502dcc3ceeb5d518e61bd8a341c5ee25b103f2b77bc9ee58ced",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:49b91a616036160e60d67fcb",
+      "entry_index": 26,
+      "source_fingerprint": "4b0efe703794b75a6daf4b1f4905b9d2ed942fc89193ab65da74108cec2d0d7c",
+      "original_target_sha256": "e3be28d5da15dd73ec5b0724f54d85b5bf16dcd4e68cf87fc96b4568da4654be",
+      "candidate_target_sha256": "c8032583eb1fa3b407524a0615275e715e0f43b8a430e638b6bbb0ea3923cdad",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent source review: preserve the source character voice and paired gender address (Neo Universe), exact meaning and line layout; repair stiff syntax or a nuance."
+    },
+    {
+      "uid": "zhcn:7aa777abd10ffd7d3f286af7",
+      "entry_index": 27,
+      "source_fingerprint": "c6fc4f8085588e84f4d795e7b0ce9d70c5c9e308e70778ea6df9b88dfbf90e7e",
+      "original_target_sha256": "bfe86c04c46a35c704ad63a06a731faa2f00ff3ca7384d92096857fda5e1d065",
+      "candidate_target_sha256": "bfe86c04c46a35c704ad63a06a731faa2f00ff3ca7384d92096857fda5e1d065",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:29067a886b069fa9b1b84a96",
+      "entry_index": 28,
+      "source_fingerprint": "e3c6ea1a946034c80dfe73b6316d8be86025922eb126776ce1aeb57861534804",
+      "original_target_sha256": "0db6cdd6a9443e11ccff64f788fbeebd9cd405c843b5721662515ffe69047ceb",
+      "candidate_target_sha256": "c9e37306a56d16a252ad32a320d99b7e12c34faaee3eaa125b82101459e91ac9",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent source review: preserve the source character voice and paired gender address (Neo Universe), exact meaning and line layout; repair stiff syntax or a nuance."
+    },
+    {
+      "uid": "zhcn:6f2f142e4afcef85d26a5736",
+      "entry_index": 29,
+      "source_fingerprint": "98c8adcfda785771c94f86596ce00842060a6a0725f2d0d98a69b7ad4d6c35a6",
+      "original_target_sha256": "42cb10b82473a515cb34974f4c47feb884978d8209039d02d780b33794571cd7",
+      "candidate_target_sha256": "42cb10b82473a515cb34974f4c47feb884978d8209039d02d780b33794571cd7",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:b60f1e35f445a5cd470ccffc",
+      "entry_index": 30,
+      "source_fingerprint": "114e99dc2a4176e79a6b6406f373dcd72bdb349fd9449bf65f6c2efec365537a",
+      "original_target_sha256": "d4bfbfd4af6354ba29b02100d38e87e66d0456715eb02f99258d90237cdced49",
+      "candidate_target_sha256": "d4bfbfd4af6354ba29b02100d38e87e66d0456715eb02f99258d90237cdced49",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:7c7cfe177b2a074733c9e945",
+      "entry_index": 31,
+      "source_fingerprint": "a5651754d3ec390cd514e6953580c6f51ffdc07bdb879e4bd89c52457239d027",
+      "original_target_sha256": "234bfafded15b0b61c7b143457ee8df6dd99705e15e93683274d0f7b7ae547e4",
+      "candidate_target_sha256": "45096441beef79ff2b372c1b26542833328d312ae886d65bded310511e91e731",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent source review: preserve the source character voice and paired gender address (Neo Universe), exact meaning and line layout; repair stiff syntax or a nuance."
+    },
+    {
+      "uid": "zhcn:4fa74befe57cb4da0d33fac5",
+      "entry_index": 32,
+      "source_fingerprint": "13cb6b25396902b5ec9818394509969bcdb6285477266a9b4f890fb8d357f4de",
+      "original_target_sha256": "0506599ab91dbac0679c37e6df3f8630b5c69b2e079a1cb561d67585f1ebceee",
+      "candidate_target_sha256": "0506599ab91dbac0679c37e6df3f8630b5c69b2e079a1cb561d67585f1ebceee",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:d924837ad70413575fbc4be3",
+      "entry_index": 33,
+      "source_fingerprint": "4759bba57e47158f92737cd4504040f98a25f0b14fd7132cc6697236291ccc7e",
+      "original_target_sha256": "4074a68fa01fd238fbf3007867df26b41984b8007201f25807b2ed9217e55129",
+      "candidate_target_sha256": "4074a68fa01fd238fbf3007867df26b41984b8007201f25807b2ed9217e55129",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:f06729997962f58e0aa7d430",
+      "entry_index": 34,
+      "source_fingerprint": "e6c4b634a622bb94dc5ce86c5f43d21fc4570efb52eb07f25bfb62f9884ada97",
+      "original_target_sha256": "b55c704f8070afbf2fef20c7394a0cc716021c880b5eba3b30c27f21c1be240e",
+      "candidate_target_sha256": "b55c704f8070afbf2fef20c7394a0cc716021c880b5eba3b30c27f21c1be240e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:fa2e291f1ee2e86ecf153a4d",
+      "entry_index": 35,
+      "source_fingerprint": "0050bef1c41e7dcb5311a54c87b9393d33efd9cf9978e36cc326696650870e16",
+      "original_target_sha256": "a94273c96706a26eb2a3f79ae1f8ff2a074f17f6b11872fbe283ec9e2dcdeff4",
+      "candidate_target_sha256": "a94273c96706a26eb2a3f79ae1f8ff2a074f17f6b11872fbe283ec9e2dcdeff4",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:9c8d65eebef7630e858358a0",
+      "entry_index": 36,
+      "source_fingerprint": "a0ede3d62de262aa3d0584fc168a26b69b0c9e044b40007511a7627788b06a66",
+      "original_target_sha256": "ff71148f6c743ab40e2cf397504aaf2d9a29f63b73a81bff3a19851a462b8eae",
+      "candidate_target_sha256": "ff71148f6c743ab40e2cf397504aaf2d9a29f63b73a81bff3a19851a462b8eae",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:aaaebb57465d6fd8c12873f4",
+      "entry_index": 37,
+      "source_fingerprint": "6fd2e6ef923c646e48482d2727599a06ad66805b1dc99cd49e08c4087fe3c4f9",
+      "original_target_sha256": "c78ffd8478ff40b072fc2d290835d90acc2356bcaedf91f4e89e82e2770aafa5",
+      "candidate_target_sha256": "c78ffd8478ff40b072fc2d290835d90acc2356bcaedf91f4e89e82e2770aafa5",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:5ea9c04afaedcdc570380e3c",
+      "entry_index": 38,
+      "source_fingerprint": "36ca56e93b74051c89c02bc9af4614bcbc1d80249d7221aac33b0a0165a14dd6",
+      "original_target_sha256": "e051a2099144d239a10c0eb20dd5943b82c392b739884b5b04873a0abd5ddd6a",
+      "candidate_target_sha256": "e051a2099144d239a10c0eb20dd5943b82c392b739884b5b04873a0abd5ddd6a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified speaker voice, precise source meaning, and exact names, amounts, and line layout where applicable."
+    },
+    {
+      "uid": "zhcn:3860dba6f0754f2e4266dc6c",
+      "entry_index": 39,
+      "source_fingerprint": "60f4719b90a814f5746a6f320582f42d75b25231d4ae90cb4b5f589c3e33857b",
+      "original_target_sha256": "af580881e2e49aec67b7c41de84bdae233d37105018356bf67a4551ef361dfc9",
+      "candidate_target_sha256": "eb098f3041686376283311d7c05eb33208be5c5e27046f8689a694db7b2bdfd2",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent source review: preserve the source character voice and paired gender address (Neo Universe), exact meaning and line layout; repair stiff syntax or a nuance."
+    }
+  ]
+}
