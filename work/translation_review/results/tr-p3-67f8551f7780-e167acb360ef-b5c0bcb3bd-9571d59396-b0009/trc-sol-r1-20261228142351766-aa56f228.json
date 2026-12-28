@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "plan_id": "tr-p3-67f8551f7780-e167acb360ef-b5c0bcb3bd-9571d59396",
   "batch_id": "tr-p3-67f8551f7780-e167acb360ef-b5c0bcb3bd-9571d59396-b0009",
   "claim_id": "trc-sol-r1-20261228142351766-aa56f228",
   "worker_id": "sol-review1-dec28-legacy-r1",
-  "reviewed_at": "2026-12-28T14:25:39.709Z",
-  "completed_count": 15,
+  "reviewed_at": "2026-12-28T14:26:05.052Z",
+  "completed_count": 20,
   "decisions": [
     {
       "uid": "zhcn:97002a38583cd61ec987ec9a",
@@ -117,6 +117,45 @@
       "reason": "Participation in race {1} of group {0}; both placeholders and race term exact.",
       "confidence": "high",
       "terminology_basis": "race.generic Cuộc đua"
+    },
+    {
+      "uid": "zhcn:6f64b22f3946c5be875cbe91",
+      "current_fingerprint": "436cda5ad3da195d9ff836d317c177932516b5c1a308c5b71a824a939b0786df",
+      "action": "keep",
+      "reason": "TOP96 teams qualify to race in Extra Stage; quantity, newline, and named stage exact.",
+      "confidence": "high",
+      "terminology_basis": "race.generic Cuộc đua and event.loh.extra_stage Extra Stage"
+    },
+    {
+      "uid": "zhcn:50a78f4f2bfa68944a940230",
+      "current_fingerprint": "5605592dc308f24d730f80dd030712d16af81f2f4883fca1bb57e287f24743f6",
+      "action": "revise",
+      "reason": "Restore the source's event-limited title nuance, without changing timing, named stage, color or placeholder.",
+      "confidence": "high",
+      "terminology_basis": "event.loh.extra_stage Extra Stage",
+      "proposed_text": "Khi ghép trận Extra Stage kết thúc\ncó thể nhận danh hiệu chỉ có trong sự kiện <color=#ff911c>{0}</color>"
+    },
+    {
+      "uid": "zhcn:515c44227431e6b94f0b3fb0",
+      "current_fingerprint": "59c2bae63436df84e01433670d0bec140d53be18d987e5a355d81dcd701e9d5d",
+      "action": "keep",
+      "reason": "At most one person per race receives Uma Like!; numeric 1 and named feature preserved.",
+      "confidence": "high",
+      "terminology_basis": "race.generic Cuộc đua; event.loh.uma_like and common.uma_like.localize_alias Uma Like!"
+    },
+    {
+      "uid": "zhcn:19a3c18160c895e0541a817d",
+      "current_fingerprint": "b83202acb873ed52ee3600f6c4889c86b89ab2979368ac4e8c7a13e35f9976e6",
+      "action": "keep",
+      "reason": "Cannot change after rank aggregation, consistent with 408055.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:e8a2a0f2acd67c7140bc9e01",
+      "current_fingerprint": "0bdb917442868297ef0ec7d0b0a910d7cac8909f63864a06c9e9186d17473810",
+      "action": "keep",
+      "reason": "League ranking update reward, compact UI heading.",
+      "confidence": "high"
     }
   ]
 }
