@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00865-s02",
+  "batch": 865,
+  "shard": 2,
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "worker_id": "claude-cloud-20261228",
+  "status": "complete",
+  "shard_start": 40,
+  "shard_end_exclusive": 60,
+  "translated_count": 20,
+  "entries": [
+    {
+      "entry_index": 40,
+      "uid": "zhcn:ca5e874b39ef1e512f52b6df",
+      "kind": "text_data",
+      "source_text": "进行训练时，会根据<color=#ff911c>持续回合数和剩余体力</color>\\n判断是否继续挑战领域，基于变化的结束率决定。\\n若无法继续，挑战领域将结束。\\n此外，<color=#ff911c>达到一定回合</color>时也会结束",
+      "source_fingerprint": "3e5139e85a04b169975e61bf0af139ac4ed4d5aa8b2112b18765473d7243e4af",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904704"
+      ],
+      "target_text": "Khi huấn luyện, việc có tiếp tục Lĩnh vực Thử thách hay không được quyết định\\ntheo tỷ lệ kết thúc, thay đổi tùy <color=#ff911c>số lượt đã duy trì và Energy còn lại</color>.\\nNếu không thể tiếp tục, Lĩnh vực Thử thách sẽ kết thúc.\\nNgoài ra, Lĩnh vực cũng kết thúc khi <color=#ff911c>đạt đến số lượt nhất định</color>",
+      "reviewed": true
+    },
+    {
+      "entry_index": 41,
+      "uid": "zhcn:0ad23e5993691e63a9841f5e",
+      "kind": "text_data",
+      "source_text": "进行<color=#ff911c>休息或外出</color>会结束挑战领域",
+      "source_fingerprint": "e674fae06a83127115fe48fd04905574b4f28fb44429d62058516053d5da924c",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904705"
+      ],
+      "target_text": "<color=#ff911c>Nghỉ ngơi hoặc ra ngoài</color> sẽ kết thúc Lĩnh vực Thử thách",
+      "reviewed": true
+    },
+    {
+      "entry_index": 42,
+      "uid": "zhcn:3297ea2a2ad068312f558ac1",
+      "kind": "text_data",
+      "source_text": "挑战领域结束时，根据持续回合数获得相应的<color=#ff911c>数值</color>，\\n获得的数值会因达成的结束条件而变化",
+      "source_fingerprint": "01550e2f4e08f1dbc4747d6967e5bd133aba3b589c62bcee67761cecdc249da1",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904706"
+      ],
+      "target_text": "Khi Lĩnh vực Thử thách kết thúc, nhận <color=#ff911c>chỉ số</color> tương ứng với số lượt đã duy trì,\\nlượng chỉ số nhận được thay đổi tùy điều kiện kết thúc đã đạt",
+      "reviewed": true
+    },
+    {
+      "entry_index": 43,
+      "uid": "zhcn:290de30602991404c9e36358",
+      "kind": "text_data",
+      "source_text": "具有擅长训练的<color=#ff911c>训练合作伙伴</color>将新加入",
+      "source_fingerprint": "2e30b884dc3fe32cf8154371fb5487aafdd0afbb2ea1e5a5b8ed1482a451f188",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904801"
+      ],
+      "target_text": "Sẽ có thêm <color=#ff911c>đối tác huấn luyện</color> mới có huấn luyện sở trường",
+      "reviewed": true
+    },
+    {
+      "entry_index": 44,
+      "uid": "zhcn:796640660dfcce358c043524",
+      "kind": "text_data",
+      "source_text": "具有擅长训练的马娘将获得<color=#ff911c>亲友条</color>和<color=#ff911c>亲友Lv</color>",
+      "source_fingerprint": "0306291159ddf6c55eeed303fb6a8b275a05d382a0244c1cd5addffd2b9a14bb",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904802"
+      ],
+      "target_text": "Mã Nương có huấn luyện sở trường sẽ nhận được <color=#ff911c>Thanh Thân hữu</color> và <color=#ff911c>Lv Thân hữu</color>",
+      "reviewed": true
+    },
+    {
+      "entry_index": 45,
+      "uid": "zhcn:4a9f30e399d0ed3ee176e1b3",
+      "kind": "text_data",
+      "source_text": "当亲友条达到<color=#ff911c>MAX</color>时，将被安排到擅长训练中",
+      "source_fingerprint": "92cbd092ce62a99bdb132759f2de819517e9b43f2c0c2c10550b9df1c203a4d7",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904803"
+      ],
+      "target_text": "Khi Thanh Thân hữu đạt <color=#ff911c>MAX</color>, đối tác sẽ được xếp vào huấn luyện sở trường",
+      "reviewed": true
+    },
+    {
+      "entry_index": 46,
+      "uid": "zhcn:d0fc66c6b99d10a75f52edc3",
+      "kind": "text_data",
+      "source_text": "当亲友条达到<color=#ff911c>MAX</color>时，合作伙伴将会触发<color=#ff911c>友情训练</color>",
+      "source_fingerprint": "a9bd25118f2906a4c81d7ad535ae1616061135afd35bff8b1e31d71631344d3d",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904804"
+      ],
+      "target_text": "Khi Thanh Thân hữu đạt <color=#ff911c>MAX</color>, đối tác sẽ kích hoạt <color=#ff911c>Friendship Training</color>",
+      "reviewed": true
+    },
+    {
+      "entry_index": 47,
+      "uid": "zhcn:d2616cd16909ce246ea12d29",
+      "kind": "text_data",
+      "source_text": "亲友条会在训练和事件中获得牵绊条时提升",
+      "source_fingerprint": "15c9e8dba1d8c354f771866ab79842f1701948412b20a0484604d100a0190179",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904805"
+      ],
+      "target_text": "Thanh Thân hữu tăng khi nhận Friendship Gauge trong huấn luyện và sự kiện",
+      "reviewed": true
+    },
+    {
+      "entry_index": 48,
+      "uid": "zhcn:3ff65a0a35492e06dde208f1",
+      "kind": "text_data",
+      "source_text": "当亲友条达到MAX并一起进行友情训练时，<color=#ff911c>亲友条将重置</color>，\\n并且<color=#ff911c>亲友Lv将上升</color>",
+      "source_fingerprint": "11450aecb93a8cf6e8b7d93234c0161178ebcb5366c1abdcc55d4b33abeaf205",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904806"
+      ],
+      "target_text": "Khi Thanh Thân hữu đạt MAX và cùng thực hiện Friendship Training, <color=#ff911c>Thanh Thân hữu sẽ đặt lại</color>\\nvà <color=#ff911c>Lv Thân hữu sẽ tăng</color>",
+      "reviewed": true
+    },
+    {
+      "entry_index": 49,
+      "uid": "zhcn:5004adcc2efe96e970b14e80",
+      "kind": "text_data",
+      "source_text": "具有擅长训练的赛马娘会根据亲友Lv的数值，\\n获得对训练的额外<color=#ff911c>加成效果</color>",
+      "source_fingerprint": "2a096c5b7f92020ed0616bc41f4865c58400b23f61c09bd8056befd4ac0800b4",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "385",
+        "904807"
+      ],
+      "target_text": "Tùy theo Lv Thân hữu, Mã Nương có huấn luyện sở trường\\nsẽ nhận thêm <color=#ff911c>hiệu ứng tăng cường</color> cho huấn luyện",
+      "reviewed": true
+    },
+    {
+      "entry_index": 50,
+      "uid": "zhcn:13c48dda55c3a1f9e0f241ba",
+      "kind": "text_data",
+      "source_text": "租借卡组（通用）",
+      "source_fingerprint": "1092ae274e13b56d4ed86387dd18f365d54a9a36d90e0ba342520c267e5efca9",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "1"
+      ],
+      "target_text": "Bộ bài thuê (Đa dụng)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 51,
+      "uid": "zhcn:25c3332f53575454187fb7f0",
+      "kind": "text_data",
+      "source_text": "租借卡组（长距离）",
+      "source_fingerprint": "85246b77005277994bf4b9f84b214d845892adadb256352d86d3aaf4705b6ee6",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "10"
+      ],
+      "target_text": "Bộ bài thuê (Long)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 52,
+      "uid": "zhcn:296f81a68294cd3df0f8c0e5",
+      "kind": "text_data",
+      "source_text": "租借卡组（短距离）",
+      "source_fingerprint": "ebc431859a4e69937ab751e06f93b783a2cb1c5c37680595ed534756159f8b3c",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "2"
+      ],
+      "target_text": "Bộ bài thuê (Sprint)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 53,
+      "uid": "zhcn:d059715dd1e74599ebfe80f4",
+      "kind": "text_data",
+      "source_text": "租借卡组（英里）",
+      "source_fingerprint": "32a7d50fc31f0819db214ddff9be5c3616dd36d443f536cc7c4cb97581ae7d8b",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "3"
+      ],
+      "target_text": "Bộ bài thuê (Mile)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 54,
+      "uid": "zhcn:1e1e2d180819e9c91d113aef",
+      "kind": "text_data",
+      "source_text": "租借卡组（中距离）",
+      "source_fingerprint": "249e76ed44ec85149f7f05f1d7ef5646bf97fb6240a91abee272852eb89ac506",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "4"
+      ],
+      "target_text": "Bộ bài thuê (Medium)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 55,
+      "uid": "zhcn:d8606a52a9aa5181dcd7d2cf",
+      "kind": "text_data",
+      "source_text": "租借卡组（长距离）",
+      "source_fingerprint": "85246b77005277994bf4b9f84b214d845892adadb256352d86d3aaf4705b6ee6",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "5"
+      ],
+      "target_text": "Bộ bài thuê (Long)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 56,
+      "uid": "zhcn:9b31f7858c30acc24ecd527d",
+      "kind": "text_data",
+      "source_text": "租借卡组（通用）",
+      "source_fingerprint": "1092ae274e13b56d4ed86387dd18f365d54a9a36d90e0ba342520c267e5efca9",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "6"
+      ],
+      "target_text": "Bộ bài thuê (Đa dụng)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 57,
+      "uid": "zhcn:111258fceadedfbd5c958bf4",
+      "kind": "text_data",
+      "source_text": "租借卡组（短距离）",
+      "source_fingerprint": "ebc431859a4e69937ab751e06f93b783a2cb1c5c37680595ed534756159f8b3c",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "7"
+      ],
+      "target_text": "Bộ bài thuê (Sprint)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 58,
+      "uid": "zhcn:67f10305c896690b140ba786",
+      "kind": "text_data",
+      "source_text": "租借卡组（英里）",
+      "source_fingerprint": "32a7d50fc31f0819db214ddff9be5c3616dd36d443f536cc7c4cb97581ae7d8b",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "8"
+      ],
+      "target_text": "Bộ bài thuê (Mile)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 59,
+      "uid": "zhcn:ef58d8cab2029029a05e0a3a",
+      "kind": "text_data",
+      "source_text": "租借卡组（中距离）",
+      "source_fingerprint": "249e76ed44ec85149f7f05f1d7ef5646bf97fb6240a91abee272852eb89ac506",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "386",
+        "9"
+      ],
+      "target_text": "Bộ bài thuê (Medium)",
+      "reviewed": true
+    }
+  ]
+}

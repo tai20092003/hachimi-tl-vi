@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+  "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0027",
+  "claim_id": "trc-claude-cloud-20261228-b0027-013720",
+  "worker_id": "claude-cloud-20261228",
+  "reviewed_at": "2026-12-28T01:39:07.174Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:f26336ff1e394f6cedd47e1c",
+      "source_fingerprint": "434a1332d2eac675107295bc124c48714af28677209650b2a6696312b69f7686",
+      "current_fingerprint": "c3bf0bd96b920ad7a01d8e887bd632b6774fc68a08f61218a455889d89496efe",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "revise",
+      "proposed_text": "Cuộc đua thứ 3",
+      "reason": "Nhãn thứ tự cùng cụm với 'Cuộc đua thứ 1', 'Cuộc đua thứ 2'; dạng thiếu 'thứ' ('Cuộc đua 2') đã bị loại ở lượt trước, nên sửa cho đồng bộ.",
+      "terminology_basis": "比赛 → Cuộc đua; 第2场比赛 đã duyệt là 'Cuộc đua thứ 2'",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:979c9a9422fc260f0440ee8f",
+      "source_fingerprint": "a013db328aea6b9d6f55b3b3a644337d5e082f906d961ad02ac469858b33e7c4",
+      "current_fingerprint": "b7ffa07affd91ee15c585a2215d781756f975b3a9b59a6846f03fbef4557d153",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "数值 ở đây là lượng chỉ số nhận sau cuộc đua, đứng cùng cụm với số fan nhận; nhãn gọn, đủ nghĩa.",
+      "terminology_basis": "比赛 → cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:50c2ca4eec80149e8d848b9b",
+      "source_fingerprint": "4fadc6e3cf33337876da7fd18aa7e9b03fc14f3246a711fcaadcf7a2975c1963",
+      "current_fingerprint": "806f87292161c10d897c7345b849f8be9326a09b98f4a96a18b9562d063a1363",
+      "item_context_sha256": "7effdade18cf22d2888982de93ea6204db68804419f75ecd6a104e49137496c5",
+      "action": "keep",
+      "reason": "Đúng số fan nhận được từ cuộc đua, song song với nhãn chỉ số bên cạnh.",
+      "terminology_basis": "比赛 → cuộc đua; 粉丝数 → Số fan",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9a4fd007328fc63a2ee0b7d4",
+      "source_fingerprint": "bef32ba141da7fbafe8f40e5226b5719b880ab7c631bf5b55936376a1258f350",
+      "current_fingerprint": "09fea1590685c1a2aa951b2dad65268ee0424318d2c99c25cb7c34b0ae770baa",
+      "item_context_sha256": "884b42235439616a57e550ef6950759bbfec3dc0694d49cfb6c524787daf1fca",
+      "action": "keep",
+      "reason": "Đúng ý nhân vật {0} đã ở Mood cao nhất, giữ placeholder; trùng bản đã duyệt.",
+      "terminology_basis": "干劲 → Mood",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:94a8b79f4e48bbce3e21010e",
+      "source_fingerprint": "a772aed3f7a4928bbd927e5cfcbdf4951bcd3ac786975f441ce9d7161d1aa133",
+      "current_fingerprint": "dfb0038e27e7968fa42f778b65dedb4f44fe96ee2c6ab48f7ef4b101df5e4999",
+      "item_context_sha256": "884b42235439616a57e550ef6950759bbfec3dc0694d49cfb6c524787daf1fca",
+      "action": "keep",
+      "reason": "Đủ ý hiện tại và đã đạt tối đa, song song với dòng báo thể lực tối đa; trùng bản đã duyệt.",
+      "terminology_basis": "干劲 → Mood",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:3ecb4f0bc697c4ea586234fe",
+      "source_fingerprint": "91c103f5bc8d085b67aa5ab4cc5f230f0d06af5871a686b4ce79891f12ff1bb5",
+      "current_fingerprint": "657f4f1111065c7fd3ec4b38e851bbd5c961544b600edb467abb629d6af06419",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Nhãn thưởng cuộc đua, đi cùng kiểu với 'Thưởng số fan' ngay sau.",
+      "terminology_basis": "比赛 → cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:a55df515c2acdcc58bc2a0e6",
+      "source_fingerprint": "405a0ed026999783b9dc67fafeeb72d85373f5aef841263890e64c4bfe8ff0eb",
+      "current_fingerprint": "331e18caade30866b6ca1ff52abd5f20b3137127998f1162988775f9f00854fc",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Đúng lời khuyên tham gia để nhận điểm; tên điểm khớp các nhãn cùng kịch bản.",
+      "terminology_basis": "比赛 → cuộc đua; 成绩点数 → Điểm thành tích",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:950fafecd3407fb5d5afc12f",
+      "source_fingerprint": "852e15fa572f602be29d5d2895f0b3a23044b6c46eeaa97b56df8f3dd457b196",
+      "current_fingerprint": "658291c5fa40d489091177679d588b329cd63f99236c7aad42a942a3150f6d14",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Đủ cách thức và kết quả tăng điểm, giữ một xuống dòng.",
+      "terminology_basis": "比赛 → cuộc đua; 成绩点数 → Điểm thành tích",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:0e4436d3f703fd22b2ce776b",
+      "source_fingerprint": "9a49614126b5f14da6ed937546ad0b6b3e42dd057214b8725a51298b091f522d",
+      "current_fingerprint": "d6bce5fb7812320058d2e1c6d05311e036b417616677b0331b720e592f3494a5",
+      "item_context_sha256": "fc70c2854a97c9f718c859f57a289287b479016d7ba4ca5afaf22408b7984b16",
+      "action": "keep",
+      "reason": "Đủ hai câu, đúng quan hệ cuộc đua hợp Aptitude của Mã Nương; trùng bản đã duyệt.",
+      "terminology_basis": "比赛 → cuộc đua; 适性 → Aptitude; 赛马娘 → Mã Nương",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:f14c98ce05fa56219001d1c2",
+      "source_fingerprint": "2dc48122f06e14712f969ac50f6c926b2b311b44d50c0173dbac93f3a156227c",
+      "current_fingerprint": "dc69bb81db5bcce3cdbf3cd5d5cbc3f47a7ac20c12413a5d2c7f5b4c86d21bae",
+      "item_context_sha256": "be9543db965202818cec0d4afff43f82cd3961f40b9ca4b0fe9c2da38b85d546",
+      "action": "keep",
+      "reason": "Giữ phủ định 'không mắc', hai thẻ màu bọc đúng tên trạng thái; trùng bản đã duyệt.",
+      "terminology_basis": "偏头痛 → Migraine; 超绝好调 → Siêu Tuyệt Hảo",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:cb689c685659c374cc0b4254",
+      "source_fingerprint": "420c3b82ef7d39e8e50c40f6d0c7d33d15a38522c94bfd09517f7b18b3a68c27",
+      "current_fingerprint": "1153b63b7690d5155efbe24c39159988631abada245d7310aac94f14ed8b629e",
+      "item_context_sha256": "884b42235439616a57e550ef6950759bbfec3dc0694d49cfb6c524787daf1fca",
+      "action": "keep",
+      "reason": "Thông báo tăng của trạng thái Mood Siêu Tuyệt Hảo, thẻ màu bọc đúng phần 'đã tăng!'; trùng bản đã duyệt.",
+      "terminology_basis": "干劲 → Mood; 超绝好调 → Siêu Tuyệt Hảo",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9cacf7ac3293e4fb52e84297",
+      "source_fingerprint": "f496d4c6a00db29ce4b6d41d0a381a03f3420bed586f5743d5a343a8c2f473b2",
+      "current_fingerprint": "bc062859246a44ec86619cbfb48092257cfff4be4ade48c6f63828f888c331a8",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Đủ hai hiệu ứng với {0}% và 4%, đúng phạm vi trong cuộc đua.",
+      "terminology_basis": "比赛 → cuộc đua; 基础能力 → chỉ số cơ bản",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:e2e0191775884f2e31902e67",
+      "source_fingerprint": "85ad5b649b50b28c803f606b81f23854d2abbcce80d0a271713a6880b87caefb",
+      "current_fingerprint": "0fcfedaddc13218482f06cbd7c573db241d4a96ee9709c378afc430e96121842",
+      "item_context_sha256": "fd7fb3f6c3e4c52374d853e14a41b8708babd8566322598403f57e34c61f0fbc",
+      "action": "keep",
+      "reason": "Nhãn chỉ số trong bộ năm chỉ số, giữ khoảng trắng cuối như nguồn.",
+      "terminology_basis": "力量 → Power",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ec58769174ecff6d338c423a",
+      "source_fingerprint": "f42efdb38f3aa9dfb9499c24b7782a76b7450e54d8f5e7cff68e18af4628546b",
+      "current_fingerprint": "4f33bf7298cf35135db12f2a17fe38f2834ff7a42c73ab526722c7c1950ee2d2",
+      "item_context_sha256": "50bbd505fcb9dece9bace35d9a920e85f71e66c1f987cd91fc53073edcb2f6b7",
+      "action": "keep",
+      "reason": "Nhãn chỉ số chuẩn, cùng bộ với Speed, Stamina, Power, Wit.",
+      "terminology_basis": "根性 → Guts",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1ea11e56e500edede89bb10c",
+      "source_fingerprint": "7b75cbd64bab7272c076f20bfa174f218bba36f815bd6c1a401111141bc099ba",
+      "current_fingerprint": "2450f3f9ebb1e39c686ea95e83fbe061c9c801e31f658c93fc3611cae35830ca",
+      "item_context_sha256": "fd7fb3f6c3e4c52374d853e14a41b8708babd8566322598403f57e34c61f0fbc",
+      "action": "keep",
+      "reason": "'Ưu tiên tăng' chuyển đúng ý lấy Power làm chính để cường hóa, cùng mẫu với bốn chỉ số còn lại.",
+      "terminology_basis": "力量 → Power",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:29ee0c87c7445eec96830043",
+      "source_fingerprint": "fc0ed2bd00f11d139711027a8f222ed226a0491c9c41a0dec28191465dc94dc0",
+      "current_fingerprint": "372436315ddced8f03b792ed3d018858555b410c4ff4ac27166054d10496d7e1",
+      "item_context_sha256": "c977ca198d765004e8248613df2f5721b924215469dd9db4be6e469302d5751d",
+      "action": "keep",
+      "reason": "Đúng ý cường hóa thiên về Guts, cùng mẫu câu với Speed, Stamina, Power, Wit.",
+      "terminology_basis": "毅力 → Guts",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ec298a34e75afcf22ab25ead",
+      "source_fingerprint": "3aee11aabba56158df3c041f8f1301d3a12fbbd9bdf17ffde7744d060ace65f2",
+      "current_fingerprint": "3fb840be6e55538ad9b1543e923e7879ccaf1c619d84a75cd75f3e90b56182bd",
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece",
+      "action": "keep",
+      "reason": "Đủ ý hiệu ứng gắn với loại Support Card không có trong đội hình, hệ quả và câu hỏi; giữ dòng trống; trùng bản đã duyệt.",
+      "terminology_basis": "支援卡 → Support Card; 编成 → đội hình",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9790174a952abc5a4b520a10",
+      "source_fingerprint": "f57921c0ce0dbfb57a38856de8a84004e8969a1b4ccc1de86ac993b6d6961a75",
+      "current_fingerprint": "8e3bd95d15e3db893b300982b8207be910d454b86317cd8fa582b6230791e953",
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece",
+      "action": "keep",
+      "reason": "Nhãn chỉ các Support Card đang có trong đội hình; trùng bản đã duyệt.",
+      "terminology_basis": "支援卡 → Support Card; 编成 → đội hình",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ba5596a87197532553ac6b94",
+      "source_fingerprint": "3b8cdbfbbffa2a458a284d781435b6c9136714e4847d62a4147ce4c896c9dba2",
+      "current_fingerprint": "65b9cb9b996742342e113fe2ca0797144b79d334bab1fceb78161aec0d73b63b",
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece",
+      "action": "keep",
+      "reason": "Giữ phủ định 'chưa được đưa vào đội hình' và câu hỏi xác nhận trong hai dòng như nguồn; trùng bản đã duyệt.",
+      "terminology_basis": "支援卡 → Support Card; 编成 → đội hình",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ebd264b21129e4780899697b",
+      "source_fingerprint": "f210f04b9d78385179abdc8f3094e39a201ad5cdd10b4504083084a587e2e07b",
+      "current_fingerprint": "c75f4bdc01324f866d717590aae83669f7d442c2f43656958d152e9a5880943d",
+      "item_context_sha256": "60e5124fb9f1d7f0db7493421a79d841238e5faa6c83867f30cd566bf4268ae5",
+      "action": "defer",
+      "reason": "Bản hiện tại khớp thang 'Đông khách / Rất đông khách / Siêu đông khách', nhưng nhãn trạng thái này còn finding mở chưa có tên chuẩn nên chờ chủ dự án chốt.",
+      "terminology_basis": "超盛况: finding cf-5ecc43bad2d7a505 đang mở",
+      "confidence": "medium"
+    }
+  ]
+}
