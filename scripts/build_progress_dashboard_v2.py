@@ -28,7 +28,18 @@ def _load(path: Path, default=None):
     return legacy.load(path, {} if default is None else default)
 
 
-def _batch_entry_count(batch: int, queued: int, batch_size: int, total_batches: int) -> int:
+try:
+    from scripts.source_wave_contract import actual_batch_sizes, read_spans
+except ModuleNotFoundError:
+    from source_wave_contract import actual_batch_sizes, read_spans
+
+
+def _batch_entry_count(
+    batch: int, queued: int, batch_size: int, total_batches: int,
+    sizes: dict[int, int] | None = None,
+) -> int:
+    if sizes is not None:
+        return sizes.get(batch, 0)
     if batch < 1 or batch > total_batches or batch_size <= 0:
         return 0
     if batch < total_batches:
@@ -80,7 +91,9 @@ def _legacy_completed(root: Path, source_commit: str) -> set[int]:
     return found
 
 
-def _parallel_markers(root: Path, kind: str, source_commit: str, *, held: dict[tuple[int, int], int] | None = None, imported: dict[tuple[int, int], int] | None = None) -> dict[tuple[int, int], int]:
+def _parallel_markers(root: Path, kind: str, source_commit: str, *, held: dict[tuple[int, int], int] | None = None, imported: dict[tuple[int, int], int] | None = None,
+                      sizes: dict[int, int] | None = None, ranges: dict[str, tuple[int, int]] | None = None,
+                      expected_task_size: int | None = None) -> dict[tuple[int, int], int]:
     found: dict[tuple[int, int], int] = {}
     parallel_root = root / "work/parallel"
     if not parallel_root.exists():
@@ -109,6 +122,21 @@ def _parallel_markers(root: Path, kind: str, source_commit: str, *, held: dict[t
                 count = int(marker.get("entry_count") or task_size)
             except (TypeError, ValueError):
                 count = task_size
+            if sizes is not None and ranges is not None:
+                bounds = ranges.get(epoch_dir.name)
+                expected_count = min(task_size, sizes.get(batch, 0) - shard * task_size)
+                recorded = marker.get("entry_count", marker.get("translated_count"))
+                mismatch = (bounds is None or not bounds[0] <= batch <= bounds[1]
+                            or epoch.get("epoch") != epoch_dir.name or marker.get("epoch") != epoch_dir.name
+                            or task_size != expected_task_size or expected_count <= 0
+                            or type(recorded) is not int or recorded != expected_count)
+                if mismatch:
+                    if kind == "completed" and held is not None:
+                        if bounds and bounds[0] <= batch <= bounds[1] and expected_count > 0:
+                            held[(batch, shard)] = expected_count
+                        continue
+                    raise ValueError(f"marker disagrees with declared source wave/size: {path}")
+                count = recorded
             if count <= 0:
                 continue
             if kind == "completed" and held is not None:
@@ -139,6 +167,7 @@ def _fully_covered_batches(
     total_batches: int,
     task_size: int,
     excluded: set[int],
+    sizes: dict[int, int] | None = None,
 ) -> set[int]:
     shards: dict[int, set[int]] = defaultdict(set)
     for batch, shard in task_keys:
@@ -146,7 +175,7 @@ def _fully_covered_batches(
             shards[batch].add(shard)
     complete: set[int] = set()
     for batch, present in shards.items():
-        count = _batch_entry_count(batch, queued, batch_size, total_batches)
+        count = _batch_entry_count(batch, queued, batch_size, total_batches, sizes)
         expected = math.ceil(count / task_size) if count else 0
         if expected and set(range(expected)).issubset(present):
             complete.add(batch)
@@ -161,6 +190,9 @@ def translation(root: Path, now: datetime):
     batches = int(p.get("queue_total_batches") or 0)
     batch_size = int(p.get("batch_size") or 80)
     source_commit = str(p.get("source_commit") or "")
+    spans = read_spans(p)
+    sizes = actual_batch_sizes(p)
+    ranges = {span.epoch: (span.first_batch, span.last_batch) for span in spans} if spans else None
 
     state = _load(root / "work/parallel_state.json")
     epoch_path = state.get("current_epoch_metadata")
@@ -173,9 +205,13 @@ def translation(root: Path, now: datetime):
     legacy_worker_batches = merged_batches | legacy_completed
 
     held_tasks: dict[tuple[int, int], int] = {}
-    parallel_completed = _parallel_markers(root, "completed", source_commit, held=held_tasks)
+    parallel_completed = _parallel_markers(
+        root, "completed", source_commit, held=held_tasks, sizes=sizes, ranges=ranges, expected_task_size=task_size,
+    )
     imported_tasks: dict[tuple[int, int], int] = {}
-    parallel_aggregated = _parallel_markers(root, "aggregated", source_commit, imported=imported_tasks)
+    parallel_aggregated = _parallel_markers(
+        root, "aggregated", source_commit, imported=imported_tasks, sizes=sizes, ranges=ranges, expected_task_size=task_size,
+    )
     completed_tasks = {**parallel_completed, **parallel_aggregated}
     # A previously aggregated or validly admitted task beats an older held
     # completion for the same source shard across epochs.
@@ -198,7 +234,7 @@ def translation(root: Path, now: datetime):
     canonical_entries = sum(merged.values()) + sum(parallel_aggregated.values())
     pending_legacy_batches = legacy_worker_batches - merged_batches
     pending_legacy_entries = sum(
-        _batch_entry_count(batch, queued, batch_size, batches) for batch in pending_legacy_batches
+        _batch_entry_count(batch, queued, batch_size, batches, sizes) for batch in pending_legacy_batches
     )
     worker_entries = (
         sum(merged.values())
@@ -210,11 +246,11 @@ def translation(root: Path, now: datetime):
 
     parallel_worker_full = _fully_covered_batches(
         set(parallel_completed), queued=queued, batch_size=batch_size,
-        total_batches=batches, task_size=task_size, excluded=merged_batches,
+        total_batches=batches, task_size=task_size, excluded=merged_batches, sizes=sizes,
     )
     parallel_merged_full = _fully_covered_batches(
         set(parallel_aggregated), queued=queued, batch_size=batch_size,
-        total_batches=batches, task_size=task_size, excluded=merged_batches,
+        total_batches=batches, task_size=task_size, excluded=merged_batches, sizes=sizes,
     )
     worker_batches = legacy_worker_batches | parallel_worker_full
     canonical_batches = merged_batches | parallel_merged_full
@@ -227,10 +263,18 @@ def translation(root: Path, now: datetime):
         )
     first_parallel = int(epoch.get("first_parallel_batch") or 1)
     explicit_legacy = {int(x) for x in (epoch.get("legacy_completed_batches") or [])}
-    effective_epoch_legacy = set(range(1, max(first_parallel, 1))) | explicit_legacy
-    if epoch and effective_epoch_legacy != merged_batches:
-        missing = sorted(merged_batches - effective_epoch_legacy)
-        stale = sorted(effective_epoch_legacy - merged_batches)
+    comparable_merged = merged_batches
+    epoch_start = 1
+    if epoch and sizes is not None:
+        active = next((span for span in spans or () if span.epoch == epoch.get("epoch")), None)
+        if active is None or not active.first_batch <= first_parallel <= active.last_batch + 1:
+            raise ValueError("active epoch not aligned with global wave spans")
+        epoch_start = active.first_batch
+        comparable_merged = {batch for batch in merged_batches if active.first_batch <= batch <= active.last_batch}
+    effective_epoch_legacy = set(range(epoch_start, max(first_parallel, epoch_start))) | explicit_legacy
+    if epoch and effective_epoch_legacy != comparable_merged:
+        missing = sorted(comparable_merged - effective_epoch_legacy)
+        stale = sorted(effective_epoch_legacy - comparable_merged)
         warnings.append(
             "parallel epoch legacy baseline differs from work/merged"
             f" (missing={missing[:8]}, stale={stale[:8]})"
