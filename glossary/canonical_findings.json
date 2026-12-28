@@ -7,6 +7,59 @@
   },
   "findings": [
     {
+      "finding_id": "cf-021b935888ad729a",
+      "status": "open",
+      "source_zh_cn": "干劲稍差",
+      "match_mode": "contains",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "171"
+        ]
+      ],
+      "kinds": [
+        "system_label"
+      ],
+      "concepts": [
+        "Bậc Mood Bad (不調) viết bằng nhãn zh-CN khác ở text_data nhóm 171"
+      ],
+      "suggested_targets_vi": [
+        "Mood ở mức Bad"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Game chỉ có 5 bậc Mood (Great/Good/Normal/Bad/Awful, Race0630-0634); 干劲稍差 là tên gọi khác của cùng thang, bản hiện tại tạo thêm bậc không tồn tại"
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:c2c73cc9d5fb06dec76edaf0",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0073",
+          "claim_id": "trc-claude-cloud-20261228-b0073-015854",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "171",
+            "1518"
+          ],
+          "source_text": "干劲稍差时与马娘对话",
+          "current_text": "Khi trò chuyện với Mã Nương lúc Mood Hơi kém",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:59:42.658Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:59:42.658Z",
+      "last_seen_at": "2026-12-28T01:59:42.658Z"
+    },
+    {
       "finding_id": "cf-02344f54e2b5da15",
       "status": "open",
       "source_zh_cn": "跃动舞步♪锁定！",
@@ -1118,6 +1171,56 @@
       },
       "first_seen_at": "2026-09-01T04:29:00Z",
       "last_seen_at": "2026-09-01T04:29:00Z"
+    },
+    {
+      "finding_id": "cf-0567370b6b932326",
+      "status": "open",
+      "source_zh_cn": "一键取消",
+      "match_mode": "contains",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode418014"
+      ],
+      "json_path_prefixes": [],
+      "kinds": [
+        "terminology"
+      ],
+      "concepts": [
+        "Hủy nhiều lượt đặt lịch cuộc đua cùng lúc"
+      ],
+      "suggested_targets_vi": [
+        "Hủy hàng loạt"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Màn hình cho chọn nhiều cuộc đua rồi hủy cùng lúc; nhóm PracticeRace352014/352015/352019 đã dịch 一键解除 là hủy hàng loạt, còn nhóm SingleMode4180xx dùng một chạm."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:3d6ce19baf68774314485d21",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0023",
+          "claim_id": "trc-claude-cloud-20261228-b0023-013144",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "SingleMode418014"
+          ],
+          "source_text": "请选择要一键取消预约的比赛",
+          "current_text": "Hãy chọn các Cuộc đua muốn hủy đặt lịch một chạm",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:32:33.194Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:32:33.194Z",
+      "last_seen_at": "2026-12-28T01:32:33.194Z"
     },
     {
       "finding_id": "cf-05c9322de1d55ada",
@@ -3116,6 +3219,63 @@
       },
       "first_seen_at": "2026-09-05T08:33:00Z",
       "last_seen_at": "2026-09-05T08:33:00Z"
+    },
+    {
+      "finding_id": "cf-0d086fecdb53c3ca",
+      "status": "open",
+      "source_zh_cn": "吉兆招福巧克力来福",
+      "match_mode": "exact",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "150"
+        ]
+      ],
+      "kinds": [
+        "context_rule"
+      ],
+      "concepts": [
+        "Tên Support Card 30286: 吉兆 là 'điềm lành', không phải alias nhân vật Symboli Kris S"
+      ],
+      "suggested_targets_vi": [
+        "Sô-cô-la điềm lành chiêu phúc"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Alias nhân vật 吉兆 khớp nhầm vào tên thẻ kiểu 吉兆招福; cần thêm vào exclude_alias_occurrences_within và xác minh 来福"
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:1176d373155c2d5c342558ee",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0069",
+          "claim_id": "trc-claude-cloud-20261228-b0069-015315",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "150",
+            "30286"
+          ],
+          "source_text": "吉兆招福巧克力来福",
+          "current_text": "Sô-cô-la chiêu phúc của Symboli Kris S",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:56:28.269Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": {
+        "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0139.04",
+        "action": "defer",
+        "target_vi": null
+      },
+      "first_seen_at": "2026-12-28T01:56:28.269Z",
+      "last_seen_at": "2026-12-28T01:56:28.269Z"
     },
     {
       "finding_id": "cf-0d296ca93e574cff",
@@ -8959,6 +9119,60 @@
       "last_seen_at": "2026-09-06T13:28:00Z"
     },
     {
+      "finding_id": "cf-2e932b51d804fc77",
+      "status": "open",
+      "source_zh_cn": "解锁或觉醒马娘",
+      "match_mode": "contains",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "ScheduleBook408022"
+      ],
+      "json_path_prefixes": [],
+      "kinds": [
+        "context_rule"
+      ],
+      "concepts": [
+        "Trong Sổ tay Trainer, 觉醒 gắn với mảnh từ Daily Legend Races là cơ chế nâng sao (Star Ascension), không phải Lv Thức tỉnh"
+      ],
+      "suggested_targets_vi": [
+        "mở khóa hoặc Star Ascension Mã Nương"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Race408004/Race408006 (可解锁！/可进行才能开花！) là hai trạng thái mảnh của cùng chế độ; Lv Thức tỉnh dùng nguyên liệu thức tỉnh chứ không dùng mảnh."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:1347633fa37bfa246bd84069",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0016",
+          "claim_id": "trc-claude-cloud-20261228-b0016-013144",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "ScheduleBook408022"
+          ],
+          "source_text": "将此项设为ON后，如果通过出赛比赛获得的碎片已可\n解锁或觉醒马娘，则在每日传奇赛跳过时会显示确认画面",
+          "current_text": "Khi đặt mục này thành ON, nếu mảnh nhận được từ cuộc đua đã đủ để\nmở khóa hoặc thức tỉnh Mã Nương, màn hình xác nhận sẽ hiển thị khi bỏ qua Đua Huyền Thoại Hằng Ngày",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:32:32.928Z"
+        }
+      ],
+      "canonical_resolution": {
+        "layer": "community",
+        "term_id": "world.umamusume.shorthand.schedulebook",
+        "target_vi": "Mã Nương"
+      },
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:32:32.928Z",
+      "last_seen_at": "2026-12-28T01:32:32.928Z"
+    },
+    {
       "finding_id": "cf-2f9d7a7320e1c5db",
       "status": "open",
       "source_zh_cn": "丽影飞驰！拉面道",
@@ -12683,6 +12897,75 @@
       "last_seen_at": "2026-09-01T19:21:00Z"
     },
     {
+      "finding_id": "cf-4b280807840bff2b",
+      "status": "open",
+      "source_zh_cn": "载歌载舞 喜乐无边",
+      "match_mode": "contains",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "172"
+        ]
+      ],
+      "kinds": [
+        "proper_name"
+      ],
+      "concepts": [
+        "Tên Skill riêng 120031/920031 của Tokai Teio"
+      ],
+      "suggested_targets_vi": [
+        "Ca Múa Tưng Bừng, Niềm Vui Vô Tận"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Cùng một Skill nhưng nhóm 47 hiện là 'Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ', nhóm 147 và 172 là 'Ca Múa Tưng Bừng, Niềm Vui Vô Tận'; tên chuẩn từng bị hoãn (term-0084.01), cần chốt một tên cho cả ba nhóm"
+      ],
+      "evidence_count": 2,
+      "evidence": [
+        {
+          "uid": "zhcn:e72e6858adf41254b1b864d9",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0074",
+          "claim_id": "trc-claude-cloud-20261228-b0074-015942",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "172",
+            "10030301"
+          ],
+          "source_text": "速度上限、耐力上限和智力上限提升 ,\\n能获得「载歌载舞 喜乐无边」技能折扣的因子",
+          "current_text": "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T02:00:30.951Z"
+        },
+        {
+          "uid": "zhcn:c4bd07da5822b68f1939104a",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0074",
+          "claim_id": "trc-claude-cloud-20261228-b0074-015942",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "172",
+            "10030302"
+          ],
+          "source_text": "速度上限、耐力上限和智力上限提升 ,\\n能获得「载歌载舞 喜乐无边」技能折扣的因子",
+          "current_text": "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T02:00:30.951Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T02:00:30.951Z",
+      "last_seen_at": "2026-12-28T02:00:30.951Z"
+    },
+    {
       "finding_id": "cf-4be2a57cad577473",
       "status": "open",
       "source_zh_cn": "GOCHISO様",
@@ -14180,6 +14463,56 @@
       },
       "first_seen_at": "2026-09-08T09:22:10Z",
       "last_seen_at": "2026-09-08T09:22:10Z"
+    },
+    {
+      "finding_id": "cf-58a3efeaa1e7aa33",
+      "status": "open",
+      "source_zh_cn": "马娘订阅",
+      "match_mode": "contains",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Shop626012"
+      ],
+      "json_path_prefixes": [],
+      "kinds": [
+        "proper_name"
+      ],
+      "concepts": [
+        "Tên sản phẩm gói đăng ký trả phí hằng tháng của game"
+      ],
+      "suggested_targets_vi": [
+        "Gói đăng ký Mã Nương"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Khoảng 28 chuỗi dùng ít nhất bốn tên khác nhau: text_data 42/110 \"Uma Plan\", nhóm Shop6260xx \"Gói đăng ký Uma Musume\", AccoutDataLink \"gói đăng ký Umamusume\", Shop626012/Error600002 \"Mã Nương\". Cần chủ dự án chốt một tên."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:1d03e0a0fe4d373464a4d45f",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0018",
+          "claim_id": "trc-claude-cloud-20261228-b0018-013321",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "Shop626012"
+          ],
+          "source_text": "※关于取消合约的详细步骤，请在应用内“购买宝石/其他”页面\n查看马娘订阅商品详情画面。",
+          "current_text": "※Để biết chi tiết cách hủy hợp đồng, hãy xem màn hình chi tiết Gói đăng ký Mã Nương\ntrên trang “Mua Jewel/Khác” trong ứng dụng.",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:34:10.109Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:34:10.109Z",
+      "last_seen_at": "2026-12-28T01:34:10.109Z"
     },
     {
       "finding_id": "cf-59246d563b15dad8",
@@ -16593,6 +16926,61 @@
       "last_seen_at": "2026-09-03T06:37:00Z"
     },
     {
+      "finding_id": "cf-670c4089c0d74aa1",
+      "status": "open",
+      "source_zh_cn": "实现愿望的宝石",
+      "match_mode": "exact",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "130"
+        ]
+      ],
+      "kinds": [
+        "context_rule"
+      ],
+      "concepts": [
+        "宝石 trong danh hiệu này là viên ngọc theo nghĩa thường, không phải tiền tệ Jewel"
+      ],
+      "suggested_targets_vi": [],
+      "confidence_levels": [
+        "high"
+      ],
+      "reasons": [
+        "Quyết định term-0249.02 đã xác định đây là viên ngọc, nhưng currency.jewel chưa loại trừ câu này nên vẫn ép \"Jewel\" và chặn bản đúng nghĩa; cần thêm loại trừ và gỡ bản đúng khỏi review.regression.d695c3405d2e083a."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:fdb090fc45426f5aae834763",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0044",
+          "claim_id": "trc-claude-cloud-20261228-b0044-014959",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "130",
+            "179"
+          ],
+          "source_text": "实现愿望的宝石",
+          "current_text": "Jewel biến ước nguyện thành hiện thực",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:50:49.478Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": {
+        "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0249.02",
+        "action": "ignore",
+        "target_vi": null
+      },
+      "first_seen_at": "2026-12-28T01:50:49.478Z",
+      "last_seen_at": "2026-12-28T01:50:49.478Z"
+    },
+    {
       "finding_id": "cf-6723bdf7d915f74d",
       "status": "open",
       "source_zh_cn": "距反应可靠",
@@ -18218,6 +18606,95 @@
       },
       "first_seen_at": "2026-09-01T00:23:00Z",
       "last_seen_at": "2026-09-01T00:23:00Z"
+    },
+    {
+      "finding_id": "cf-6ee0a4a0ab083d35",
+      "status": "open",
+      "source_zh_cn": "加速领放架势",
+      "match_mode": "exact",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "147"
+        ]
+      ],
+      "kinds": [
+        "proper_name"
+      ],
+      "concepts": [
+        "Tên Skill 203382 加速领放架势"
+      ],
+      "suggested_targets_vi": [
+        "Thế bứt tốc Front Runner"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Nhóm 47/203382 và 172/2033801-3 dùng Thế bứt tốc Front Runner, còn 147/2033801-3 dùng Tư thế tăng tốc Front Runner; quyết định thuật ngữ term-0021.09 đang defer nên cần chốt một tên."
+      ],
+      "evidence_count": 3,
+      "evidence": [
+        {
+          "uid": "zhcn:570c1f64be4e9354eaf34c43",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0065",
+          "claim_id": "trc-claude-cloud-20261228-b0065-015805",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "147",
+            "2033801"
+          ],
+          "source_text": "加速领放架势",
+          "current_text": "Tư thế tăng tốc Front Runner",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:58:53.889Z"
+        },
+        {
+          "uid": "zhcn:97e01d3facc57255bb50f974",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0065",
+          "claim_id": "trc-claude-cloud-20261228-b0065-015805",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "147",
+            "2033802"
+          ],
+          "source_text": "加速领放架势",
+          "current_text": "Tư thế tăng tốc Front Runner",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:58:53.889Z"
+        },
+        {
+          "uid": "zhcn:2925fbcabc66d3647940edcd",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0065",
+          "claim_id": "trc-claude-cloud-20261228-b0065-015805",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "147",
+            "2033803"
+          ],
+          "source_text": "加速领放架势",
+          "current_text": "Tư thế tăng tốc Front Runner",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:58:53.889Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": {
+        "decision_id": "parallel.ctx-67f8551f77807292-v1.term-0021.09",
+        "action": "defer",
+        "target_vi": null
+      },
+      "first_seen_at": "2026-12-28T01:58:53.889Z",
+      "last_seen_at": "2026-12-28T01:58:53.889Z"
     },
     {
       "finding_id": "cf-6f1b22f01d3e293a",
@@ -23969,6 +24446,59 @@
       "last_seen_at": "2026-09-01T19:21:00Z"
     },
     {
+      "finding_id": "cf-89e6aa7d2ef841e1",
+      "status": "open",
+      "source_zh_cn": "干劲极差",
+      "match_mode": "contains",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "171"
+        ]
+      ],
+      "kinds": [
+        "system_label"
+      ],
+      "concepts": [
+        "Bậc Mood Awful (絶不調) viết bằng nhãn zh-CN khác ở text_data nhóm 171"
+      ],
+      "suggested_targets_vi": [
+        "Mood ở mức Awful"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Game chỉ có 5 bậc Mood (Great/Good/Normal/Bad/Awful, Race0630-0634); 干劲极差 là tên gọi khác của cùng thang, bản hiện tại tạo thêm bậc không tồn tại"
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:f4d7065bf3c72624430a1a8c",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0073",
+          "claim_id": "trc-claude-cloud-20261228-b0073-015854",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "171",
+            "1515"
+          ],
+          "source_text": "目标比赛回合干劲极差时与马娘对话",
+          "current_text": "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Cực tệ",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:59:42.658Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:59:42.658Z",
+      "last_seen_at": "2026-12-28T01:59:42.658Z"
+    },
+    {
       "finding_id": "cf-8a048038b0e4d89d",
       "status": "open",
       "source_zh_cn": "阪神赛马娘锦标",
@@ -27048,6 +27578,56 @@
       "last_seen_at": "2026-09-06T13:12:00Z"
     },
     {
+      "finding_id": "cf-9c015a909d53fcff",
+      "status": "open",
+      "source_zh_cn": "未冠",
+      "match_mode": "contains",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode0422"
+      ],
+      "json_path_prefixes": [],
+      "kinds": [
+        "system_label"
+      ],
+      "concepts": [
+        "Bậc của Mã Nương khi chưa thắng cuộc đua nào (JP 未勝利)"
+      ],
+      "suggested_targets_vi": [
+        "Maiden"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Cùng một bậc đang có ít nhất hai cách dịch (Chưa đăng quang, Chưa xếp hạng) và đều lệch với 未冠赛 → Maiden Race đã khóa."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:c9b112ee46fd126a468320a1",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0022",
+          "claim_id": "trc-claude-cloud-20261228-b0022-013055",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "SingleMode0422"
+          ],
+          "source_text": "处于未冠段位无法参加目标比赛。\n在比赛中获胜来提高段位吧。",
+          "current_text": "Không thể tham gia cuộc đua mục tiêu khi ở hạng Chưa đăng quang.\nHãy thắng cuộc đua để tăng hạng.",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:31:44.682Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:31:44.682Z",
+      "last_seen_at": "2026-12-28T01:31:44.682Z"
+    },
+    {
       "finding_id": "cf-9c092ac1de779e91",
       "status": "open",
       "source_zh_cn": "焦躁",
@@ -30099,6 +30679,56 @@
       "last_seen_at": "2026-09-01T12:14:00Z"
     },
     {
+      "finding_id": "cf-accc1d30a0c3825e",
+      "status": "open",
+      "source_zh_cn": "每日传奇赛",
+      "match_mode": "contains",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "ScheduleBook408081"
+      ],
+      "json_path_prefixes": [],
+      "kinds": [
+        "source_bridge"
+      ],
+      "concepts": [
+        "Chế độ Daily Legend Races, dạng viết gọn trong Sổ tay Trainer"
+      ],
+      "suggested_targets_vi": [
+        "Daily Legend Races"
+      ],
+      "confidence_levels": [
+        "high"
+      ],
+      "reasons": [
+        "event.daily_legend_races.verified mới có alias 每日传奇比赛 và 每日传奇赛事; ScheduleBook408020/408022/408078/408081 dùng 每日传奇赛 cho đúng chế độ đó và đang có hai cách dịch Việt khác nhau."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:39ca335587d8e53763698d31",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0017",
+          "claim_id": "trc-claude-cloud-20261228-b0017-013232",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "ScheduleBook408081"
+          ],
+          "source_text": "每日传奇赛中最后获胜的比赛/马娘\n将被显示",
+          "current_text": "Cuộc đua/Mã Nương thắng gần nhất trong Đua Huyền Thoại Hằng Ngày\nsẽ được hiển thị",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:33:21.511Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:33:21.511Z",
+      "last_seen_at": "2026-12-28T01:33:21.511Z"
+    },
+    {
       "finding_id": "cf-ad719284aacc4b7f",
       "status": "open",
       "source_zh_cn": "宗太(NPC)",
@@ -32662,6 +33292,239 @@
       "last_seen_at": "2026-09-03T06:04:10Z"
     },
     {
+      "finding_id": "cf-b877d250ec885da0",
+      "status": "open",
+      "source_zh_cn": "一键取消",
+      "match_mode": "contains",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode418010"
+      ],
+      "json_path_prefixes": [],
+      "kinds": [
+        "terminology"
+      ],
+      "concepts": [
+        "Hủy nhiều lượt đặt lịch cuộc đua cùng lúc"
+      ],
+      "suggested_targets_vi": [
+        "Hủy hàng loạt"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Màn hình cho chọn nhiều cuộc đua rồi hủy cùng lúc; nhóm PracticeRace352014/352015/352019 đã dịch 一键解除 là hủy hàng loạt, còn nhóm SingleMode4180xx dùng một chạm."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:c76f1fa91c0ee2eb7068399f",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0023",
+          "claim_id": "trc-claude-cloud-20261228-b0023-013144",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "SingleMode418010"
+          ],
+          "source_text": "一键取消比赛预约",
+          "current_text": "Hủy đặt lịch Cuộc đua một chạm",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:32:33.194Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:32:33.194Z",
+      "last_seen_at": "2026-12-28T01:32:33.194Z"
+    },
+    {
+      "finding_id": "cf-b9e21b82a4226ede",
+      "status": "open",
+      "source_zh_cn": "能够与粉丝再会，获得力量",
+      "match_mode": "contains",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "143"
+        ]
+      ],
+      "kinds": [
+        "context_rule"
+      ],
+      "concepts": [
+        "力量 trong mô tả Condition Fan Promise là sức mạnh tinh thần từ fan, không phải nhãn chỉ số Power"
+      ],
+      "suggested_targets_vi": [
+        "có thể gặp lại fan và được tiếp thêm sức mạnh"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Câu kể việc gặp lại fan rồi được tiếp sức, không nêu chỉ số hay lượng tăng; cần chủ dự án xác nhận phần thưởng thật rồi thêm ngoại lệ cho stat.power hoặc giữ Power."
+      ],
+      "evidence_count": 6,
+      "evidence": [
+        {
+          "uid": "zhcn:71fceddf91511ae6d71ae0f0",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0053",
+          "claim_id": "trc-claude-cloud-20261228-b0053-015403",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "143",
+            "14"
+          ],
+          "source_text": "札幌・函馆的比赛获胜的话\\n能够与粉丝再会，获得力量",
+          "current_text": "Nếu chiến thắng cuộc đua ở Sapporo・Hakodate\\nCó thể gặp lại fan và nhận Power",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:55:39.771Z"
+        },
+        {
+          "uid": "zhcn:af012fc1596a4921cf677834",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0053",
+          "claim_id": "trc-claude-cloud-20261228-b0053-015403",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "143",
+            "15"
+          ],
+          "source_text": "福岛・新潟・盛岡的比赛获胜的话\\n能够与粉丝再会，获得力量",
+          "current_text": "Nếu chiến thắng cuộc đua ở Fukushima・Niigata・Morioka\\nCó thể gặp lại fan và nhận Power",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:55:39.771Z"
+        },
+        {
+          "uid": "zhcn:9d6ee8dc21d5f71afcb3b2cf",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0053",
+          "claim_id": "trc-claude-cloud-20261228-b0053-015403",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "143",
+            "16"
+          ],
+          "source_text": "中山・船桥的比赛获胜的话\\n能够与粉丝再会，获得力量",
+          "current_text": "Nếu chiến thắng cuộc đua ở Nakayama・Funabashi\\nCó thể gặp lại fan và nhận Power",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:55:39.771Z"
+        },
+        {
+          "uid": "zhcn:9d4741acfb6b471668ab4224",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0053",
+          "claim_id": "trc-claude-cloud-20261228-b0053-015403",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "143",
+            "17"
+          ],
+          "source_text": "京都・阪神的比赛获胜的话\\n能够与粉丝再会，获得力量",
+          "current_text": "Nếu chiến thắng cuộc đua ở Kyoto・Hanshin\\nCó thể gặp lại fan và nhận Power",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:55:39.771Z"
+        },
+        {
+          "uid": "zhcn:836a7e2304a0c2a139688305",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0053",
+          "claim_id": "trc-claude-cloud-20261228-b0053-015403",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "143",
+            "18"
+          ],
+          "source_text": "小仓的比赛获胜的话\\n能够与粉丝再会，获得力量",
+          "current_text": "Nếu chiến thắng cuộc đua ở Kokura\\nCó thể gặp lại fan và nhận Power",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:55:39.771Z"
+        },
+        {
+          "uid": "zhcn:3e38b5fad98e634a79cdcec7",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0053",
+          "claim_id": "trc-claude-cloud-20261228-b0053-015403",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "143",
+            "22"
+          ],
+          "source_text": "川崎的比赛获胜的话\\n能够与粉丝再会，获得力量",
+          "current_text": "Nếu chiến thắng cuộc đua ở Kawasaki\\nCó thể gặp lại fan và nhận Power",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:55:39.771Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:55:39.771Z",
+      "last_seen_at": "2026-12-28T01:55:39.771Z"
+    },
+    {
+      "finding_id": "cf-ba37596be5f5c189",
+      "status": "open",
+      "source_zh_cn": "每日赛",
+      "match_mode": "contains",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "ScheduleBook408080"
+      ],
+      "json_path_prefixes": [],
+      "kinds": [
+        "system_label"
+      ],
+      "concepts": [
+        "Tên chế độ đua hằng ngày"
+      ],
+      "suggested_targets_vi": [
+        "Cuộc đua hằng ngày"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Race0043 và phần lớn nhiệm vụ đã dùng \"Cuộc đua hằng ngày\"; riêng ScheduleBook408075/408080 dùng \"Đua Hằng Ngày\". Quy tắc phải loại trừ 每日赛程 (lịch hằng ngày). Nếu chủ dự án chọn Daily Races cho đồng bộ với Daily Legend Races thì áp dụng cho cả nhóm."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:5034142283d469efa0cb2d6a",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0016",
+          "claim_id": "trc-claude-cloud-20261228-b0016-013144",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "ScheduleBook408080"
+          ],
+          "source_text": "每日赛中最后获胜的比赛/马娘\n将被显示",
+          "current_text": "Cuộc đua/Mã Nương thắng gần nhất trong Đua Hằng Ngày\nsẽ được hiển thị",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:32:32.928Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:32:32.928Z",
+      "last_seen_at": "2026-12-28T01:32:32.928Z"
+    },
+    {
       "finding_id": "cf-baa64ebea736be2a",
       "status": "open",
       "source_zh_cn": "火神鸣",
@@ -33014,6 +33877,56 @@
       },
       "first_seen_at": "2026-09-05T14:59:00Z",
       "last_seen_at": "2026-09-05T14:59:00Z"
+    },
+    {
+      "finding_id": "cf-bdcf5c2b6988e9de",
+      "status": "open",
+      "source_zh_cn": "未冠",
+      "match_mode": "contains",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode0420"
+      ],
+      "json_path_prefixes": [],
+      "kinds": [
+        "system_label"
+      ],
+      "concepts": [
+        "Bậc của Mã Nương khi chưa thắng cuộc đua nào (JP 未勝利)"
+      ],
+      "suggested_targets_vi": [
+        "Maiden"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Cùng một bậc đang có ít nhất hai cách dịch (Chưa đăng quang, Chưa xếp hạng) và đều lệch với 未冠赛 → Maiden Race đã khóa."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:0ce883a82bf3431412dee961",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0021",
+          "claim_id": "trc-claude-cloud-20261228-b0021-013007",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "SingleMode0420"
+          ],
+          "source_text": "无法在未冠状态下继续育成。\n在比赛中获胜来提高段位吧。",
+          "current_text": "Không thể tiếp tục huấn luyện khi ở hạng Chưa đăng quang.\nHãy thắng cuộc đua để tăng hạng.",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:30:55.997Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:30:55.997Z",
+      "last_seen_at": "2026-12-28T01:30:55.997Z"
     },
     {
       "finding_id": "cf-bde1cb5a78cf5e14",
@@ -35068,6 +35981,59 @@
       "last_seen_at": "2026-09-08T06:53:00Z"
     },
     {
+      "finding_id": "cf-c90fbb5e568c6224",
+      "status": "open",
+      "source_zh_cn": "以非第2人气以下的身份",
+      "match_mode": "contains",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "131"
+        ]
+      ],
+      "kinds": [
+        "source_bridge"
+      ],
+      "concepts": [
+        "Điều kiện hạng yêu thích ở Satsuki Sho của danh hiệu 131/352"
+      ],
+      "suggested_targets_vi": [
+        "khi xếp hạng 2 yêu thích trở xuống"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Cụm Trung tự mâu thuẫn với vế 第1人气 đi kèm; nghi là dịch lệch từ JP 2番人気以下. Cần nguồn JP để chốt."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:eaf7a104bcaf179c607e60c4",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0048",
+          "claim_id": "trc-claude-cloud-20261228-b0048-014752",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "131",
+            "352"
+          ],
+          "source_text": "以非第2人气以下的身份赢得皋月赏，并以第1人气的身份出战菊花赏，同时赢得日本德比、宝冢纪念（古马级）、天皇赏（秋）（古马级）、日本杯（古马级）",
+          "current_text": "Chiến thắng Satsuki Sho khi là hạng 1 yêu thích, tham gia Kikuka Sho với hạng 1 yêu thích, đồng thời chiến thắng Japanese Derby, Takarazuka Kinen (Senior Class), Tenno Sho (Autumn) (Senior Class) và Japan Cup (Senior Class)",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:48:59.945Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:48:59.945Z",
+      "last_seen_at": "2026-12-28T01:48:59.945Z"
+    },
+    {
       "finding_id": "cf-c976a8dcf9b59c09",
       "status": "open",
       "source_zh_cn": "先行弯道○",
@@ -35361,6 +36327,59 @@
       },
       "first_seen_at": "2026-09-03T05:29:00Z",
       "last_seen_at": "2026-09-03T05:29:00Z"
+    },
+    {
+      "finding_id": "cf-cc6545ba285169a4",
+      "status": "open",
+      "source_zh_cn": "干劲不佳",
+      "match_mode": "contains",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "171"
+        ]
+      ],
+      "kinds": [
+        "system_label"
+      ],
+      "concepts": [
+        "Bậc Mood Bad (不調) viết bằng nhãn zh-CN khác ở text_data nhóm 171"
+      ],
+      "suggested_targets_vi": [
+        "Mood ở mức Bad"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Game chỉ có 5 bậc Mood (Great/Good/Normal/Bad/Awful, Race0630-0634); 干劲不佳 là tên gọi khác của cùng thang, bản hiện tại tạo thêm bậc không tồn tại"
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:64af675d8d8568cafd9d56dd",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0073",
+          "claim_id": "trc-claude-cloud-20261228-b0073-015854",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "171",
+            "1514"
+          ],
+          "source_text": "目标比赛回合干劲不佳时与马娘对话",
+          "current_text": "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Kém",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:59:42.658Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:59:42.658Z",
+      "last_seen_at": "2026-12-28T01:59:42.658Z"
     },
     {
       "finding_id": "cf-ccbcbab825b8d493",
@@ -39559,6 +40578,56 @@
       "last_seen_at": "2026-09-06T08:29:00Z"
     },
     {
+      "finding_id": "cf-e2b4ee83dcfe7250",
+      "status": "open",
+      "source_zh_cn": "一键取消",
+      "match_mode": "contains",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode418011"
+      ],
+      "json_path_prefixes": [],
+      "kinds": [
+        "terminology"
+      ],
+      "concepts": [
+        "Hủy nhiều lượt đặt lịch cuộc đua cùng lúc"
+      ],
+      "suggested_targets_vi": [
+        "Hủy hàng loạt"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Màn hình cho chọn nhiều cuộc đua rồi hủy cùng lúc; nhóm PracticeRace352014/352015/352019 đã dịch 一键解除 là hủy hàng loạt, còn nhóm SingleMode4180xx dùng một chạm."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:b223b8b1f98d716fa527b8a5",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0023",
+          "claim_id": "trc-claude-cloud-20261228-b0023-013144",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "SingleMode418011"
+          ],
+          "source_text": "要一键取消以上比赛的预约吗？",
+          "current_text": "Bạn có muốn hủy một chạm lịch của các Cuộc đua ở trên không?",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:32:33.194Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:32:33.194Z",
+      "last_seen_at": "2026-12-28T01:32:33.194Z"
+    },
+    {
       "finding_id": "cf-e311d621cf5334b2",
       "status": "open",
       "source_zh_cn": "偏头痛",
@@ -41926,6 +42995,75 @@
       },
       "first_seen_at": "2026-09-01T04:26:00Z",
       "last_seen_at": "2026-09-01T04:26:00Z"
+    },
+    {
+      "finding_id": "cf-f41a24989f2365bf",
+      "status": "open",
+      "source_zh_cn": "干劲上佳",
+      "match_mode": "contains",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "171"
+        ]
+      ],
+      "kinds": [
+        "system_label"
+      ],
+      "concepts": [
+        "Bậc Mood Good (好調) viết bằng nhãn zh-CN khác ở text_data nhóm 171"
+      ],
+      "suggested_targets_vi": [
+        "Mood ở mức Good"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Game chỉ có 5 bậc Mood (Great/Good/Normal/Bad/Awful, Race0630-0634); 干劲上佳 là tên gọi khác của cùng thang, bản hiện tại tạo thêm bậc không tồn tại"
+      ],
+      "evidence_count": 2,
+      "evidence": [
+        {
+          "uid": "zhcn:1f9870669032bd7350eea5a9",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0073",
+          "claim_id": "trc-claude-cloud-20261228-b0073-015854",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "171",
+            "1513"
+          ],
+          "source_text": "目标比赛回合干劲上佳时与马娘对话",
+          "current_text": "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Khá tốt",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:59:42.658Z"
+        },
+        {
+          "uid": "zhcn:d908acb4542ba80dc86fa1a8",
+          "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+          "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0073",
+          "claim_id": "trc-claude-cloud-20261228-b0073-015854",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "171",
+            "1516"
+          ],
+          "source_text": "干劲上佳时与马娘对话",
+          "current_text": "Khi trò chuyện với Mã Nương lúc Mood Khá tốt",
+          "proposed_text": null,
+          "reported_at": "2026-12-28T01:59:42.658Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-28T01:59:42.658Z",
+      "last_seen_at": "2026-12-28T01:59:42.658Z"
     },
     {
       "finding_id": "cf-f547453d071aadd3",
