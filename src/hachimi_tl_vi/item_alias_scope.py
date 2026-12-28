@@ -71,6 +71,7 @@ _VERIFIED_ITEM_ALIAS_SPANS = {
     ('64', '10094'): ('2ce75e12c053f1f10a24c8829c24247f9644a511ba055caaf7ba49f016ffd64d', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
     ('64', '10099'): ('7fa6d409b7a37261b83e87c45276cb1f6057464163a197d04872bc050c62fa16', "COCO'S×赛马娘", ('world.umamusume', 'common.world.umamusume')),
     ('64', '10103'): ('77de1ddcf45c7de707e7708d94e63a281784e063c785c0575ee476bda7b7a6e5', '赛马娘 芦毛灰姑娘', ('world.umamusume', 'common.world.umamusume')),
+    ('150', '30286'): ('5c9bdf7b8b02846d3093a2e1bd31b8b7b86b12f0750b922e2f023c2f2ede0274', '吉兆', ('character.symboli_kris_s', 'character.identity.1083')),
 }
 
 

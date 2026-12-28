@@ -17738,6 +17738,479 @@
       ],
       "match_mode": "contains",
       "invalidation_scope": "item"
+    },
+    {
+      "id": "skill.dec28.front_runner_acceleration",
+      "category": "skill_name",
+      "source_aliases": [
+        "加速领放架势"
+      ],
+      "preferred": "Thế bứt tốc Front Runner",
+      "compact": [],
+      "accepted": [
+        "Thế bứt tốc Front Runner"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact JP 逃げ切り体勢, https://umamusu.wiki/Game:Skills/203382; retain live standalone and Spark, align factor names.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "203382"
+        ],
+        [
+          "147",
+          "2033801"
+        ],
+        [
+          "147",
+          "2033802"
+        ],
+        [
+          "147",
+          "2033803"
+        ],
+        [
+          "172",
+          "2033801"
+        ],
+        [
+          "172",
+          "2033802"
+        ],
+        [
+          "172",
+          "2033803"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "skill.dec28.teio_kabukanraku",
+      "category": "skill_name",
+      "source_aliases": [
+        "载歌载舞、喜乐无边",
+        "载歌载舞,喜乐无边",
+        "载歌载舞 喜乐无边"
+      ],
+      "preferred": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+      "compact": [],
+      "accepted": [
+        "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact JP 歌舞歓楽や、ああをかし: https://umamusu.wiki/Game:Skills/120031 and https://umamusu.wiki/Game:Skills/920031; keep both standalone titles and align linked factor/Spark punctuation variants.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "47",
+          "120031"
+        ],
+        [
+          "47",
+          "920031"
+        ],
+        [
+          "147",
+          "10030301"
+        ],
+        [
+          "147",
+          "10030302"
+        ],
+        [
+          "147",
+          "10030303"
+        ],
+        [
+          "172",
+          "10030301"
+        ],
+        [
+          "172",
+          "10030302"
+        ],
+        [
+          "172",
+          "10030303"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "achievement.dec28.no_reason_satsuki",
+      "category": "achievement",
+      "source_aliases": [
+        "以非第2人气以下的身份"
+      ],
+      "preferred": "khi xếp hạng 2 yêu thích trở xuống",
+      "compact": [],
+      "accepted": [
+        "khi xếp hạng 2 yêu thích trở xuống"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "No Reason title 波乱万丈、天下道: JP race sequence confirms Satsuki 2番人気以下, Kikuka 1番人気: https://umamusume.wikiru.jp/?%E4%BA%8C%E3%81%A4%E5%90%8D%E4%B8%80%E8%A6%A7= . Correct only this known inverted zh-CN phrase.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "131",
+          "352"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "support.dec28.fukukitaru_30286",
+      "category": "support_card_name",
+      "source_aliases": [
+        "吉兆招福巧克力来福"
+      ],
+      "preferred": "Sô-cô-la Điềm Lành Chiêu Phúc",
+      "compact": [],
+      "accepted": [
+        "Sô-cô-la Điềm Lành Chiêu Phúc"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Cygames JP https://umamusume.jp/news/detail?id=3536 identifies Matikanefukukitaru SSR [吉兆招福チョコ来たる]. Exact card identity https://gametora.com/ja/umamusume/supports/30286-matikanefukukitaru.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "150",
+          "30286"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "mood.dec28.good",
+      "category": "system_label",
+      "source_aliases": [
+        "干劲上佳"
+      ],
+      "preferred": "Mood ở mức Good",
+      "compact": [],
+      "accepted": [
+        "Mood ở mức Good"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "171",
+          "1513"
+        ],
+        [
+          "171",
+          "1516"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "mood.dec28.bad",
+      "category": "system_label",
+      "source_aliases": [
+        "干劲不佳"
+      ],
+      "preferred": "Mood ở mức Bad",
+      "compact": [],
+      "accepted": [
+        "Mood ở mức Bad"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "171",
+          "1514"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "mood.dec28.awful",
+      "category": "system_label",
+      "source_aliases": [
+        "干劲极差"
+      ],
+      "preferred": "Mood ở mức Awful",
+      "compact": [],
+      "accepted": [
+        "Mood ở mức Awful"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "171",
+          "1515"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "mood.dec28.bad_variant",
+      "category": "system_label",
+      "source_aliases": [
+        "干劲稍差"
+      ],
+      "preferred": "Mood ở mức Bad",
+      "compact": [],
+      "accepted": [
+        "Mood ở mức Bad"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys.",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "json_path_prefixes": [
+        [
+          "171",
+          "1518"
+        ]
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "event.dec28.daily_races_short",
+      "category": "event",
+      "source_aliases": [
+        "每日赛"
+      ],
+      "preferred": "Đua Hằng Ngày",
+      "compact": [],
+      "accepted": [
+        "Đua Hằng Ngày"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Pinned ScheduleBook UI dedicated Daily Races entry; preserve established current localized mode label; no other use of 短 alias.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "ScheduleBook408080"
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "event.dec28.daily_legend_races_short",
+      "category": "event",
+      "source_aliases": [
+        "每日传奇赛"
+      ],
+      "preferred": "Daily Legend Races",
+      "compact": [],
+      "accepted": [
+        "Daily Legend Races"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Same official mode already canonical for longer aliases in event.daily_legend_races.verified, Cygames https://umamusume.com/news/1230/; only ScheduleBook408081 short alias.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "ScheduleBook408081"
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "system.dec28.shop_subscription_626012",
+      "category": "system_label",
+      "source_aliases": [
+        "马娘订阅"
+      ],
+      "preferred": "Gói đăng ký Mã Nương",
+      "compact": [],
+      "accepted": [
+        "Gói đăng ký Mã Nương"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact Chinese-region subscription product-detail label adjacent to Shop626010–018 app-store cancellation/recovery. Preserve current selected target without asserting identical JP product.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "Shop626012"
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "race.dec28.maiden_career_0420",
+      "category": "system_label",
+      "source_aliases": [
+        "未冠"
+      ],
+      "preferred": "Maiden",
+      "compact": [],
+      "accepted": [
+        "Maiden"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact career eligibility status, not a race name. Source contrast 初胜/career progression documented in game Help: https://wiki.biligame.com/umamusume/%E5%B8%AE%E5%8A%A9.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode0420"
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "race.dec28.maiden_career_0422",
+      "category": "system_label",
+      "source_aliases": [
+        "未冠"
+      ],
+      "preferred": "Maiden",
+      "compact": [],
+      "accepted": [
+        "Maiden"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact career eligibility status, not a race name. Source contrast 初胜/career progression documented in game Help: https://wiki.biligame.com/umamusume/%E5%B8%AE%E5%8A%A9.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode0422"
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "race.dec28.cancel_multiple_418010",
+      "category": "system_label",
+      "source_aliases": [
+        "一键取消"
+      ],
+      "preferred": "Hủy hàng loạt",
+      "compact": [],
+      "accepted": [
+        "Hủy hàng loạt"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact multi-reservation button, confirmation or selector; surrounding SingleMode418012/013 and 418015–019 confirm workflow.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode418010"
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "race.dec28.cancel_multiple_418011",
+      "category": "system_label",
+      "source_aliases": [
+        "一键取消"
+      ],
+      "preferred": "Hủy hàng loạt",
+      "compact": [],
+      "accepted": [
+        "Hủy hàng loạt"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact multi-reservation button, confirmation or selector; surrounding SingleMode418012/013 and 418015–019 confirm workflow.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode418011"
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "race.dec28.cancel_multiple_418014",
+      "category": "system_label",
+      "source_aliases": [
+        "一键取消"
+      ],
+      "preferred": "Hủy hàng loạt",
+      "compact": [],
+      "accepted": [
+        "Hủy hàng loạt"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact multi-reservation button, confirmation or selector; surrounding SingleMode418012/013 and 418015–019 confirm workflow.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleMode418014"
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
+    },
+    {
+      "id": "scenario.dec28.ramen_extreme_success",
+      "category": "system_label",
+      "source_aliases": [
+        "超盛况"
+      ],
+      "preferred": "Siêu đông khách",
+      "compact": [],
+      "accepted": [
+        "Siêu đông khách"
+      ],
+      "forbidden": [],
+      "require_accepted": true,
+      "basis": "Exact highest Ramen Jamboree tier. JP 盛況/大盛況/超盛況 and exact Senior final maximum corroborated by https://playershi.com/2026/06/27/toresenken/; matches live paired tiers Đông khách/Rất đông khách at 619108/109.",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [
+        "SingleModeScenarioRamen619110"
+      ],
+      "match_mode": "contains",
+      "invalidation_scope": "item"
     }
   ]
 }

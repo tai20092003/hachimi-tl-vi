@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from hashlib import sha256
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +20,11 @@ except ModuleNotFoundError:
         locked_term_matches,
     )
 
+
+try:
+    from scripts.harden_dec28_exact_residual_scopes import EVIDENCE
+except ModuleNotFoundError:
+    from harden_dec28_exact_residual_scopes import EVIDENCE
 
 ROOT = Path(__file__).resolve().parents[1]
 POWER_CONTEXT_GUARD_IDS = {
@@ -381,6 +387,57 @@ def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> 
             continue
         finding_id = str(finding.get("finding_id") or "")
         evidence = [item for item in finding.get("evidence", []) if isinstance(item, dict)]
+        if finding_id in EVIDENCE:
+
+            term_id, target, exact_scopes = EVIDENCE[finding_id]
+            allowed = dict(exact_scopes)
+            guard = {"layer": "community", "term_id": term_id}
+            def exact_match(item):
+                src = str(item.get("source_text") or "")
+                key = tuple(map(str, item.get("json_path") or []))
+                return (
+                    item.get("source_path") == ("localize_dict.json" if len(key) == 1 else "text_data_dict.json")
+                    and allowed.get(key) == sha256(src.encode("utf-8")).hexdigest()
+                    and _guard_matches_item(item, guard, community_terms, locked_terms)
+                    and (finding_id != "cf-0d086fecdb53c3ca" or not any(
+                        _guard_matches_item(item, {"layer": "locked", "term_id": cid},
+                                            community_terms, locked_terms)
+                        for cid in ("character.symboli_kris_s", "character.identity.1083")
+                    ))
+                )
+            finding["canonical_resolution"] = (
+                {"layer": "community", "term_id": term_id, "target_vi": target}
+                if evidence and all(exact_match(item) for item in evidence) else None
+            )
+            continue
+        if finding_id == "cf-b9e21b82a4226ede":
+            from hachimi_tl_vi.item_alias_scope import verified_item_alias_spans
+
+            def has_exact_fan_scope(item):
+                source = str(item.get("source_text") or "")
+                scope = {
+                    "source_path": item.get("source_path"),
+                    "json_path": item.get("json_path"),
+                }
+                if tuple(map(str, item.get("json_path") or [])) not in {
+                    ("143", str(i)) for i in (14, 15, 16, 17, 18, 22)
+                }:
+                    return False
+                return all(
+                    bool(verified_item_alias_spans(source, term_id, **scope))
+                    and not _guard_matches_item(
+                        item, {"layer": layer, "term_id": term_id}, community_terms, locked_terms
+                    )
+                    for layer, term_id in (("locked", "stat.power"), ("community", "common.stat.power"))
+                )
+
+            if evidence and all(has_exact_fan_scope(item) for item in evidence):
+                finding["canonical_resolution"] = {
+                    "layer": "context_guard", "term_id": "common.stat.power", "target_vi": "Power",
+                }
+            else:
+                finding["canonical_resolution"] = None
+            continue
         if finding_id in {"cf-2411aab42ba1820a", "cf-76bb24521375c568", "cf-aa96f099a1027a81", "cf-ce19b29487f0f44b", "cf-dae17683dc3fd50f"}:
             # Historical alias-level findings incorrectly inherited a Skill title
             # on ordinary adjective/prose: character profile and song metadata.
