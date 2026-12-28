@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01099-s03",
+  "snapshot": "af1790aa9f6abd248cf415491d03c679493f0a7e",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0010/batch-01099-s03.json",
+    "git_blob": "f462270ee2afec0e16a6584b240cc061a8982858"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0010/batch-01099-s03.json",
+    "git_blob": "139f36810eb34c270a47c527be7c6bc665d5c953"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01099.json",
+    "git_blob": "d3d5bdf07ec977ec5b22d4c0f0d63b61fe656c43"
+  },
+  "policy_snapshot": "05e146e7e86eb10809bd4e77531b9fbd07fd437c",
+  "glossary_tree": "1f41c8cdd12b21ed11f5e70ee924c0bd014d6cc5",
+  "guard_source_tree": "5c88beb9ca491c1614c9774e82a3ed5898261a16",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "19d877336189e03502f84797bce8b73f673db8342459a472ba16a4baece073dd",
+  "reviewer_id": "sol-review2-independent-cat67-bond-qa-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:3ddba4023a2d244e1ad70739",
+      "entry_index": 60,
+      "source_fingerprint": "8e9fdd9896a62ca8b140cde277037e34f0dce6162968d5e362924797ed1a1a43",
+      "original_target_sha256": "2ee17d9eff794565b9f8959ee98c67769381819e4765f89aaa21315f59dfdc7b",
+      "candidate_target_sha256": "0940f7cf8e84d11542eb9b76ed114792a1e4754107b2fbbcc0165ca7f4e79f63",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Kiểm tra đúng điều kiện thắng/tham gia và ngữ cảnh game, chuẩn hóa nhãn Cuộc đua."
+    },
+    {
+      "uid": "zhcn:63487e1ef2833e0c660aeafe",
+      "entry_index": 61,
+      "source_fingerprint": "eac95d2ac3196be9ccd43cb652c41ecda9ca92fd2eef275ab401a260c51b935c",
+      "original_target_sha256": "bbdf9341578d9367f87f2adce5cec87e846e697eb3dce9699a9021740eddc0d2",
+      "candidate_target_sha256": "bbdf9341578d9367f87f2adce5cec87e846e697eb3dce9699a9021740eddc0d2",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Đối chiếu nguyên văn nhiệm vụ/điều kiện, số lượng, thuật ngữ và định dạng; giữ đúng hiệu ứng, tên riêng và dòng hiển thị."
+    },
+    {
+      "uid": "zhcn:00d7584d741792e3e8f6f6fd",
+      "entry_index": 62,
+      "source_fingerprint": "df1ce7c97936e312f10e19fc377f5f34644ad157759eec3986a4f251872ca1e8",
+      "original_target_sha256": "0115c13f1b0e5fc1439faa4b71464c88f0963ad3d5efc34e8051da436e975b8a",
+      "candidate_target_sha256": "0115c13f1b0e5fc1439faa4b71464c88f0963ad3d5efc34e8051da436e975b8a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Đối chiếu nguyên văn nhiệm vụ/điều kiện, số lượng, thuật ngữ và định dạng; giữ đúng hiệu ứng, tên riêng và dòng hiển thị."
+    },
+    {
+      "uid": "zhcn:c265983cb48a220e475a2839",
+      "entry_index": 63,
+      "source_fingerprint": "af64dbc1005a0a43db3ad2f0956cc82b065cc4b1e65785fee98d7165aa6c2c9f",
+      "original_target_sha256": "a47c24c94fb4a99f366e3bbe3e9371a9a70fef3f09cba22ed247aee7b2a681f7",
+      "candidate_target_sha256": "c8004ff4f02d548c1afedaf8a23d5556af14b73b78cf40cb60233bbd93ebd9eb",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đối chiếu nguyên văn nhiệm vụ/điều kiện, số lượng, thuật ngữ và định dạng; giữ đúng hiệu ứng, tên riêng và dòng hiển thị."
+    },
+    {
+      "uid": "zhcn:a11403ca118c9c5da28a467f",
+      "entry_index": 64,
+      "source_fingerprint": "f9864b6fb01647e3c1a95551a2317003897a7013f79904b6940c8a28b12eb1ca",
+      "original_target_sha256": "e419537cf45cb3986576012956a886b8b7717d856fd580a8b2e0c7ed782119b1",
+      "candidate_target_sha256": "8905bd6401c28d6bfef57c4c96c290c559626c25de302a089d9fbd200f595513",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    },
+    {
+      "uid": "zhcn:f16bd08ff373334d0a92007e",
+      "entry_index": 65,
+      "source_fingerprint": "34f3514ec08acaae970783dbb0a68440c74ebd696717c4b7ca62399292323e88",
+      "original_target_sha256": "dbfe453c8a23b7bcaf5adb43ef8cddec7ca9527ead8f6b7a244bbab0a6a1c1fb",
+      "candidate_target_sha256": "ffb49c9dc95bdfd574bc64efbfd5ebae4765495d6c4510be643cb80090af09ff",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    },
+    {
+      "uid": "zhcn:d52c07cc4a31a646e808a2f6",
+      "entry_index": 66,
+      "source_fingerprint": "613d80db6d156de9afd6143af79d6aa6f38e8937e02edfdba50a2261106b95bb",
+      "original_target_sha256": "5ff4d3c2b00b112e1bfaf0f42c5bf750a1c43e2c38447f34f3b41542a98253b5",
+      "candidate_target_sha256": "5ff4d3c2b00b112e1bfaf0f42c5bf750a1c43e2c38447f34f3b41542a98253b5",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    },
+    {
+      "uid": "zhcn:b4f9c847bd46fa62a2352c66",
+      "entry_index": 67,
+      "source_fingerprint": "231ac4a45a99c910319a51977d4db7963428ee5a9c7ce66f1a383df356346714",
+      "original_target_sha256": "325709c7ca9298c85fafd05a556b553a5a07b61413d8d035e2a0d6715f5903f5",
+      "candidate_target_sha256": "325709c7ca9298c85fafd05a556b553a5a07b61413d8d035e2a0d6715f5903f5",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Đối chiếu nguyên văn nhiệm vụ/điều kiện, số lượng, thuật ngữ và định dạng; giữ đúng hiệu ứng, tên riêng và dòng hiển thị."
+    },
+    {
+      "uid": "zhcn:446acba3c6d11a6043a52e91",
+      "entry_index": 68,
+      "source_fingerprint": "fa4fdd27e960ca67550d46174b5052e066a285f3fe852920a8a07ccce82b5b41",
+      "original_target_sha256": "86c85be1ac48ee7b13e1636ec6d377c7991d8bceae070ce88100b24511cbd9c3",
+      "candidate_target_sha256": "b6907bf4c8d6820d4578bd6031fa8edfe27ecf87077cd1a9e1833454e739f981",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đối chiếu nguyên văn nhiệm vụ/điều kiện, số lượng, thuật ngữ và định dạng; giữ đúng hiệu ứng, tên riêng và dòng hiển thị."
+    },
+    {
+      "uid": "zhcn:8c06acbd83138dc2bb93c12d",
+      "entry_index": 69,
+      "source_fingerprint": "6feb1a4f5199560fa521363c47701d24de8917673732e8672dcde2efcbf38fbf",
+      "original_target_sha256": "05c438675fb14f576581bfad6d180331a294b7709e38669b9b3ae7ce96ae7ced",
+      "candidate_target_sha256": "c0d557bab74b4cd0c47ab690e22cc744b1af3665730705239242c1c1005b2436",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    },
+    {
+      "uid": "zhcn:ae7eb0627d79cfce48d1b147",
+      "entry_index": 70,
+      "source_fingerprint": "71444d5ee44e343b376b4feaafb459aa5c22a77a1c2656c3218379df9f2cb9eb",
+      "original_target_sha256": "90f64a33ea58ba2a306d025318e61982110e8ffd5480d263291743b59559cbc4",
+      "candidate_target_sha256": "18c1490e0cc9d22a7bec49b914f534c3e995aa7474cb6239578d8723ef701f51",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    },
+    {
+      "uid": "zhcn:73724d41bbb650fe4411f057",
+      "entry_index": 71,
+      "source_fingerprint": "adf9a5f06867aaa7aa7d357bd1803d35bdbb61eb35cf344cc50d73df1adeb558",
+      "original_target_sha256": "25085e34b313958c0948c7a107c09bf8f306dbf3eb3e35424231e7a255b5bc7a",
+      "candidate_target_sha256": "25085e34b313958c0948c7a107c09bf8f306dbf3eb3e35424231e7a255b5bc7a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    },
+    {
+      "uid": "zhcn:72507cfb8e2486e0b2d05ba7",
+      "entry_index": 72,
+      "source_fingerprint": "7790eee2fccd3af3abd03d6fdd94a0bcaaf5323fc42581f860233656dd8c8d97",
+      "original_target_sha256": "6f2e48cd927ff7ec5014f94b89b5189d21c56d90713903cbd5456d5bcff644a5",
+      "candidate_target_sha256": "6f2e48cd927ff7ec5014f94b89b5189d21c56d90713903cbd5456d5bcff644a5",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Đối chiếu nguyên văn nhiệm vụ/điều kiện, số lượng, thuật ngữ và định dạng; giữ đúng hiệu ứng, tên riêng và dòng hiển thị."
+    },
+    {
+      "uid": "zhcn:a5f5c2c530202566a2885f44",
+      "entry_index": 73,
+      "source_fingerprint": "0ff813f7ae0fd742d41e93df30baab999920e5a272b3897a00844e8c42501fa5",
+      "original_target_sha256": "f8df64690a6748b3f81ff747b62e3781f4c036ffab4f84e81fcfdd3bdc659436",
+      "candidate_target_sha256": "285a919ea89b900a3743a21b6110011b47f990e632c310c14c64446cbd666ca7",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đối chiếu nguyên văn nhiệm vụ/điều kiện, số lượng, thuật ngữ và định dạng; giữ đúng hiệu ứng, tên riêng và dòng hiển thị."
+    },
+    {
+      "uid": "zhcn:1bd746f4ffcf0c109d453e1b",
+      "entry_index": 74,
+      "source_fingerprint": "4d9166bd99bd3a539178a18b70ed3c9e203a5c1089bd388e9d9c8423a1f47b2e",
+      "original_target_sha256": "ec59782d4da3854c7adddff06bff2e2ef55d55ebe71d5ffd1d81c00c06434139",
+      "candidate_target_sha256": "d04aff11fdd9e154b5747ce0da876d4f5b0f41f1ba8737aada4c67794ba68f54",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    },
+    {
+      "uid": "zhcn:6b966d06dd53e5171a0bb349",
+      "entry_index": 75,
+      "source_fingerprint": "cea3edd6db53a54f872b75d706ee9c5c9deaaf5301d42b5eeef256a294b6f60e",
+      "original_target_sha256": "c3d3119e59b259bc760b9df5a53ccfd683c89009979172b85de534b9df8d99a4",
+      "candidate_target_sha256": "548f427e907490674940d123a815279f2ba4c45c681fc11a0bf8dc3140d5218b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    },
+    {
+      "uid": "zhcn:90997282875a3cfd3a5bc808",
+      "entry_index": 76,
+      "source_fingerprint": "e2180e0fadbaa370c7b8ad1b5be6adeef1b79e3e3be8a4bfcb57cd18323f3b1a",
+      "original_target_sha256": "10c1a499743e6db8c5fa9826e8b98031cd91f0ec54e01f994f85cad18fd4925b",
+      "candidate_target_sha256": "10c1a499743e6db8c5fa9826e8b98031cd91f0ec54e01f994f85cad18fd4925b",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    },
+    {
+      "uid": "zhcn:577dedbc7f8d1d740c3e5574",
+      "entry_index": 77,
+      "source_fingerprint": "c64ab3d75b51880906926670cb0b3602d003cc9fa85aab71942bfa288843e76b",
+      "original_target_sha256": "6be27ec0447baa3a83a3298be454366e8d6d828f7915b7627fe5188885429781",
+      "candidate_target_sha256": "6be27ec0447baa3a83a3298be454366e8d6d828f7915b7627fe5188885429781",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Đối chiếu nguyên văn nhiệm vụ/điều kiện, số lượng, thuật ngữ và định dạng; giữ đúng hiệu ứng, tên riêng và dòng hiển thị."
+    },
+    {
+      "uid": "zhcn:95efb8b47c1a4f3bdb5b8bc0",
+      "entry_index": 78,
+      "source_fingerprint": "3153d233d9e2dc35f6b67b6eb750d8908560d687d2a13bd71d5c0903c34ca0fa",
+      "original_target_sha256": "aee14ddc29575443e607fe3c2d38dcba435b3d604920b28f715b63e4968abd72",
+      "candidate_target_sha256": "90a0c4854337cbf881ecc4b8a1d09ea281b93591d3331e5a04f1f3a09a1221fb",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đối chiếu nguyên văn nhiệm vụ/điều kiện, số lượng, thuật ngữ và định dạng; giữ đúng hiệu ứng, tên riêng và dòng hiển thị."
+    },
+    {
+      "uid": "zhcn:4d176a88af4e6e7829804d91",
+      "entry_index": 79,
+      "source_fingerprint": "7da859e79cbffa0f00638c89cc00bf8ae20ecfc812dbd0b9862c4ab57555aca1",
+      "original_target_sha256": "73c772f6a3f30a226583628d48d54eb575f7f07abedfba14ffba5c94a92d8462",
+      "candidate_target_sha256": "e47c1b0b76089a188a5c386ce8f201e5123c0662771e577903ecea58430bec28",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Xác minh tên canonical và quy đổi đúng 万/亿 sang triệu, giữ nguyên ngưỡng toán học."
+    }
+  ],
+  "deterministic_qa": {
+    "operations": 20,
+    "errors": [],
+    "passed": true
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z."
+}
