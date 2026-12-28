@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673",
+  "generated_at": "2026-12-28T02:53:39.863312Z",
+  "lease_minutes": 45,
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "item_scoped_policy_sha256": "08805b16735172c53d7fc2daaa2f4a8caf8a352dc2dacc977eb843ab0ae091e9",
+  "scope_snapshot_sha256": "d01ee5fb008f55ced6a0bbd7357c0e28326477a8ea62c4978d88526cae831d3b",
+  "candidate_count": 46,
+  "batch_count": 3,
+  "canonical_merged_batch_count": 244,
+  "review_generation": "retrospective-canonical-full-review",
+  "worker_context_mode": "embedded-first-lazy-extra",
+  "batch_size": 20,
+  "supersedes_policy_versions": [
+    1,
+    2
+  ],
+  "batches": [
+    {
+      "batch_id": "tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673-b0002",
+      "batch_path": "work/translation_review/batches/tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673/tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673-b0002.json",
+      "item_count": 20,
+      "risk_score": 798,
+      "hard_violation_count": 4,
+      "source_batches": [
+        157,
+        182,
+        201,
+        236,
+        239
+      ]
+    },
+    {
+      "batch_id": "tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673-b0001",
+      "batch_path": "work/translation_review/batches/tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673/tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673-b0001.json",
+      "item_count": 20,
+      "risk_score": 591,
+      "hard_violation_count": 0,
+      "source_batches": [
+        61,
+        62,
+        65,
+        69,
+        72,
+        93,
+        103,
+        138,
+        143,
+        145,
+        146,
+        147,
+        157
+      ]
+    },
+    {
+      "batch_id": "tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673-b0003",
+      "batch_path": "work/translation_review/batches/tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673/tr-p3-67f8551f7780-d01ee5fb008f-b5c0bcb3bd-08805b1673-b0003.json",
+      "item_count": 6,
+      "risk_score": 12,
+      "hard_violation_count": 0,
+      "source_batches": [
+        239,
+        244
+      ]
+    }
+  ],
+  "decision_actions": [
+    "keep",
+    "revise",
+    "defer"
+  ],
+  "protocol": "TRANSLATION_REVIEW.md",
+  "defer_policy": "defer remains unresolved in the audit gate; it does not globally freeze the separate new-translation lane",
+  "source_bridge_policy": "Manual bridge terms plus generated curation-backed lossy-source risks are enforced item-by-item; unresolved lossy bridge sources defer until canonicalized."
+}
