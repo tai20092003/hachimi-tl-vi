@@ -1,26 +1,296 @@
 {
   "schema_version": 1,
-  "status": "partial",
   "epoch": "zhcn-67f8551f7780",
   "task_id": "batch-00298-s01",
   "batch": 298,
   "shard": 1,
   "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
-  "source_queue_git_commit": "ba3815ed06a2a9bb3fddb38a6e1ea7ca64506da2",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "worker_id": "claude-cloud-20261228",
+  "status": "complete",
   "shard_start": 20,
   "shard_end_exclusive": 40,
-  "translated_count": 8,
+  "translated_count": 20,
   "entries": [
-    {"entry_index":20,"uid":"zhcn:6c8bd9e067e262537ba5f8a3","kind":"text_data","source_text":"新年参拜","source_fingerprint":"019cdb58cc9b57bd9920062736bb511971fc3e831d90563807c291212e691100","source_path":"text_data_dict.json","json_path":["181","501009102"],"target_text":"Viếng đền đầu năm","reviewed":true},
-    {"entry_index":21,"uid":"zhcn:9c7ebfab26f5db70b3d98a41","kind":"text_data","source_text":"夏季集训（第2年）开始！","source_fingerprint":"225375376c5fdf8404800f01bfae8c6ed9a9204cddd553a5978ed5b2c0cbe9a7","source_path":"text_data_dict.json","json_path":["181","501009103"],"target_text":"Đợt huấn luyện mùa hè (Năm thứ 2) bắt đầu!","reviewed":true},
-    {"entry_index":22,"uid":"zhcn:3c6291777c8edc0408aaf8cd","kind":"text_data","source_text":"夏季集训（第2年）中","source_fingerprint":"c8932c757de42534194891bf390439c391593cc97a9dfa3be43a53c2eacf1ca3","source_path":"text_data_dict.json","json_path":["181","501009104"],"target_text":"Trong đợt huấn luyện mùa hè (Năm thứ 2)","reviewed":true},
-    {"entry_index":23,"uid":"zhcn:3944ab9ee73642cde826fed6","kind":"text_data","source_text":"夏季集训（第3年）开始！","source_fingerprint":"2018daecd587b3acd573214a2b2c9e4607f1262610f0ce7cb9324e673d98a91d","source_path":"text_data_dict.json","json_path":["181","501009105"],"target_text":"Đợt huấn luyện mùa hè (Năm thứ 3) bắt đầu!","reviewed":true},
-    {"entry_index":24,"uid":"zhcn:797047caaca8db0824088cca","kind":"text_data","source_text":"情人节","source_fingerprint":"a5c7e091cef6f84eb10b3b57c5d5dabc45bb46df240ae74ff85a277a101e3239","source_path":"text_data_dict.json","json_path":["181","501009107"],"target_text":"Lễ Tình nhân","reviewed":true},
-    {"entry_index":25,"uid":"zhcn:a9fa87a2c0dcc462b861c517","kind":"text_data","source_text":"粉丝感谢祭","source_fingerprint":"9092e5465ea48bb9aa9b06f9531efa6e6c583c7963eb08e3964f1fe59d011d0b","source_path":"text_data_dict.json","json_path":["181","501009108"],"target_text":"Lễ tri ân người hâm mộ","reviewed":true},
-    {"entry_index":26,"uid":"zhcn:34d7ec7d85670d8e0b243b7e","kind":"text_data","source_text":"圣诞节","source_fingerprint":"2c2b9803564e34688c4a2ecda1d5008fcc8a7be1bbce708f299726ff438b7ed0","source_path":"text_data_dict.json","json_path":["181","501009109"],"target_text":"Giáng sinh","reviewed":true},
-    {"entry_index":27,"uid":"zhcn:1ff819ca690268a6cc6232ed","kind":"text_data","source_text":"结局（普通）","source_fingerprint":"6ceff4163d3b76f24b921c5a6b0b4fe5bc18980200c0b27e11f7c2f3e7a83b15","source_path":"text_data_dict.json","json_path":["181","501009110"],"target_text":"Kết thúc (Thường)","reviewed":true}
-  ],
-  "blocked_at_entry_index": 28,
-  "block_reason": "Entry 28 is the named event/title プリモ・リンケージ. A normal translation worker must not invent a canonical title without repository-backed identity evidence.",
-  "block_evidence": "Rechecked live main after takeover: exact repository searches for プリモ・リンケージ and Primo Linkage still return no canonical/locked/reviewed mapping beyond this task's own handoff evidence. Preserve entries 20-27 and resume only after canonical/curation evidence exists."
+    {
+      "entry_index": 20,
+      "uid": "zhcn:6c8bd9e067e262537ba5f8a3",
+      "kind": "text_data",
+      "source_text": "新年参拜",
+      "source_fingerprint": "019cdb58cc9b57bd9920062736bb511971fc3e831d90563807c291212e691100",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009102"
+      ],
+      "target_text": "Viếng đền đầu năm",
+      "reviewed": true
+    },
+    {
+      "entry_index": 21,
+      "uid": "zhcn:9c7ebfab26f5db70b3d98a41",
+      "kind": "text_data",
+      "source_text": "夏季集训（第2年）开始！",
+      "source_fingerprint": "225375376c5fdf8404800f01bfae8c6ed9a9204cddd553a5978ed5b2c0cbe9a7",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009103"
+      ],
+      "target_text": "Đợt huấn luyện mùa hè (Năm thứ 2) bắt đầu!",
+      "reviewed": true
+    },
+    {
+      "entry_index": 22,
+      "uid": "zhcn:3c6291777c8edc0408aaf8cd",
+      "kind": "text_data",
+      "source_text": "夏季集训（第2年）中",
+      "source_fingerprint": "c8932c757de42534194891bf390439c391593cc97a9dfa3be43a53c2eacf1ca3",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009104"
+      ],
+      "target_text": "Trong đợt huấn luyện mùa hè (Năm thứ 2)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 23,
+      "uid": "zhcn:3944ab9ee73642cde826fed6",
+      "kind": "text_data",
+      "source_text": "夏季集训（第3年）开始！",
+      "source_fingerprint": "2018daecd587b3acd573214a2b2c9e4607f1262610f0ce7cb9324e673d98a91d",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009105"
+      ],
+      "target_text": "Đợt huấn luyện mùa hè (Năm thứ 3) bắt đầu!",
+      "reviewed": true
+    },
+    {
+      "entry_index": 24,
+      "uid": "zhcn:797047caaca8db0824088cca",
+      "kind": "text_data",
+      "source_text": "情人节",
+      "source_fingerprint": "a5c7e091cef6f84eb10b3b57c5d5dabc45bb46df240ae74ff85a277a101e3239",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009107"
+      ],
+      "target_text": "Lễ Tình nhân",
+      "reviewed": true
+    },
+    {
+      "entry_index": 25,
+      "uid": "zhcn:a9fa87a2c0dcc462b861c517",
+      "kind": "text_data",
+      "source_text": "粉丝感谢祭",
+      "source_fingerprint": "9092e5465ea48bb9aa9b06f9531efa6e6c583c7963eb08e3964f1fe59d011d0b",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009108"
+      ],
+      "target_text": "Lễ tri ân người hâm mộ",
+      "reviewed": true
+    },
+    {
+      "entry_index": 26,
+      "uid": "zhcn:34d7ec7d85670d8e0b243b7e",
+      "kind": "text_data",
+      "source_text": "圣诞节",
+      "source_fingerprint": "2c2b9803564e34688c4a2ecda1d5008fcc8a7be1bbce708f299726ff438b7ed0",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009109"
+      ],
+      "target_text": "Giáng sinh",
+      "reviewed": true
+    },
+    {
+      "entry_index": 27,
+      "uid": "zhcn:1ff819ca690268a6cc6232ed",
+      "kind": "text_data",
+      "source_text": "结局（普通）",
+      "source_fingerprint": "6ceff4163d3b76f24b921c5a6b0b4fe5bc18980200c0b27e11f7c2f3e7a83b15",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009110"
+      ],
+      "target_text": "Kết thúc (Thường)",
+      "reviewed": true
+    },
+    {
+      "entry_index": 28,
+      "uid": "zhcn:b32750ed2944756d1199c96c",
+      "kind": "text_data",
+      "source_text": "プリモ・リンケージ",
+      "source_fingerprint": "3f343d8ed1e6cbd2433664c69ef1c9c9c1b69e8c24d91ceab04e455d31f03d07",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009111"
+      ],
+      "target_text": "Primo Linkage",
+      "reviewed": true
+    },
+    {
+      "entry_index": 29,
+      "uid": "zhcn:30092829b5f737110fcaac8c",
+      "kind": "text_data",
+      "source_text": "温泉旅行",
+      "source_fingerprint": "08f173fddcb7e5822fab5109fd215cebe140f0aa03b4c5e000b99882bdbd34eb",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009112"
+      ],
+      "target_text": "Chuyến du lịch suối nước nóng",
+      "reviewed": true
+    },
+    {
+      "entry_index": 30,
+      "uid": "zhcn:15e7437f0bf3c9250a309ec1",
+      "kind": "text_data",
+      "source_text": "第一只能有一个人",
+      "source_fingerprint": "1b74f103beac6d1ce0bccdb70c128fbaecbfaa5b5ecb161e1ec4c3379bcd793b",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009113"
+      ],
+      "target_text": "Chỉ một người có thể là số một",
+      "reviewed": true
+    },
+    {
+      "entry_index": 31,
+      "uid": "zhcn:e54b5b7d1a299c4c1104d9d6",
+      "kind": "text_data",
+      "source_text": "我的第一",
+      "source_fingerprint": "81c30c217b26ad636b771bff3331ca91ab86eb5e6aee97252da4b694775c4c11",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009114"
+      ],
+      "target_text": "Số một của tôi",
+      "reviewed": true
+    },
+    {
+      "entry_index": 32,
+      "uid": "zhcn:2e61996e0241d336d722bead",
+      "kind": "text_data",
+      "source_text": "那家伙的存在",
+      "source_fingerprint": "61bb7181c15633a44b11f84a8874915e1a885fb9523108e21de81cc295bb5756",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009115"
+      ],
+      "target_text": "Sự tồn tại của kẻ đó",
+      "reviewed": true
+    },
+    {
+      "entry_index": 33,
+      "uid": "zhcn:a13bb22aa90e3206d9a1e98b",
+      "kind": "text_data",
+      "source_text": "空荡荡的房间",
+      "source_fingerprint": "4be135195cef4c52e6e3baf95e394d02a1bd9034367765ca185650376a77d0ba",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009116"
+      ],
+      "target_text": "Căn phòng trống rỗng",
+      "reviewed": true
+    },
+    {
+      "entry_index": 34,
+      "uid": "zhcn:0c2b1c501446eafd4c9f0ccc",
+      "kind": "text_data",
+      "source_text": "身为第一劲敌",
+      "source_fingerprint": "5830f8c6e903e1fa17d890d04066f837f159440c8d7b7ec38a6b118a26bf9a38",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009117"
+      ],
+      "target_text": "Với tư cách đối thủ số một",
+      "reviewed": true
+    },
+    {
+      "entry_index": 35,
+      "uid": "zhcn:3f1a8638b10431bd8ea3c002",
+      "kind": "text_data",
+      "source_text": "第一与帅气",
+      "source_fingerprint": "981c9be019677aeeaa8eed7cd411291f2d7e51848e6aaf1b6be220bf99ebf4f4",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009118"
+      ],
+      "target_text": "Số một và ngầu",
+      "reviewed": true
+    },
+    {
+      "entry_index": 36,
+      "uid": "zhcn:c92a06961bc1862d7010dc95",
+      "kind": "text_data",
+      "source_text": "迎接出道战",
+      "source_fingerprint": "018ebc76f91e1364fda1e682037fe6e068f560f98ca82032cd4a7940f5bd0cab",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009200"
+      ],
+      "target_text": "Hướng tới Debut Race",
+      "reviewed": true
+    },
+    {
+      "entry_index": 37,
+      "uid": "zhcn:32506f5da90fffde448345ab",
+      "kind": "text_data",
+      "source_text": "迎接郁金香赏",
+      "source_fingerprint": "9591dde005ed0b25e9997c440f131ae2dcf8a0afdc3743a805aba68160ab1e56",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009201"
+      ],
+      "target_text": "Hướng tới Tulip Sho",
+      "reviewed": true
+    },
+    {
+      "entry_index": 38,
+      "uid": "zhcn:874fd87ba7e22fa62368a169",
+      "kind": "text_data",
+      "source_text": "迎接樱花赏",
+      "source_fingerprint": "efd1a2a0558b6129b4ded3418ba5d606836b92a34a4c96c63ce1b03b20633190",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009202"
+      ],
+      "target_text": "Hướng tới Oka Sho",
+      "reviewed": true
+    },
+    {
+      "entry_index": 39,
+      "uid": "zhcn:5511e05e167bdb7e719029d2",
+      "kind": "text_data",
+      "source_text": "迎接日本德比",
+      "source_fingerprint": "80ed18997735408f1626f2d01762c34e3c7fa54dd6af5903f97fc6dbb0bab90f",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "181",
+        "501009203"
+      ],
+      "target_text": "Hướng tới Japanese Derby",
+      "reviewed": true
+    }
+  ]
 }
