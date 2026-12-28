@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00364-s00",
+  "snapshot": "73d14b3c14e78b043c18670f6ff88182461de6bc",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0003/batch-00364-s00.json",
+    "git_blob": "7cba238be6fa16e9a5891313f48cd91f7cf4f491"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0003/batch-00364-s00.json",
+    "git_blob": "37815da2218c5657f20187c761e1991138e0950c"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00364.json",
+    "git_blob": "86be804b20b3d2da5109301ba1aa674f5982c5eb"
+  },
+  "policy_snapshot": "892f7b7f76d88aa2b8b6267c3e471bbbf9668ec8",
+  "glossary_tree": "1f41c8cdd12b21ed11f5e70ee924c0bd014d6cc5",
+  "guard_source_tree": "5c88beb9ca491c1614c9774e82a3ed5898261a16",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "7a0a549e00707186568a623a931953c1ff03503cae392894f226118e6534ef7c",
+  "reviewer_id": "sol-translate-cheap-independent-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:a466d00e740afc2517b8b116",
+      "entry_index": 0,
+      "source_fingerprint": "018ebc76f91e1364fda1e682037fe6e068f560f98ca82032cd4a7940f5bd0cab",
+      "original_target_sha256": "82fb4e89bdc103054fa1f16c3678d9057ec89cd922eaa7919f25c88ac4fa581d",
+      "candidate_target_sha256": "5c87c3a4b49a6b3e4a9e6c2fbf4ffa9abd98552ac9ea62ec5d1e44220ebfbe89",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent direct source semantic review: improve natural Vietnamese, preserve exact character, race and UI terminology."
+    },
+    {
+      "uid": "zhcn:e9d5f64158b01c4cc1b5f8ed",
+      "entry_index": 1,
+      "source_fingerprint": "2fdb3f0866cc0aa8c83df23da5ad1080ba36c8e1a43b60e7b2c9d2aee6a6c96e",
+      "original_target_sha256": "4338ee577feabe1e2c562e338f2bf3f04ccfa3a949452b4025e86f4b18fac3ca",
+      "candidate_target_sha256": "4338ee577feabe1e2c562e338f2bf3f04ccfa3a949452b4025e86f4b18fac3ca",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:89217a0c3f6b801619b77ba8",
+      "entry_index": 2,
+      "source_fingerprint": "f5336f858612e4fc5b24d585e2acbfbd69621faf1059dff788bd9d8c23bab7d6",
+      "original_target_sha256": "c72233237106b30835a496e941cbf565509d7385d7bf2c98a79cf2e894e74eb9",
+      "candidate_target_sha256": "c72233237106b30835a496e941cbf565509d7385d7bf2c98a79cf2e894e74eb9",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:1aaf70a62c53ec5a9681b5ab",
+      "entry_index": 3,
+      "source_fingerprint": "288330eb0b8c04b33fbdc4688ce15cdf09685a5b9f57d31293a58410c7fecf91",
+      "original_target_sha256": "c7c54e30630c98e3539808151d4445e0c72d15e983a0de51d63192e02832df87",
+      "candidate_target_sha256": "c7c54e30630c98e3539808151d4445e0c72d15e983a0de51d63192e02832df87",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:e758677635c62801a4b5a2f2",
+      "entry_index": 4,
+      "source_fingerprint": "dd9418b392d70edfbd836af66c2e41ca504918197ff23aba05bb36329d547c74",
+      "original_target_sha256": "0f080ec6f363ca4225746dd5e67580acbea8061a75475109f4ef1502e33fe3fc",
+      "candidate_target_sha256": "0f080ec6f363ca4225746dd5e67580acbea8061a75475109f4ef1502e33fe3fc",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:762ac4c3b65fb8dc2b122468",
+      "entry_index": 5,
+      "source_fingerprint": "0d109fd9c8d0a8acadd6bb588ca849ca8ea653936c1743e742d9ab03e6cdb6a9",
+      "original_target_sha256": "e43c9c01528fcf498320eb70ea08d957da1c88a4e484f38525ee1489150c4391",
+      "candidate_target_sha256": "2c93e006fac653d81b68d80bb14aaecae6ceed1ffc0d802fe7a8c03a8f443db3",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent direct source semantic review: improve natural Vietnamese, preserve exact character, race and UI terminology."
+    },
+    {
+      "uid": "zhcn:d086898e08b475928cc50447",
+      "entry_index": 6,
+      "source_fingerprint": "eb2088213fd779485dff20c5208a8df8d5e170c3e9c2f8a6ac31d18d22391400",
+      "original_target_sha256": "0a2f0d2defbca113c33004e27e871fa95da621f489f60ab4bcc7ef6d4a5fc076",
+      "candidate_target_sha256": "0a2f0d2defbca113c33004e27e871fa95da621f489f60ab4bcc7ef6d4a5fc076",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:08055854d5a08f7d923483f3",
+      "entry_index": 7,
+      "source_fingerprint": "97c91ababaa53e155fe83f5afefd4625c1942af236cbc9ddfaf5e2ce73ac1080",
+      "original_target_sha256": "a5d9011689d68cb532f7e8cfb42f198e1b0672294896476e44cb6cc2a439532c",
+      "candidate_target_sha256": "a5d9011689d68cb532f7e8cfb42f198e1b0672294896476e44cb6cc2a439532c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:87c3022276cbae0059676787",
+      "entry_index": 8,
+      "source_fingerprint": "a19c0c2fe71d412cf0b0496f8ec7d2c5eb693d04b4c6dbb98e38a0eb194b6c56",
+      "original_target_sha256": "e635639d94cdc7012b829be721746933354aefbdad11417eb4379564823732e3",
+      "candidate_target_sha256": "e635639d94cdc7012b829be721746933354aefbdad11417eb4379564823732e3",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:f2aa1d64407ce91b6365db14",
+      "entry_index": 9,
+      "source_fingerprint": "809a48e145f68a85dbbb0757ca17b36da168869fea9214db810662d8ee1a4909",
+      "original_target_sha256": "017227f7c2111a9a8d13a0cedbd603d73572dbda24a16fdb1647aa29d4e12f59",
+      "candidate_target_sha256": "017227f7c2111a9a8d13a0cedbd603d73572dbda24a16fdb1647aa29d4e12f59",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:f5541769f4e944ef72a90326",
+      "entry_index": 10,
+      "source_fingerprint": "3fb46ab357b72e88cc661ed6c48dd9300819eeac7c14de3ac98c981e0a4a84f6",
+      "original_target_sha256": "dce8f99acc91608c9a7920788b30936eee8bccbdaad7d98aea1cbf280b16b1a6",
+      "candidate_target_sha256": "dce8f99acc91608c9a7920788b30936eee8bccbdaad7d98aea1cbf280b16b1a6",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:1f59151a30199f7dbd07c951",
+      "entry_index": 11,
+      "source_fingerprint": "101274c33a3b1f8a8a3a6a3b2e420f32a4630fe051c914466d892dfc2ebb4b66",
+      "original_target_sha256": "7f6753a31ee112329844a0143e6742b713b279dfce1bfcb2a4b95a881410f9cc",
+      "candidate_target_sha256": "7f6753a31ee112329844a0143e6742b713b279dfce1bfcb2a4b95a881410f9cc",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:c31a6e524752abaf3a74f400",
+      "entry_index": 12,
+      "source_fingerprint": "940356f36afbaff5319d0b891c34e3e2c12315fdb449167cc0326dd7c43b3546",
+      "original_target_sha256": "eac7e3ecd7be08b22bb9b4c6fd6c4b425621575dd26e347c41687c89d8ff404e",
+      "candidate_target_sha256": "eac7e3ecd7be08b22bb9b4c6fd6c4b425621575dd26e347c41687c89d8ff404e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:6a180c67cc635190939d2c46",
+      "entry_index": 13,
+      "source_fingerprint": "73d76c90aad34394dfec642f4758203206bff1d5b8ed3beddced420674c37031",
+      "original_target_sha256": "36c07a74ea75c601344c03e8970222d15af782375b0ac5b5ec23a45bb680c629",
+      "candidate_target_sha256": "36c07a74ea75c601344c03e8970222d15af782375b0ac5b5ec23a45bb680c629",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:bce828c3d33d2f3e87e7a7fa",
+      "entry_index": 14,
+      "source_fingerprint": "77ac56988e82c41549b32a6a6603ec9c5a3fc495083b9808222b02d214a82269",
+      "original_target_sha256": "82c72bc00a847d57769d069f91d02546c7bb7b89c351b98a000d0669ad25f517",
+      "candidate_target_sha256": "82c72bc00a847d57769d069f91d02546c7bb7b89c351b98a000d0669ad25f517",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:d5430b22cffcae7a08339a68",
+      "entry_index": 15,
+      "source_fingerprint": "46257e0fd128c9a70691058bca678a94f526fa9918e5e2f80c0e4f979ca8385d",
+      "original_target_sha256": "8f3e206779bb315280bcbee064c8fd48f72458ab7e90ea77f63accba3ee04521",
+      "candidate_target_sha256": "8f3e206779bb315280bcbee064c8fd48f72458ab7e90ea77f63accba3ee04521",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:376b4299981d0e10a206fff8",
+      "entry_index": 16,
+      "source_fingerprint": "1a0b47e99f819ead291f956101c1530128bb938e73abc91fb6da732a101a6563",
+      "original_target_sha256": "15ffe6c76aef756ac3efc77d2db39e6d7fcaac61b1a09de81aabc6213d31bf0b",
+      "candidate_target_sha256": "15ffe6c76aef756ac3efc77d2db39e6d7fcaac61b1a09de81aabc6213d31bf0b",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:42e92dd884310ca611302679",
+      "entry_index": 17,
+      "source_fingerprint": "8401b74d19cb4d12dcc08787ca1fce2966f00b49bf275341054d153e70745996",
+      "original_target_sha256": "6e1e8fea283890712f7fa38eaca990958b1cd5b22f3288451d22730dae7c6507",
+      "candidate_target_sha256": "6e1e8fea283890712f7fa38eaca990958b1cd5b22f3288451d22730dae7c6507",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:224ed2b8f1232dc2ba160d2c",
+      "entry_index": 18,
+      "source_fingerprint": "85eb5a65cd369ea4e4103a49edd12dec5ea9b7904fa5806a03fbc72127295509",
+      "original_target_sha256": "65088fb068c99f2a2c38c6891ec37b6e23e2ba90fbe43e5894cc53397d115475",
+      "candidate_target_sha256": "65088fb068c99f2a2c38c6891ec37b6e23e2ba90fbe43e5894cc53397d115475",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    },
+    {
+      "uid": "zhcn:7b8028412f8f1d7fd835fafd",
+      "entry_index": 19,
+      "source_fingerprint": "2dadbc442ea6bc12cd8453d321af3c9a1c81382feebdce0dfc35132c6915c953",
+      "original_target_sha256": "ae7b788ea7048703786cf3a6d83ca5a8ca923183dfc760c4415fc01d21c09c78",
+      "candidate_target_sha256": "ae7b788ea7048703786cf3a6d83ca5a8ca923183dfc760c4415fc01d21c09c78",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified source meaning and exact canonical game label; retain current in-project terminology without introducing an unsupported alias."
+    }
+  ],
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z."
+}
