@@ -36,6 +36,46 @@ def test_regressed_term_semantics_not_silently_accepted(tmp_path,monkeypatch):
     assert review.read_bytes()==before
 
 
+def test_completed_migration_verifies_current_exact_scope_digest(tmp_path,monkeypatch):
+    from scripts import translation_review_common
+    marker,review=_fixture(tmp_path)
+    before=(marker.read_bytes(),review.read_bytes())
+    term=tmp_path/'glossary/term_registry.json';term.parent.mkdir()
+    term.write_text(json.dumps({"terms":[{"id":"all","target_vi":"term","locked":True}]}))
+    scope=tmp_path/'src/hachimi_tl_vi/item_alias_scope.py';scope.parent.mkdir(parents=True)
+    scope.write_bytes(b'guard = "exact"\r\n')
+    baseline=translation_review_common.item_scoped_policy_hash(tmp_path)
+    assert migrate(tmp_path)["marker_verified"]
+    scope.write_bytes(b'guard = "exact"\n')
+    assert translation_review_common.item_scoped_policy_hash(tmp_path)==baseline
+    assert migrate(tmp_path)["marker_verified"]
+    # Stale effective hash cannot conceal an altered exact guard registration.
+    scope.write_bytes(b'guard = "different"\n')
+    assert translation_review_common.item_scoped_policy_hash(tmp_path)!=baseline
+    assert migrate(tmp_path)["marker_verified"]
+    monkeypatch.setattr(translation_review_common,"item_scoped_policy_hash",lambda _:baseline)
+    with pytest.raises(RuntimeError,match="regressed effective term hash"):
+        migrate(tmp_path)
+    assert (marker.read_bytes(),review.read_bytes())==before
+
+
+def test_completed_migration_rejects_ignored_unscoped_term_with_guard(tmp_path,monkeypatch):
+    from scripts import translation_review_common
+    marker,review=_fixture(tmp_path)
+    term=tmp_path/'glossary/term_registry.json';term.parent.mkdir()
+    term.write_text(json.dumps({"terms":[{"id":"unscoped","target_vi":"term","locked":True}]}))
+    scope=tmp_path/'src/hachimi_tl_vi/numeric_unit_identity.py';scope.parent.mkdir(parents=True)
+    scope.write_bytes(b'guard = True\n')
+    assert migrate(tmp_path)["marker_verified"]
+    baseline=translation_review_common.item_scoped_policy_hash(tmp_path)
+    term.write_text(json.dumps({"terms":[{"id":"unscoped","target_vi":"updated","locked":True}]}))
+    assert translation_review_common.item_scoped_policy_hash(tmp_path)!=baseline
+    monkeypatch.setattr(translation_review_common,"item_scoped_policy_hash",lambda _:baseline)
+    with pytest.raises(RuntimeError,match="regressed effective term hash"):
+        migrate(tmp_path)
+
+
+
 @pytest.mark.parametrize("name",["update-progress-dashboard.yml","sync-root-readme-progress.yml"])
 def test_dashboard_sparse_checkout_covers_runtime_helpers_and_admission_metadata(name):
     workflow=(ROOT/".github/workflows"/name).read_text(encoding="utf8")

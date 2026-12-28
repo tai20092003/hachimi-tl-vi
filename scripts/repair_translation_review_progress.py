@@ -50,7 +50,22 @@ def _verified_completed_marker(repo_root: Path, marker: Path) -> dict[str, objec
         values = json.loads(path.read_text(encoding="utf8")) if path.exists() else {}
         terms = values.get("terms", []) if isinstance(values, dict) else []
         semantic[rel] = sorted((x for x in terms if isinstance(x, dict)), key=lambda x: str(x.get("id", "")))
-    expected = hashlib.sha256(json.dumps(semantic,ensure_ascii=False,sort_keys=True,separators=(",", ":")).encode()).hexdigest()
+    # Later exact guard registrations extend the effective policy digest,
+    # while preserving all of the historical terminology evidence. Compute
+    # the expected payload independently: a missing or ignored guard digest
+    # must fail this completed-migration verification.
+    scope_files = (
+        "src/hachimi_tl_vi/item_alias_scope.py",
+        "src/hachimi_tl_vi/numeric_unit_identity.py",
+        "src/hachimi_tl_vi/verified_mission66_values.py",
+        "src/hachimi_tl_vi/verified_mission67_values.py",
+    )
+    scope_hashes = {
+        rel: hashlib.sha256((repo_root / rel).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+        for rel in scope_files if (repo_root / rel).is_file()
+    }
+    expected_payload = {"terms": semantic, "exact_guard_scope_files": scope_hashes} if scope_hashes else semantic
+    expected = hashlib.sha256(json.dumps(expected_payload,ensure_ascii=False,sort_keys=True,separators=(",", ":")).encode()).hexdigest()
     if item_scoped_policy_hash(repo_root) != expected:
         raise RuntimeError("completed migration has regressed effective term hash")
     probe = item_scoped_context_hash(key="migration-probe",source="migration probe",source_path="localize_dict.json",
