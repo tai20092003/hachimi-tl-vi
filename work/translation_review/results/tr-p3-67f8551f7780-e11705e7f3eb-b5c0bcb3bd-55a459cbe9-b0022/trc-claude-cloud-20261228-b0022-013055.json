@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+  "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0022",
+  "claim_id": "trc-claude-cloud-20261228-b0022-013055",
+  "worker_id": "claude-cloud-20261228",
+  "reviewed_at": "2026-12-28T01:31:44.682Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:c9b112ee46fd126a468320a1",
+      "source_fingerprint": "03d91739aedbbea780f0301479482235489c2387b1e0c2eac73efd2d18febafb",
+      "current_fingerprint": "4041bcf377959da78f3e8db6daf2da73f888b6ee7566d8dad31d9572ab9dabcf",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "defer",
+      "reason": "Cùng vấn đề tên bậc 未冠 với SingleMode0420: 'Chưa đăng quang' là dịch sát chữ, lệch text_data 121/2 và nhãn Maiden Race đã khóa; chờ chốt tên bậc.",
+      "terminology_basis": "比赛 → Cuộc đua; 未冠 chưa có tên chuẩn",
+      "canonical_finding": {
+        "kind": "system_label",
+        "source_zh_cn": "未冠",
+        "suggested_target_vi": "Maiden",
+        "concept": "Bậc của Mã Nương khi chưa thắng cuộc đua nào (JP 未勝利)",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "Cùng một bậc đang có ít nhất hai cách dịch (Chưa đăng quang, Chưa xếp hạng) và đều lệch với 未冠赛 → Maiden Race đã khóa.",
+        "confidence": "medium"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ab7fb39114a275f8e32dd307",
+      "source_fingerprint": "6dae0f446fd224f09f074cec8a42f533294d73a56b8b083ed608ef2aa1b2902f",
+      "current_fingerprint": "0b97d45cf21d290b922171ede18d84d702966104530a2e2b1452790d863c65cd",
+      "item_context_sha256": "7effdade18cf22d2888982de93ea6204db68804419f75ecd6a104e49137496c5",
+      "action": "keep",
+      "reason": "Đúng nguyên nhân thiếu Số fan cho Cuộc đua mục tiêu; giữ dạng đã duyệt.",
+      "terminology_basis": "比赛 → Cuộc đua; 粉丝数 → Số fan",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:0d43889762177a6f9fc190c6",
+      "source_fingerprint": "189343ff5525e7c9e8ac55153c413b1836f099f5e5b1c45f5e4b25ffcfbc7cb7",
+      "current_fingerprint": "a17c1c915f342abf5e4d0e7b14d83c1bf62006b7b635dc4c461c90d658a4f9b4",
+      "item_context_sha256": "7effdade18cf22d2888982de93ea6204db68804419f75ecd6a104e49137496c5",
+      "action": "keep",
+      "reason": "Dòng đầu nêu thiếu Số fan để vào Cuộc đua mục tiêu, dòng sau gợi ý kiếm fan; đủ hai ý và đúng số dòng.",
+      "terminology_basis": "比赛 → Cuộc đua; 粉丝数 → Số fan",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:7c06c75e2c66a889b3bc6717",
+      "source_fingerprint": "303f1fd9693162230498f86f9d27e0db1caff4078722d885f44b0717ffb14a72",
+      "current_fingerprint": "dec1904ca82678a57552a5c0be7d3b20196b7a8001644b4b671687c9fbca7e2e",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "revise",
+      "proposed_text": "Chưa đạt thành tích cần thiết để tham gia cuộc đua mục tiêu.\nCòn thiếu {0} lần vào top {2} trong cuộc đua {1}.",
+      "reason": "Nguồn nói chưa đạt thành tích cần có ĐỂ được tham gia cuộc đua mục tiêu; bản hiện tại thành ra thành tích TRONG cuộc đua mục tiêu. 'Còn {0} lần' cũng cần rõ là còn thiếu.",
+      "terminology_basis": "比赛 → Cuộc đua; 目标比赛 → cuộc đua mục tiêu",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:8d362b08cb54b37bfdb8077c",
+      "source_fingerprint": "f4e3db90b8f48de5684e8ec923266f7fa6bc7ebcd5d3ccd4a6ceb740594459b4",
+      "current_fingerprint": "9b65a05ba752f8943ef675c69ca0266412e8f025610a95acd779c7f12222b311",
+      "item_context_sha256": "7be6997546960c3183127c1ec6eb93a5decf68eb0f23cb78b4834ea696ba7668",
+      "action": "keep",
+      "reason": "Giữ giới hạn chỉ cuộc đua kế tiếp, chiều tăng và số 1 bậc.",
+      "terminology_basis": "干劲 → Mood; 比赛 → Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ac16e8b5d814bdc66c92bbc5",
+      "source_fingerprint": "32f3569dd961e7e7209fb835519240859d54a446c4243c95d869c78c857965db",
+      "current_fingerprint": "73f030c1ec89dc8e95fb3fc7f0af8e2228d7e820176b1eec494beef401a17856",
+      "item_context_sha256": "884b42235439616a57e550ef6950759bbfec3dc0694d49cfb6c524787daf1fca",
+      "action": "keep",
+      "reason": "体力 là thanh năng lượng huấn luyện nên 'Thể lực' đúng, không phải Stamina; Mood tăng 1 bậc đúng.",
+      "terminology_basis": "干劲 → Mood; 体力 → Thể lực",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:173876737379c31fd5474218",
+      "source_fingerprint": "3b793f662a3ab74954b6b17fab3191aa49a13ae5ba8fe016f8fbd973db9d7e1c",
+      "current_fingerprint": "6f7665a3282b0d4e7014a12237c7816711ee8654d78dc2aaec3aa962a6a8f0a8",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "revise",
+      "proposed_text": "Có thể xem các cuộc đua từ tháng {0} của Junior Class đến tháng sau",
+      "reason": "'cấp Junior' lệch nhãn đã khóa của giai đoạn 新马级 là Junior Class, tương tự SingleMode0253 đã dùng Senior Class; khoảng tháng giữ nguyên.",
+      "terminology_basis": "新马级 → Junior Class; 比赛 → Cuộc đua",
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:71b5b314f74730ec52f4a03b",
+      "source_fingerprint": "5d7cf13e6b8804372195045fb71abf38c6312a8f44eae6f8499da3876fb2dd37",
+      "current_fingerprint": "56de17b12037622d0f0531ccc39893289739acf3d8c00fd339f06ca65a41ff65",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Giữ điều kiện (lượt có cuộc đua mục tiêu) và phủ định; 'cuộc đua khác' đúng phạm vi.",
+      "terminology_basis": "比赛 → Cuộc đua; 回合 → lượt",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:20eecf679c704ffc997b3ab4",
+      "source_fingerprint": "8872fec3da66daabfa62be487714605099222f20ba059b4ccbc96589f7259ce8",
+      "current_fingerprint": "45af82cc974ba26615c9b6b529ea8c77389aae262bcc6b45ca723a4c94465351",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "预测 = dự đoán, khác hẳn 0441 (tham gia) và 0443 (đặt lịch); điều kiện và phủ định đủ.",
+      "terminology_basis": "比赛 → Cuộc đua; 回合 → lượt",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:e711cae0ec8ced9237df5b9f",
+      "source_fingerprint": "ebeb425abed7d338c0bb38c4fbeaf1112d0db24605517c86df71711139cc2b4a",
+      "current_fingerprint": "6a9058dc2f6a575c42758b52ea169220af9d6825e406d9d969e8a060297812db",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Điều kiện đứng trước, phủ định đúng, 预约 = đặt lịch; bản đã duyệt.",
+      "terminology_basis": "比赛 → Cuộc đua; 预约 → đặt lịch",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c59d174a14c34adacc9423ee",
+      "source_fingerprint": "90c5087441cf0927c21f946bad1529152ab3473a3425027f532681c24737affd",
+      "current_fingerprint": "4014b79e82e5550d3337e3e1884efb03cdddabed357c0c45508ebf2cd6ddfa87",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Nói về việc không thể HỦY đặt lịch, phân biệt đúng với 0443.",
+      "terminology_basis": "比赛 → Cuộc đua; 预约 → đặt lịch",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:2bcf4f6c37d0514a43e2dbbe",
+      "source_fingerprint": "e52a2b5910da30886df1a9ec8080801caaad8097299030ecd6c90dbb9c1deae6",
+      "current_fingerprint": "d1184f25bceec13d0f9b706883ab5165547772f6337946af0bc5018e1f2eb376",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "增加・变更 dịch 'được thêm hoặc thay đổi' đúng nghĩa; quan hệ nguyên nhân và kết quả bị hủy còn nguyên.",
+      "terminology_basis": "比赛 → Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:f2fb4809599af4d3838ed6a0",
+      "source_fingerprint": "33f428bbe94e1f0d79037f27d22d97653a0f79de50ef884c00c192e3d2e3582e",
+      "current_fingerprint": "d02626b22c59836f09ccd96bea323802494500584227a854d8edfe9e3363427f",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Đúng ý mục tiêu sẽ được định đoạt trong sự kiện, không biến thành câu mệnh lệnh như bản bị loại.",
+      "terminology_basis": "比赛 → Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:a782958839392cbc9e47b502",
+      "source_fingerprint": "fe7edb1f01331182b8227e11c8e79405f2479ab180e0cb8265603fb955e7d704",
+      "current_fingerprint": "1dc4b22466c48182baaf7bb1e484158ee07dbdacb3aa54a126687f5f8832d800",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Tên tính năng dịch thẳng, rõ và khớp cách gọi ở 0460.",
+      "terminology_basis": "比赛 → Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b242e9b7bce81143abca53b8",
+      "source_fingerprint": "908d84217c4b8d46ab407005da9557fdbbe4d9bf502943acf4f910aebe73a0e3",
+      "current_fingerprint": "2d352c0ed741b3ac0d54c62bc0a2affb5adbdda3233da8c1a371364c459c598f",
+      "item_context_sha256": "5c41bf64928aa34e87d4412790811e134f5b7f6eb4868f4e6d53889beeb45da9",
+      "action": "keep",
+      "reason": "Giới thiệu tính năng và lời khuyên cho Trainer mới đủ ý; vị trí thẻ màu bọc đúng phần khuyến nghị.",
+      "terminology_basis": "比赛 → Cuộc đua; 训练员 → Trainer; 赛马娘 → Mã Nương",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9b2dd0c9939bf65d39199b70",
+      "source_fingerprint": "3e2581b5412c0afef7ab507b4156d1a39fe5ac16de90e6c4adac3b1bdf48afb2",
+      "current_fingerprint": "0ead64ca063f8bc8c1fb6387850bd72ba24285ac6e06533054ddf1244783dd22",
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3",
+      "action": "keep",
+      "reason": "Dịch đúng 知名 + 赛马娘 + 之路, giữ thẻ màu {0}; là bản đã duyệt sau khi loại dạng mất chữ 'con đường'.",
+      "terminology_basis": "赛马娘 → Mã Nương",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:14ee053e0389314ce0c4bc21",
+      "source_fingerprint": "9bade354b49f5b1fba291a4d69f3e6e41b2aa6e49c95a410bc1415edae3aa0ff",
+      "current_fingerprint": "83a4d7d03841a9edcd76187a52809e7aa915eccb372ed2a24d3578f0626bc653",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Mô tả lựa chọn không dùng đề xuất; phủ định đúng, đồng bộ lối gọi 'Con đường' của nhóm 0459-0462.",
+      "terminology_basis": "比赛 → Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:632fd19293931a0d24999c60",
+      "source_fingerprint": "1070a41189f801a6a5f2d208af5d4ab0ae38148c2d1f68870b40f8f0eb27be3d",
+      "current_fingerprint": "ab737db2f110cc14aaf99b880a268cd31bc5f498cf3190e6e3ae698d0da708fa",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "revise",
+      "proposed_text": "Con đường tham gia các cuộc đua ở cấp dễ giành hạng 1\nđể thu hút fan nhằm hoàn thành mục tiêu.",
+      "reason": "'các cuộc đua cấp độ dễ giành hạng 1' ghép sát chữ, không thành tiếng Việt; nguồn nói cuộc đua thuộc cấp dễ giành hạng 1. Các ý còn lại giữ nguyên.",
+      "terminology_basis": "比赛 → Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:ea01fd85af6ce7fc5aa6f11f",
+      "source_fingerprint": "3d7057f57358e8f4758c11c531d0b5ddc9457d7305642b414aeb75d494a4e32b",
+      "current_fingerprint": "7f4da84d15b36b5512a039a7abe7025306e1109475eca9de2d04ce8c086a2c86",
+      "item_context_sha256": "f4c9c894d11cbc53b9a80d108d3b82ebc54ae67fbdb2f0b6c0b27f0151ada56a",
+      "action": "keep",
+      "reason": "Đủ hai ý: lấy Cuộc đua graded như G1 làm trọng tâm và kiếm Skill Pt ở cuộc đua nhiều đối thủ mạnh.",
+      "terminology_basis": "重赏 → graded; GⅠ → G1; 技能点数 → Skill Pt; 比赛 → Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1f7f772bb9134e558c9a5060",
+      "source_fingerprint": "d640535d3c5ae9a5f8a2df32870e7d17fdab2c12bdafe42c6bdab1925105a7de",
+      "current_fingerprint": "bfae5c04ef2ba49af9dc42e4ac3e4f1946116ab550c194005f242f2f4cd7d4a3",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "'Chưa đáp ứng' đúng 未满足; nguyên nhân dẫn tới không thể đặt lịch rõ ràng.",
+      "terminology_basis": "比赛 → Cuộc đua; 预约 → đặt lịch",
+      "confidence": "high"
+    }
+  ]
+}
