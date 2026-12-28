@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "plan_id": "ui-p3-67f8551f7780-8653c747901f-7201b20450",
+  "batch_id": "ui-p3-67f8551f7780-8653c747901f-7201b20450-b0018",
+  "claim_id": "ui-claude-cloud-20261228-80865662b0",
+  "worker_id": "claude-cloud-20261228",
+  "status": "complete",
+  "reviewed_at": "2026-12-28T13:20:34.949Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "key": "Race9511092",
+      "current_fingerprint": "b2551f24b15d5b2067bc21438792ae96c99c648c259a19f701825a7fdef07ab2",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Không có lịch sử kích hoạt Skill",
+      "reason": "Quá rộng; bỏ phần thừa 'để xem'",
+      "terminology_basis": "common.skill.generic=Skill"
+    },
+    {
+      "key": "RaceFitAssisrance648016",
+      "current_fingerprint": "7f473adbba6aa2cb76f442476f6a3352e4d259c562eae0550f85753ceeaff0e3",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Bản hiện tại 'Trainee đã chọn' đúng: 育成赛马娘 = Trainee. Luật Mã Nương bắt nhầm cụm này (thiếu loại trừ 育成赛马娘), thêm Mã Nương sẽ thừa."
+    },
+    {
+      "key": "RaceFitAssisrance648047",
+      "current_fingerprint": "b8321dbb5166a52dd457a76730279fca6d93ac81b887da6f8058814502e77892",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Read against the source: meaning, term and width are right for this control.",
+      "terminology_basis": "common.trainer=Trainer; common_ui.confirm.common0009=Xác nhận; common_ui.use.common0013=Sử dụng"
+    },
+    {
+      "key": "RaceFitAssisrance648061",
+      "current_fingerprint": "27be5979a40a0c60c237cf8be0c6bf83bf5d4ccf8269da5a78cbefae1a298e04",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Cập nhật Hướng dẫn Trainer đang xem",
+      "reason": "Gọn cho vừa ô",
+      "terminology_basis": "common.trainer=Trainer"
+    },
+    {
+      "key": "RaceFitAssisrance648062",
+      "current_fingerprint": "b42744d2c1b9be1bfb90eb27e702ced312883b0ed79ed121acbbe15a489d5e9d",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Chọn <color=#ff911c>Scenario Hướng dẫn Trainer đề xuất</color>",
+      "reason": "剧情 là Scenario, không phải cốt truyện; gọn hơn",
+      "terminology_basis": "common.trainer=Trainer"
+    },
+    {
+      "key": "RaceFitAssisrance661003",
+      "current_fingerprint": "615e2c2454ad4057f1504b9ca9a687fe6bff5ed09be5209566c7b737805c6228",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Bản hiện tại 'Trainee' đúng: 育成赛马娘 = Trainee. Luật Mã Nương bắt nhầm cụm này."
+    },
+    {
+      "key": "RatingRace600048",
+      "current_fingerprint": "78e3318ca5db93c87aa0b12897b9b578ccc1b2593e68ec390178faaebbc445cc",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Bản hiện tại 'Cuộc đua đã chọn' đúng nghĩa. Luật đòi 'Đang chọn' (Common0005) bắt nhầm; bản 'Cuộc đua đang chọn' từng bị loại nên không dùng lại."
+    },
+    {
+      "key": "RoomMatch0054",
+      "current_fingerprint": "54994a6712613490edd1e1ff4a895126604992f73834ca9cd3ba8d1597827b6c",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Read against the source: meaning, term and width are right for this control.",
+      "terminology_basis": "mode.room_match=Room Match"
+    },
+    {
+      "key": "RoomMatch0060",
+      "current_fingerprint": "fbe3864d38bb883ef05602f8e3df7de22f4bb2fed6c3fb70806e144c779e5492",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Room Match này đã được dời sớm hơn\nVui lòng chờ cuộc đua bắt đầu",
+      "reason": "'đã được cho bắt đầu sớm' gượng và mâu thuẫn với dòng sau; gọn hơn",
+      "terminology_basis": "mode.room_match=Room Match"
+    },
+    {
+      "key": "RoomMatch0128",
+      "current_fingerprint": "f9b77fa3570f38cd9a9491a0dc45ddff9667a0bd238693c7b6f2e6d578aa3c49",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Trainer chủ trì có thể <color=#ff9900>cho bắt đầu sớm</color>\nhoặc <color=#ff9900>hủy cuộc đua</color>",
+      "reason": "'hủy việc bắt đầu' là dịch từng chữ, không tự nhiên",
+      "terminology_basis": "common.trainer=Trainer; common_ui.cancel.circle0086=Hủy; common_ui.cancel.common0002_0004=Hủy"
+    },
+    {
+      "key": "RoomMatch0190",
+      "current_fingerprint": "e934f80a8ca1fd9736d64f1f357857364e469ff76c15c8f7a81c68003e048251",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Read against the source: meaning, term and width are right for this control.",
+      "terminology_basis": "common.trainer=Trainer"
+    },
+    {
+      "key": "RoomMatch0203",
+      "current_fingerprint": "b04d2ea4edf0b72d57cc77dce34e6370f7eaf4b34daa035cb8a31cfc23621c60",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Read against the source: meaning, term and width are right for this control.",
+      "terminology_basis": "common_ui.change.common0008=Thay đổi"
+    },
+    {
+      "key": "RoomMatch352003",
+      "current_fingerprint": "899ab36ed6a859ce8bfd6a70793daf32f60f16210114598ec01a96486f6e8379",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Read against the source: meaning, term and width are right for this control.",
+      "terminology_basis": "mode.room_match=Room Match"
+    },
+    {
+      "key": "RoomMatch400015",
+      "current_fingerprint": "4c0fb5dac1cad4099c8e2119bbdf32c1bb68c2cae457f29deb84474044397946",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Chọn Mã Nương được chỉ định",
+      "reason": "Quá rộng",
+      "terminology_basis": "common.world.umamusume=Mã Nương; world.umamusume.shorthand.text130=Mã Nương; common.world.umamusume.profile_shorthand=Mã Nương; world.umamusume.shorthand.schedulebook=Mã Nương; common.world.umamusume.training_shorthand=Mã Nương"
+    },
+    {
+      "key": "RoomMatch400020",
+      "current_fingerprint": "4b522665dc93522184fe9ff22400149dcc1d644e8fa04b0c80532eb1b26a1e67",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Chi tiết Mã Nương được chỉ định",
+      "reason": "Quá rộng",
+      "terminology_basis": "common.world.umamusume=Mã Nương; common_ui.details.roommatch0117=Chi tiết; world.umamusume.shorthand.text130=Mã Nương; common.world.umamusume.profile_shorthand=Mã Nương; world.umamusume.shorthand.schedulebook=Mã Nương; common.world.umamusume.training_shorthand=Mã Nương"
+    },
+    {
+      "key": "RoomMatch400024",
+      "current_fingerprint": "ea6a2442ec33a2ed4ede133a8da390b52e40bc7b35521cdbbb0717900ef7827a",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Mã Nương không được chỉ định",
+      "reason": "Quá rộng",
+      "terminology_basis": "common.world.umamusume=Mã Nương; world.umamusume.shorthand.text130=Mã Nương; common.world.umamusume.profile_shorthand=Mã Nương; world.umamusume.shorthand.schedulebook=Mã Nương; common.world.umamusume.training_shorthand=Mã Nương"
+    },
+    {
+      "key": "RoomMatch400025",
+      "current_fingerprint": "96a8a04f7f339b8066a8d1339bb92f90b5fcf5d37832e90c7e41e73bf24e5035",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Mã Nương đã được chỉ định",
+      "reason": "Quá rộng",
+      "terminology_basis": "common.world.umamusume=Mã Nương; world.umamusume.shorthand.text130=Mã Nương; common.world.umamusume.profile_shorthand=Mã Nương; world.umamusume.shorthand.schedulebook=Mã Nương; common.world.umamusume.training_shorthand=Mã Nương"
+    },
+    {
+      "key": "RoomMatch400026",
+      "current_fingerprint": "7fcba6432cfcc2b6c14800ae25da74f2b6d44b87f98e6aec0ff0d542a3a4e7f4",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Mã Nương này đã được chỉ định",
+      "reason": "Quá rộng",
+      "terminology_basis": "common.world.umamusume=Mã Nương; world.umamusume.shorthand.text130=Mã Nương; common.world.umamusume.profile_shorthand=Mã Nương; world.umamusume.shorthand.schedulebook=Mã Nương; common.world.umamusume.training_shorthand=Mã Nương"
+    },
+    {
+      "key": "RoomMatch600014",
+      "current_fingerprint": "93e4ce54acbd255680836d66ba331735be4970c7d27db5d1e63053ff2fac5a9c",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Đổi tên điều kiện cuộc đua",
+      "reason": "Quá rộng; điều kiện đặt tên được vốn là loại tùy chỉnh",
+      "terminology_basis": "common_ui.change.common0008=Thay đổi"
+    },
+    {
+      "key": "RoomMatch688007",
+      "current_fingerprint": "f213e2847b8c3b7f5b0336871f734514891b0b91ed9d8bc6ca24bd9ef28dccb2",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Read against the source: meaning, term and width are right for this control.",
+      "terminology_basis": "common.style=Style; common.world.umamusume=Mã Nương; common_ui.change.common0008=Thay đổi; world.umamusume.shorthand.text130=Mã Nương; common.world.umamusume.profile_shorthand=Mã Nương; world.umamusume.shorthand.schedulebook=Mã Nương; common.world.umamusume.training_shorthand=Mã Nương"
+    }
+  ]
+}

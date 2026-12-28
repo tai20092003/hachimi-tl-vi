@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "plan_id": "ui-p3-67f8551f7780-8653c747901f-7201b20450",
+  "batch_id": "ui-p3-67f8551f7780-8653c747901f-7201b20450-b0002",
+  "claim_id": "ui-claude-cloud-20261228-318d1a1ca5",
+  "worker_id": "claude-cloud-20261228",
+  "status": "complete",
+  "reviewed_at": "2026-12-28T13:20:34.949Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "key": "ScheduleBook408026",
+      "current_fingerprint": "23c1bd438c6bddf2b19e7167ee40f281effb5d8084ba63e2185b40cb97c0be95",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "普通 là mức sức mạnh đối thủ (giữa Hơi mạnh và Hơi yếu), không phải Mood Normal; luật Mood bắt nhầm. 'Bình thường' đúng nghĩa; gọn hơn có thể dùng 'Vừa'."
+    },
+    {
+      "key": "SingleMode0263",
+      "current_fingerprint": "979e08cd587ff45e648b0ce8d4223ab66918fa85a89034904d48069920424b64",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Đúng thuật ngữ là 'Friendship Gauge' nhưng nhãn này rộng 9,0 so với ô 5,2 nên máy chặn. Cần xem trên màn hình hoặc chốt dạng ngắn (vd 'Friendship')."
+    },
+    {
+      "key": "SingleMode0294",
+      "current_fingerprint": "74948ba45c0441b1104f3569a56320aad8c297267f3d07e8f3669ac1a28160b3",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "reason": "Bỏ \"của\" để không rộng hơn bản cũ",
+      "proposed_text": "Friendship Gauge {0}<color=#FF6D26> tăng {1}</color>",
+      "terminology_basis": "common.friendship_gauge.support_effects=Friendship Gauge"
+    },
+    {
+      "key": "SingleMode0295",
+      "current_fingerprint": "11be4eabb747ac8ff927ebe34c835bb083b5c4196ac801814e371f2536ec2a72",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "reason": "Bỏ \"của\" để không rộng hơn bản cũ",
+      "proposed_text": "Friendship Gauge {0}<color=#2E85E6> giảm {1}</color>",
+      "terminology_basis": "common.friendship_gauge.support_effects=Friendship Gauge"
+    },
+    {
+      "key": "SingleMode585001",
+      "current_fingerprint": "1b7b2e2654bf6182a0696fb75b44133be01b0ee31dea97ed4599ff033ecbf844",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "reason": "Cùng nguồn SingleModeScenarioLegend539009; không thêm mũi tên",
+      "proposed_text": "Training Effectiveness",
+      "terminology_basis": "support.training_effectiveness.effect155=Training Effectiveness"
+    },
+    {
+      "key": "SingleModeScenarioFree419092",
+      "current_fingerprint": "ffbd517b1dfbad380c0b45c15a04c2a95ed3f1ffcf81d9be4b5d3c0d5bb9eb23",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Friendship Gauge Chủ tịch",
+      "reason": "牵绊值 = Friendship Gauge",
+      "terminology_basis": "common.friendship_gauge.support_effects=Friendship Gauge"
+    },
+    {
+      "key": "SingleModeScenarioFree419094",
+      "current_fingerprint": "64312da60f082d4993b312f4f9f6b10c06fb3c21e0e3195d3ccf95e14f086740",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Training Lv",
+      "reason": "训练等级 = Training Level, dạng gọn",
+      "terminology_basis": "common.training_level.outgame352008=Training Level"
+    },
+    {
+      "key": "SingleModeScenarioFree419100",
+      "current_fingerprint": "d012984fcd090009fb8ccedb26461f979741d7e3e2b7f21459c02eac75415b06",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Failure Rate",
+      "reason": "训练失败率 = Failure Rate",
+      "terminology_basis": "common.failure_rate.singlemode0036=Failure Rate"
+    },
+    {
+      "key": "SingleModeScenarioLegend508059",
+      "current_fingerprint": "9d76ca8e1da410bb850f6aab69d88393cadb6899ed8eb5645a059c2fd1ebb72c",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "超绝好调 là mức Mood trên Great; luật khớp nhầm chuỗi con 绝好调=Great và 好调=Good, bắt có cả hai từ. Chưa có tên chuẩn được xác nhận cho mức này, cần chốt tên và thu hẹp luật. "
+    },
+    {
+      "key": "SingleModeScenarioLegend508060",
+      "current_fingerprint": "9db44011bde39fc39c53adbb90d90c090fbc4fe327c2561d696dac0f02302d02",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "超绝好调 là mức Mood trên Great; luật khớp nhầm chuỗi con 绝好调=Great và 好调=Good, bắt có cả hai từ. Chưa có tên chuẩn được xác nhận cho mức này, cần chốt tên và thu hẹp luật. Ngoài ra dòng 2 sai nghĩa: 结束前 là số lượt còn lại tới khi hết, nên viết dạng \"Siêu Tuyệt Hảo\\ncòn lại\"."
+    },
+    {
+      "key": "SingleModeScenarioLegend539009",
+      "current_fingerprint": "1b7b2e2654bf6182a0696fb75b44133be01b0ee31dea97ed4599ff033ecbf844",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Training Effectiveness",
+      "reason": "Tên hiệu ứng Support Card chuẩn",
+      "terminology_basis": "support.training_effectiveness.effect155=Training Effectiveness"
+    },
+    {
+      "key": "SingleModeScenarioLegend539014",
+      "current_fingerprint": "3512675a0740554c0eea10a3f2ff1a35147ff42b88e92e13caf46bad786d783c",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "体力 ở đây là thanh Energy khi huấn luyện, đúng luật Energy; nhưng luật Stamina (chỉ dành cho điều kiện thành tích nhóm 131) cũng khớp nhầm và bắt có chữ Stamina, nên không câu nào vừa đúng vừa qua. ĐỀ XUẤT thay câu sai hiện tại: Giảm tiêu hao Energy"
+    },
+    {
+      "key": "SingleModeScenarioLive0002",
+      "current_fingerprint": "d4f4690a559423b5b9baed89432391a9547aae97baf8722e87c06480b924cfa7",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Passion",
+      "reason": "热情值 = Passion",
+      "terminology_basis": "scenario.grand_live.performance.passion.text_data=Passion"
+    },
+    {
+      "key": "SingleModeScenarioLive0020",
+      "current_fingerprint": "b5b612537125d977d5172b9ac0a44abf3d1cc805c2e12ef9872f1edefa7fc750",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Specialty Priority",
+      "reason": "得意率提升 = Specialty Priority",
+      "terminology_basis": "support.specialty_priority.effect155=Specialty Priority"
+    },
+    {
+      "key": "SingleModeScenarioPioneer585054",
+      "current_fingerprint": "bb5a35bcea83ba3c82fad70990b7203d894f69542c36e68750d99af9f668be4e",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "体力 ở đây là thanh Energy (luật Energy đúng), nhưng luật Stamina của nhóm 131 khớp nhầm và bắt có chữ Stamina. ĐỀ XUẤT thay câu sai hiện tại: Hồi Energy sau Buổi đánh giá"
+    },
+    {
+      "key": "Steam608027",
+      "current_fingerprint": "ce3363b6cc7ab95cc36f00acc635a22e8d64b39bd5ed45b9eb61a747a641c484",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "光标速度 là tốc độ con trỏ, không phải chỉ số Speed: luật khớp nhầm. Bản đang chạy đúng nghĩa; nên loại ô này khỏi luật."
+    },
+    {
+      "key": "Shop626014",
+      "current_fingerprint": "579b89cc243a3cf996ac65309600b8f638f916f0f3b8f87ac7e319a61ac34e77",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Lưu ý khi mua Gói đăng ký Mã Nương",
+      "reason": "Theo luật Gói đăng ký Mã Nương",
+      "terminology_basis": "world.umamusume.shorthand.text130=Mã Nương; common.world.umamusume.profile_shorthand=Mã Nương; world.umamusume.shorthand.schedulebook=Mã Nương; common.world.umamusume.training_shorthand=Mã Nương; system.dec28.shop_subscription_626012=Gói đăng ký Mã Nương"
+    },
+    {
+      "key": "Character0205",
+      "current_fingerprint": "2d077d9b84e2a260b25edb6bac0947e1cb4149b8f503f2ddabb9b08c40a7d0e5",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "reason": "Bản trước rộng hơn cả ô lẫn bản đang có",
+      "proposed_text": "Star Ascension tối đa",
+      "terminology_basis": "system.talent_bloom.text114=Star Ascension; system.talent_bloom.localize=Star Ascension; system.star_ascension.character_piece_description=Star Ascension; system.star_ascension.common0187=Star Ascension"
+    },
+    {
+      "key": "Gacha0050",
+      "current_fingerprint": "6c337daa8d44edb0a0b5de52c6fb39120942d00e56a9cb94264d5bfa4aa2b6f7",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Như Gacha0001: Trainee đúng, luật chung 赛马娘 khớp nhầm"
+    },
+    {
+      "key": "Job497047",
+      "current_fingerprint": "24b8c0c81f762cf77f009cac7b8eb02e60120170d5b760847e0910ad8038bd23",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "<atlas=Common sprite=utx_ico_item_s_23/>Support Pt",
+      "reason": "Đúng thuật ngữ Support Pt như Common0160",
+      "terminology_basis": "common.support_points.common0160=Support Pt"
+    }
+  ]
+}

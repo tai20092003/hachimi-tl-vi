@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "plan_id": "ui-p3-67f8551f7780-8653c747901f-7201b20450",
+  "batch_id": "ui-p3-67f8551f7780-8653c747901f-7201b20450-b0008",
+  "claim_id": "ui-claude-cloud-20261228-cbfd835ffc",
+  "worker_id": "claude-cloud-20261228",
+  "status": "complete",
+  "reviewed_at": "2026-12-28T13:20:34.949Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "key": "Gacha608022",
+      "current_fingerprint": "f652713b8a95ce113183c8248ccf05005c03fd75c749248ed9757aff30de8708",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "「Gacha giảm giá 1 lần/ngày」\nđã đạt giới hạn đặt lại",
+      "reason": "重置 = Đặt lại theo luật thuật ngữ",
+      "terminology_basis": "common_ui.reset.common0096=Đặt lại"
+    },
+    {
+      "key": "ProfileCard024907",
+      "current_fingerprint": "01158d3fc227c8b6de9a5d02708c299f69bb5a0eb70940afb4b3c07d88b5edd3",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Mã Nương đại diện/Support Card",
+      "reason": "Bỏ 「huấn luyện」 sai thuật ngữ, vừa ô",
+      "terminology_basis": "common.support_card=Support Card; common.world.umamusume=Mã Nương; world.umamusume.shorthand.text130=Mã Nương; common.world.umamusume.profile_shorthand=Mã Nương; world.umamusume.shorthand.schedulebook=Mã Nương; common.world.umamusume.training_shorthand=Mã Nương"
+    },
+    {
+      "key": "ScheduleBook408006",
+      "current_fingerprint": "95245c7a36825f227c881a56f262407108e168140347f7d5352bc869de10f82c",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Cuộc đua / Mã Nương dự thi",
+      "reason": "Quá rộng",
+      "terminology_basis": "common.world.umamusume=Mã Nương; world.umamusume.shorthand.text130=Mã Nương; common.world.umamusume.profile_shorthand=Mã Nương; world.umamusume.shorthand.schedulebook=Mã Nương; common.world.umamusume.training_shorthand=Mã Nương"
+    },
+    {
+      "key": "Gacha0052",
+      "current_fingerprint": "a9024ae0c44a6aee404189c64b2d5d06d986ebb41afede2cb32dd565b07b9686",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Read against the source: meaning, term and width are right for this control.",
+      "terminology_basis": "common.support_card=Support Card"
+    },
+    {
+      "key": "Menu424001",
+      "current_fingerprint": "e641f47d181ae4f179a94ec6d6d714266e44aab2a01d90ebe737e3989b7bcf83",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Read against the source: meaning, term and width are right for this control."
+    },
+    {
+      "key": "Circle249001",
+      "current_fingerprint": "075f66a1fb3e20310cdf721a86588ce98580a564c71c4ed2c7c94212ab86d796",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Veteran Umamusume là thuật ngữ đúng cho 殿堂赛马娘 (system.veteran_umamusume), luật 赛马娘=Mã Nương khớp nhầm; cần loại trừ cụm này khỏi luật"
+    },
+    {
+      "key": "Gacha0057",
+      "current_fingerprint": "ff8bd45c467b31c39dc706dede121a126f29f4a86e89b09caae16c424cb71025",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Như Gacha0001: Trainee đúng, luật chung 赛马娘 khớp nhầm"
+    },
+    {
+      "key": "Jobs408048",
+      "current_fingerprint": "6c82e31d2a66b8a2ec04dd1abf9f99dc634c81067ad119446ac691fd7fa64d67",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Đã nhận tất cả <color=#ff911c>Pt sự kiện\nvà Xu Roulette</color> từ Tour toàn quốc",
+      "reason": "Đúng thuật ngữ Tất cả, thêm từ nối, khớp tên Tour toàn quốc",
+      "terminology_basis": "common_ui.all.common0020=Tất cả"
+    },
+    {
+      "key": "ProfileCard187001",
+      "current_fingerprint": "45e98420f7bd4d54d01eb9dfa11ae2a9aa8a5cb8bcd23b5bfe3484ec10817428",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Bản đang có đúng, tự nhiên và hẹp hơn; luật 使用 = Dùng chỉ dành cho nút Sử dụng, khớp nhầm trong câu"
+    },
+    {
+      "key": "Race0089",
+      "current_fingerprint": "9cae312de375fcf2defc535bb65fb4b13a9c806b9d805ae82a76d8b7dd30f45d",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "体力 là sức chạy trong cuộc đua, 决定胜负 là phân thắng bại; các luật Energy, Stamina, Xác nhận đều khớp nhầm. Bản hiện tại đúng và tự nhiên."
+    },
+    {
+      "key": "RoomMatch1240001",
+      "current_fingerprint": "0e9c5c1906f4e9f069cb91f7202dfb63c7070de2cca5f9270febee3d0310c41d",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Bản đang có đúng, tự nhiên và hẹp hơn; nền tảng không thể chia sẻ là sai chủ ngữ, luật 使用 = Dùng khớp nhầm"
+    },
+    {
+      "key": "Shop608011",
+      "current_fingerprint": "28549e2ff6f3e046a0aa9878a945f348d278ed5859e81ec5e3faab1780049888",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Quay lại tiêu đề thiếu màn hình nên khó hiểu; bản đang có đúng, luật nút 返回 khớp nhầm"
+    },
+    {
+      "key": "SingleModeScenarioBreeders699005",
+      "current_fingerprint": "fbd545ceedf955607eb0e94d47c3e3c010b9324b75e78cbd1c6408cbac19239f",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Chọn「Xác nhận cuộc đua BC」",
+      "reason": "Khớp tên nút",
+      "terminology_basis": "common_ui.confirm.common0023=Xác nhận"
+    },
+    {
+      "key": "SingleModeScenarioPioneer585045",
+      "current_fingerprint": "d03ea3751020b1ec8fa08471930b7a7f8c80ffcd31f5f2d4b4c335afa0d9125b",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Luật Training Effectiveness (nhóm 155, hiệu ứng Support Card) khớp nhầm vào hiệu quả tập ở Học viện của Scenario đảo; dùng tên đó thì vượt ô. Câu hiện tại đúng nghĩa, giữ: Hiệu quả tập ở Học viện tăng +{0}%"
+    },
+    {
+      "key": "SingleModeScenarioPioneer585049",
+      "current_fingerprint": "0667457ea7d8e524c0799aec2e229b25a8a1eae3f49841e26ca1b456a8a2ae43",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Pt Phát triển / Mục tiêu",
+      "reason": "Rộng hơn ô, rút gọn giữ nguyên nghĩa"
+    },
+    {
+      "key": "SingleModeScenarioPioneer619005",
+      "current_fingerprint": "9a6ad4472aea45bb3666d0927304a01cc3291fe609e3b44503e102aeadf5b960",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Tăng mọi Friendship Gauge hỗ trợ",
+      "reason": "牵绊值 = Friendship Gauge",
+      "terminology_basis": "common.friendship_gauge.support_effects=Friendship Gauge"
+    },
+    {
+      "key": "SingleModeScenarioRamen619066",
+      "current_fingerprint": "b0c4e924e4b945a7b742b567c01eb1d2de31133bbf095f763803731237d5b9c2",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Pt Nhiệt huyết / Mục tiêu",
+      "reason": "Rộng hơn ô, rút gọn giữ nguyên nghĩa"
+    },
+    {
+      "key": "AccoutDataLink0017",
+      "current_fingerprint": "d0ab5b4760aa8c378791718ef843769323eff21ce38f955e5f9cf4bc0c7cebf7",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "keep",
+      "reason": "Read against the source: meaning, term and width are right for this control.",
+      "terminology_basis": "common.trainer=Trainer"
+    },
+    {
+      "key": "AccoutDataLink0060",
+      "current_fingerprint": "4f689dc9287550ae96531f2fbdd4710c9ea519a74cea3e60df4625b52ab5e6a5",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Xác nhận, đồng ý Chính sách quyền riêng tư",
+      "reason": "Bản cũ rộng hơn ô, rút gọn vẫn đủ nghĩa",
+      "terminology_basis": "common_ui.confirm.common0009=Xác nhận"
+    },
+    {
+      "key": "AccoutDataLink0121",
+      "current_fingerprint": "cc7883a9f0b5de1def8ca647476cab50ebfdfa0a86315a495fa4cdfecabbb35a",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Nhập ID Trainer và mật khẩu liên kết",
+      "reason": "Bỏ dấu · khó đọc, khớp ô nhập cùng màn hình",
+      "terminology_basis": "common.trainer=Trainer"
+    }
+  ]
+}

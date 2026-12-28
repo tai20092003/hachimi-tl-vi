@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "plan_id": "ui-p3-67f8551f7780-8653c747901f-7201b20450",
+  "batch_id": "ui-p3-67f8551f7780-8653c747901f-7201b20450-b0004",
+  "claim_id": "ui-claude-cloud-20261228-db62898847",
+  "worker_id": "claude-cloud-20261228",
+  "status": "complete",
+  "reviewed_at": "2026-12-28T13:20:34.949Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "key": "Gacha608010",
+      "current_fingerprint": "beee09d0a1b5d11364141a68ddfa0af4b380fa7e368eece71f5ffe9fb26b2e71",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "<atlas=PreIn sprite=utx_ico_notice_00/> Tất cả {0} sẽ chuyển thành Clovers",
+      "reason": "全部 = Tất cả theo luật thuật ngữ",
+      "terminology_basis": "common_ui.all.common0020=Tất cả"
+    },
+    {
+      "key": "Heroes511154",
+      "current_fingerprint": "578d9acb7886c0069edbf1f1dc7016e352c14d93416eb250200d373b0b8a7008",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Đã nhận tất cả thưởng hạng giải",
+      "reason": "全部 = Tất cả; khớp Heroes511039",
+      "terminology_basis": "common_ui.all.common0020=Tất cả; common.reward_claim.present=Nhận"
+    },
+    {
+      "key": "RaceFitAssisrance648044",
+      "current_fingerprint": "0cb9e58df6186985996792cd18b4e99663444f2a29f4d41f194ab09a8e29ba45",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Bản đề xuất ghép bằng dấu hai chấm khó hiểu; 确认 ở đây là kiểm tra, luật nút Xác nhận khớp nhầm. Bản đúng nên là: Kiểm tra Aptitude theo Hướng dẫn Trainer"
+    },
+    {
+      "key": "RoomMatch352010",
+      "current_fingerprint": "97fca1d83a3d2b4375ebe7cf27308d0b4abe96aa817284448bb67209d86f1dab",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "确认 ở đây là xem thông tin, không phải xác nhận; luật nút khớp nhầm. Bản đúng nên là: Đã quá thời hạn xem / Không thể xem Room Match"
+    },
+    {
+      "key": "RoomMatch400035",
+      "current_fingerprint": "e422a979d551a161f5e99223443febc6d0bc28133111b7b85f0aca41bdc870a6",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "殿堂赛马娘 = Veteran Umamusume là đúng; luật Mã Nương bắt nhầm nên không câu nào qua máy. Đề nghị sau khi sửa luật: 'Không có Veteran Umamusume phù hợp' (gọn, bỏ dấu chấm thừa)."
+    },
+    {
+      "key": "ScheduleBook408028",
+      "current_fingerprint": "38cb0fcb8927283647642cd21f9c1eb79d462ae34e8fa2245e14cd4af40e38fa",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "确定 ở đây là 'chắc chắn', không phải nút Xác nhận; luật bắt nhầm. Đề nghị sau khi sửa luật: 'Thắng là chắc chắn có thưởng'."
+    },
+    {
+      "key": "Shop626021",
+      "current_fingerprint": "4721333729056dee89ad34e35b41a0c1ca58a2f2c75139189dbc2c6f895b2d5e",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Đã cập nhật trạng thái thanh toán\nQuay lại màn hình tiêu đề",
+      "reason": "Theo luật 返回 = Quay lại; gọn hơn",
+      "terminology_basis": "common_ui.back.common0082=Quay lại"
+    },
+    {
+      "key": "Shop626027",
+      "current_fingerprint": "03124bf55c8a96f32b1e34180d12a66d37350587444fd4a6461604e60cf4d2e1",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Trạng thái gói đã cập nhật\nQuay lại màn hình tiêu đề",
+      "reason": "Quá rộng; theo luật 返回 = Quay lại",
+      "terminology_basis": "common_ui.back.common0082=Quay lại"
+    },
+    {
+      "key": "SingleMode0386",
+      "current_fingerprint": "61ce2595b454473ebc46535952c0687a15fd5ee2b9574652d923c8e295a9fa82",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Bản hiện tại đúng (育成赛马娘 = Trainee) nhưng danh sách luật của mục còn đòi thêm Mã Nương, hai luật mâu thuẫn"
+    },
+    {
+      "key": "SingleMode0448",
+      "current_fingerprint": "d02626b22c59836f09ccd96bea323802494500584227a854d8edfe9e3363427f",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Live wording is right here; the bare-button term rule matches inside a longer sentence. 决定 = được quyết định, không phải \"xác nhận\"; luật confirm bắt nhầm"
+    },
+    {
+      "key": "SingleMode0489",
+      "current_fingerprint": "14c8f65fccf3a4d8e52afb96d46ed28f0fd6036d6670709c6fdea51f40c29bc2",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Hạng 1 đua Maiden",
+      "reason": "未冠赛 = Maiden, vừa ô",
+      "terminology_basis": "race.dec28.maiden_career_0420=Maiden; race.dec28.maiden_career_0422=Maiden"
+    },
+    {
+      "key": "SingleMode0492",
+      "current_fingerprint": "850148f0ed7e04b1921e505b1002920f521d6cead3c0f637d6556f2614aaa1e2",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Cuộc đua Debut・Maiden",
+      "reason": "未冠 = Maiden, 出道 = Debut",
+      "terminology_basis": "race.dec28.maiden_career_0420=Maiden; race.dec28.maiden_career_0422=Maiden"
+    },
+    {
+      "key": "SingleMode0520",
+      "current_fingerprint": "c680a39ff40c1c5ed6817bb0cb3c5bb25957f4e5aa78509a002a0ba81eddfa96",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Veteran Umamusume là đúng; luật còn đòi Mã Nương nên mâu thuẫn"
+    },
+    {
+      "key": "SingleMode194012",
+      "current_fingerprint": "78077c2d0ec2b270cf83443a113dec9a9963e83bf357e3d66dbd07ec7720eeda",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Bản hiện tại đúng (Great); luật đòi thêm Good do 好 trong 绝好调 khớp nhầm"
+    },
+    {
+      "key": "SingleMode425008",
+      "current_fingerprint": "6c9a4866bfc9f05781894070fd5989790d45ebc5c0c218abfc5c029b9e941a1e",
+      "control_type": "unknown",
+      "confidence": "high",
+      "action": "revise",
+      "proposed_text": "Nhận tất cả Monies thưởng\ncủa chế độ Mini Gold Ship",
+      "reason": "Theo thuật ngữ Tất cả, gọn hơn",
+      "terminology_basis": "common_ui.all.common0020=Tất cả"
+    },
+    {
+      "key": "SingleMode585005",
+      "current_fingerprint": "f13e8641636c564f9e71788de8468696073dfe278b12e2389b2b6b8895a7bd98",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Live wording is right here; the bare-button term rule matches inside a longer sentence. Bản cũ đủ nghĩa, hẹp hơn đề xuất, không tự thêm mũi tên"
+    },
+    {
+      "key": "SingleMode699010",
+      "current_fingerprint": "0280d35e7679ddd909ddee1323371ddb1b55b43c19cacc0f68985870ca4d4142",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Trainee đúng; luật còn đòi Mã Nương nên mâu thuẫn"
+    },
+    {
+      "key": "SingleModeScenarioBreeders508071",
+      "current_fingerprint": "0409a38920bc659572c33667f3a282adf862afdb79ae9ea37d302da9f7d81290",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "Live wording is right here; the bare-button term rule matches inside a longer sentence. 决定 = được xác định, không phải được xác nhận"
+    },
+    {
+      "key": "SingleModeScenarioOnsen419014",
+      "current_fingerprint": "f53cf5d4c76d044bc2ec5fb3999678472aee6026a499b7a2b040ae3e06c0dff8",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "由…决定 nghĩa là \"do ... quyết định\", luật nút Xác nhận (Common0023) khớp nhầm chữ 决定; nhét Xác nhận vào là sai nghĩa. ĐỀ XUẤT câu gọn: \"Lực khai quật tùy cấp từng chỉ số,\\nSpark kế thừa và yếu tố khác\""
+    },
+    {
+      "key": "SingleModeScenarioVenus425033",
+      "current_fingerprint": "a514ac913804c3c05c2102a448e71dbc07b22242076538e9040c4f79559fbf81",
+      "control_type": "unknown",
+      "confidence": "low",
+      "action": "defer",
+      "reason": "体力 ở đây là thanh Energy (luật Energy đúng), nhưng luật Stamina của nhóm 131 khớp nhầm và bắt có chữ Stamina. ĐỀ XUẤT thay câu sai hiện tại: Tiêu hao Energy khi tập đã giảm"
+    }
+  ]
+}
