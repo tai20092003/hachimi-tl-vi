@@ -9,13 +9,13 @@
     "growth": "Every accepted retrospective translation revise and accepted UI revise is folded into this file automatically by both review merge workflows."
   },
   "summary": {
-    "merged_markers_scanned": 4258,
+    "merged_markers_scanned": 4261,
     "translation_merged_markers_scanned": 3837,
-    "ui_merged_markers_scanned": 421,
-    "accepted_revision_events": 12859,
+    "ui_merged_markers_scanned": 424,
+    "accepted_revision_events": 12872,
     "accepted_translation_revision_events": 10112,
-    "accepted_ui_revision_events": 2747,
-    "regression_identity_count": 8129,
+    "accepted_ui_revision_events": 2760,
+    "regression_identity_count": 8136,
     "skipped_incomplete_markers": 0,
     "translation_skipped_incomplete_markers": 0,
     "ui_skipped_incomplete_markers": 0
@@ -16336,6 +16336,43 @@
           "claim_id": "trc-gpt56sol-auto11-20260901T001800Z-b0190",
           "merged_at": "2026-09-01T00:12:55.681643Z",
           "reason": "Embedded mandatory community terminology requires Aptitude and generic Mã Nương instead of the current literal aptitude wording and forbidden Uma Musume."
+        }
+      ]
+    },
+    {
+      "id": "review.regression.39652567a8b3852a",
+      "uid": "zhcn:0e573c32988f98ad8c6655cc",
+      "scope": "uid",
+      "source_text": "全部剧情\n解锁完毕",
+      "source_fingerprint": "a99aae2653b1aefbfd15f18dd7f3ebc976c636c43b2f2772854c2479a32b42d4",
+      "rejected_targets": [
+        "Đã mở khóa\ntoàn bộ cốt truyện"
+      ],
+      "approved_target": "Đã mở khóa\ntất cả cốt truyện",
+      "origins": [
+        "ui_review"
+      ],
+      "ui_contexts": [
+        {
+          "key": "StoryEvent0026",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "全部 = Tất cả theo luật thuật ngữ",
+          "ui_key": "StoryEvent0026",
+          "control_type": "unknown"
         }
       ]
     },
@@ -35994,9 +36031,10 @@
       "source_fingerprint": "3b661174035f28955f0cbbfe2f16b62197dce7324ee8a354baf77ca514813468",
       "rejected_targets": [
         "Tải toàn bộ dữ liệu",
+        "Tải toàn bộ dữ liệu trò chơi",
         "Tải xuống toàn bộ dữ liệu trò chơi"
       ],
-      "approved_target": "Tải toàn bộ dữ liệu trò chơi",
+      "approved_target": "Tải tất cả dữ liệu trò chơi",
       "origins": [
         "translation_review",
         "ui_review"
@@ -36008,6 +36046,15 @@
           "risk_flags": [
             "overflow_risk",
             "wide_label"
+          ]
+        },
+        {
+          "key": "Title0031",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
           ]
         }
       ],
@@ -36029,6 +36076,16 @@
           "claim_id": "trc-chatgpt-sol-20260830-1312-v8-b0383",
           "merged_at": "2026-08-30T11:29:02.867589Z",
           "reason": "Bản hiện tại bỏ mất 游戏 ('trò chơi'), làm nhãn rộng hơn nguồn; cần khôi phục đối tượng đầy đủ."
+        },
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "全部 = Tất cả theo luật thuật ngữ",
+          "ui_key": "Title0031",
+          "control_type": "unknown"
         }
       ]
     },
@@ -40292,6 +40349,43 @@
           "merged_at": "2026-12-28T13:24:15.789134Z",
           "reason": "Bản cũ rộng hơn ô, rút gọn vẫn đủ nghĩa, khớp Outgame124014",
           "ui_key": "Outgame124016",
+          "control_type": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "review.regression.3df41358143bc44e",
+      "uid": "zhcn:24f55414ff9450921326ef2b",
+      "scope": "uid",
+      "source_text": "未冠赛",
+      "source_fingerprint": "25dfd783f5d47229a0c3db7d263ea3d491f7b51583d071b0fa79d535ca415068",
+      "rejected_targets": [
+        "Cuộc đua chưa thắng"
+      ],
+      "approved_target": "Maiden Race",
+      "origins": [
+        "ui_review"
+      ],
+      "ui_contexts": [
+        {
+          "key": "TrainingChallenge4180923",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "未冠赛 = Maiden Race theo term_registry; vừa ô",
+          "ui_key": "TrainingChallenge4180923",
           "control_type": "unknown"
         }
       ]
@@ -49764,6 +49858,43 @@
           "merged_at": "2026-12-28T13:24:15.982420Z",
           "reason": "Quá rộng; dùng 'Mặt sân' như RoomMatch0171",
           "ui_key": "RoomMatch0037",
+          "control_type": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "review.regression.837566124108d980",
+      "uid": "zhcn:2e09e58fd082071cc5fef256",
+      "scope": "uid",
+      "source_text": "已全部结束",
+      "source_fingerprint": "c0ef5b3a34daba1020669a51cf790b79d8ca5a8090c065891cc42fad466fee56",
+      "rejected_targets": [
+        "Đã kết thúc toàn bộ"
+      ],
+      "approved_target": "Tất cả đã kết thúc",
+      "origins": [
+        "ui_review"
+      ],
+      "ui_contexts": [
+        {
+          "key": "SingleModeScenarioCook425100",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "Theo thuật ngữ Tất cả, gọn hơn",
+          "ui_key": "SingleModeScenarioCook425100",
           "control_type": "unknown"
         }
       ]
@@ -115923,10 +116054,11 @@
       "source_text": "决定目标BC比赛",
       "source_fingerprint": "fdabd5efb721ab1a019fa749ecef81a9cd34d2414f58df774b48b7bf04b02f9f",
       "rejected_targets": [
+        "Chốt cuộc đua BC mục tiêu",
         "Chốt đua BC mục tiêu",
         "Quyết định cuộc đua BC mục tiêu"
       ],
-      "approved_target": "Chốt cuộc đua BC mục tiêu",
+      "approved_target": "Xác nhận cuộc đua BC",
       "origins": [
         "translation_review",
         "ui_review"
@@ -115938,6 +116070,15 @@
           "risk_flags": [
             "overflow_risk",
             "wide_label"
+          ]
+        },
+        {
+          "key": "SingleModeScenarioBreeders699004",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
           ]
         }
       ],
@@ -115959,6 +116100,16 @@
           "claim_id": "trc-sol-auto3-20260830T132200Z-b0255",
           "merged_at": "2026-08-30T13:19:08.211790Z",
           "reason": "Current text clips away the canonical race noun."
+        },
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "Theo thuật ngữ Xác nhận, vừa nút",
+          "ui_key": "SingleModeScenarioBreeders699004",
+          "control_type": "unknown"
         }
       ]
     },
@@ -131343,6 +131494,43 @@
       ]
     },
     {
+      "id": "review.regression.62b9cc967e628a58",
+      "uid": "zhcn:7a6825a9f23e018658cfa6b4",
+      "scope": "uid",
+      "source_text": "方案决定",
+      "source_fingerprint": "cc814eb362863ccff6952219b9e3e615111e7e2d1cbbafb7a4df49898aeb4f2b",
+      "rejected_targets": [
+        "Chốt phương án"
+      ],
+      "approved_target": "Xác nhận",
+      "origins": [
+        "ui_review"
+      ],
+      "ui_contexts": [
+        {
+          "key": "SingleModeScenarioPioneer619026",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "Nút chốt phương án; vừa ô và theo luật nút Xác nhận",
+          "ui_key": "SingleModeScenarioPioneer619026",
+          "control_type": "unknown"
+        }
+      ]
+    },
+    {
       "id": "review.regression.e472593dab6c6339",
       "uid": "zhcn:7a689e49e30a7cd4ed79fe56",
       "scope": "uid",
@@ -138140,6 +138328,41 @@
           "claim_id": "trc-sol62-review1-20261227T054937921Z-b0173-102403661",
           "merged_at": "2026-12-27T10:46:36.668979Z",
           "reason": "Sửa mô tả tăng giới hạn chỉ số và giảm chi phí học/Skill Hint đúng nguồn, dùng tên khóa hiện tại hoặc đúng sibling cat147 accepted cùng ID."
+        }
+      ]
+    },
+    {
+      "id": "review.regression.54f6a5d52d285b54",
+      "uid": "zhcn:7fb51c7b6c0d899d1dbec0d5",
+      "scope": "uid",
+      "source_text": "未编组",
+      "source_fingerprint": "866e52efe16678883442c614a0e67b5d10507c3a87c29e925ae391390eac38c4",
+      "rejected_targets": [
+        "Chưa lập đội hình"
+      ],
+      "approved_target": "Chưa lập đội",
+      "origins": [
+        "ui_review"
+      ],
+      "ui_contexts": [
+        {
+          "key": "LiveTheater4830020",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0002",
+          "claim_id": "ui-claude-cloud-20261228-d7b1cf6a2d",
+          "merged_at": "2026-12-28T13:28:36.386593Z",
+          "reason": "Bản cũ rộng hơn ô, rút gọn vẫn đủ nghĩa",
+          "ui_key": "LiveTheater4830020",
+          "control_type": "unknown"
         }
       ]
     },
@@ -181426,13 +181649,23 @@
       "source_text": "结局故事解锁",
       "source_fingerprint": "7cf24b1825bf224725a54b4d59c2ce7450fabedfcd797d71acc1533cebc4477b",
       "rejected_targets": [
-        "Mở khóa câu chuyện kết thúc"
+        "Mở khóa câu chuyện kết thúc",
+        "Mở khóa câu chuyện phần kết"
       ],
-      "approved_target": "Mở khóa câu chuyện phần kết",
+      "approved_target": "Mở khóa phần kết",
       "origins": [
-        "translation_review"
+        "translation_review",
+        "ui_review"
       ],
-      "ui_contexts": [],
+      "ui_contexts": [
+        {
+          "key": "MapEvent497004",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk"
+          ]
+        }
+      ],
       "evidence": [
         {
           "origin": "translation_review",
@@ -181441,6 +181674,16 @@
           "claim_id": "trc-gpt56sol-hourly-20260901T171458Z-b0028",
           "merged_at": "2026-09-01T17:21:15.112457Z",
           "reason": "'Câu chuyện kết thúc' is an awkward literal compound; 'câu chuyện phần kết' preserves the ending-story meaning naturally in Vietnamese."
+        },
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0002",
+          "claim_id": "ui-claude-cloud-20261228-d7b1cf6a2d",
+          "merged_at": "2026-12-28T13:28:36.386593Z",
+          "reason": "Bản cũ rộng hơn ô, rút gọn vẫn đủ nghĩa",
+          "ui_key": "MapEvent497004",
+          "control_type": "unknown"
         }
       ]
     },
@@ -186912,6 +187155,43 @@
           "merged_at": "2026-12-28T13:24:16.294334Z",
           "reason": "Gọn cho tiêu đề",
           "ui_key": "SingleMode418024",
+          "control_type": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "review.regression.2c58c3c2a09293aa",
+      "uid": "zhcn:add0bfc0024bdc6620239ce2",
+      "scope": "uid",
+      "source_text": "全部剧情已解锁",
+      "source_fingerprint": "30a6ca11b78ccad5116ae8613033d21ec703bab1406c0e325dfc077ae6498990",
+      "rejected_targets": [
+        "Đã mở khóa toàn bộ cốt truyện"
+      ],
+      "approved_target": "Đã mở khóa tất cả cốt truyện",
+      "origins": [
+        "ui_review"
+      ],
+      "ui_contexts": [
+        {
+          "key": "StoryEvent0071",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "全部 = Tất cả theo luật thuật ngữ",
+          "ui_key": "StoryEvent0071",
           "control_type": "unknown"
         }
       ]
@@ -196330,6 +196610,43 @@
           "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227102822176",
           "merged_at": "2026-12-27T10:46:36.675421Z",
           "reason": "Đối chiếu nguyên văn/context mới; sửa theo giọng tự nhiên, giữ điều kiện, số, tên riêng và thuật ngữ."
+        }
+      ]
+    },
+    {
+      "id": "review.regression.77015d2fa5156d03",
+      "uid": "zhcn:b6532753b907aa6525b1dcd4",
+      "scope": "uid",
+      "source_text": "全部已解锁",
+      "source_fingerprint": "17852cbabcea9bfaa04504bc7312f8bed4bc6c5ea190fd48f3da67288d16d53c",
+      "rejected_targets": [
+        "Đã mở khóa toàn bộ"
+      ],
+      "approved_target": "Đã mở khóa tất cả",
+      "origins": [
+        "ui_review"
+      ],
+      "ui_contexts": [
+        {
+          "key": "StoryEvent4080020",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "全部 = Tất cả theo luật thuật ngữ",
+          "ui_key": "StoryEvent4080020",
+          "control_type": "unknown"
         }
       ]
     },
@@ -212360,9 +212677,10 @@
       "source_text": "已登记全部队员",
       "source_fingerprint": "f2169f6e823590c4f99ddcdd496776cece42bf1bf8c5d457cbdbc0953872264e",
       "rejected_targets": [
-        "Đã đăng ký tất cả thành viên đội"
+        "Đã đăng ký tất cả thành viên đội",
+        "Đã đăng ký đủ thành viên"
       ],
-      "approved_target": "Đã đăng ký đủ thành viên",
+      "approved_target": "Đã đăng ký tất cả",
       "origins": [
         "ui_review"
       ],
@@ -212373,6 +212691,15 @@
           "risk_flags": [
             "overflow_risk",
             "wide_label"
+          ]
+        },
+        {
+          "key": "TeamBuilding619001",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
           ]
         }
       ],
@@ -212386,6 +212713,16 @@
           "reason": "The shorter completion status preserves that all required team members have been registered.",
           "ui_key": "TeamBuilding619001",
           "control_type": "short_system_label"
+        },
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "全部 = Tất cả theo luật; vừa ô",
+          "ui_key": "TeamBuilding619001",
+          "control_type": "unknown"
         }
       ]
     },
@@ -213721,13 +214058,25 @@
       "source_text": "一键取消比赛预约",
       "source_fingerprint": "cc4bd2bcafd515383ac914d442ad718a1c2441ec237f27d4c38721ea2e7df757",
       "rejected_targets": [
+        "Hủy hàng loạt lịch Cuộc đua đã đặt",
         "Hủy đặt lịch Cuộc đua một chạm"
       ],
-      "approved_target": "Hủy hàng loạt lịch Cuộc đua đã đặt",
+      "approved_target": "Hủy hàng loạt lịch đua",
       "origins": [
-        "translation_review"
+        "translation_review",
+        "ui_review"
       ],
-      "ui_contexts": [],
+      "ui_contexts": [
+        {
+          "key": "SingleMode418010",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "wide_label",
+            "community_term"
+          ]
+        }
+      ],
       "evidence": [
         {
           "origin": "translation_review",
@@ -213736,6 +214085,16 @@
           "claim_id": "trc-sol-r1-20261228T081927650Z-b0001",
           "merged_at": "2026-12-28T10:11:50.761783Z",
           "reason": "Natural exact source meaning and newly verified scoped canonical resolution; preserve original formatting and mechanics."
+        },
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "Gọn hơn cho nút bấm, vẫn rõ là hủy mọi lịch đua đã đặt.",
+          "ui_key": "SingleMode418010",
+          "control_type": "unknown"
         }
       ]
     },
@@ -240331,13 +240690,25 @@
       "source_text": "育成\n赛马娘",
       "source_fingerprint": "5fc97846355625fbf3b68348ca65825f4b312eba609983600441970ca2b134e7",
       "rejected_targets": [
+        "Trainee\nđang huấn luyện",
         "Uma Musume\nhuấn luyện"
       ],
-      "approved_target": "Trainee\nđang huấn luyện",
+      "approved_target": "Mã Nương\nTrainee",
       "origins": [
-        "translation_review"
+        "translation_review",
+        "ui_review"
       ],
-      "ui_contexts": [],
+      "ui_contexts": [
+        {
+          "key": "SingleModeScenarioMecha194090",
+          "control_type": "unknown",
+          "risk_flags": [
+            "overflow_risk",
+            "community_term",
+            "community_term_mismatch"
+          ]
+        }
+      ],
       "evidence": [
         {
           "origin": "translation_review",
@@ -240346,6 +240717,16 @@
           "claim_id": "trc-dot-sol-review-2-20261227054945275-20261227082439180",
           "merged_at": "2026-12-27T09:16:49.100861Z",
           "reason": "Diễn đạt UI/gameplay rõ và tự nhiên, giữ nguyên điều kiện, số, cấu trúc và thuật ngữ."
+        },
+        {
+          "origin": "ui_review",
+          "plan_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450",
+          "batch_id": "ui-p3-67f8551f7780-459ab383f297-7201b20450-b0001",
+          "claim_id": "ui-claude-cloud-20261228-9d24538c00",
+          "merged_at": "2026-12-28T13:28:36.382999Z",
+          "reason": "Câu cũ lặp nghĩa (Trainee đang huấn luyện); đi cặp với nút Mecha Mã Nương",
+          "ui_key": "SingleModeScenarioMecha194090",
+          "control_type": "unknown"
         }
       ]
     },
