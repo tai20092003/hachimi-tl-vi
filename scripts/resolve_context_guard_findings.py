@@ -396,7 +396,7 @@ def resolve(repo_root: Path = ROOT, *, ledger: dict[str, Any] | None = None) -> 
                 src = str(item.get("source_text") or "")
                 key = tuple(map(str, item.get("json_path") or []))
                 return (
-                    item.get("source_path") == "text_data_dict.json"
+                    item.get("source_path") == ("localize_dict.json" if len(key) == 1 else "text_data_dict.json")
                     and allowed.get(key) == sha256(src.encode("utf-8")).hexdigest()
                     and _guard_matches_item(item, guard, community_terms, locked_terms)
                     and (finding_id != "cf-0d086fecdb53c3ca" or not any(
