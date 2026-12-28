@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00574-s03",
+  "snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0005/batch-00574-s03.json",
+    "git_blob": "de8e5757f275344e420193088910db58380fa71c"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0005/batch-00574-s03.json",
+    "git_blob": "5e8dbeb116bb56d97c239617c3fdd82906834d3e"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00574.json",
+    "git_blob": "76374901616591a8ef87b9eeee45f465f8479398"
+  },
+  "policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "glossary_tree": "a581c350d1cd3b7e57b1b4fbbcb9b4504e4066b6",
+  "guard_source_tree": "cf68338e0c3f7ac53aad914618be86eb63cba28c",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "f4c9553856847b93bd3b3895f9d806bcbcb5a227acef71204218e7e772db51c8",
+  "reviewer_id": "sol-translate1-independent-short-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:727c8261dcb4c9bec7180289",
+      "entry_index": 60,
+      "source_fingerprint": "610806c802bbc41a1353f1a9d720c1203ee4cc7192e8ed297bf9636eadf9e600",
+      "original_target_sha256": "7e20f3ab8023f35ae5cbe5aadd3cb98477d41f093610a01f2ce61211063cfd6d",
+      "candidate_target_sha256": "8eaad0a18ecbb4f6eaf1d1909fc4ce9ab681e65a47a456290143b4a4b8486ada",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve fullwidth separation."
+    },
+    {
+      "uid": "zhcn:d1de7eb85f3f0d6684cf6634",
+      "entry_index": 61,
+      "source_fingerprint": "42526695aa6b9c138eb43b542d1459a374d8d9ab4ea577aabdae7c18c085f622",
+      "original_target_sha256": "778bd1fc2854e798b1482c750cd0c0ad9467bfb0c8f0484e841a77044758b7d5",
+      "candidate_target_sha256": "778bd1fc2854e798b1482c750cd0c0ad9467bfb0c8f0484e841a77044758b7d5",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for meaning, race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:48ee44639f4b3b378773c4ab",
+      "entry_index": 62,
+      "source_fingerprint": "610806c802bbc41a1353f1a9d720c1203ee4cc7192e8ed297bf9636eadf9e600",
+      "original_target_sha256": "7e20f3ab8023f35ae5cbe5aadd3cb98477d41f093610a01f2ce61211063cfd6d",
+      "candidate_target_sha256": "8eaad0a18ecbb4f6eaf1d1909fc4ce9ab681e65a47a456290143b4a4b8486ada",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve fullwidth separation."
+    },
+    {
+      "uid": "zhcn:611803bf582c27e848870165",
+      "entry_index": 63,
+      "source_fingerprint": "b0c14db036d4e45e99d5d1dbb8445605b4215bd7dc1ccad88453a130cd497966",
+      "original_target_sha256": "225e6c5d840bb4bb82ebf2ca120bf0f9bcedf10a50bc58e20bc9c63f14ee4e13",
+      "candidate_target_sha256": "225e6c5d840bb4bb82ebf2ca120bf0f9bcedf10a50bc58e20bc9c63f14ee4e13",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for meaning, race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:c731b8c0930d274a82bfe38d",
+      "entry_index": 64,
+      "source_fingerprint": "42526695aa6b9c138eb43b542d1459a374d8d9ab4ea577aabdae7c18c085f622",
+      "original_target_sha256": "778bd1fc2854e798b1482c750cd0c0ad9467bfb0c8f0484e841a77044758b7d5",
+      "candidate_target_sha256": "778bd1fc2854e798b1482c750cd0c0ad9467bfb0c8f0484e841a77044758b7d5",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for meaning, race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:e86a14fd06d3053ed38d8593",
+      "entry_index": 65,
+      "source_fingerprint": "0cb3d0601397cde7bc354186da2a020c7d17e7fc28ff148fedfdf99d7e21a9bd",
+      "original_target_sha256": "1cb5760ff3f6f18c7a224a7dc8771f2d6574171a76256f6b410d4f8732e8ec28",
+      "candidate_target_sha256": "06a0a5baa6c039305f79eb21225a803a66dc30a4e41d04e01a1d0754bdbeea23",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve fullwidth separation and music term."
+    },
+    {
+      "uid": "zhcn:d1048ac7eb6bfcebe1a8f5ef",
+      "entry_index": 66,
+      "source_fingerprint": "cc27d013dde97caa9edbe7e10449bfb84f415d2438dfd3c0d5466e2a558cad13",
+      "original_target_sha256": "edb841e6e57e64e98fa55576e9ab8d1fc7882d2395a8a0b6384ddd7305fd9033",
+      "candidate_target_sha256": "111015978ee070019f36064b5a66a58c41735ce66ea25591ccc814cace1fd2f8",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Clarify sheet music metaphor, not awkward bản phổ repeated."
+    },
+    {
+      "uid": "zhcn:88456e1607d8e8de8dda725b",
+      "entry_index": 67,
+      "source_fingerprint": "3b768c3131802442588d66bb436fc84e1e8b5b29f57910aba84e582f92090c31",
+      "original_target_sha256": "4147e3a0dfa4f7dc4f3b0e37cdaaddbf9218bc459242a6264dea520aea99a053",
+      "candidate_target_sha256": "4147e3a0dfa4f7dc4f3b0e37cdaaddbf9218bc459242a6264dea520aea99a053",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for meaning, race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:f26d48b4943dcd056552edd1",
+      "entry_index": 68,
+      "source_fingerprint": "0cb3d0601397cde7bc354186da2a020c7d17e7fc28ff148fedfdf99d7e21a9bd",
+      "original_target_sha256": "1cb5760ff3f6f18c7a224a7dc8771f2d6574171a76256f6b410d4f8732e8ec28",
+      "candidate_target_sha256": "06a0a5baa6c039305f79eb21225a803a66dc30a4e41d04e01a1d0754bdbeea23",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve fullwidth separation and music term."
+    },
+    {
+      "uid": "zhcn:73a9d02f3287bf35935ef759",
+      "entry_index": 69,
+      "source_fingerprint": "cc27d013dde97caa9edbe7e10449bfb84f415d2438dfd3c0d5466e2a558cad13",
+      "original_target_sha256": "edb841e6e57e64e98fa55576e9ab8d1fc7882d2395a8a0b6384ddd7305fd9033",
+      "candidate_target_sha256": "111015978ee070019f36064b5a66a58c41735ce66ea25591ccc814cace1fd2f8",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Clarify sheet music metaphor, not awkward bản phổ repeated."
+    },
+    {
+      "uid": "zhcn:fa73a64ab0fefa555199d96b",
+      "entry_index": 70,
+      "source_fingerprint": "3b768c3131802442588d66bb436fc84e1e8b5b29f57910aba84e582f92090c31",
+      "original_target_sha256": "4147e3a0dfa4f7dc4f3b0e37cdaaddbf9218bc459242a6264dea520aea99a053",
+      "candidate_target_sha256": "4147e3a0dfa4f7dc4f3b0e37cdaaddbf9218bc459242a6264dea520aea99a053",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for meaning, race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:3960d5f71f61cf730fd9dc34",
+      "entry_index": 71,
+      "source_fingerprint": "0cb3d0601397cde7bc354186da2a020c7d17e7fc28ff148fedfdf99d7e21a9bd",
+      "original_target_sha256": "1cb5760ff3f6f18c7a224a7dc8771f2d6574171a76256f6b410d4f8732e8ec28",
+      "candidate_target_sha256": "06a0a5baa6c039305f79eb21225a803a66dc30a4e41d04e01a1d0754bdbeea23",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve fullwidth separation and music term."
+    },
+    {
+      "uid": "zhcn:2685903ff659b17fd19a362b",
+      "entry_index": 72,
+      "source_fingerprint": "cc27d013dde97caa9edbe7e10449bfb84f415d2438dfd3c0d5466e2a558cad13",
+      "original_target_sha256": "edb841e6e57e64e98fa55576e9ab8d1fc7882d2395a8a0b6384ddd7305fd9033",
+      "candidate_target_sha256": "111015978ee070019f36064b5a66a58c41735ce66ea25591ccc814cace1fd2f8",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Clarify sheet music metaphor, not awkward bản phổ repeated."
+    },
+    {
+      "uid": "zhcn:5f8daabf30f1c2ddc40beb85",
+      "entry_index": 73,
+      "source_fingerprint": "3b768c3131802442588d66bb436fc84e1e8b5b29f57910aba84e582f92090c31",
+      "original_target_sha256": "4147e3a0dfa4f7dc4f3b0e37cdaaddbf9218bc459242a6264dea520aea99a053",
+      "candidate_target_sha256": "4147e3a0dfa4f7dc4f3b0e37cdaaddbf9218bc459242a6264dea520aea99a053",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for meaning, race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:8bfdbca383efe485036859e7",
+      "entry_index": 74,
+      "source_fingerprint": "336ad9a2f746e2bc5d4d0d2ab70b1a6a6b4d4e5717d426eb8f3275b730c49cb0",
+      "original_target_sha256": "fef669503ede469ff7f320833f29d6162a948595ad610fe24d20e216eeb1e653",
+      "candidate_target_sha256": "fef669503ede469ff7f320833f29d6162a948595ad610fe24d20e216eeb1e653",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for meaning, race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:9221bfc250884e977ae9e1c0",
+      "entry_index": 75,
+      "source_fingerprint": "38ea7e958a349dc065737c8195f6d22fd53c7e52667de050de91124d91559c10",
+      "original_target_sha256": "f4d39aa5eee10fcab9ec2d8feb8ce94c052897a3410ca57605bfbd9698464f4e",
+      "candidate_target_sha256": "b98ad6c42d11d1292592be1bf76318c02231813d1c45ff85787b82eac5ac4243",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Restore separation and naturally ask conveyed theme."
+    },
+    {
+      "uid": "zhcn:96b7c4e2c7e85fb50defcda6",
+      "entry_index": 76,
+      "source_fingerprint": "59e343fa1051793f7c4951ff7d76a0430988f6e3d537400daa5b35ca08ef9dec",
+      "original_target_sha256": "df5f4644ee2285f5f65a33ed4db440dac06070098c9061c149cc1f4daa795dd2",
+      "candidate_target_sha256": "df5f4644ee2285f5f65a33ed4db440dac06070098c9061c149cc1f4daa795dd2",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for meaning, race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:ef86283e95ded62eb7fea79a",
+      "entry_index": 77,
+      "source_fingerprint": "38ea7e958a349dc065737c8195f6d22fd53c7e52667de050de91124d91559c10",
+      "original_target_sha256": "f4d39aa5eee10fcab9ec2d8feb8ce94c052897a3410ca57605bfbd9698464f4e",
+      "candidate_target_sha256": "b98ad6c42d11d1292592be1bf76318c02231813d1c45ff85787b82eac5ac4243",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Restore separation and naturally ask conveyed theme."
+    },
+    {
+      "uid": "zhcn:6afeaab52aa79ba44324b8b3",
+      "entry_index": 78,
+      "source_fingerprint": "59e343fa1051793f7c4951ff7d76a0430988f6e3d537400daa5b35ca08ef9dec",
+      "original_target_sha256": "df5f4644ee2285f5f65a33ed4db440dac06070098c9061c149cc1f4daa795dd2",
+      "candidate_target_sha256": "df5f4644ee2285f5f65a33ed4db440dac06070098c9061c149cc1f4daa795dd2",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for meaning, race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:d1fc8f8c854d646565827ddf",
+      "entry_index": 79,
+      "source_fingerprint": "46505a84f368554a970f17e729544a31d2cced05d293fca0f8f37bf8e64b37ee",
+      "original_target_sha256": "a4d590d95ce16e1ad5b613f43447fec818852022e8911a0142440592f100ddd9",
+      "candidate_target_sha256": "5ac7c9d59178422457380622d97a24c17f3343ce61bd13fe954a37cb08c07539",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Preserve fullwidth separation."
+    }
+  ],
+  "deterministic_qa": {
+    "actual_policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+    "native_original_structure": "pass",
+    "native_candidate_guard": "pass",
+    "source_identity": "exact",
+    "target_index_overlap": 0,
+    "reviewed_rows": 20
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved QA-passing reviewed external translation merges on 2026-12-28 09:25 UTC; task batch-00574-s03, independent review and exact native revalidation on db5533aee487; no release.",
+  "original_claim_absent": true,
+  "original_aggregate_absent": true
+}

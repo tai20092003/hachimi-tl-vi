@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00890-s02",
+  "snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0008/batch-00890-s02.json",
+    "git_blob": "0021db5e882206b837ea19891bde7929939d7d09"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0008/batch-00890-s02.json",
+    "git_blob": "4f3defcf51fe1ca24fbde029dc69a103ec5a84c2"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00890.json",
+    "git_blob": "98aa1a5e807d596d89bb46e4b98fd846dfdaff69"
+  },
+  "policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "glossary_tree": "a581c350d1cd3b7e57b1b4fbbcb9b4504e4066b6",
+  "guard_source_tree": "cf68338e0c3f7ac53aad914618be86eb63cba28c",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "3a637aa6deafea7fa7bb4fc487c62b5e76e7a65bd40e5fad3c1d43d08d3b8931",
+  "reviewer_id": "sol-translate1-independent-short-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:bd4f1f9b38ffb5f542536c2f",
+      "entry_index": 40,
+      "source_fingerprint": "866c3ed1dd6cf2fc9a880c9eb8aac0927f66615b2bb108cfd920cab4210d772d",
+      "original_target_sha256": "a5ea473146c61aa26827e8dd40ad60c5e6490a4ab27691db894db72d3b80fe19",
+      "candidate_target_sha256": "a5ea473146c61aa26827e8dd40ad60c5e6490a4ab27691db894db72d3b80fe19",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:1bb47cebc737ca4d7003a364",
+      "entry_index": 41,
+      "source_fingerprint": "13a20e0253cf1498a545220d154ab3f66f7867055cdea8a71acc21310666137e",
+      "original_target_sha256": "37f88e75d39ec1a2d943d97b5d729d5ad1c6185c7a099d4a33cc1765f041cab6",
+      "candidate_target_sha256": "d6548112ee8658174acbdc75bf354d5db22009b7d4568c7aa61ed0396279abcc",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "No source-imposed Trainer gender."
+    },
+    {
+      "uid": "zhcn:8eb533add25379089f581c5b",
+      "entry_index": 42,
+      "source_fingerprint": "b1d690b26ef6b154f16eff8784dcab025056baec8aaec6482af2415ccf04e17a",
+      "original_target_sha256": "12f77dc9d29af064bb6bd453b13530235f4ad953e56c07f93bed00b30fd10067",
+      "candidate_target_sha256": "12f77dc9d29af064bb6bd453b13530235f4ad953e56c07f93bed00b30fd10067",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:24d7fe50a6c425cabf91efa9",
+      "entry_index": 43,
+      "source_fingerprint": "6311e2b4a4fa26954f9799c67bfb79771a7197079bc9a7f4e4832a49e6c215b0",
+      "original_target_sha256": "69fe5ae20f8d9e6924f7e0e089a8c11a678390f5140fae73b8ada382693c4ec4",
+      "candidate_target_sha256": "69fe5ae20f8d9e6924f7e0e089a8c11a678390f5140fae73b8ada382693c4ec4",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:1728328916b9f87f947d9d92",
+      "entry_index": 44,
+      "source_fingerprint": "97ad9f5c51801d1ee0afc593591bfaec7f540a5ea2fc1028645c2a763cdf6f3c",
+      "original_target_sha256": "137f4c13afc45c429b2abb5c005dfe49d0e2d9ce9415ef189fa8cc59e4574599",
+      "candidate_target_sha256": "137f4c13afc45c429b2abb5c005dfe49d0e2d9ce9415ef189fa8cc59e4574599",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:d645e2cf5ae561965dd094ef",
+      "entry_index": 45,
+      "source_fingerprint": "87a4d039addf7cd86f7f0629a7cef28243012ce28fe257f27daf1f9945d727b7",
+      "original_target_sha256": "5b8db5176a2dfba80eb054c71dfa357d28a52c20e63aeb693223ac55570dd106",
+      "candidate_target_sha256": "5b8db5176a2dfba80eb054c71dfa357d28a52c20e63aeb693223ac55570dd106",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:cbf23c29623e03a9bd2c8cbf",
+      "entry_index": 46,
+      "source_fingerprint": "2f395423ec39f9862cea189b11e5916cc5277e9382ea60b61ec5facc8ed31194",
+      "original_target_sha256": "67f322e8510a5290d153f59f2419cad6a4f19da4cbe003aab4e3273f16df7fee",
+      "candidate_target_sha256": "67f322e8510a5290d153f59f2419cad6a4f19da4cbe003aab4e3273f16df7fee",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:69392ecc7385661db9525eb0",
+      "entry_index": 47,
+      "source_fingerprint": "a507968189706685829b015437ece7edef3e7f52342100efda229acb1c1fb3c7",
+      "original_target_sha256": "07ea12e7bab458604ee6b046a2540f70bac4cc6f4eb14c143db896469d96fcc7",
+      "candidate_target_sha256": "07ea12e7bab458604ee6b046a2540f70bac4cc6f4eb14c143db896469d96fcc7",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:93384f420b4bc3ce84c38e64",
+      "entry_index": 48,
+      "source_fingerprint": "e081f6be2dca6f71ef0c36f967c81217d021d81826b434055927d5200d64983e",
+      "original_target_sha256": "34b0094f91a2ef733c4adfaefdbdef2310762050864ee086e93a71618e4818d4",
+      "candidate_target_sha256": "34b0094f91a2ef733c4adfaefdbdef2310762050864ee086e93a71618e4818d4",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:dddb524a78fc9d713df8f752",
+      "entry_index": 49,
+      "source_fingerprint": "a8b468f6d23403c7e5c5c33437b788a30662f7ba353381deafce083689f4e69b",
+      "original_target_sha256": "452d28b3a1472427c0ef993071644cd84a9b2944891df961cb1c3f3c4e74e7c3",
+      "candidate_target_sha256": "452d28b3a1472427c0ef993071644cd84a9b2944891df961cb1c3f3c4e74e7c3",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:23d02bf72401f37095f1c771",
+      "entry_index": 50,
+      "source_fingerprint": "23fe95ef03447a9b7108849314afe2455f1aaa3f74c4fe1d2b530d1e2036ea98",
+      "original_target_sha256": "add761eca1c6fd58addd25a57675e64c2b9d024ba24dc0d5983f91dd995b6ba4",
+      "candidate_target_sha256": "add761eca1c6fd58addd25a57675e64c2b9d024ba24dc0d5983f91dd995b6ba4",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:a2958c5d558c34509b18d33c",
+      "entry_index": 51,
+      "source_fingerprint": "f011ba290b8a89133228215e359e45c73608410b4c4416b58a4d67e5de010577",
+      "original_target_sha256": "85764b407749ffd7f07ca3137e2440d1b406bb7c1fe2b9f0e0bf13ec9ce0f8a2",
+      "candidate_target_sha256": "e8f43eb97d1199d70079659e5eece712cded0fdfda72dd275e96efbed9d5cfdf",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "No source-imposed Trainer gender."
+    },
+    {
+      "uid": "zhcn:cddbe8b58ff73d189cb937c7",
+      "entry_index": 52,
+      "source_fingerprint": "8ce2489e0e17aee2f65c42dbed5808375be9a72dd2b0653668f982386097d26c",
+      "original_target_sha256": "56c9de8fa6b63e83f03eee366de91d04d73245ef79dc42a5fd187f649823afcb",
+      "candidate_target_sha256": "ff610abe10f9987f54c70b75e9463bba0e98ee641cbe2f2c44f44e23c74a44da",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Training plan, not food menu."
+    },
+    {
+      "uid": "zhcn:a9ca7cd5776cb3f6df87d394",
+      "entry_index": 53,
+      "source_fingerprint": "a5132231752f962e0b93e106f55f7bc8f2bc86991bda6d66e22269f440d49369",
+      "original_target_sha256": "7d8985326c644069f271f66701736ec758a43e90581cc08607b0c32bea00690a",
+      "candidate_target_sha256": "92a9771c1080e46ba65c69ec986150d9b694b186d3fdb756ebebf4cb77475375",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "No Trainer gender."
+    },
+    {
+      "uid": "zhcn:6967697b1c8e7f4bf3a2b044",
+      "entry_index": 54,
+      "source_fingerprint": "4b54fd8b3f75b9608b0a98f6b812a8f2575d2124a10a4612a2e5c2ad4846571e",
+      "original_target_sha256": "66566ca763c9f14330929fda7de91dc4d946718227672dfbdfed60fc7661ac7e",
+      "candidate_target_sha256": "3bff3209c2b480c7e67c2bf54bcd8354db9093f8d82f288edd258913ee66f548",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Restore speaker assertion."
+    },
+    {
+      "uid": "zhcn:0fd706b0076eeb05256bbee8",
+      "entry_index": 55,
+      "source_fingerprint": "d8a948ed7c0cf1575a1ac5dce90d10993d13c9357f1de093d66f8ecda9f796a4",
+      "original_target_sha256": "259ed9a06749ee5db4cb9e67c8f3f85c2cb9c0d82ab5d0611243ed6b4f15fbbd",
+      "candidate_target_sha256": "259ed9a06749ee5db4cb9e67c8f3f85c2cb9c0d82ab5d0611243ed6b4f15fbbd",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:8edfa049e36e4017ef4630b3",
+      "entry_index": 56,
+      "source_fingerprint": "de0d3a4bf7f86c7a68a2e35a89acf32bb69d7224ccdbceac7d0e96003891a341",
+      "original_target_sha256": "401ca35f253da739659be49383f5f7ab8632f27568318247bd3bd5d428796042",
+      "candidate_target_sha256": "401ca35f253da739659be49383f5f7ab8632f27568318247bd3bd5d428796042",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:5ea5621e7be4510888935f44",
+      "entry_index": 57,
+      "source_fingerprint": "3b040b05a4fd9d8a37d220c3c6b130cb30534afd99ad4f1a62ea10922680c408",
+      "original_target_sha256": "39853f5da83e536ea27bb133d34ea4621a01c4bd0b948e1d0a189dc0ce8a4113",
+      "candidate_target_sha256": "39853f5da83e536ea27bb133d34ea4621a01c4bd0b948e1d0a189dc0ce8a4113",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:7720d8f3268339d167ffb734",
+      "entry_index": 58,
+      "source_fingerprint": "b16c2af0ace91190f5cfa2dd9a8dcd20c59f4c82ce64642a29c01ea3ea8a30cc",
+      "original_target_sha256": "0f2783b60d5aa7d1fbb99268eb9669bd7f71a9ad68006a9456495ffd1f446fab",
+      "candidate_target_sha256": "0f2783b60d5aa7d1fbb99268eb9669bd7f71a9ad68006a9456495ffd1f446fab",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    },
+    {
+      "uid": "zhcn:1bf81327cfc36cdc93dc20df",
+      "entry_index": 59,
+      "source_fingerprint": "3cf770a0728318acf34ae2ba9e5062ea70c02672c19b290ca55a6a4f1c363707",
+      "original_target_sha256": "4ff1ca98dd93ffa36a511f25b7f2cec628f8176acee182f0f87eb0b3791ddf9c",
+      "candidate_target_sha256": "4ff1ca98dd93ffa36a511f25b7f2cec628f8176acee182f0f87eb0b3791ddf9c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "All exact pinned source/current rows independently reviewed for race terminology, voice, proper identity, formatting and placeholders; original wording faithful."
+    }
+  ],
+  "deterministic_qa": {
+    "actual_policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+    "native_original_structure": "pass",
+    "native_candidate_guard": "pass",
+    "source_identity": "exact",
+    "target_index_overlap": 0,
+    "reviewed_rows": 20
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved QA-passing reviewed external translation merges on 2026-12-28 09:25 UTC; task batch-00890-s02, independent review and exact native revalidation on db5533aee487; no release.",
+  "original_claim_absent": true,
+  "original_aggregate_absent": true
+}

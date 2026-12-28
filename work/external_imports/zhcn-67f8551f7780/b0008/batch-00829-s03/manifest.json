@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00829-s03",
+  "snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0008/batch-00829-s03.json",
+    "git_blob": "4e465888285ba52fab69c9d2623ad09260402360"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0008/batch-00829-s03.json",
+    "git_blob": "c98856c117a3e1a8fa9ba9438c0fae49e205c1ab"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00829.json",
+    "git_blob": "3c56bdab1ed41fd8ac5ad9af720ca5f7ab755f1c"
+  },
+  "policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "glossary_tree": "a581c350d1cd3b7e57b1b4fbbcb9b4504e4066b6",
+  "guard_source_tree": "cf68338e0c3f7ac53aad914618be86eb63cba28c",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "2c11fc44fbe6a207d812b861ebf63053a0589aa188ca910e091dd4d5feac74c6",
+  "reviewer_id": "sol-translate-cheap-independent-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:d1f2792f10d0f495636f053a",
+      "entry_index": 60,
+      "source_fingerprint": "87fec42c91550b00e3a3397e8773a7ea37d1ada8c33ec8fc4f51034a49063ba0",
+      "original_target_sha256": "b770360efefe26de5d5653fbfbe306689c071e66776864c661d97933629603c1",
+      "candidate_target_sha256": "c16c5ad67da16dd537c2b1fa100d9b2e48801ad7060d05f03df95ab46ffe2252",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent exact current source semantic review: natural Vietnamese, retain game terminology and official identity, preserve number and format."
+    },
+    {
+      "uid": "zhcn:439ca4d24cbbe58f005f83ae",
+      "entry_index": 61,
+      "source_fingerprint": "ed53018940a03c48297b469acbf3c6d265b9697763e2d0068b6472572ee1e97b",
+      "original_target_sha256": "39f528f590877f9842a5a7ab7f1b2d57377a72f3790c09c15e6369ba12573154",
+      "candidate_target_sha256": "39f528f590877f9842a5a7ab7f1b2d57377a72f3790c09c15e6369ba12573154",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:8c1473e29178f1872e188886",
+      "entry_index": 62,
+      "source_fingerprint": "dfccc5d414028e5da059270c144784565d5203aca03fec066b5b90483738dad9",
+      "original_target_sha256": "fcf65c50bb7a63578244a4fcb5281418a333fc5681ab2a4dfd7e7927d4846113",
+      "candidate_target_sha256": "fcf65c50bb7a63578244a4fcb5281418a333fc5681ab2a4dfd7e7927d4846113",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:fd051a03d818ab0507d43dc9",
+      "entry_index": 63,
+      "source_fingerprint": "4f922505be4957c86eac07d19ba23946bd66bc9e323b76d512a150c85449d3bd",
+      "original_target_sha256": "0d4029a53476f8aa952a4797eee0599bee6bd5e664b37361fd561f7cbba4bda5",
+      "candidate_target_sha256": "0d4029a53476f8aa952a4797eee0599bee6bd5e664b37361fd561f7cbba4bda5",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:85e27957fccdd6b86cd097c5",
+      "entry_index": 64,
+      "source_fingerprint": "9724b6fdf4c78a3f1c8805901b5cde5a2c81594d7f3afda2db452239dedb2b39",
+      "original_target_sha256": "5fd7394521b747f42083f47937d740595f3014b3271478096b2468d00a0324ef",
+      "candidate_target_sha256": "5fd7394521b747f42083f47937d740595f3014b3271478096b2468d00a0324ef",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:70d27986eeeac32e71539637",
+      "entry_index": 65,
+      "source_fingerprint": "0c1bfc5eaac99f24eea2c722ffd51e442a5deac4703b607f24631e4e6273673f",
+      "original_target_sha256": "902d459e13a3a664535a1e9c5ff233f2ce5aef8969defcdcb10f8b6910ca9a2c",
+      "candidate_target_sha256": "902d459e13a3a664535a1e9c5ff233f2ce5aef8969defcdcb10f8b6910ca9a2c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:61b8561755c7b3543a81d76d",
+      "entry_index": 66,
+      "source_fingerprint": "9ecf8b32ab81f7eebba02d64a06d3843b86c70b2fce9f27031db6f0aacc2919e",
+      "original_target_sha256": "f1a3c9ae50de5a873a539bfe9ace3568a8cc3b30d7f5ec29171789b3f917cdc0",
+      "candidate_target_sha256": "f1a3c9ae50de5a873a539bfe9ace3568a8cc3b30d7f5ec29171789b3f917cdc0",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:1baf00e990c1999dfac1fb76",
+      "entry_index": 67,
+      "source_fingerprint": "9fb6bdc916c968b00c8805b925fe241f15ca48886d9306c008e9c58f57bd8fe0",
+      "original_target_sha256": "c59e10ef915afe8222bb7eff695514b05ef7351c0f0027718afda932aa279150",
+      "candidate_target_sha256": "32007f0446ba7557f7b641e90b4bf214d008bf1836cbe2fee11cc0848da6e4a3",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent exact current source semantic review: natural Vietnamese, retain game terminology and official identity, preserve number and format."
+    },
+    {
+      "uid": "zhcn:a92ff80a3800a3c0e64e1422",
+      "entry_index": 68,
+      "source_fingerprint": "9ce5a314f75397e37d10f3b59e02470318bb3e5b82897db2ac1bd8018e10f458",
+      "original_target_sha256": "21675deedfcaf7839649e7848b126b4b9365b65bf5692e5c2ec428307499b93e",
+      "candidate_target_sha256": "21675deedfcaf7839649e7848b126b4b9365b65bf5692e5c2ec428307499b93e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:7794b9b9cc07c37537d8ea3d",
+      "entry_index": 69,
+      "source_fingerprint": "8e65e164154ce70862df36e381d561897f842061501383d02cab1445bf7ec5ff",
+      "original_target_sha256": "2358ed459f27c92de63433772bd7a7fb54e9e17e9de897d5d2056e889a2e75f4",
+      "candidate_target_sha256": "2358ed459f27c92de63433772bd7a7fb54e9e17e9de897d5d2056e889a2e75f4",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:1696e8ce08fc7bebfa30d006",
+      "entry_index": 70,
+      "source_fingerprint": "13e8dd4e11d73d41cd0307411741bebd11e554c14d4d5cde45da08d108451699",
+      "original_target_sha256": "5f89b823472a1dace0b5d5fd0c0a5c7440650008907125cd7314ec71a15aae86",
+      "candidate_target_sha256": "5f89b823472a1dace0b5d5fd0c0a5c7440650008907125cd7314ec71a15aae86",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:363015d231ad7edb9211f9d1",
+      "entry_index": 71,
+      "source_fingerprint": "8082fb384eb3a5ccb631a80265b0341b7a8b2f4d14d27b1b446031ccb8e74ed4",
+      "original_target_sha256": "05c707301f95ebbe206205a82834d0c553b3b1310c328fb89bae537bd0a83e49",
+      "candidate_target_sha256": "05c707301f95ebbe206205a82834d0c553b3b1310c328fb89bae537bd0a83e49",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:4c24d52da0c7eb12cddc1bab",
+      "entry_index": 72,
+      "source_fingerprint": "40775f659ca2b9850674583d3f93ac734a8704f64b7f9a3c73ad734deea7508e",
+      "original_target_sha256": "9fc039b16b919fdfd9964b2feef5cc687ead7b2cce06392dd1f6d9743a223cea",
+      "candidate_target_sha256": "9fc039b16b919fdfd9964b2feef5cc687ead7b2cce06392dd1f6d9743a223cea",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:58576ff539e9c3cefa3f55d5",
+      "entry_index": 73,
+      "source_fingerprint": "658160ed18d37b6a013ce1dae33529a4a51dfef471959ada7c743db9bc9a4a09",
+      "original_target_sha256": "7b49609a7c976c3d22d3931a808f1669bb902ed89c2908f73a86a85aa546924b",
+      "candidate_target_sha256": "7b49609a7c976c3d22d3931a808f1669bb902ed89c2908f73a86a85aa546924b",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:93dae1f710f6bae4193d1ca4",
+      "entry_index": 74,
+      "source_fingerprint": "61eab7e8efc63a636b5f7bf982b50cfe85ccfae7c3da2e141defcd3d5e994913",
+      "original_target_sha256": "f593cff8375d81f241c2e8b9541f3a07660220d4f66581a7dcffc37d11af3d8f",
+      "candidate_target_sha256": "f593cff8375d81f241c2e8b9541f3a07660220d4f66581a7dcffc37d11af3d8f",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:785c4456c5f64e63039ebc24",
+      "entry_index": 75,
+      "source_fingerprint": "87fec42c91550b00e3a3397e8773a7ea37d1ada8c33ec8fc4f51034a49063ba0",
+      "original_target_sha256": "b770360efefe26de5d5653fbfbe306689c071e66776864c661d97933629603c1",
+      "candidate_target_sha256": "c16c5ad67da16dd537c2b1fa100d9b2e48801ad7060d05f03df95ab46ffe2252",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Independent exact current source semantic review: natural Vietnamese, retain game terminology and official identity, preserve number and format."
+    },
+    {
+      "uid": "zhcn:4cd4b01815474276d01f3e6d",
+      "entry_index": 76,
+      "source_fingerprint": "ed53018940a03c48297b469acbf3c6d265b9697763e2d0068b6472572ee1e97b",
+      "original_target_sha256": "39f528f590877f9842a5a7ab7f1b2d57377a72f3790c09c15e6369ba12573154",
+      "candidate_target_sha256": "39f528f590877f9842a5a7ab7f1b2d57377a72f3790c09c15e6369ba12573154",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:f1de8b6ce23b252dbc20d5a5",
+      "entry_index": 77,
+      "source_fingerprint": "308411f35df8a43d8d54ed107d3c90843a6822de3b9e2bbbf8c8cddf3c3c4bfa",
+      "original_target_sha256": "b1e85fac1cb5991ed5f987b163142abb3ff43995328250cc900a42ed2cae676c",
+      "candidate_target_sha256": "b1e85fac1cb5991ed5f987b163142abb3ff43995328250cc900a42ed2cae676c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:8d603bcf6c3f67a529111a06",
+      "entry_index": 78,
+      "source_fingerprint": "4f922505be4957c86eac07d19ba23946bd66bc9e323b76d512a150c85449d3bd",
+      "original_target_sha256": "0d4029a53476f8aa952a4797eee0599bee6bd5e664b37361fd561f7cbba4bda5",
+      "candidate_target_sha256": "0d4029a53476f8aa952a4797eee0599bee6bd5e664b37361fd561f7cbba4bda5",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    },
+    {
+      "uid": "zhcn:d9b0abcf0cc22900dd58cc53",
+      "entry_index": 79,
+      "source_fingerprint": "9724b6fdf4c78a3f1c8805901b5cde5a2c81594d7f3afda2db452239dedb2b39",
+      "original_target_sha256": "5fd7394521b747f42083f47937d740595f3014b3271478096b2468d00a0324ef",
+      "candidate_target_sha256": "5fd7394521b747f42083f47937d740595f3014b3271478096b2468d00a0324ef",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Verified exact source meaning, names and number layout, no material modification."
+    }
+  ],
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved QA-passing reviewed external translation merges on 2026-12-28 09:25 UTC; task batch-00829-s03, independent review and exact native revalidation on db5533aee487; no release.",
+  "original_claim_absent": true,
+  "original_aggregate_absent": true,
+  "deterministic_qa": {
+    "actual_policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+    "native_original_structure": "pass",
+    "native_candidate_guard": "pass",
+    "source_identity": "exact",
+    "target_index_overlap": 0,
+    "reviewed_rows": 20
+  }
+}

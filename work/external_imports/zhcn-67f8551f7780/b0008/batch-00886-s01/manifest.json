@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00886-s01",
+  "snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0008/batch-00886-s01.json",
+    "git_blob": "02f44ded41a96ae3ea93105881d2988c0bf4327e"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0008/batch-00886-s01.json",
+    "git_blob": "53dcd54510c8ae05696817bf039e03bc2ad97f85"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00886.json",
+    "git_blob": "80ef7cc13fd6fed6e519093e38470bf5692cdffb"
+  },
+  "policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "glossary_tree": "a581c350d1cd3b7e57b1b4fbbcb9b4504e4066b6",
+  "guard_source_tree": "cf68338e0c3f7ac53aad914618be86eb63cba28c",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "57dfdeb63f3866beb052f17252ed44358aa1cbe2d26b9c7e3004414e1946db60",
+  "reviewer_id": "sol-review2-independent-short-foreign-qa-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:952d33a063bdd833705a1aca",
+      "entry_index": 20,
+      "source_fingerprint": "ecc4b02099236436f2e09d79bc92f459a4fb3613463282aa483446b4f08dfcfd",
+      "original_target_sha256": "3738418643d0510db1b2c9200abd3dda8fc394f191b7e19789883bde397faa01",
+      "candidate_target_sha256": "f9b0fef1733882a7ad971107e11a74c3c90e86b8cd1b8a01e4ea440bb1caf793",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đọc từng câu, chỉnh tiếng Việt tự nhiên, giữ nghĩa/giọng/token."
+    },
+    {
+      "uid": "zhcn:5256565602ace2e4e1244ad6",
+      "entry_index": 21,
+      "source_fingerprint": "707b24bd5a5ed32621c125c478e64b818dc0834bc4f24a6f37af1b0d85cae7ff",
+      "original_target_sha256": "d800d35c4066513ac22fc0712b70529308860cd364f3ab45b802428cce65ddde",
+      "candidate_target_sha256": "553f78c89f39da73df5fd1deb219d1a8f99ad932ad7c65c668c2219de92ddb22",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đọc từng câu, chỉnh tiếng Việt tự nhiên, giữ nghĩa/giọng/token."
+    },
+    {
+      "uid": "zhcn:c9be6731b8e225445a1358dd",
+      "entry_index": 22,
+      "source_fingerprint": "3ded55b5b764d862d6252fe35a6466a356618a420375fd59d459d2063069d34f",
+      "original_target_sha256": "3bbaee883b9d7f98f1fb0a34305389e2faa28977e5198ff0f77a066cd8de90e7",
+      "candidate_target_sha256": "c56994fac336c6b5193f322affb2a1e21a6dfff5b5f6de5f685bf3ef8738ff50",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đọc từng câu, chỉnh tiếng Việt tự nhiên, giữ nghĩa/giọng/token."
+    },
+    {
+      "uid": "zhcn:40fbb19cd945a555cd0ede3c",
+      "entry_index": 23,
+      "source_fingerprint": "30328021af32d7a3975865d332b6b3aa3fbed7289309a3db8fd774335ad2c090",
+      "original_target_sha256": "00f4cf11ba1ff67a41f63988a4a300000b9b8715a17b99dea38decc74169bc57",
+      "candidate_target_sha256": "2d6d712b20db17d080c33411c655616226f62e69d2eab895fa8a2427c43cd202",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đọc từng câu, chỉnh tiếng Việt tự nhiên, giữ nghĩa/giọng/token."
+    },
+    {
+      "uid": "zhcn:7be8667e3feff2389c25d86a",
+      "entry_index": 24,
+      "source_fingerprint": "0e00fc504038ba2d905f3f9d7d783ef8c45e7b597519b731a04e995a517f1074",
+      "original_target_sha256": "61adeaf7ac41749ecce692b80fd7852b88f2be79b9ed86e8367ee1741aa7d8c3",
+      "candidate_target_sha256": "61adeaf7ac41749ecce692b80fd7852b88f2be79b9ed86e8367ee1741aa7d8c3",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:c869c5f514ed1f8ec814bf30",
+      "entry_index": 25,
+      "source_fingerprint": "3cdf7d0f90a5e3a0168548c510993326a62b237bf1fd44bd65c76031fa1f89d3",
+      "original_target_sha256": "327bc4f61ad1b9426d67ceca6babf11af21a4606d350220cfc5e3af4c17e5e02",
+      "candidate_target_sha256": "327bc4f61ad1b9426d67ceca6babf11af21a4606d350220cfc5e3af4c17e5e02",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:9d5df759d657f5b5b85f39b5",
+      "entry_index": 26,
+      "source_fingerprint": "32ee77a7fa6c7614e59fef6b8b3736bc6c2bfea42a686c4f85b26f9fdaf5b471",
+      "original_target_sha256": "d536e745b2a3d23be968a1925aa4436f6574d6257c63ab9b1d363fc54e18d25c",
+      "candidate_target_sha256": "fa7cbbf7de9003a322e91155178be0504b5bbc6dc43cf43bb92919a5229b27b8",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đọc từng câu, chỉnh tiếng Việt tự nhiên, giữ nghĩa/giọng/token."
+    },
+    {
+      "uid": "zhcn:b9b88f683005be5273ce9623",
+      "entry_index": 27,
+      "source_fingerprint": "aaa7da99036abd9248950e083e560a477f4db4d47c2eb88c9edfed942e67d067",
+      "original_target_sha256": "a679d6a0236c33a61bd5eafb4641e784e373209b625c730bb6302f108944c6d9",
+      "candidate_target_sha256": "a679d6a0236c33a61bd5eafb4641e784e373209b625c730bb6302f108944c6d9",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:21a938e7808292ce16dd6cc1",
+      "entry_index": 28,
+      "source_fingerprint": "f6fa627ce6446f87aae5efd093bb49a53b12d4f8c5bb6f91fbf902eadf673f19",
+      "original_target_sha256": "c38278f2da78acfbeb3048c7ba54b7efdf30042e24cfeaa709a8e82039569662",
+      "candidate_target_sha256": "c38278f2da78acfbeb3048c7ba54b7efdf30042e24cfeaa709a8e82039569662",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:58abd8d1627d3a3355c3452f",
+      "entry_index": 29,
+      "source_fingerprint": "994a9a2300b051fb4ad0e02944ccc13057270f199c34b58f00900efa66df7696",
+      "original_target_sha256": "2384125f91554ff9b47a7953ae127e136695c92bfbc2d32c638959641d2558b1",
+      "candidate_target_sha256": "2384125f91554ff9b47a7953ae127e136695c92bfbc2d32c638959641d2558b1",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:bfb8b0b590a7a4948c6475b6",
+      "entry_index": 30,
+      "source_fingerprint": "3f5e7644b350236f97615974560204ad1b7877a6c5854998ab39106321b84de5",
+      "original_target_sha256": "57ec1733d251ba3cdd00d79147da17fc50cb0191cd93ab2eba7bbba0fd85fd1e",
+      "candidate_target_sha256": "57ec1733d251ba3cdd00d79147da17fc50cb0191cd93ab2eba7bbba0fd85fd1e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:345bcfeb1ebc789a9b8e061a",
+      "entry_index": 31,
+      "source_fingerprint": "0f6effe6ed32a1c290494d0912c47f0d1ed86925d23ff78e1c0c7dff09834cde",
+      "original_target_sha256": "d3f1e944b93e4dd09dcf2e6f7a4ba316d1d5167b9aa29b49f950d19f08ca19c7",
+      "candidate_target_sha256": "d3f1e944b93e4dd09dcf2e6f7a4ba316d1d5167b9aa29b49f950d19f08ca19c7",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:d2a0876e8c5dbe07a8bcf6d1",
+      "entry_index": 32,
+      "source_fingerprint": "d2be7a4dcc72fa82de4bd8380762c440cab7fcc6959cea2ee6f9fcd8a9c899c6",
+      "original_target_sha256": "464b5b19753ab438876e9415c7a78138eee9f9d93df634615b4b6115ec2c82ad",
+      "candidate_target_sha256": "569dd050f6625a56fbd98e55672c2ebe67b65bf98341debf33a69146fbaa15dd",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đọc từng câu, chỉnh tiếng Việt tự nhiên, giữ nghĩa/giọng/token."
+    },
+    {
+      "uid": "zhcn:bd6e37b6145576f7dc52fdf2",
+      "entry_index": 33,
+      "source_fingerprint": "70a5d368f54f1cd7f53baf22025304661c4cd798b5543b7291803f8b5b5657e6",
+      "original_target_sha256": "e3f0c52359ee703d4cedbc93184f664975e7ee942ae39619a837429290ae7107",
+      "candidate_target_sha256": "e3f0c52359ee703d4cedbc93184f664975e7ee942ae39619a837429290ae7107",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:45ad881abc788bc752961d32",
+      "entry_index": 34,
+      "source_fingerprint": "96b1c6850705e29a05c25e4cd1e167cf8e49e0cb0c01c2b9723c822d57673504",
+      "original_target_sha256": "030bfbcb5a79a221641ddea41ed96bcedef47e0c3f7e3126c96473c5d3ea2ffc",
+      "candidate_target_sha256": "030bfbcb5a79a221641ddea41ed96bcedef47e0c3f7e3126c96473c5d3ea2ffc",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:21bfdd2934f2ba36abcdb461",
+      "entry_index": 35,
+      "source_fingerprint": "4682597f0f94dc6e26883c532e666c290f53df4c28ee3ce1e02b422d36299b27",
+      "original_target_sha256": "541fb3205def00cd31f35d0974580227f35e5fa6bcb18d926ff015afe36d175c",
+      "candidate_target_sha256": "541fb3205def00cd31f35d0974580227f35e5fa6bcb18d926ff015afe36d175c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:97988cb1e052a21210c8adfc",
+      "entry_index": 36,
+      "source_fingerprint": "4810b2d844fc04488734c7cd957fd69a85c078f17e74e99746bd3096783884f0",
+      "original_target_sha256": "d3d3043b08543b12f6e4d522cada040a855f0cd7027083ff6140789746252f0c",
+      "candidate_target_sha256": "b087e29ae3a03df47232977c4172a6a8bd4d92bc24dafef2a1381fe407c526b6",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đọc từng câu, chỉnh tiếng Việt tự nhiên, giữ nghĩa/giọng/token."
+    },
+    {
+      "uid": "zhcn:a82d072777d60571f7193f0c",
+      "entry_index": 37,
+      "source_fingerprint": "23021c3ce04ef8297bca2008e8b3e4d4a5ded23c7c664cbaff9a82114d46ca92",
+      "original_target_sha256": "045504d91b38ec4a44b66ec3f877ab3777fa474c777f81fa6299b98fa387add8",
+      "candidate_target_sha256": "045504d91b38ec4a44b66ec3f877ab3777fa474c777f81fa6299b98fa387add8",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:2fd05ba4864131927cd4c773",
+      "entry_index": 38,
+      "source_fingerprint": "676b10dbdc7a17f36a490bd8bbb18856926aabbf1996b6da5cac2e2da3bf136e",
+      "original_target_sha256": "6a69b3f8b4d49abc3700be672ce88aedbf92c6b849f50420486009a40e1bad41",
+      "candidate_target_sha256": "6a69b3f8b4d49abc3700be672ce88aedbf92c6b849f50420486009a40e1bad41",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Tiêu đề ngắn/UI đúng nghĩa nguồn, thuật ngữ và tên riêng phù hợp; đã đọc từng dòng."
+    },
+    {
+      "uid": "zhcn:c243afa838482687f6b37acd",
+      "entry_index": 39,
+      "source_fingerprint": "59068c6c9c6ec30fddd4836cbfcc32656a86848975e3d69f310c0bba3b433527",
+      "original_target_sha256": "8f1a0c6d579bccfce0f94eb08c97f517e80a66ad5e704398eb3490470e819d8a",
+      "candidate_target_sha256": "814e8df325b360c48a9e51ff81a30fe0e4b2b93540f158428c098ef88b4aeb64",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đọc từng câu, chỉnh tiếng Việt tự nhiên, giữ nghĩa/giọng/token."
+    }
+  ],
+  "deterministic_qa": {
+    "actual_policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+    "native_original_structure": "pass",
+    "native_candidate_guard": "pass",
+    "source_identity": "exact",
+    "target_index_overlap": 0,
+    "reviewed_rows": 20
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved QA-passing reviewed external translation merges on 2026-12-28 09:25 UTC; task batch-00886-s01, independent review and exact native revalidation on db5533aee487; no release.",
+  "original_claim_absent": true,
+  "original_aggregate_absent": true
+}

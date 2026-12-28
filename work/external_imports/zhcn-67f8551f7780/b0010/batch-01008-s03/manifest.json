@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01008-s03",
+  "snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0010/batch-01008-s03.json",
+    "git_blob": "c5d319944decd9d63c1b9a8f396726b1b9469795"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0010/batch-01008-s03.json",
+    "git_blob": "aa727abd08f6758dfe039e9d2c52f9168af0cb66"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01008.json",
+    "git_blob": "378256d6e73150b24a5567e67b8958935a9592c9"
+  },
+  "policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+  "glossary_tree": "a581c350d1cd3b7e57b1b4fbbcb9b4504e4066b6",
+  "guard_source_tree": "cf68338e0c3f7ac53aad914618be86eb63cba28c",
+  "candidate_result_sha256": "de1b8607fd21854f042409573934f28543af57eaa6a0914a9948baed2a1c538c",
+  "reviewer_id": "sol-review1-independent-short-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:90b93d49c7a69d61c9b440f4",
+      "entry_index": 60,
+      "source_fingerprint": "24dbaad90a2ef31f5de81b5b9487c3bb018eb05da377cbd072bc8a0f927e1c84",
+      "original_target_sha256": "70721cd1bf5e5023b5dea0873c135af5137ec7e495068dc5088b9ad22cf8a778",
+      "candidate_target_sha256": "9e0c82937ad90d2fd0d5387ce96bedc1570fa81c3c15078d282ca53bde5ebe1b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Improve natural UI and dialogue, preserving required terminology and exact numeric meaning."
+    },
+    {
+      "uid": "zhcn:c077dc2f9727ecbbfd9a83ec",
+      "entry_index": 61,
+      "source_fingerprint": "4e189e331a51902749498a3e0c9109e113434b24fc711dbf2d79d114e650c277",
+      "original_target_sha256": "b83d8c454e5e21d391fdae4343aa6d5839319abbc12eda165e8fed25c363febe",
+      "candidate_target_sha256": "d16deeee31f2ffc11ffc3aa66f55c1e3901cff9ae173bd4314a184fd91c78cab",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Improve natural UI and dialogue, preserving required terminology and exact numeric meaning."
+    },
+    {
+      "uid": "zhcn:a2e3d42a3bdf6aa7ad61d1ae",
+      "entry_index": 62,
+      "source_fingerprint": "e38f94d6bc12e730e046a4d8c7e5932014f632b4d634867a8aad587736a49e5b",
+      "original_target_sha256": "95f2743a628ac186cd1668c7b3a0f6b0fa1310dee238f957587c6cb774d800cc",
+      "candidate_target_sha256": "41ecb8bbcdb6ce56c0ed8ca537ed126f773685e7fee46ed926b26e982f29eb87",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Improve natural UI and dialogue, preserving required terminology and exact numeric meaning."
+    },
+    {
+      "uid": "zhcn:1e3fbaf6c46b3516defea433",
+      "entry_index": 63,
+      "source_fingerprint": "9994dcc4c7edee88d7cefa4dc4e44c4e84685b9f97abb0c664f427f575ad9215",
+      "original_target_sha256": "7d1afe00339375ffd781a5e8ab70e1e8c763586c35756a806a825952d3f3de3c",
+      "candidate_target_sha256": "7d1afe00339375ffd781a5e8ab70e1e8c763586c35756a806a825952d3f3de3c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:7234c64e0238e1880120d143",
+      "entry_index": 64,
+      "source_fingerprint": "e81d36a81d71a0db7f9d061b127bdff4791c227255b8aaa310248812694a9868",
+      "original_target_sha256": "c1c79727624d177d00f7616d56785f2a78357b9a67bf5d96e27cc8c357e8a2db",
+      "candidate_target_sha256": "c1c79727624d177d00f7616d56785f2a78357b9a67bf5d96e27cc8c357e8a2db",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:901248f3d856d2bf2b334d87",
+      "entry_index": 65,
+      "source_fingerprint": "908dc74ad722657a3bbf08bd2b90b0c1a4f7fc2b57d992d10442e78d9b07f4ea",
+      "original_target_sha256": "07a4506f09e8a71f4c59b4b05bd3d74525f82a9ee5627d3f6a1e91dd7d4cfed4",
+      "candidate_target_sha256": "07a4506f09e8a71f4c59b4b05bd3d74525f82a9ee5627d3f6a1e91dd7d4cfed4",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:d7ab93f606cab7570f0087b1",
+      "entry_index": 66,
+      "source_fingerprint": "b5280394d003bbbc4ff343372dc28682e1e8c5ffb7004927c8ae101b74a15bf0",
+      "original_target_sha256": "0a7c0d7d00e2d90c78941252064d7588a1505cfbf79c09aebbcb914c5537c7de",
+      "candidate_target_sha256": "0a7c0d7d00e2d90c78941252064d7588a1505cfbf79c09aebbcb914c5537c7de",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:70555547648cea78b395abc9",
+      "entry_index": 67,
+      "source_fingerprint": "b5d2c67717b0fc59a00c6bd28cfd7cb1656f70e7b900b3438e831ed15cff16d5",
+      "original_target_sha256": "cf407cd33421ab646259cbd3f666ec0db93e1c5338e7d7b3381b6b199eb9e84e",
+      "candidate_target_sha256": "cf407cd33421ab646259cbd3f666ec0db93e1c5338e7d7b3381b6b199eb9e84e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:ea3612b0d2e6ceaa20404f14",
+      "entry_index": 68,
+      "source_fingerprint": "4dada0a3be60a3a718bca88a635aa57d2dd676e8c23c08941651307d6a608ed0",
+      "original_target_sha256": "70fa59875a6e20851b0c6ecfd65fd955b82e8fe9d979b5060aac6d5aaeff6a3a",
+      "candidate_target_sha256": "70fa59875a6e20851b0c6ecfd65fd955b82e8fe9d979b5060aac6d5aaeff6a3a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:ac0ba2eac55553d2ba51649c",
+      "entry_index": 69,
+      "source_fingerprint": "ddd984513c91b597da3ad3f9c64102cc2da99b1d151a10cb59bdfff1d26278b1",
+      "original_target_sha256": "b2bed0cfc2b2d1e328e46322ae18b2b936f9aa79ad271f87bbd6631ea2909a96",
+      "candidate_target_sha256": "b2bed0cfc2b2d1e328e46322ae18b2b936f9aa79ad271f87bbd6631ea2909a96",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:87e3b0636eff6c3c2df7a1b8",
+      "entry_index": 70,
+      "source_fingerprint": "9ebffad213dee44ccc7149348230e69771868a82853683060209413801bc8b30",
+      "original_target_sha256": "239f8ce0c57a11b1729f07971e48efb9e3173ac8fa9e128f7a078a2f23f22e3b",
+      "candidate_target_sha256": "239f8ce0c57a11b1729f07971e48efb9e3173ac8fa9e128f7a078a2f23f22e3b",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:3e2d1d36e594017254d0bd4f",
+      "entry_index": 71,
+      "source_fingerprint": "826949c94b212cbc5e75c645126317a3d32da1de799859246e2bce1e8d8a4334",
+      "original_target_sha256": "dd5d95358e29fb06c6f59fc93a9289c73580ae3958a9d57ea6483fb3df64a732",
+      "candidate_target_sha256": "dd5d95358e29fb06c6f59fc93a9289c73580ae3958a9d57ea6483fb3df64a732",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:15a7fff21f75c49a9af2231b",
+      "entry_index": 72,
+      "source_fingerprint": "87c3db88b0e40c0af26b5cf397852b9be3d70a8718da23d828ed8045f6627a3d",
+      "original_target_sha256": "ad01f236d021cab31a8f30acb23fc994fd7395a3afc168daf3e080a715d0dc74",
+      "candidate_target_sha256": "ad01f236d021cab31a8f30acb23fc994fd7395a3afc168daf3e080a715d0dc74",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Improve natural UI and dialogue, preserving required terminology and exact numeric meaning."
+    },
+    {
+      "uid": "zhcn:d93b7addaa213d854e2eca8b",
+      "entry_index": 73,
+      "source_fingerprint": "96c1a254562cafa3573e0d4a504492137dc5bce2ddd5c6de22a5d120788f9e4b",
+      "original_target_sha256": "170c48dde60c8dba052974f15130739c1a885833c081c8d024152961f3d9e9d8",
+      "candidate_target_sha256": "170c48dde60c8dba052974f15130739c1a885833c081c8d024152961f3d9e9d8",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:f1f905c476f9f7081e5e1d5d",
+      "entry_index": 74,
+      "source_fingerprint": "7dca4ada9fd0f08cbbc5e959681c43261edd93bf80bc1ac2de329f9f35e5e9f9",
+      "original_target_sha256": "44ba9776884aee5183c3eb9bc4be3d0ac80259d5947c89ceef5db5fde954ba1a",
+      "candidate_target_sha256": "44ba9776884aee5183c3eb9bc4be3d0ac80259d5947c89ceef5db5fde954ba1a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:4b3ba5bf55ef8c6943bbf068",
+      "entry_index": 75,
+      "source_fingerprint": "7bb1f0219a47f9a81bebbaf5149149964d95f8eefbee2f55a49ba0898e644b89",
+      "original_target_sha256": "b813a4db0581c43f1fd4d57c94dc565d5ff2996c8f1b1b5d5c5bb4e4300b91a6",
+      "candidate_target_sha256": "b813a4db0581c43f1fd4d57c94dc565d5ff2996c8f1b1b5d5c5bb4e4300b91a6",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:39b516e4adc3593aeee6fef2",
+      "entry_index": 76,
+      "source_fingerprint": "c3f522da355ab5d3deba22959c4b9bfba2e671c6801c4694fcd187d836a4ad08",
+      "original_target_sha256": "1c04221bd85e93d9d3e08a35b45950d154be5c3d31bed57f25a43bff46a197dc",
+      "candidate_target_sha256": "1c04221bd85e93d9d3e08a35b45950d154be5c3d31bed57f25a43bff46a197dc",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:85da010b092baab0653cf985",
+      "entry_index": 77,
+      "source_fingerprint": "403a4d480281eba9bb8abf1facdb7df3b9e811b0f4b441e33bc55e0516a1c36c",
+      "original_target_sha256": "8eed663681af3f1f950fac0a6a463ebd433e6b9993ed4818597b0d86a370e88f",
+      "candidate_target_sha256": "8eed663681af3f1f950fac0a6a463ebd433e6b9993ed4818597b0d86a370e88f",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:5b330e76af59d96ef5f9bda0",
+      "entry_index": 78,
+      "source_fingerprint": "fe202008f117d9e93f9d210eb2cda6e50d33f638ab5bca4c51b88053140da64e",
+      "original_target_sha256": "eac9edb6b4150903a730c7da7a3078d06df18ab23dc5a2a6c29bb669d4ed52c0",
+      "candidate_target_sha256": "eac9edb6b4150903a730c7da7a3078d06df18ab23dc5a2a6c29bb669d4ed52c0",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    },
+    {
+      "uid": "zhcn:4fb678982a1adfd5e1db5157",
+      "entry_index": 79,
+      "source_fingerprint": "a7133255444818e3385dc5096ac977eb1ca8f2538e4c314e37fd6b80d67f5999",
+      "original_target_sha256": "001ffeb63457a085f841a823cd812180c18afdba26d3cd48cd553f853e611574",
+      "candidate_target_sha256": "001ffeb63457a085f841a823cd812180c18afdba26d3cd48cd553f853e611574",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Preserves meaning, approved names, gameplay values and character voice."
+    }
+  ],
+  "deterministic_qa": {
+    "actual_policy_snapshot": "db5533aee487bc1907751fd5c6a5b14763fe0656",
+    "native_original_structure": "pass",
+    "native_candidate_guard": "pass",
+    "source_identity": "exact",
+    "target_index_overlap": 0,
+    "reviewed_rows": 20
+  },
+  "note": "Independent semantic and native QA only. No permission to import, no main write, no claim, marker, or publication.",
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved QA-passing reviewed external translation merges on 2026-12-28 09:25 UTC; task batch-01008-s03, independent review and exact native revalidation on db5533aee487; no release.",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "original_claim_absent": true,
+  "original_aggregate_absent": true
+}
