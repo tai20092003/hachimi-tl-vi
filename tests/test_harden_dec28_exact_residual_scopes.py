@@ -34,3 +34,42 @@ def test_exact_residual_scopes_and_foreign_evidence(tmp_path):
             broken["evidence"].append(dict(broken["evidence"][0], **{key: value}))
             assert resolve(tmp_path, ledger={"findings": [broken]})
             assert broken["canonical_resolution"] is None
+
+
+def test_cat67_scenario_missions_are_exact_and_do_not_mask_outside_role(tmp_path):
+    from hachimi_tl_vi.item_alias_scope import verified_item_alias_spans
+    from scripts.translation_review_common import community_term_matches, load_community_terms
+
+    shutil.copytree(ROOT / "glossary", tmp_path / "glossary")
+    harden(tmp_path)
+    terms = load_community_terms(tmp_path)
+    food_id = "scenario.daihoushokusai.short.missions"
+    mecha_id = "scenario.mecha.named_identity.missions_exact"
+    food = "【每日任务】在丰食祭篇中完成1次育成"
+    mecha = "【每日任务】在机械赛马娘篇中完成1次育成"
+
+    def matches(source, path, source_path="text_data_dict.json"):
+        return {row["id"]: row for row in community_term_matches(
+            None, source, "Scenario Daihoushokusai / Scenario Mecha Umamusume", terms,
+            source_path=source_path, json_path=path,
+        )}
+
+    for key in range(2200179, 2200206, 2):
+        assert matches(food, ["67", str(key)])[food_id]["accepted_present"]
+        assert food_id not in matches(food, ["66", str(key)])
+        assert food_id not in matches(food, ["67", str(key)], "localize_dict.json")
+        assert mecha_id not in matches(mecha, ["67", str(key)])
+    for key in range(2200216, 2200237, 2):
+        path = ["67", str(key)]
+        assert matches(mecha, path)[mecha_id]["accepted_present"]
+        assert "common.world.umamusume" not in matches(mecha, path)
+        assert mecha_id not in matches(mecha, ["66", str(key)])
+        assert food_id not in matches(food, path)
+        for term in ("world.umamusume", "common.world.umamusume"):
+            assert verified_item_alias_spans(mecha, term, source_path="text_data_dict.json", json_path=path) == ("机械赛马娘",)
+            for source, candidate_path, kind in (
+                (mecha + "。", path, "text_data_dict.json"),
+                (mecha, ["66", str(key)], "text_data_dict.json"),
+                (mecha, path, "localize_dict.json"),
+            ):
+                assert not verified_item_alias_spans(source, term, source_path=kind, json_path=candidate_path)
