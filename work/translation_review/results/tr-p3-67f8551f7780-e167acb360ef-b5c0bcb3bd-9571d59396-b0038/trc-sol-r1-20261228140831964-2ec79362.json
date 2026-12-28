@@ -5,8 +5,8 @@
   "batch_id": "tr-p3-67f8551f7780-e167acb360ef-b5c0bcb3bd-9571d59396-b0038",
   "claim_id": "trc-sol-r1-20261228140831964-2ec79362",
   "worker_id": "sol-review1-dec28-legacy-r1",
-  "reviewed_at": "2026-12-28T14:10:52.960Z",
-  "completed_count": 10,
+  "reviewed_at": "2026-12-28T14:11:12.474Z",
+  "completed_count": 15,
   "decisions": [
     {
       "uid": "zhcn:7b82c55008e11d092120630f",
@@ -82,6 +82,44 @@
       "reason": "One-button multi-cancel label is the established Hủy hàng loạt.",
       "confidence": "high",
       "terminology_basis": "Existing scoped mass cancellation usage"
+    },
+    {
+      "uid": "zhcn:32c9ec81c0ccfe246f8428eb",
+      "current_fingerprint": "d3b025218f23473b47485d1547b8832d10bc9ab8716355cfc52bab58838d31e0",
+      "action": "keep",
+      "reason": "No scheduled races; negative/quantity and race concept exact.",
+      "confidence": "high",
+      "terminology_basis": "race.generic Cuộc đua, same wording case-insensitive in sentence"
+    },
+    {
+      "uid": "zhcn:409371bc204ca140ef441fc8",
+      "current_fingerprint": "c9c39ae0fa6c825fe70c817d60d340eb86a26d12d6dcf300e32479bd88d0106b",
+      "action": "keep",
+      "reason": "Number of bookings; concise UI label matches 预约数.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c76f1fa91c0ee2eb7068399f",
+      "current_fingerprint": "00024b6f87dd72d7404f7b6d51eaf0d9c764a322e18a2efafcb43667b126b98e",
+      "action": "revise",
+      "reason": "Keep canonical mass cancellation and explicit race term while expressing booked race schedules.",
+      "confidence": "high",
+      "terminology_basis": "Exact scope race.dec28.cancel_multiple_418010 Hủy hàng loạt and race.generic Cuộc đua.",
+      "proposed_text": "Hủy hàng loạt lịch đặt cuộc đua"
+    },
+    {
+      "uid": "zhcn:8e802ef9681c7f48aaa99c66",
+      "current_fingerprint": "9d82a65ed5fa81907425beee59abc346e10e160dc687b6e7b853eddada2844d6",
+      "action": "keep",
+      "reason": "No schedule before this; temporal direction preserved.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:653f45602033ddc1e56a8ee5",
+      "current_fingerprint": "a244589c6279fc9a12a0f37df836f2468cf0babf950adb7434afd4d505b20f18",
+      "action": "keep",
+      "reason": "No schedule after this; temporal direction preserved.",
+      "confidence": "high"
     }
   ]
 }
