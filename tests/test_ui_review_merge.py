@@ -200,3 +200,13 @@ def test_validator_rejects_forbidden_community_calque_and_requires_basis():
     }
     _, errors = _validate_result(completion, result, batch)
     assert not errors
+
+
+def test_merge_and_plan_builder_share_one_terminology_snapshot(tmp_path: Path) -> None:
+    """A path hashed on one side only supersedes every completed UI batch."""
+    from scripts import build_ui_review_plan, merge_ui_review
+
+    assert merge_ui_review._TERM_PATHS == build_ui_review_plan._TERM_PATHS
+    for rel in build_ui_review_plan._TERM_PATHS:
+        _write(tmp_path / rel, {"path": rel})
+    assert merge_ui_review.terminology_snapshot_hash(tmp_path) == build_ui_review_plan.terminology_snapshot_hash(tmp_path)
