@@ -5,8 +5,8 @@
   "batch_id": "tr-p3-67f8551f7780-e167acb360ef-b5c0bcb3bd-9571d59396-b0038",
   "claim_id": "trc-sol-r1-20261228140831964-2ec79362",
   "worker_id": "sol-review1-dec28-legacy-r1",
-  "reviewed_at": "2026-12-28T14:10:23.227Z",
-  "completed_count": 5,
+  "reviewed_at": "2026-12-28T14:10:52.960Z",
+  "completed_count": 10,
   "decisions": [
     {
       "uid": "zhcn:7b82c55008e11d092120630f",
@@ -44,6 +44,44 @@
       "action": "keep",
       "reason": "Confirmation of Scenario details, natural concise UI.",
       "confidence": "high"
+    },
+    {
+      "uid": "zhcn:fdd57e245a459099220eaf46",
+      "current_fingerprint": "f0ea2846cd03e24ab2d53d0ed57f30072daddf5eb521e5fc030580d005e2f955",
+      "action": "keep",
+      "reason": "Existing compact Điều kiện thường conveys the ordinary-condition label; historical regression rejects the expanded wording.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:746cc50ff8cb7d594a7fbb4c",
+      "current_fingerprint": "ad8c5fb4e1385d1e1005136fc114b2dfbd7cbc5c22866290fcd02dc8ff958006",
+      "action": "revise",
+      "reason": "Express Scenario-specific condition naturally with the possessive relation.",
+      "confidence": "high",
+      "proposed_text": "Điều kiện riêng của Scenario"
+    },
+    {
+      "uid": "zhcn:c936ebeb41797ce01ac6a74c",
+      "current_fingerprint": "96506d0453f2700f8c7c5bb225a5e7a073d917f70a68c85bce693a950e1eb7a8",
+      "action": "keep",
+      "reason": "All Scenarios, not all training sessions; preserves established Scenario label.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:f5a7be03def93ee177779b6c",
+      "current_fingerprint": "425b1ac68ae995e183a98272b9e5bb6d22f27271dbc03921241af0e40b36ed3d",
+      "action": "keep",
+      "reason": "Correctly identifies time outside the Support Card rental interval.",
+      "confidence": "high",
+      "terminology_basis": "common.support_card exact player term; retain Support Card"
+    },
+    {
+      "uid": "zhcn:3c0b5e2df645a617c3c9894e",
+      "current_fingerprint": "03b63b1a0acbbbe1bb3024ea88b8495ddc589b7f7e4ce4f6027452d509991900",
+      "action": "keep",
+      "reason": "One-button multi-cancel label is the established Hủy hàng loạt.",
+      "confidence": "high",
+      "terminology_basis": "Existing scoped mass cancellation usage"
     }
   ]
 }
