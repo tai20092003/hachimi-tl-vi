@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00506-s00",
+  "snapshot": "73d14b3c14e78b043c18670f6ff88182461de6bc",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0005/batch-00506-s00.json",
+    "git_blob": "1be0e9dde616afe5938ccdc1203f1ce55ed0ad1a"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0005/batch-00506-s00.json",
+    "git_blob": "b19ed864ca9065a09621255b4b0e62a12692b37d"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00506.json",
+    "git_blob": "4a5d914d598990333e0895208363f04ba812aa25"
+  },
+  "policy_snapshot": "64c3c6b302a624e3b2ac9367654d9e664963a2af",
+  "glossary_tree": "3e17f20905ec7881d03b639c3ceae1567a26d0be",
+  "guard_source_tree": "151194715fb016b9cc6f17bac545284bbc253d03",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "3cd37bf82b81856baca4a6e3d3407687e45127001a515fdf15222f3ff7617bf4",
+  "reviewer_id": "sol-translate1-independent-short-20261228",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:115ad462176eb4ca13a0805b",
+      "entry_index": 0,
+      "source_fingerprint": "a5fb758b4f3be8337590543854798f6ddc979504be26bcbf199198b9c40eeaac",
+      "original_target_sha256": "45a2e5803d8e1c13a0c9d2ad333899075757ff2e855fc469256d3dd4a50dedae",
+      "candidate_target_sha256": "fe97c1318aa96e58561d5fd5158e7c98b38f02760bc69c1614638e7df46dfaad",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "200万=2,000,000."
+    },
+    {
+      "uid": "zhcn:e5ff76633534a0090b5607f9",
+      "entry_index": 1,
+      "source_fingerprint": "cd7446a6aa18e4aa539fa4631499f46bd56ab532f30564bf5533d6e51bb1e9d5",
+      "original_target_sha256": "882e704c64ed53b6716b0f760cd910b1d0204be14c8a34e16fa2c9b377a3c965",
+      "candidate_target_sha256": "36510e62d7f49c321bbd2bcba923050249e41cd9612495175e4d80d77c4fe76d",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "300万=3,000,000."
+    },
+    {
+      "uid": "zhcn:a3761cd2ae4173e8e27f33c9",
+      "entry_index": 2,
+      "source_fingerprint": "727d7073d395366b058fa130a152552162fbdc68086f6ea3b0cf4f59d6d5970b",
+      "original_target_sha256": "a526586f5879af313147d48a20bed3bb10abfb178b59a65ad10651bd9ac269b9",
+      "candidate_target_sha256": "7e87867db885c5fb1a3c39889358264aff426e3e7f603ff9f53c9a61f1bea4b1",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "50万=500,000."
+    },
+    {
+      "uid": "zhcn:f9a0d03c59032bf23ca40584",
+      "entry_index": 3,
+      "source_fingerprint": "0c05e98c1152f59b1e4678451cfa46f8ed0ab309dbb8ad700e232828d2a3a14d",
+      "original_target_sha256": "440c257f92d227ff7f98b43ce429bba72ee4b25e8ddbdfa1cdf28b88471624c7",
+      "candidate_target_sha256": "440c257f92d227ff7f98b43ce429bba72ee4b25e8ddbdfa1cdf28b88471624c7",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:965e29dd3fefd280fd25b249",
+      "entry_index": 4,
+      "source_fingerprint": "e4767f7867fa2b8010ed375139b1995438292ff1de065ba43d9aee03d7915d12",
+      "original_target_sha256": "d76d47ab18f2126a357b6ddfd04dada24cb3de20440327bc4b8d79bdaa9843e1",
+      "candidate_target_sha256": "d76d47ab18f2126a357b6ddfd04dada24cb3de20440327bc4b8d79bdaa9843e1",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:f626f7e7cf35c0b55df858b2",
+      "entry_index": 5,
+      "source_fingerprint": "95ad557bb61fc3183e043fb9a8c0cec7e19c1de6012982dbe70e3c7f11aa6e84",
+      "original_target_sha256": "3de426191d7579a6525c03ea69cce6c7530b8fc38f76b4a7dba336e8adcab855",
+      "candidate_target_sha256": "3de426191d7579a6525c03ea69cce6c7530b8fc38f76b4a7dba336e8adcab855",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:c427bc0b8573a8ad21dcac88",
+      "entry_index": 6,
+      "source_fingerprint": "76bdea9a4afa56c7c817dd64e10213724176a75700bfc58aaf40047767511790",
+      "original_target_sha256": "56ebd1896d09f05cd19e0d429611a24e44243f3cb6a7d363ea16be1873a769d2",
+      "candidate_target_sha256": "56ebd1896d09f05cd19e0d429611a24e44243f3cb6a7d363ea16be1873a769d2",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:953f00dcf1228fc65be2f813",
+      "entry_index": 7,
+      "source_fingerprint": "c1b1a27fe8631efffbd3fd67862cf5b273c185a30eb14d2f7c6648243ee65216",
+      "original_target_sha256": "312630250593c39ccf4d3d8e45a0a17a9924001df4d29711aba69008453da6bb",
+      "candidate_target_sha256": "312630250593c39ccf4d3d8e45a0a17a9924001df4d29711aba69008453da6bb",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:b89e1d3b390dd617959af917",
+      "entry_index": 8,
+      "source_fingerprint": "b865d797d06a940277889cf594c1e9429a05489efe83e5290e1fa86e31bd305a",
+      "original_target_sha256": "ef283ba59e3e6c5eab7d8a2d4eb2f38b93090734b6f0dc4fac215506a55a1af9",
+      "candidate_target_sha256": "ef283ba59e3e6c5eab7d8a2d4eb2f38b93090734b6f0dc4fac215506a55a1af9",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:21aee0a8252480711edd1f70",
+      "entry_index": 9,
+      "source_fingerprint": "344be90fd3c9f315ff61f94d1ed1456425464f559f73defe2826b95ded89a493",
+      "original_target_sha256": "b973fff8e484d5d90d1d85f91b5dcbbab43a9fab4401a1befd98391e9cf2e0fc",
+      "candidate_target_sha256": "b973fff8e484d5d90d1d85f91b5dcbbab43a9fab4401a1befd98391e9cf2e0fc",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:e3572cbf5b094728ffbf995e",
+      "entry_index": 10,
+      "source_fingerprint": "b744c33603e00c739d3af681e3f9613470e6625d609dc6c5325660572d99cad8",
+      "original_target_sha256": "66166db0900cea88bdb23d11ea3269fa4e06bcb5791a44ddafcd8b4fd2431c6d",
+      "candidate_target_sha256": "66166db0900cea88bdb23d11ea3269fa4e06bcb5791a44ddafcd8b4fd2431c6d",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:1aae5bf71c706540f44172e9",
+      "entry_index": 11,
+      "source_fingerprint": "872979e1ac34f8e7bb6a2df105c1b3e40baac9056b93e013548187f944e63665",
+      "original_target_sha256": "425e337e99cae3a89d2ba5b7f0e286a39102b6769966852735593eb04975fcfd",
+      "candidate_target_sha256": "425e337e99cae3a89d2ba5b7f0e286a39102b6769966852735593eb04975fcfd",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:8a024f74ea745b8a85ceaf94",
+      "entry_index": 12,
+      "source_fingerprint": "5a8800f5df8de804cf48da3caa8336f31d2b5069a2cdbe44ac219f3e38407cc9",
+      "original_target_sha256": "0e490d59d07dc4f4d3b60ec4fe4b70ab6053e9685d5627aac44c6b2e61ad3b20",
+      "candidate_target_sha256": "0e490d59d07dc4f4d3b60ec4fe4b70ab6053e9685d5627aac44c6b2e61ad3b20",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:6e812e4f116eb242d6c949e0",
+      "entry_index": 13,
+      "source_fingerprint": "7b50b6d0b3478048a1f642779b6cb5fc620beca9da687b912dcdd45540b18f4a",
+      "original_target_sha256": "3b178498c58d7b2f98fad9775e34765d93e661a21ec22be76f5f995219dd2731",
+      "candidate_target_sha256": "ed9fa4924e89d28b9ebe138ad51599cfdc0f7b1e51e9dbbfb8ebb2764528b824",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "100万=1,000,000."
+    },
+    {
+      "uid": "zhcn:c1cad2b2e42741b942b7fdc1",
+      "entry_index": 14,
+      "source_fingerprint": "f6f65e32bb3387bb21a8849c0e160acd399b1d246318076e104a129d4677e5b7",
+      "original_target_sha256": "a25cb28097e9665af4298fe5319e75b9f5794a1ddcac2e5396bb2e5e8dbc5459",
+      "candidate_target_sha256": "a25cb28097e9665af4298fe5319e75b9f5794a1ddcac2e5396bb2e5e8dbc5459",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:7ab19a2656221b3fd0c2b3d0",
+      "entry_index": 15,
+      "source_fingerprint": "c3fb11d7334a1c526f45339deadbb497ef32a577fb239092fe552f94805c9c3a",
+      "original_target_sha256": "194440af69d68ec74627abbb75b144bb268554a20c9388ef8c8cc94348f614ba",
+      "candidate_target_sha256": "194440af69d68ec74627abbb75b144bb268554a20c9388ef8c8cc94348f614ba",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:3c8aa03b3cf9e5d63fc5631a",
+      "entry_index": 16,
+      "source_fingerprint": "c04b65108d6924432f58cba0644889cc9ac2159f1e4599d1cc5d0017cf6387e2",
+      "original_target_sha256": "176e5ece595f4aa7e8f4641465b91caae8fc777d4c20e5c91af4705b95c41696",
+      "candidate_target_sha256": "176e5ece595f4aa7e8f4641465b91caae8fc777d4c20e5c91af4705b95c41696",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:1a2ac35ce05677a2fbd48827",
+      "entry_index": 17,
+      "source_fingerprint": "872979e1ac34f8e7bb6a2df105c1b3e40baac9056b93e013548187f944e63665",
+      "original_target_sha256": "425e337e99cae3a89d2ba5b7f0e286a39102b6769966852735593eb04975fcfd",
+      "candidate_target_sha256": "425e337e99cae3a89d2ba5b7f0e286a39102b6769966852735593eb04975fcfd",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:3849bd071c2ed0e47c60bd15",
+      "entry_index": 18,
+      "source_fingerprint": "b4497a59c460ad5df6f27f64c2e3cd773ec78b9bbb9f0b578859bbd7c76acc0a",
+      "original_target_sha256": "387934c73d780a4f1943f06c85e5f2350d209f7123ddb5041718bd4bf0cf8b1e",
+      "candidate_target_sha256": "387934c73d780a4f1943f06c85e5f2350d209f7123ddb5041718bd4bf0cf8b1e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    },
+    {
+      "uid": "zhcn:504c119d2cc49e835c95c684",
+      "entry_index": 19,
+      "source_fingerprint": "1dc00af59dae3570786d0bbd585d3fd99fc6d985203567fb81562a9c4100dc1e",
+      "original_target_sha256": "cbe9f454fb8c4ace55f27ec2964108e40adaa85504a52680972c7b8b15a9873f",
+      "candidate_target_sha256": "cbe9f454fb8c4ace55f27ec2964108e40adaa85504a52680972c7b8b15a9873f",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Independently reviewed exact source/current/pinned race names, interviews, character voice, mission requirements and format; preserve faithful existing wording."
+    }
+  ],
+  "deterministic_qa": {
+    "operations": 20,
+    "errors": [],
+    "passed": true
+  },
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved individually reviewed-only external translation imports on 2026-12-27T08:29Z."
+}
