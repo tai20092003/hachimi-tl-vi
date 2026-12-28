@@ -1,0 +1,658 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-e167acb360ef-b5c0bcb3bd-9571d59396",
+  "batch_id": "tr-p3-67f8551f7780-e167acb360ef-b5c0bcb3bd-9571d59396-b0058",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:c1f742d1c28765c97b381a69",
+      "source_batch": 97,
+      "entry_index": 15,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioVenus425052"
+      ],
+      "key": "SingleModeScenarioVenus425052",
+      "source_text": "距{0}开赛还有",
+      "source_fingerprint": "a5abe89f05a36c27c72347d72d6dd540e3d74d20c3fabb7c10964721f880d47e",
+      "current_text": "Còn đến khi {0} bắt đầu",
+      "current_fingerprint": "13f6956d9ed6f6fe5c547720ee85927d03c4428a65f8ebcc3b4e9d69dff61880",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:9ed535df633df7f03be540d2",
+      "source_batch": 97,
+      "entry_index": 44,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Steam608024"
+      ],
+      "key": "Steam608024",
+      "source_text": "按键未更改",
+      "source_fingerprint": "f2116b99c467a4f1bfafb01f75c71cccdcfcc40bb14c0ef343212a0165dc6891",
+      "current_text": "Chưa đổi phím",
+      "current_fingerprint": "68803508dc230c16425ffcc4f9c22a901716bfc33f880da2816334dfc71dfd51",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:07852f968ae05b1b1fa7490b",
+      "source_batch": 97,
+      "entry_index": 53,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Steam608033"
+      ],
+      "key": "Steam608033",
+      "source_text": "键盘操作",
+      "source_fingerprint": "a2cd3714c24e041d5bd7447b24add5d7ac25dd66a32a13a746ca8dfd854002b3",
+      "current_text": "Điều khiển bàn phím",
+      "current_fingerprint": "a843b1e23fafc76e789324ab7c1580472275c2b1a1db0360625736fd38daa4cf",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:af22c6e7de5b05efb873ef72",
+      "source_batch": 97,
+      "entry_index": 61,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Steam608041"
+      ],
+      "key": "Steam608041",
+      "source_text": "横屏模式观看比赛时\n播放技能切入动画",
+      "source_fingerprint": "87f6a36caff5f67d99a6166590a3f338aa193f6b8f2249e556873089d4249c9a",
+      "current_text": "Phát cut-in của Skill\nkhi xem Cuộc đua màn hình ngang",
+      "current_fingerprint": "be65454f299a1f10330e26fe35cccf6a0399c5b88ba357895370410eadcc22d2",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "81596acaab1badd00043e6c5f9603a964417e967b5e5b98ae30f72408bf4c570"
+    },
+    {
+      "uid": "zhcn:7b42c17967040d6e0657333e",
+      "source_batch": 98,
+      "entry_index": 4,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Steam671022"
+      ],
+      "key": "Steam671022",
+      "source_text": "手柄操作",
+      "source_fingerprint": "2b7de2c2d6424ca3802512f1e228653aade5e73111173687005d022d7e443685",
+      "current_text": "Điều khiển tay cầm",
+      "current_fingerprint": "e90315c425ef5c613d423ea084315f28937a37e2e3fe4be351d881329378a95c",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c514f1c93a68d7f7ac5b37d0",
+      "source_batch": 98,
+      "entry_index": 38,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story0036"
+      ],
+      "key": "Story0036",
+      "source_text": "此内容可在<color=#ff9900>选项</color>内随时更改",
+      "source_fingerprint": "267a81fc48e4a602ee7263ad6aff2e7608fd5f09b5e971299c884077f0574fd8",
+      "current_text": "Có thể đổi bất cứ lúc nào trong <color=#ff9900>Tùy chọn</color>",
+      "current_fingerprint": "d07ef71bbccc42e85b75f3d754b37802ebc423c24464e0e3b96da54ee0a0a977",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:aed0d5b4eb7a3c8b019652bb",
+      "source_batch": 98,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story0040"
+      ],
+      "key": "Story0040",
+      "source_text": "状态<color=#2E85E6>「{0}」</color><color=#FF6D26>已治愈</color>",
+      "source_fingerprint": "f0dfefd9111203ab1d9546a9671ea553cd6b574512c683f741e990979d6b4cfc",
+      "current_text": "Trạng thái <color=#2E85E6>「{0}」</color> <color=#FF6D26>đã chữa khỏi</color>",
+      "current_fingerprint": "b368a9fc1ca36207084a77ecbf12d0ac17b76f33ce9d58e74703d827e4214c24",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:638edc48e146ab5324fc0f68",
+      "source_batch": 98,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story0045"
+      ],
+      "key": "Story0045",
+      "source_text": "目标比赛定为<color=#ff5f8d>{0}</color>",
+      "source_fingerprint": "844b24c8fbe397b224a1eae60f5b5ec73f3de2b7bc7b93ba32e9d299f35cff93",
+      "current_text": "Cuộc đua mục tiêu là <color=#ff5f8d>{0}</color>",
+      "current_fingerprint": "69a68b49071d186e18ea4e280468308c160a538c3729d028a41202c59fe65379",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:9168cb4387877181582d8b93",
+      "source_batch": 98,
+      "entry_index": 46,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story0046"
+      ],
+      "key": "Story0046",
+      "source_text": "目标比赛定为\n<color=#ff5f8d>{0}</color>",
+      "source_fingerprint": "b0d64d0adfff2fa0aa4fc1eb5595f8abf1e9299b0bb388e69be1c9997c65f28e",
+      "current_text": "Cuộc đua mục tiêu là\n<color=#ff5f8d>{0}</color>",
+      "current_fingerprint": "efe0991b14c4f789214b2179e8790f81d984300f1d42e6a2ebf01fd5ccd49af1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:d41f7b2066af664f8be57b4c",
+      "source_batch": 98,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story0082"
+      ],
+      "key": "Story0082",
+      "source_text": "此为<color=#FF911C>比赛限定</color>技能",
+      "source_fingerprint": "d7f20daf0ccdac6397c7a7de122e15f9d45f5a216389f1c9091e28f5aba88d01",
+      "current_text": "Skill <color=#FF911C>chỉ dùng trong Cuộc đua</color>",
+      "current_fingerprint": "b7298c2ec6178b97159adf6e52811b7bc5e5ac9fe8a67ace8ba3b2e4061e6afd",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "81596acaab1badd00043e6c5f9603a964417e967b5e5b98ae30f72408bf4c570"
+    },
+    {
+      "uid": "zhcn:b7d600db4dcd0eaad7ab5272",
+      "source_batch": 98,
+      "entry_index": 66,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story0083"
+      ],
+      "key": "Story0083",
+      "source_text": "获得效果",
+      "source_fingerprint": "55660b8ee4e92a43be2f802ad2771b75f0f294f8200ef9feeb521455cfe1bf11",
+      "current_text": "Nhận hiệu ứng",
+      "current_fingerprint": "f9b61c8eb341be69af44796ef41694d840eb6657bbe1a50901c439a13e4078a7",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:cb0b2895bc3932000d7411c8",
+      "source_batch": 98,
+      "entry_index": 68,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story0086"
+      ],
+      "key": "Story0086",
+      "source_text": "干劲变为",
+      "source_fingerprint": "26d521c483065b293c29e693ec62d571f886c175f3b435cb2f2256f7d474b4e4",
+      "current_text": "Mood chuyển thành",
+      "current_fingerprint": "b2ff47f10c2dde03ab0355fc038ffffa3eec6595b8bc4403ee7bf5eba59b97c0",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "884b42235439616a57e550ef6950759bbfec3dc0694d49cfb6c524787daf1fca"
+    },
+    {
+      "uid": "zhcn:a51e9f838b336798cc77cb7e",
+      "source_batch": 99,
+      "entry_index": 0,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story1260007"
+      ],
+      "key": "Story1260007",
+      "source_text": "特殊故事解锁",
+      "source_fingerprint": "009b74a83d786515039cf61ec5b6489f58cd5c52efa3c9569b5a1ee01840c713",
+      "current_text": "Mở khóa truyện đặc biệt",
+      "current_fingerprint": "71bda951cc6f597616367a54857860fc5743f3f0542a12516f35c776e50ceb24",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:2d5b24209b2a71e8c35661b4",
+      "source_batch": 99,
+      "entry_index": 1,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story1260008"
+      ],
+      "key": "Story1260008",
+      "source_text": "特殊故事已解锁",
+      "source_fingerprint": "43517c6d98cb94189c529026000b463daddbdca610414c7f54faaae9105f6ab7",
+      "current_text": "Đã mở khóa truyện đặc biệt",
+      "current_fingerprint": "fb6be245bd5a22822100a7250094276f0a6ebeb9bae61dc446c5ff4c6f28e748",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:04199eda911307a2ed52f58c",
+      "source_batch": 99,
+      "entry_index": 59,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story626001"
+      ],
+      "key": "Story626001",
+      "source_text": "满足条件即可解锁比赛",
+      "source_fingerprint": "b1953e82e8169061d35039d19c210a890c050da46dd47c4fc828f3f31cda2da6",
+      "current_text": "Đủ điều kiện sẽ mở khóa Cuộc đua",
+      "current_fingerprint": "3f165a9e2e2f5b86cf9442db8cd9ed376f43a3f38d7947b2027642197a8319c1",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:2b7efea88cdcaddd8f7757a4",
+      "source_batch": 99,
+      "entry_index": 74,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0010"
+      ],
+      "key": "StoryEvent0010",
+      "source_text": "开放时间 :{0} ～ {1}",
+      "source_fingerprint": "a177e0cf0a4148bb4334c90f92b00025898b341302ca27ed38d0178661b94951",
+      "current_text": "Thời gian mở: {0} ～ {1}",
+      "current_fingerprint": "9182dd9ee974b2181398aa765e2841840d6108daa1a1317b09f8d40576411cbf",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:5e293557e7e3ef456060907d",
+      "source_batch": 99,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0012"
+      ],
+      "key": "StoryEvent0012",
+      "source_text": "活动点数加成详情",
+      "source_fingerprint": "7b12307fb84233461e0153f523652f86faec9ad66bee140b8c601acb2cc6f411",
+      "current_text": "Chi tiết bonus Điểm sự kiện",
+      "current_fingerprint": "37f971ccd94a62985435e264ad7864f34fbc4d45fbf99cc3c56f6e83ae1b9d34",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:48c8593692204a1022d5882f",
+      "source_batch": 100,
+      "entry_index": 3,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0019"
+      ],
+      "key": "StoryEvent0019",
+      "source_text": "观看第{0}话解锁",
+      "source_fingerprint": "65edd9756a40e5a98b6bab7da962954457275e7f7a8cb978fb5cbdeefeedac75",
+      "current_text": "Xem Tập {0} để mở khóa",
+      "current_fingerprint": "cf043579271d2c79367b78d0ef75cc35fd350167bdd8a6d0eb919fcd0f1e90fb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:10c171dce015651fe1e42a2a",
+      "source_batch": 100,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0023"
+      ],
+      "key": "StoryEvent0023",
+      "source_text": "转盘德比",
+      "source_fingerprint": "9e7d95654e3e054dd9be9af45140dc3682ef9cbbb394ac05e07beea54e2a6d2e",
+      "current_text": "Roulette Derby",
+      "current_fingerprint": "b4bb88bf57bfd0f900debbe2a9e61ed481931ff8a7acdc3f7fd47bcc7cf2a2cc",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:6618dfdff1a84266a938acfa",
+      "source_batch": 100,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0025"
+      ],
+      "key": "StoryEvent0025",
+      "source_text": "转盘\n德比",
+      "source_fingerprint": "f01bce3d910f5140da208f5ccfbed8b0a434f9317c660329ab128479183c5d68",
+      "current_text": "Roulette\nDerby",
+      "current_fingerprint": "b65dbe0c6c8a2c41ee0585f51c8e42955d3528d4542b635e97bf73d4e37bd0da",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}
