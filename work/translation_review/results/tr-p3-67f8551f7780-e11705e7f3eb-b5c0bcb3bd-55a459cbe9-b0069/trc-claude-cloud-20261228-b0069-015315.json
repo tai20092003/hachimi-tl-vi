@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
+  "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0069",
+  "claim_id": "trc-claude-cloud-20261228-b0069-015315",
+  "worker_id": "claude-cloud-20261228",
+  "reviewed_at": "2026-12-28T01:56:28.269Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:1176d373155c2d5c342558ee",
+      "source_fingerprint": "5c9bdf7b8b02846d3093a2e1bd31b8b7b86b12f0750b922e2f023c2f2ede0274",
+      "current_fingerprint": "959610fb909c60ae3f49b3ca351faba63ccd66cc0feca7cf463a36589b846d99",
+      "item_context_sha256": "7cdde57d73c6270f9cfd2dffbfade18777394a22dd1309334163a56c94e515a4",
+      "action": "defer",
+      "reason": "吉兆 ở đây là 'điềm lành' (cụm 吉兆・招福 trên sô-cô-la), không chắc là tên Symboli Kris S; bản hiện tại còn bỏ 来福. Repo có thẻ '[吉兆·初岚]待兼福来' cho thấy 吉兆 là từ thường trong tên thẻ. Chưa xác minh được tên thẻ chính thức nên chưa sửa.",
+      "terminology_basis": "character alias 吉兆 = Symboli Kris S khớp nhầm trong tên thẻ; cần luật loại trừ",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "吉兆招福巧克力来福",
+        "suggested_target_vi": "Sô-cô-la điềm lành chiêu phúc",
+        "concept": "Tên Support Card 30286: 吉兆 là 'điềm lành', không phải alias nhân vật Symboli Kris S",
+        "match_mode": "exact",
+        "scope": "auto",
+        "reason": "Alias nhân vật 吉兆 khớp nhầm vào tên thẻ kiểu 吉兆招福; cần thêm vào exclude_alias_occurrences_within và xác minh 来福",
+        "confidence": "medium"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:5c369c260faeae407289e3e0",
+      "source_fingerprint": "24cf267ada072d092446f1dd6780307313829ea463f1dd7553694e0643b2b2b1",
+      "current_fingerprint": "c371f44f280ff4beb219c462dcd34e8815cf1afbaec76cb29d2b9f3f1d64069b",
+      "item_context_sha256": "8cec5cfa527b5bc3eb2426c3c52bf88f04b795e61008041c5f467af25ad2ea84",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 100, đủ hai hiệu ứng Wit và Skill Pt, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Wit Bonus, Skill Pt đúng nhãn khoá nhóm 155",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b4433109b209ad9615f71f1f",
+      "source_fingerprint": "6bc220ea545334272dd9277521a3c579a93fc0d544eea527011fe7aaef21f285",
+      "current_fingerprint": "2e2c9640e74b3afc5612582a1a6c3f6d1f2f4a2213016576b74060eb97d30594",
+      "item_context_sha256": "63f87b84d50dc242f8119002da0500bd8e0408fc22a6f7c0947b88551a8265c1",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 trở lên và hiệu ứng Guts Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Guts Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1c44e2790093912417e78bbe",
+      "source_fingerprint": "5b566ed6ff16f0dabaa63182ef0857520f07ac88d8cffa5d7749f6e907d6f746",
+      "current_fingerprint": "1f546ece8a3c17e8f4ce18c9c5aa8887e5c8122cf0cecca53e10836e141aa5d1",
+      "item_context_sha256": "70acb2806bfae38c43aad62f07fb1c71038c816edfe975c089cf466143e429cf",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 trở lên và hiệu ứng Wit Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Wit Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:5ea7cd3757e9e3d33a6fa9da",
+      "source_fingerprint": "2da95df63f82e6a3a4fa20df4ec4dcefd1a31a3167d710df6da2b990f3f79330",
+      "current_fingerprint": "6af48e66c1b441836f74de19f3cb95172a0eb9af76993478e44362cc06b9b136",
+      "item_context_sha256": "d8d9adba4bd8ad95a748dd51449919e1c49ca0aea78fdc34723b4c1515de1250",
+      "action": "revise",
+      "proposed_text": "Training Effectiveness tăng khi đội hình có ít nhất 4 loại Support Card",
+      "reason": "Câu hiện tại cụt, mất ý 提升 (tăng); dùng đúng câu đã duyệt của mục 30088 cùng nguồn, giữ điều kiện từ 4 loại.",
+      "terminology_basis": "Support Card, Training Effectiveness giữ nhãn khoá; thêm vị ngữ 'tăng'",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:0fcf2290fcbd1d11987a5436",
+      "source_fingerprint": "4e9b7f4a32f57f94a3e64b12a8ffde8f737abcb3736b85f3f05c83a0148a0571",
+      "current_fingerprint": "27505ef8456913941e40026bb9d93d5a823c4a061e09c5973c01108de12fcec1",
+      "item_context_sha256": "a0d633f5bc258c369d0a086956837caa7b58cb3f7e8fbc9c1dbde94f21b7b280",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 trở lên và hiệu ứng Power Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Power Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:cb5ace160e2077659c1e7c31",
+      "source_fingerprint": "4f2bd6d3e782e7d9179c0f9f4d9dd156a8f6c3331f9c7eab4a9100878fbbc69b",
+      "current_fingerprint": "c50b16fbd92b6a85722cd58256e5b23807b93b3651aa215a3dafc745be5d8908",
+      "item_context_sha256": "9b2df177ad6c35da00645f5956ebed6f095e6f60c18637d4cec4129d8d754d46",
+      "action": "keep",
+      "reason": "Đúng nghĩa: theo số Skill tăng gia tốc đang có, tối đa 3, nhận Power Bonus.",
+      "terminology_basis": "Skill, Power Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:3a8ad59c97b8a4abb000976a",
+      "source_fingerprint": "6bc220ea545334272dd9277521a3c579a93fc0d544eea527011fe7aaef21f285",
+      "current_fingerprint": "2e2c9640e74b3afc5612582a1a6c3f6d1f2f4a2213016576b74060eb97d30594",
+      "item_context_sha256": "63f87b84d50dc242f8119002da0500bd8e0408fc22a6f7c0947b88551a8265c1",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 trở lên và Guts Bonus; cùng nguồn với 30165, cùng câu.",
+      "terminology_basis": "Friendship Gauge, Guts Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:739d6a815579d3e18bd19425",
+      "source_fingerprint": "eec1ee560c7c42f17441101f60818a3eb3cd95d8a9a1e255ec695c7cb2d94d02",
+      "current_fingerprint": "4beca4a44a1398618215d84ac34d0494a34992a26333c1252a318c9c3531baab",
+      "item_context_sha256": "169b989020508ffb74dd0b00c6176632c8b261b2230e58b25c382090b050123c",
+      "action": "keep",
+      "reason": "Đủ hai hiệu ứng, giữ ý tăng của 干劲效果提升 và ngưỡng 80.",
+      "terminology_basis": "Friendship Gauge, Friendship Bonus, Mood Effect đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:989705d9e6a9c16a0184d7fa",
+      "source_fingerprint": "6bc220ea545334272dd9277521a3c579a93fc0d544eea527011fe7aaef21f285",
+      "current_fingerprint": "2e2c9640e74b3afc5612582a1a6c3f6d1f2f4a2213016576b74060eb97d30594",
+      "item_context_sha256": "63f87b84d50dc242f8119002da0500bd8e0408fc22a6f7c0947b88551a8265c1",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 trở lên và Guts Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Guts Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:3844f6a6f112e1e5a9f2fcbd",
+      "source_fingerprint": "43af687f83e2cfae62d927a71e8332dded5ee73922f7fdbacccc3aaf1071819e",
+      "current_fingerprint": "83b36f34b7e6af9413aa72a50b303efc208e6e92dc1a1d6aa3a87301ca9f5273",
+      "item_context_sha256": "e63733e02ed1f867ff1911a5947dcda7014d0e7278076e932b8d4f3e81325dc2",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 60; nêu đúng Support Card trong đội hình dễ xuất hiện khi huấn luyện hơn.",
+      "terminology_basis": "Friendship Gauge, Support Card đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:83299f24f223b6d27b78665e",
+      "source_fingerprint": "6bc220ea545334272dd9277521a3c579a93fc0d544eea527011fe7aaef21f285",
+      "current_fingerprint": "0f7a8a2109c33df3a6ad979aa507805bffab046e1e95cb03c9f8eeb96f594c9d",
+      "item_context_sha256": "63f87b84d50dc242f8119002da0500bd8e0408fc22a6f7c0947b88551a8265c1",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 và Guts Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Guts Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:4ca72acd5435e0f001ae0b50",
+      "source_fingerprint": "4e9b7f4a32f57f94a3e64b12a8ffde8f737abcb3736b85f3f05c83a0148a0571",
+      "current_fingerprint": "303adce89feebea791d8149eae2511f7a53ae3fe2b6b94e05cd00b36497d269d",
+      "item_context_sha256": "a0d633f5bc258c369d0a086956837caa7b58cb3f7e8fbc9c1dbde94f21b7b280",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 và Power Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Power Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:e66e0675c81d3a45f5b29ca2",
+      "source_fingerprint": "3b38d3cba4282df36e0568c9adeea56a6a3444ba96da6eff931de16841639ab6",
+      "current_fingerprint": "081182f2996a518028cbe2acef4c6ecc2cde662a4e2172ccf4bca0bf264011fc",
+      "item_context_sha256": "5ada5d7dbf2689d6a67cd06e498014a205e52e71bfbba3f791a9ebbf02d10045",
+      "action": "keep",
+      "reason": "Đủ cả Speed Bonus và Power Bonus, đúng ngưỡng 80.",
+      "terminology_basis": "Friendship Gauge, Speed Bonus, Power Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:93570f861dc80d33ffea2254",
+      "source_fingerprint": "d1e0e5079696c4d0d5588065639bf4d2d82569e205e15725084aff1d3735ed35",
+      "current_fingerprint": "029b2f4a1a588d8f12168182fc6e95400f6d981ae0d5b4784def894427daf97a",
+      "item_context_sha256": "90345d98c2a51ff55c3550945344f9e80ff39cdbb446907d6c99beb1a0a07960",
+      "action": "keep",
+      "reason": "Đủ Power Bonus và Skill Pt Bonus, đúng ngưỡng 80.",
+      "terminology_basis": "Friendship Gauge, Power Bonus, Skill Pt đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:926f149b5efbd0bfb91732e1",
+      "source_fingerprint": "4e9b7f4a32f57f94a3e64b12a8ffde8f737abcb3736b85f3f05c83a0148a0571",
+      "current_fingerprint": "303adce89feebea791d8149eae2511f7a53ae3fe2b6b94e05cd00b36497d269d",
+      "item_context_sha256": "a0d633f5bc258c369d0a086956837caa7b58cb3f7e8fbc9c1dbde94f21b7b280",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 và Power Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Power Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:a79442411eb806f0c9e6145e",
+      "source_fingerprint": "5b566ed6ff16f0dabaa63182ef0857520f07ac88d8cffa5d7749f6e907d6f746",
+      "current_fingerprint": "04c00541af9c991414b6b975b225e8a004d3f896c4a48a739d43296f9b990956",
+      "item_context_sha256": "70acb2806bfae38c43aad62f07fb1c71038c816edfe975c089cf466143e429cf",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 và Wit Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Wit Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d9785fd7b448e7cc22046522",
+      "source_fingerprint": "6bc220ea545334272dd9277521a3c579a93fc0d544eea527011fe7aaef21f285",
+      "current_fingerprint": "0f7a8a2109c33df3a6ad979aa507805bffab046e1e95cb03c9f8eeb96f594c9d",
+      "item_context_sha256": "63f87b84d50dc242f8119002da0500bd8e0408fc22a6f7c0947b88551a8265c1",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 và Guts Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Guts Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:3c612a86fdc5a9a9c2d02c82",
+      "source_fingerprint": "5b566ed6ff16f0dabaa63182ef0857520f07ac88d8cffa5d7749f6e907d6f746",
+      "current_fingerprint": "04c00541af9c991414b6b975b225e8a004d3f896c4a48a739d43296f9b990956",
+      "item_context_sha256": "70acb2806bfae38c43aad62f07fb1c71038c816edfe975c089cf466143e429cf",
+      "action": "keep",
+      "reason": "Đúng ngưỡng 80 và Wit Bonus, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Wit Bonus đúng nhãn khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b46af48915efd17a68f119b9",
+      "source_fingerprint": "3b38d3cba4282df36e0568c9adeea56a6a3444ba96da6eff931de16841639ab6",
+      "current_fingerprint": "081182f2996a518028cbe2acef4c6ecc2cde662a4e2172ccf4bca0bf264011fc",
+      "item_context_sha256": "5ada5d7dbf2689d6a67cd06e498014a205e52e71bfbba3f791a9ebbf02d10045",
+      "action": "keep",
+      "reason": "Đủ Speed Bonus và Power Bonus, đúng ngưỡng 80, giữ \\n.",
+      "terminology_basis": "Friendship Gauge, Speed Bonus, Power Bonus đúng nhãn khoá",
+      "confidence": "high"
+    }
+  ]
+}
