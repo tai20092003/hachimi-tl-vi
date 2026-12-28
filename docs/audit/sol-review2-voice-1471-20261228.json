@@ -1,0 +1,2539 @@
+{
+  "schema_version": 1,
+  "snapshot": "de13a88fd7259583538741798564bb8ff9337f20",
+  "status": "draft_pending_exact_serial_revalidation",
+  "import_allowed": false,
+  "approved": false,
+  "scope": "character_system_text batch 1471; independent all-row voice review pending exact serial native validation",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "rows": 60,
+  "native_pass_rows": 60,
+  "revised_rows": 13,
+  "items": [
+    {
+      "task_id": "batch-01471-s00",
+      "manifest": {
+        "schema_version": 1,
+        "status": "draft_pending_exact_serial_revalidation",
+        "import_allowed": false,
+        "epoch": "zhcn-67f8551f7780",
+        "task_id": "batch-01471-s00",
+        "snapshot": "de13a88fd7259583538741798564bb8ff9337f20",
+        "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "original_marker": {
+          "path": "work/parallel/zhcn-67f8551f7780/completed/b0014/batch-01471-s00.json",
+          "git_blob": "a1504a71827ebc63fb484801049d158017075bf0"
+        },
+        "original_result": {
+          "path": "work/parallel/zhcn-67f8551f7780/results/b0014/batch-01471-s00.json",
+          "git_blob": "9405ba005ae857f37cc7aed31f913204c51729b2"
+        },
+        "source_batch": {
+          "path": "work/source_batches/batch-01471.json",
+          "git_blob": "ff90e0ff5f0aab423741ea5af163dcb7940ba2d5"
+        },
+        "policy_snapshot": "de13a88fd7259583538741798564bb8ff9337f20",
+        "glossary_tree": "1f41c8cdd12b21ed11f5e70ee924c0bd014d6cc5",
+        "guard_source_tree": "5c88beb9ca491c1614c9774e82a3ed5898261a16",
+        "global_context_blobs": {
+          "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+          "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+        },
+        "candidate_result_sha256": "52f5e195a7f041bb52a52f7bfd2791e1239462f2e1969926523acb77157c9f6b",
+        "reviewer_id": "sol-review2-independent-character-voice-qa-20261228",
+        "origin_worker_id": "claude-code-20261227",
+        "review_decisions": [
+          {
+            "uid": "zhcn:bff6ec87e28e5aa092f1f4bf",
+            "entry_index": 0,
+            "source_fingerprint": "20a30d61a26fe58458dc577b6c4f5a2f6b77a9f49a31b4141063bd459fd5e2b1",
+            "original_target_sha256": "46584ffc0550db5bfa44c050e32ddd7b7906cb0bb2250f197a78937a4308632e",
+            "candidate_target_sha256": "46584ffc0550db5bfa44c050e32ddd7b7906cb0bb2250f197a78937a4308632e",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:5373e9e59c25ba729962037b",
+            "entry_index": 1,
+            "source_fingerprint": "83a8e476b44d4a881a671dcc8807ed814250445ac598dfc6ce43097ee759bdec",
+            "original_target_sha256": "2dd15a0e3f2150fb905524d33d2a7380ef1ebb6453d1620bb53904c0be1145c2",
+            "candidate_target_sha256": "2dd15a0e3f2150fb905524d33d2a7380ef1ebb6453d1620bb53904c0be1145c2",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:e525933ed611580dfd3c3e32",
+            "entry_index": 2,
+            "source_fingerprint": "d315821f2cf4e1574bbdd5d7599d3a86a26a0aeba73717d1a930805a69cc95e1",
+            "original_target_sha256": "64397dc8e69cd3d9bd3d17b518af8ab8932ed3713db9a1c2ee6a25074e639666",
+            "candidate_target_sha256": "64397dc8e69cd3d9bd3d17b518af8ab8932ed3713db9a1c2ee6a25074e639666",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:52cd8948d2b1ec037ca32493",
+            "entry_index": 3,
+            "source_fingerprint": "5c8557ee265ee3671c542782710a26ab853c2ff61ac98b9c829cfcbd37b5127a",
+            "original_target_sha256": "0dcee4e75740a2b4def72e2a08877672ee0f3cece864137abaa624e9ebe3b6c5",
+            "candidate_target_sha256": "075ef875bfcf41dd49ff9b6c61f1729f1ebbad6eb807ad5c8c1e5df16f24a82d",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:be817e838b47ffd3ef528550",
+            "entry_index": 4,
+            "source_fingerprint": "bc83bde5a9158e629933845ba6d065d85c74d13bbbb12dae6b954747cf400e4b",
+            "original_target_sha256": "9dfa5fd4a70e37b45d2da5f14616153c3004689cc9665d5639c172ce3b98ec77",
+            "candidate_target_sha256": "9dfa5fd4a70e37b45d2da5f14616153c3004689cc9665d5639c172ce3b98ec77",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:863b06d6530eb50f8082437a",
+            "entry_index": 5,
+            "source_fingerprint": "b4ebfbfb18b0ae8bfa146dcf34012e94282208d4f963bee37dc613088fa63f0c",
+            "original_target_sha256": "2cb804ffdbd3d06478dd3dff8632516d74cf26623d40d6f473052882bd737893",
+            "candidate_target_sha256": "4b5852f35c4aa46e64234a08a5f714470a59431bd9ba74fc3b0d6223c3843474",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:dd64c216aa963402bebb71c7",
+            "entry_index": 6,
+            "source_fingerprint": "e5c6bd232aa5ddea6118b79093a2013ae9d9ab1effe1a2dc2c989257e412fced",
+            "original_target_sha256": "f47e70801a685112ca48b948a7b0147ca9617a2e1c0d081181b107687f63bd98",
+            "candidate_target_sha256": "641b224c065bfbc180110bd83d419faadb2735305bbd6d97525719924aebd212",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:fdf9e12a37d4d8ac15bc120a",
+            "entry_index": 7,
+            "source_fingerprint": "6e0310f54c82a9d8e3faeec558106e3f1976124fb266be319d1a86b94c53430a",
+            "original_target_sha256": "3f8d29a48758646fe8dc472c58afa9e688dd48b40f263186b626fa8e6f2b0c9c",
+            "candidate_target_sha256": "3f8d29a48758646fe8dc472c58afa9e688dd48b40f263186b626fa8e6f2b0c9c",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:62001312cf264eebf75fe651",
+            "entry_index": 8,
+            "source_fingerprint": "b0bc8b7687c1ba7a320583826f21c7bf7cabf8560e6099b0f0dfca6d26bff7e5",
+            "original_target_sha256": "7ff3fec49be42e956c26e74bf8110f9b549a826876a636843129762ab35d77e1",
+            "candidate_target_sha256": "8cada10bfb8c7c09ce03df0c492fd2e4dd3a86a4072dcc2279ca761d90d0bdbf",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:6b6e72614289a454163afdf8",
+            "entry_index": 9,
+            "source_fingerprint": "232fb2b540dc00c57d6df2e8209e8e65876ac0bde76bf0a7f771658ac8473831",
+            "original_target_sha256": "54d1196388f2b52611221a5f801d820bb36d4af1a9ee67bf9f7e325e8a0280e3",
+            "candidate_target_sha256": "54d1196388f2b52611221a5f801d820bb36d4af1a9ee67bf9f7e325e8a0280e3",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:77a34475be582f4a98e428a5",
+            "entry_index": 10,
+            "source_fingerprint": "f98db19f8e8696f9bb2da1070d6e9799b16b43377fdb8627512cb8384b6c257b",
+            "original_target_sha256": "57d8f848cde27b9e55da119c54692fada9f01879fd6ef2af6891cffc2452b545",
+            "candidate_target_sha256": "57d8f848cde27b9e55da119c54692fada9f01879fd6ef2af6891cffc2452b545",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:52524c1e1c1d2acacba2903e",
+            "entry_index": 11,
+            "source_fingerprint": "d2fd757effdcb7846fa5e035c1c0696c253d3a4cdb75c92a71b220d636a3f497",
+            "original_target_sha256": "cdef103165fab0412088626723b14ebb11f7bb815470418f0c0d021b69c426d7",
+            "candidate_target_sha256": "cdef103165fab0412088626723b14ebb11f7bb815470418f0c0d021b69c426d7",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:54e512c87f342ae9509e7f8c",
+            "entry_index": 12,
+            "source_fingerprint": "0d0afe6da8a757a963be53e1990b0c09b8952293147515c361a336d4c6420867",
+            "original_target_sha256": "413e51bd639620828fdfbffacae5eaec8a186595c630c3bac7ba8732b849309d",
+            "candidate_target_sha256": "499d102af7b7b59db162e3476260bf14ed96601003cab71925ad632d0098064f",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:275321b88a1932272085d523",
+            "entry_index": 13,
+            "source_fingerprint": "8d4ea75e6bc7ccb103658fcf23921b500e62ed98fd26e582711fa3b8d69c4b62",
+            "original_target_sha256": "a52257608a0839910a6da6a776bc278ebfd77d9b86ed9350c2a7d2b1a0a68e8d",
+            "candidate_target_sha256": "a52257608a0839910a6da6a776bc278ebfd77d9b86ed9350c2a7d2b1a0a68e8d",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:b990a7b0987817d1a8b1b4e7",
+            "entry_index": 14,
+            "source_fingerprint": "7637fae53e16fb3c20944b956e4d9c1f14484ea4256824dba74d70a829a2a383",
+            "original_target_sha256": "47290b72b143d4567f314c5e4a264a53b609767ce53ab7104ccc6c1c56a6751d",
+            "candidate_target_sha256": "47290b72b143d4567f314c5e4a264a53b609767ce53ab7104ccc6c1c56a6751d",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:74d399d6c59666ecb87f242a",
+            "entry_index": 15,
+            "source_fingerprint": "3fb97a2881bd972e53aca7f42d45f1ca5d74a6842b1ae982568b6c817e591c0d",
+            "original_target_sha256": "9973a8e5522764e31e0cb405bd8ce2486d4e44a529571eb4978672a4f2881e0f",
+            "candidate_target_sha256": "9973a8e5522764e31e0cb405bd8ce2486d4e44a529571eb4978672a4f2881e0f",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:848b0c9517682a9190ba99b3",
+            "entry_index": 16,
+            "source_fingerprint": "2d1bfa2a62ba7580851c73771c64e276cfa3e7e605c2aa36d543ec7aba868331",
+            "original_target_sha256": "6f340fd66a05e2773a38490d2e980490052a969e4b501227b69cabaee5d833dc",
+            "candidate_target_sha256": "6f340fd66a05e2773a38490d2e980490052a969e4b501227b69cabaee5d833dc",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:f2d3bc98263a0f91b9fba71c",
+            "entry_index": 17,
+            "source_fingerprint": "86f3b8dd24ec452898589b3bdbb4398eb7fdff612739a18305ee726fefec55cf",
+            "original_target_sha256": "370ea7d39f3adba84c790e4ce936e34431139563f1fe800cfe7b4ab4b2a13298",
+            "candidate_target_sha256": "370ea7d39f3adba84c790e4ce936e34431139563f1fe800cfe7b4ab4b2a13298",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:8a0e5a0b7bd9ec6f7363a87a",
+            "entry_index": 18,
+            "source_fingerprint": "502d95bf1f83cc5c4b0aca0e8fc760254f6b1151b3de54ac0a45f65b743c16aa",
+            "original_target_sha256": "138ce04af98176c4376c46a71399d6d37295d4b6a9e72bc04da043037d69fbee",
+            "candidate_target_sha256": "138ce04af98176c4376c46a71399d6d37295d4b6a9e72bc04da043037d69fbee",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:c5ff2a429689b9af1ec383a3",
+            "entry_index": 19,
+            "source_fingerprint": "26ff4925698843c3792c7f0bc377e245a84f32db565113d4ccaa189fe812f9dc",
+            "original_target_sha256": "9f640689eff83c7998f4b9983fa6ba50fd1123b6ebb356a8a6a8504becc1502e",
+            "candidate_target_sha256": "9f640689eff83c7998f4b9983fa6ba50fd1123b6ebb356a8a6a8504becc1502e",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          }
+        ],
+        "deterministic_qa": {
+          "operations": 20,
+          "errors": [],
+          "passed": true
+        },
+        "approver": null,
+        "approval_ref": null
+      },
+      "candidate": {
+        "schema_version": 1,
+        "epoch": "zhcn-67f8551f7780",
+        "task_id": "batch-01471-s00",
+        "batch": 1471,
+        "shard": 0,
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "status": "complete",
+        "shard_start": 0,
+        "shard_end_exclusive": 20,
+        "translated_count": 20,
+        "entries": [
+          {
+            "entry_index": 0,
+            "uid": "zhcn:bff6ec87e28e5aa092f1f4bf",
+            "kind": "character_system_text",
+            "source_text": "……我不认为只要一直拼命\r\n挑战比赛就能获得成果。\r\n……应该要重新调整计划。",
+            "source_fingerprint": "20a30d61a26fe58458dc577b6c4f5a2f6b77a9f49a31b4141063bd459fd5e2b1",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20022"
+            ],
+            "target_text": "……Tôi không nghĩ cứ liều mạng\r\nlao vào các Cuộc đua mãi là sẽ có thành quả.\r\n……Nên điều chỉnh lại kế hoạch.",
+            "reviewed": true
+          },
+          {
+            "entry_index": 1,
+            "uid": "zhcn:5373e9e59c25ba729962037b",
+            "kind": "character_system_text",
+            "source_text": "托你的福，\r\n我今天才能以最佳状态上场。\r\n我一定会响应大家的期待！",
+            "source_fingerprint": "83a8e476b44d4a881a671dcc8807ed814250445ac598dfc6ce43097ee759bdec",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20023"
+            ],
+            "target_text": "Nhờ có cậu\r\nmà hôm nay tôi mới ra sân trong trạng thái tốt nhất.\r\nTôi nhất định sẽ đáp lại kỳ vọng của mọi người!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 2,
+            "uid": "zhcn:e525933ed611580dfd3c3e32",
+            "kind": "character_system_text",
+            "source_text": "为了让大家对苫小牧留下深刻的\r\n印象，我必须以精彩表现拿下胜利。\r\n现在的我……一定办得到！",
+            "source_fingerprint": "d315821f2cf4e1574bbdd5d7599d3a86a26a0aeba73717d1a930805a69cc95e1",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20024"
+            ],
+            "target_text": "Để mọi người nhớ thật sâu về Tomakomai,\r\ntôi phải giành chiến thắng bằng màn thể hiện xuất sắc.\r\nTôi của bây giờ……chắc chắn làm được!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 3,
+            "uid": "zhcn:52cd8948d2b1ec037ca32493",
+            "kind": "character_system_text",
+            "source_text": "无论是作为地方偶像、\r\n苫小牧观光大使，还是参赛选手……\r\n现在的我都是无敌的！",
+            "source_fingerprint": "5c8557ee265ee3671c542782710a26ab853c2ff61ac98b9c829cfcbd37b5127a",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20025"
+            ],
+            "target_text": "Dù là idol địa phương,\r\nđại sứ du lịch Tomakomai hay tuyển thủ thi đấu……\r\ntôi của bây giờ chẳng ai đánh bại được!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 4,
+            "uid": "zhcn:be817e838b47ffd3ef528550",
+            "kind": "character_system_text",
+            "source_text": "这双由苫小牧孕育出来，\r\n经过训练员锻炼的脚……\r\n是不会输给任何人的。",
+            "source_fingerprint": "bc83bde5a9158e629933845ba6d065d85c74d13bbbb12dae6b954747cf400e4b",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20026"
+            ],
+            "target_text": "Đôi chân được Tomakomai nuôi dưỡng,\r\nđược Trainer rèn giũa này……\r\nsẽ không thua bất kỳ ai.",
+            "reviewed": true
+          },
+          {
+            "entry_index": 5,
+            "uid": "zhcn:863b06d6530eb50f8082437a",
+            "kind": "character_system_text",
+            "source_text": "目标是第一名，还有C位！\r\n我要让大家在回去前\r\n都能记住苫小牧的光辉。",
+            "source_fingerprint": "b4ebfbfb18b0ae8bfa146dcf34012e94282208d4f963bee37dc613088fa63f0c",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20027"
+            ],
+            "target_text": "Mục tiêu là hạng nhất, cả vị trí center nữa!\r\nTôi sẽ khiến mọi người trước khi ra về\r\nđều nhớ đến ánh hào quang của Tomakomai.",
+            "reviewed": true
+          },
+          {
+            "entry_index": 6,
+            "uid": "zhcn:dd64c216aa963402bebb71c7",
+            "kind": "character_system_text",
+            "source_text": "无论跑步或演唱会，状态都调整得\r\n很完美……这样就能尽情宣传了。\r\n再来只剩专心取胜！",
+            "source_fingerprint": "e5c6bd232aa5ddea6118b79093a2013ae9d9ab1effe1a2dc2c989257e412fced",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20028"
+            ],
+            "target_text": "Dù chạy đua hay biểu diễn, tôi đều chuẩn bị\r\nthể trạng tốt nhất……vậy là thỏa sức quảng bá rồi.\r\nGiờ chỉ còn tập trung giành chiến thắng!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 7,
+            "uid": "zhcn:fdf9e12a37d4d8ac15bc120a",
+            "kind": "character_system_text",
+            "source_text": "故乡的大家，\r\n一定都在看着我。\r\n我绝对……会拿下胜利！",
+            "source_fingerprint": "6e0310f54c82a9d8e3faeec558106e3f1976124fb266be319d1a86b94c53430a",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20029"
+            ],
+            "target_text": "Mọi người ở quê nhà\r\nchắc chắn đều đang dõi theo tôi.\r\nTôi nhất định……sẽ giành chiến thắng!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 8,
+            "uid": "zhcn:62001312cf264eebf75fe651",
+            "kind": "character_system_text",
+            "source_text": "侬是苫小牧的候鸟，火山☆\r\n……为了今天的演唱会想的招呼词，\r\n我不会让它白费的！",
+            "source_fingerprint": "b0bc8b7687c1ba7a320583826f21c7bf7cabf8560e6099b0f0dfca6d26bff7e5",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20030"
+            ],
+            "target_text": "Tui là chim di cư của Tomakomai, Tarumae☆\r\n……Lời chào nghĩ riêng cho concert hôm nay,\r\ntôi sẽ không để phí công nghĩ ra đâu!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 9,
+            "uid": "zhcn:6b6e72614289a454163afdf8",
+            "kind": "character_system_text",
+            "source_text": "为了获胜，我已经和训练员一起\r\n积累了许多努力。\r\n我会用胜利来回报你。",
+            "source_fingerprint": "232fb2b540dc00c57d6df2e8209e8e65876ac0bde76bf0a7f771658ac8473831",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20031"
+            ],
+            "target_text": "Để chiến thắng, tôi đã cùng Trainer\r\ntích lũy biết bao nỗ lực.\r\nTôi sẽ đáp lại cậu bằng chiến thắng.",
+            "reviewed": true
+          },
+          {
+            "entry_index": 10,
+            "uid": "zhcn:77a34475be582f4a98e428a5",
+            "kind": "character_system_text",
+            "source_text": "无论状态如何，\r\n我都非赢不可……！\r\n我会努力的！",
+            "source_fingerprint": "f98db19f8e8696f9bb2da1070d6e9799b16b43377fdb8627512cb8384b6c257b",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20032"
+            ],
+            "target_text": "Dù trạng thái thế nào,\r\ntôi cũng không thể không thắng……！\r\nTôi sẽ cố gắng!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 11,
+            "uid": "zhcn:52524c1e1c1d2acacba2903e",
+            "kind": "character_system_text",
+            "source_text": "这点程度的逆境，我一定会克服的。\r\n因为故乡还有更大的逆境，\r\n等着我去克服……！",
+            "source_fingerprint": "d2fd757effdcb7846fa5e035c1c0696c253d3a4cdb75c92a71b220d636a3f497",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20033"
+            ],
+            "target_text": "Nghịch cảnh cỡ này, tôi nhất định vượt qua được.\r\nVì ở quê nhà còn những nghịch cảnh lớn hơn\r\nđang chờ tôi vượt qua……！",
+            "reviewed": true
+          },
+          {
+            "entry_index": 12,
+            "uid": "zhcn:54e512c87f342ae9509e7f8c",
+            "kind": "character_system_text",
+            "source_text": "这种时候，苫小牧的大家\r\n一定会叫我不要勉强吧……\r\n但唯独今天，我必须勉强自己！",
+            "source_fingerprint": "0d0afe6da8a757a963be53e1990b0c09b8952293147515c361a336d4c6420867",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20034"
+            ],
+            "target_text": "Những lúc thế này, chắc mọi người Tomakomai\r\nsẽ bảo tôi đừng gắng quá……\r\nnhưng riêng hôm nay, tôi phải gắng sức!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 13,
+            "uid": "zhcn:275321b88a1932272085d523",
+            "kind": "character_system_text",
+            "source_text": "虽然有点不安……但我不会气馁。\r\n……为了回应苫小牧的大家，\r\n我会奋战到最后！",
+            "source_fingerprint": "8d4ea75e6bc7ccb103658fcf23921b500e62ed98fd26e582711fa3b8d69c4b62",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20035"
+            ],
+            "target_text": "Tuy hơi bất an……nhưng tôi sẽ không nản lòng.\r\n……Để đáp lại mọi người ở Tomakomai,\r\ntôi sẽ chiến đấu đến cùng!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 14,
+            "uid": "zhcn:b990a7b0987817d1a8b1b4e7",
+            "kind": "character_system_text",
+            "source_text": "虽然状态调整得不太顺利……\r\n但我会赢。因为我的胜利，\r\n不只是为了我自己……！",
+            "source_fingerprint": "7637fae53e16fb3c20944b956e4d9c1f14484ea4256824dba74d70a829a2a383",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20036"
+            ],
+            "target_text": "Tuy việc điều chỉnh trạng thái không suôn sẻ lắm……\r\nnhưng tôi sẽ thắng. Vì chiến thắng của tôi\r\nkhông chỉ dành cho riêng mình……！",
+            "reviewed": true
+          },
+          {
+            "entry_index": 15,
+            "uid": "zhcn:74d399d6c59666ecb87f242a",
+            "kind": "character_system_text",
+            "source_text": "坦白讲，我的状态不太好……\r\n但如果这时候演出逆转戏码，\r\n一定很有宣传效果……！",
+            "source_fingerprint": "3fb97a2881bd972e53aca7f42d45f1ca5d74a6842b1ae982568b6c817e591c0d",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20037"
+            ],
+            "target_text": "Nói thật thì trạng thái của tôi không tốt lắm……\r\nnhưng nếu lúc này diễn một màn lật ngược tình thế,\r\nchắc chắn hiệu quả quảng bá sẽ lớn lắm……！",
+            "reviewed": true
+          },
+          {
+            "entry_index": 16,
+            "uid": "zhcn:848b0c9517682a9190ba99b3",
+            "kind": "character_system_text",
+            "source_text": "唯有持续努力！",
+            "source_fingerprint": "2d1bfa2a62ba7580851c73771c64e276cfa3e7e605c2aa36d543ec7aba868331",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20038"
+            ],
+            "target_text": "Chỉ có không ngừng nỗ lực!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 17,
+            "uid": "zhcn:f2d3bc98263a0f91b9fba71c",
+            "kind": "character_system_text",
+            "source_text": "加油呗☆",
+            "source_fingerprint": "86f3b8dd24ec452898589b3bdbb4398eb7fdff612739a18305ee726fefec55cf",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20039"
+            ],
+            "target_text": "Cố lên nha☆",
+            "reviewed": true
+          },
+          {
+            "entry_index": 18,
+            "uid": "zhcn:8a0e5a0b7bd9ec6f7363a87a",
+            "kind": "character_system_text",
+            "source_text": "好好努力呗！",
+            "source_fingerprint": "502d95bf1f83cc5c4b0aca0e8fc760254f6b1151b3de54ac0a45f65b743c16aa",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20040"
+            ],
+            "target_text": "Cố gắng hết mình nha!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 19,
+            "uid": "zhcn:c5ff2a429689b9af1ec383a3",
+            "kind": "character_system_text",
+            "source_text": "嗯嗯……",
+            "source_fingerprint": "26ff4925698843c3792c7f0bc377e245a84f32db565113d4ccaa189fe812f9dc",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20041"
+            ],
+            "target_text": "Ừm ừm……",
+            "reviewed": true
+          }
+        ]
+      },
+      "semantic": [
+        {
+          "entry_index": 0,
+          "uid": "zhcn:bff6ec87e28e5aa092f1f4bf",
+          "source_fingerprint": "20a30d61a26fe58458dc577b6c4f5a2f6b77a9f49a31b4141063bd459fd5e2b1",
+          "source_text": "……我不认为只要一直拼命\r\n挑战比赛就能获得成果。\r\n……应该要重新调整计划。",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20022"
+          ],
+          "original_target": "……Tôi không nghĩ cứ liều mạng\r\nlao vào các Cuộc đua mãi là sẽ có thành quả.\r\n……Nên điều chỉnh lại kế hoạch.",
+          "candidate_target": "……Tôi không nghĩ cứ liều mạng\r\nlao vào các Cuộc đua mãi là sẽ có thành quả.\r\n……Nên điều chỉnh lại kế hoạch.",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 1,
+          "uid": "zhcn:5373e9e59c25ba729962037b",
+          "source_fingerprint": "83a8e476b44d4a881a671dcc8807ed814250445ac598dfc6ce43097ee759bdec",
+          "source_text": "托你的福，\r\n我今天才能以最佳状态上场。\r\n我一定会响应大家的期待！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20023"
+          ],
+          "original_target": "Nhờ có cậu\r\nmà hôm nay tôi mới ra sân trong trạng thái tốt nhất.\r\nTôi nhất định sẽ đáp lại kỳ vọng của mọi người!",
+          "candidate_target": "Nhờ có cậu\r\nmà hôm nay tôi mới ra sân trong trạng thái tốt nhất.\r\nTôi nhất định sẽ đáp lại kỳ vọng của mọi người!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 2,
+          "uid": "zhcn:e525933ed611580dfd3c3e32",
+          "source_fingerprint": "d315821f2cf4e1574bbdd5d7599d3a86a26a0aeba73717d1a930805a69cc95e1",
+          "source_text": "为了让大家对苫小牧留下深刻的\r\n印象，我必须以精彩表现拿下胜利。\r\n现在的我……一定办得到！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20024"
+          ],
+          "original_target": "Để mọi người nhớ thật sâu về Tomakomai,\r\ntôi phải giành chiến thắng bằng màn thể hiện xuất sắc.\r\nTôi của bây giờ……chắc chắn làm được!",
+          "candidate_target": "Để mọi người nhớ thật sâu về Tomakomai,\r\ntôi phải giành chiến thắng bằng màn thể hiện xuất sắc.\r\nTôi của bây giờ……chắc chắn làm được!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 3,
+          "uid": "zhcn:52cd8948d2b1ec037ca32493",
+          "source_fingerprint": "5c8557ee265ee3671c542782710a26ab853c2ff61ac98b9c829cfcbd37b5127a",
+          "source_text": "无论是作为地方偶像、\r\n苫小牧观光大使，还是参赛选手……\r\n现在的我都是无敌的！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20025"
+          ],
+          "original_target": "Dù là idol địa phương,\r\nđại sứ du lịch Tomakomai hay tuyển thủ thi đấu……\r\ntôi của bây giờ đều vô địch!",
+          "candidate_target": "Dù là idol địa phương,\r\nđại sứ du lịch Tomakomai hay tuyển thủ thi đấu……\r\ntôi của bây giờ chẳng ai đánh bại được!",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 4,
+          "uid": "zhcn:be817e838b47ffd3ef528550",
+          "source_fingerprint": "bc83bde5a9158e629933845ba6d065d85c74d13bbbb12dae6b954747cf400e4b",
+          "source_text": "这双由苫小牧孕育出来，\r\n经过训练员锻炼的脚……\r\n是不会输给任何人的。",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20026"
+          ],
+          "original_target": "Đôi chân được Tomakomai nuôi dưỡng,\r\nđược Trainer rèn giũa này……\r\nsẽ không thua bất kỳ ai.",
+          "candidate_target": "Đôi chân được Tomakomai nuôi dưỡng,\r\nđược Trainer rèn giũa này……\r\nsẽ không thua bất kỳ ai.",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 5,
+          "uid": "zhcn:863b06d6530eb50f8082437a",
+          "source_fingerprint": "b4ebfbfb18b0ae8bfa146dcf34012e94282208d4f963bee37dc613088fa63f0c",
+          "source_text": "目标是第一名，还有C位！\r\n我要让大家在回去前\r\n都能记住苫小牧的光辉。",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20027"
+          ],
+          "original_target": "Mục tiêu là hạng nhất, cả vị trí center nữa!\r\nTôi sẽ khiến mọi người trước khi ra về\r\nđều nhớ được ánh hào quang của Tomakomai.",
+          "candidate_target": "Mục tiêu là hạng nhất, cả vị trí center nữa!\r\nTôi sẽ khiến mọi người trước khi ra về\r\nđều nhớ đến ánh hào quang của Tomakomai.",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 6,
+          "uid": "zhcn:dd64c216aa963402bebb71c7",
+          "source_fingerprint": "e5c6bd232aa5ddea6118b79093a2013ae9d9ab1effe1a2dc2c989257e412fced",
+          "source_text": "无论跑步或演唱会，状态都调整得\r\n很完美……这样就能尽情宣传了。\r\n再来只剩专心取胜！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20028"
+          ],
+          "original_target": "Dù là chạy hay concert, trạng thái đều đã chỉnh\r\nhoàn hảo……vậy là quảng bá thỏa thích được rồi.\r\nGiờ chỉ còn chuyên tâm giành chiến thắng!",
+          "candidate_target": "Dù chạy đua hay biểu diễn, tôi đều chuẩn bị\r\nthể trạng tốt nhất……vậy là thỏa sức quảng bá rồi.\r\nGiờ chỉ còn tập trung giành chiến thắng!",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 7,
+          "uid": "zhcn:fdf9e12a37d4d8ac15bc120a",
+          "source_fingerprint": "6e0310f54c82a9d8e3faeec558106e3f1976124fb266be319d1a86b94c53430a",
+          "source_text": "故乡的大家，\r\n一定都在看着我。\r\n我绝对……会拿下胜利！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20029"
+          ],
+          "original_target": "Mọi người ở quê nhà\r\nchắc chắn đều đang dõi theo tôi.\r\nTôi nhất định……sẽ giành chiến thắng!",
+          "candidate_target": "Mọi người ở quê nhà\r\nchắc chắn đều đang dõi theo tôi.\r\nTôi nhất định……sẽ giành chiến thắng!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 8,
+          "uid": "zhcn:62001312cf264eebf75fe651",
+          "source_fingerprint": "b0bc8b7687c1ba7a320583826f21c7bf7cabf8560e6099b0f0dfca6d26bff7e5",
+          "source_text": "侬是苫小牧的候鸟，火山☆\r\n……为了今天的演唱会想的招呼词，\r\n我不会让它白费的！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20030"
+          ],
+          "original_target": "Tui là chim di cư của Tomakomai, Tarumae☆\r\n……Lời chào nghĩ riêng cho concert hôm nay,\r\ntôi sẽ không để nó uổng phí đâu!",
+          "candidate_target": "Tui là chim di cư của Tomakomai, Tarumae☆\r\n……Lời chào nghĩ riêng cho concert hôm nay,\r\ntôi sẽ không để phí công nghĩ ra đâu!",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 9,
+          "uid": "zhcn:6b6e72614289a454163afdf8",
+          "source_fingerprint": "232fb2b540dc00c57d6df2e8209e8e65876ac0bde76bf0a7f771658ac8473831",
+          "source_text": "为了获胜，我已经和训练员一起\r\n积累了许多努力。\r\n我会用胜利来回报你。",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20031"
+          ],
+          "original_target": "Để chiến thắng, tôi đã cùng Trainer\r\ntích lũy biết bao nỗ lực.\r\nTôi sẽ đáp lại cậu bằng chiến thắng.",
+          "candidate_target": "Để chiến thắng, tôi đã cùng Trainer\r\ntích lũy biết bao nỗ lực.\r\nTôi sẽ đáp lại cậu bằng chiến thắng.",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 10,
+          "uid": "zhcn:77a34475be582f4a98e428a5",
+          "source_fingerprint": "f98db19f8e8696f9bb2da1070d6e9799b16b43377fdb8627512cb8384b6c257b",
+          "source_text": "无论状态如何，\r\n我都非赢不可……！\r\n我会努力的！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20032"
+          ],
+          "original_target": "Dù trạng thái thế nào,\r\ntôi cũng không thể không thắng……！\r\nTôi sẽ cố gắng!",
+          "candidate_target": "Dù trạng thái thế nào,\r\ntôi cũng không thể không thắng……！\r\nTôi sẽ cố gắng!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 11,
+          "uid": "zhcn:52524c1e1c1d2acacba2903e",
+          "source_fingerprint": "d2fd757effdcb7846fa5e035c1c0696c253d3a4cdb75c92a71b220d636a3f497",
+          "source_text": "这点程度的逆境，我一定会克服的。\r\n因为故乡还有更大的逆境，\r\n等着我去克服……！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20033"
+          ],
+          "original_target": "Nghịch cảnh cỡ này, tôi nhất định vượt qua được.\r\nVì ở quê nhà còn những nghịch cảnh lớn hơn\r\nđang chờ tôi vượt qua……！",
+          "candidate_target": "Nghịch cảnh cỡ này, tôi nhất định vượt qua được.\r\nVì ở quê nhà còn những nghịch cảnh lớn hơn\r\nđang chờ tôi vượt qua……！",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 12,
+          "uid": "zhcn:54e512c87f342ae9509e7f8c",
+          "source_fingerprint": "0d0afe6da8a757a963be53e1990b0c09b8952293147515c361a336d4c6420867",
+          "source_text": "这种时候，苫小牧的大家\r\n一定会叫我不要勉强吧……\r\n但唯独今天，我必须勉强自己！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20034"
+          ],
+          "original_target": "Những lúc thế này, chắc mọi người ở Tomakomai\r\nsẽ bảo tôi đừng gắng quá……\r\nnhưng riêng hôm nay, tôi phải gắng hết sức!",
+          "candidate_target": "Những lúc thế này, chắc mọi người Tomakomai\r\nsẽ bảo tôi đừng gắng quá……\r\nnhưng riêng hôm nay, tôi phải gắng sức!",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 13,
+          "uid": "zhcn:275321b88a1932272085d523",
+          "source_fingerprint": "8d4ea75e6bc7ccb103658fcf23921b500e62ed98fd26e582711fa3b8d69c4b62",
+          "source_text": "虽然有点不安……但我不会气馁。\r\n……为了回应苫小牧的大家，\r\n我会奋战到最后！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20035"
+          ],
+          "original_target": "Tuy hơi bất an……nhưng tôi sẽ không nản lòng.\r\n……Để đáp lại mọi người ở Tomakomai,\r\ntôi sẽ chiến đấu đến cùng!",
+          "candidate_target": "Tuy hơi bất an……nhưng tôi sẽ không nản lòng.\r\n……Để đáp lại mọi người ở Tomakomai,\r\ntôi sẽ chiến đấu đến cùng!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 14,
+          "uid": "zhcn:b990a7b0987817d1a8b1b4e7",
+          "source_fingerprint": "7637fae53e16fb3c20944b956e4d9c1f14484ea4256824dba74d70a829a2a383",
+          "source_text": "虽然状态调整得不太顺利……\r\n但我会赢。因为我的胜利，\r\n不只是为了我自己……！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20036"
+          ],
+          "original_target": "Tuy việc điều chỉnh trạng thái không suôn sẻ lắm……\r\nnhưng tôi sẽ thắng. Vì chiến thắng của tôi\r\nkhông chỉ dành cho riêng mình……！",
+          "candidate_target": "Tuy việc điều chỉnh trạng thái không suôn sẻ lắm……\r\nnhưng tôi sẽ thắng. Vì chiến thắng của tôi\r\nkhông chỉ dành cho riêng mình……！",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 15,
+          "uid": "zhcn:74d399d6c59666ecb87f242a",
+          "source_fingerprint": "3fb97a2881bd972e53aca7f42d45f1ca5d74a6842b1ae982568b6c817e591c0d",
+          "source_text": "坦白讲，我的状态不太好……\r\n但如果这时候演出逆转戏码，\r\n一定很有宣传效果……！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20037"
+          ],
+          "original_target": "Nói thật thì trạng thái của tôi không tốt lắm……\r\nnhưng nếu lúc này diễn một màn lật ngược tình thế,\r\nchắc chắn hiệu quả quảng bá sẽ lớn lắm……！",
+          "candidate_target": "Nói thật thì trạng thái của tôi không tốt lắm……\r\nnhưng nếu lúc này diễn một màn lật ngược tình thế,\r\nchắc chắn hiệu quả quảng bá sẽ lớn lắm……！",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 16,
+          "uid": "zhcn:848b0c9517682a9190ba99b3",
+          "source_fingerprint": "2d1bfa2a62ba7580851c73771c64e276cfa3e7e605c2aa36d543ec7aba868331",
+          "source_text": "唯有持续努力！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20038"
+          ],
+          "original_target": "Chỉ có không ngừng nỗ lực!",
+          "candidate_target": "Chỉ có không ngừng nỗ lực!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 17,
+          "uid": "zhcn:f2d3bc98263a0f91b9fba71c",
+          "source_fingerprint": "86f3b8dd24ec452898589b3bdbb4398eb7fdff612739a18305ee726fefec55cf",
+          "source_text": "加油呗☆",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20039"
+          ],
+          "original_target": "Cố lên nha☆",
+          "candidate_target": "Cố lên nha☆",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 18,
+          "uid": "zhcn:8a0e5a0b7bd9ec6f7363a87a",
+          "source_fingerprint": "502d95bf1f83cc5c4b0aca0e8fc760254f6b1151b3de54ac0a45f65b743c16aa",
+          "source_text": "好好努力呗！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20040"
+          ],
+          "original_target": "Cố gắng hết mình nha!",
+          "candidate_target": "Cố gắng hết mình nha!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 19,
+          "uid": "zhcn:c5ff2a429689b9af1ec383a3",
+          "source_fingerprint": "26ff4925698843c3792c7f0bc377e245a84f32db565113d4ccaa189fe812f9dc",
+          "source_text": "嗯嗯……",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20041"
+          ],
+          "original_target": "Ừm ừm……",
+          "candidate_target": "Ừm ừm……",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        }
+      ]
+    },
+    {
+      "task_id": "batch-01471-s03",
+      "manifest": {
+        "schema_version": 1,
+        "status": "draft_pending_exact_serial_revalidation",
+        "import_allowed": false,
+        "epoch": "zhcn-67f8551f7780",
+        "task_id": "batch-01471-s03",
+        "snapshot": "de13a88fd7259583538741798564bb8ff9337f20",
+        "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "original_marker": {
+          "path": "work/parallel/zhcn-67f8551f7780/completed/b0014/batch-01471-s03.json",
+          "git_blob": "323a03e07cbd0dd5b0e21e742079e357b4cddb28"
+        },
+        "original_result": {
+          "path": "work/parallel/zhcn-67f8551f7780/results/b0014/batch-01471-s03.json",
+          "git_blob": "0660fbc4d2cc2fc5021fd4d8f26707e2f1396422"
+        },
+        "source_batch": {
+          "path": "work/source_batches/batch-01471.json",
+          "git_blob": "ff90e0ff5f0aab423741ea5af163dcb7940ba2d5"
+        },
+        "policy_snapshot": "de13a88fd7259583538741798564bb8ff9337f20",
+        "glossary_tree": "1f41c8cdd12b21ed11f5e70ee924c0bd014d6cc5",
+        "guard_source_tree": "5c88beb9ca491c1614c9774e82a3ed5898261a16",
+        "global_context_blobs": {
+          "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+          "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+        },
+        "candidate_result_sha256": "e1082fe825b09665b76beab6b9d6564c9dfd481ce1a2f05e76c20b836b5880d0",
+        "reviewer_id": "sol-review2-independent-character-voice-qa-20261228",
+        "origin_worker_id": "claude-code-20261227",
+        "review_decisions": [
+          {
+            "uid": "zhcn:98de26b82d3489df1d562958",
+            "entry_index": 60,
+            "source_fingerprint": "c7056aa86eb45e37e1133aa3aa144ed5eeeac68b4cc0c6a77b195d96b3883e78",
+            "original_target_sha256": "bbae26d5b5631a03b4672d9f8939286ce70ec2bb2c419e2f17655ad22252dd65",
+            "candidate_target_sha256": "bbae26d5b5631a03b4672d9f8939286ce70ec2bb2c419e2f17655ad22252dd65",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:b5b4ac77a6954cb6080a67b1",
+            "entry_index": 61,
+            "source_fingerprint": "8b3ed48c989fc5b47a75d23735f8f40636214d1e513c23a85bcb014e3252a1ed",
+            "original_target_sha256": "d307979e22a4ec1389fadecaec34645315ee37c42a3d33dafd502ae29fa2fe17",
+            "candidate_target_sha256": "7bbd151ef5dda0bcdbdbca63e3ff7fadc781bdb0b2f34651bbd2f6d38168e010",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:37480fc9af4fb5f13ad54782",
+            "entry_index": 62,
+            "source_fingerprint": "2e374854b283062654270a059a6af9abf47401e168d29d69154d62f03299f17e",
+            "original_target_sha256": "fdfffd2cf074956a466256b9c9693e951f25ebc37d6907f1ba3c311cc19987ea",
+            "candidate_target_sha256": "fdfffd2cf074956a466256b9c9693e951f25ebc37d6907f1ba3c311cc19987ea",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:5f735dddb76cca9a5c9ab14c",
+            "entry_index": 63,
+            "source_fingerprint": "ad3487996d765743d1b53c8f5217f37d20da3b9ba75ac9aa4d8b13bc5dc65c96",
+            "original_target_sha256": "1847016614280274a57d38b067cf0ecb2e1de0071eb898ff24d3fdde8119f421",
+            "candidate_target_sha256": "059d81bc80b04fafdc95ce59fec61b69a4519bdfb9dc8499bdd77d5e1a76e776",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:49afb31a9dd37f698b8f7583",
+            "entry_index": 64,
+            "source_fingerprint": "387a69fe6cc36864840d56988bd64499584c8b21a8d3875d57e602cd410f1c69",
+            "original_target_sha256": "e0c31691172dad7d45da86b3cf2c7f9a133878ead4a9ed302ddd0f188b9edda1",
+            "candidate_target_sha256": "e0c31691172dad7d45da86b3cf2c7f9a133878ead4a9ed302ddd0f188b9edda1",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:a83f59b830d8cb8f1bdec2de",
+            "entry_index": 65,
+            "source_fingerprint": "94562e9c5b142efbb789d251170b1caae0cb82e6888f9755e27fec8b57a48dc1",
+            "original_target_sha256": "916cb7b8accdc0ed09b0692982137e65666c08277d1efd1f99c704f7b19d4068",
+            "candidate_target_sha256": "916cb7b8accdc0ed09b0692982137e65666c08277d1efd1f99c704f7b19d4068",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:e9ec67bf5fa0a09f3c40d1f8",
+            "entry_index": 66,
+            "source_fingerprint": "634c7d4f10eff57cecef73e5105bf5a7491a180046dd9763b4e25ae7eb120543",
+            "original_target_sha256": "6698d2df891e605bc9b67ce3332755220b9aa04ec4e0800a7e3520b043035d9c",
+            "candidate_target_sha256": "6698d2df891e605bc9b67ce3332755220b9aa04ec4e0800a7e3520b043035d9c",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:cd93a3c34032771c05a97ad1",
+            "entry_index": 67,
+            "source_fingerprint": "8d9ef0ba405135b0d0fe54b61017bf6436b14af521ff0915f1c6a1c0b0c6dae6",
+            "original_target_sha256": "83d63810931ca94d76ddb6e4f96f024c4128c3f6025c673c10371aa5fba6f06c",
+            "candidate_target_sha256": "83d63810931ca94d76ddb6e4f96f024c4128c3f6025c673c10371aa5fba6f06c",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:149e75d8f2a0c8273b888bf3",
+            "entry_index": 68,
+            "source_fingerprint": "371f58f78709f41a75a6eff3a609488d08103ec2db4314fae1622057b387db09",
+            "original_target_sha256": "9ca3539dc415126086bb891910600d530eb9d6ce96cbfad873ba9cd5281606e8",
+            "candidate_target_sha256": "f181c247c6168628338964f4df85adb93fa0173f48dc269fc79f20934e553f4f",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:75c6219cc26edc335b1cd09f",
+            "entry_index": 69,
+            "source_fingerprint": "f315d76b23d804bf82a58b6336b2d9f1c87ca9b24f808d119cd816b0e470b971",
+            "original_target_sha256": "8f3f8c64a7857a74f7dc60098ad3c5d966740dd510aba8168f102daeeb803464",
+            "candidate_target_sha256": "8f3f8c64a7857a74f7dc60098ad3c5d966740dd510aba8168f102daeeb803464",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:2821921a38b28bbf38934ee3",
+            "entry_index": 70,
+            "source_fingerprint": "e56ddb8fd8ae308331c590c33470d32d301257fe478174d8150dbaebf57a4325",
+            "original_target_sha256": "fdb607d901f644c06ee2e21da77e243e85a4ae7777e90b6160338ad898f7895a",
+            "candidate_target_sha256": "fdb607d901f644c06ee2e21da77e243e85a4ae7777e90b6160338ad898f7895a",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:0c3acb225a508e429551df49",
+            "entry_index": 71,
+            "source_fingerprint": "c376cc66cf3f1d5226704b926e7fad2d13b47745f389d4fcb48b8a7d1ded2a96",
+            "original_target_sha256": "72f58ba2b4a3eef06ec468293dfe64608d415df0bbcb34b33fd78070f074b3fe",
+            "candidate_target_sha256": "72f58ba2b4a3eef06ec468293dfe64608d415df0bbcb34b33fd78070f074b3fe",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:c15aec95821e33cc225e31bb",
+            "entry_index": 72,
+            "source_fingerprint": "c7056aa86eb45e37e1133aa3aa144ed5eeeac68b4cc0c6a77b195d96b3883e78",
+            "original_target_sha256": "bbae26d5b5631a03b4672d9f8939286ce70ec2bb2c419e2f17655ad22252dd65",
+            "candidate_target_sha256": "bbae26d5b5631a03b4672d9f8939286ce70ec2bb2c419e2f17655ad22252dd65",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:19a52136606835089bf8f6d3",
+            "entry_index": 73,
+            "source_fingerprint": "8b3ed48c989fc5b47a75d23735f8f40636214d1e513c23a85bcb014e3252a1ed",
+            "original_target_sha256": "d307979e22a4ec1389fadecaec34645315ee37c42a3d33dafd502ae29fa2fe17",
+            "candidate_target_sha256": "7bbd151ef5dda0bcdbdbca63e3ff7fadc781bdb0b2f34651bbd2f6d38168e010",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:1ae7cd6940e367856471dba5",
+            "entry_index": 74,
+            "source_fingerprint": "2e374854b283062654270a059a6af9abf47401e168d29d69154d62f03299f17e",
+            "original_target_sha256": "fdfffd2cf074956a466256b9c9693e951f25ebc37d6907f1ba3c311cc19987ea",
+            "candidate_target_sha256": "fdfffd2cf074956a466256b9c9693e951f25ebc37d6907f1ba3c311cc19987ea",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:592dbe30a60e9b1fa4a6edfc",
+            "entry_index": 75,
+            "source_fingerprint": "ad3487996d765743d1b53c8f5217f37d20da3b9ba75ac9aa4d8b13bc5dc65c96",
+            "original_target_sha256": "1847016614280274a57d38b067cf0ecb2e1de0071eb898ff24d3fdde8119f421",
+            "candidate_target_sha256": "059d81bc80b04fafdc95ce59fec61b69a4519bdfb9dc8499bdd77d5e1a76e776",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:975dd0a4b4e9b68c8061212f",
+            "entry_index": 76,
+            "source_fingerprint": "2f747fdfd41fdd19d5e6205e2563472ecb3e45190ea9201c283e895272ee13e6",
+            "original_target_sha256": "b9b393c2aab478c43dbb3a1dec9fcb9dba97248a7a400a6c76dbae0a73b7b95a",
+            "candidate_target_sha256": "b9b393c2aab478c43dbb3a1dec9fcb9dba97248a7a400a6c76dbae0a73b7b95a",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:abfdaa71dc5857fa50389d75",
+            "entry_index": 77,
+            "source_fingerprint": "fe5a70929f04d0a1f74d60a902719b5601858f08ccc8635718e8c123e13996f0",
+            "original_target_sha256": "2ea0ff0e031eae2bbf806e835a705616cc80635943a3b384df82f524dc9573a2",
+            "candidate_target_sha256": "2ea0ff0e031eae2bbf806e835a705616cc80635943a3b384df82f524dc9573a2",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:c801e3ff9565dfa01c228c61",
+            "entry_index": 78,
+            "source_fingerprint": "ddbf98e8a2a8a2be2751b8b4924b6d741e99ec113f1538979b72520901830de5",
+            "original_target_sha256": "0d5bb84be4fef066a4b298ce41edd1d6ee9b50b31480b102f61b14c915efbc7f",
+            "candidate_target_sha256": "0d5bb84be4fef066a4b298ce41edd1d6ee9b50b31480b102f61b14c915efbc7f",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:bf6de6f093f6780177017f6b",
+            "entry_index": 79,
+            "source_fingerprint": "9d64cf6ce61a91eba6f2a63a6f6f36c4e45722f3f355cf8922790ef583899c8f",
+            "original_target_sha256": "73e75fc30ddc7c8f7996c892a03a0dc499d66baafd85ffff11d8e3ad84129701",
+            "candidate_target_sha256": "1d8a5e16e0b3c766d0b01cdc16897ed7bac31cba6926c377856c4971895a6bc8",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          }
+        ],
+        "deterministic_qa": {
+          "operations": 20,
+          "errors": [],
+          "passed": true
+        },
+        "approver": null,
+        "approval_ref": null
+      },
+      "candidate": {
+        "schema_version": 1,
+        "epoch": "zhcn-67f8551f7780",
+        "task_id": "batch-01471-s03",
+        "batch": 1471,
+        "shard": 3,
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "status": "complete",
+        "shard_start": 60,
+        "shard_end_exclusive": 80,
+        "translated_count": 20,
+        "entries": [
+          {
+            "entry_index": 60,
+            "uid": "zhcn:98de26b82d3489df1d562958",
+            "kind": "character_system_text",
+            "source_text": "从苫小牧出发，\n北港火山来了哒呗~♪",
+            "source_fingerprint": "c7056aa86eb45e37e1133aa3aa144ed5eeeac68b4cc0c6a77b195d96b3883e78",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "70016"
+            ],
+            "target_text": "Xuất phát từ Tomakomai,\nHokko Tarumae đến rồi đây nha~♪",
+            "reviewed": true
+          },
+          {
+            "entry_index": 61,
+            "uid": "zhcn:b5b4ac77a6954cb6080a67b1",
+            "kind": "character_system_text",
+            "source_text": "地方偶像的话果然还得是\n王道可爱系泳装对吧♪",
+            "source_fingerprint": "8b3ed48c989fc5b47a75d23735f8f40636214d1e513c23a85bcb014e3252a1ed",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "70017"
+            ],
+            "target_text": "Đã là idol địa phương thì đúng là\nphải mặc đồ bơi kiểu đáng yêu kinh điển nhỉ♪",
+            "reviewed": true
+          },
+          {
+            "entry_index": 62,
+            "uid": "zhcn:37480fc9af4fb5f13ad54782",
+            "kind": "character_system_text",
+            "source_text": "侬的打扮是不是非常漂亮呀☆",
+            "source_fingerprint": "2e374854b283062654270a059a6af9abf47401e168d29d69154d62f03299f17e",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "70018"
+            ],
+            "target_text": "Tui ăn diện thế này có đẹp lắm không nè☆",
+            "reviewed": true
+          },
+          {
+            "entry_index": 63,
+            "uid": "zhcn:5f735dddb76cca9a5c9ab14c",
+            "kind": "character_system_text",
+            "source_text": "这衣服真口爱吶～☆\r\n……嗯～好像有点太装模作样了？",
+            "source_fingerprint": "ad3487996d765743d1b53c8f5217f37d20da3b9ba75ac9aa4d8b13bc5dc65c96",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "70019"
+            ],
+            "target_text": "Bộ này xinh quớ đi～☆\r\n……ừm～hình như hơi điệu quá nhỉ?",
+            "reviewed": true
+          },
+          {
+            "entry_index": 64,
+            "uid": "zhcn:49afb31a9dd37f698b8f7583",
+            "kind": "character_system_text",
+            "source_text": "休息模式，对吧。",
+            "source_fingerprint": "387a69fe6cc36864840d56988bd64499584c8b21a8d3875d57e602cd410f1c69",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "70020"
+            ],
+            "target_text": "Chế độ nghỉ ngơi, nhỉ.",
+            "reviewed": true
+          },
+          {
+            "entry_index": 65,
+            "uid": "zhcn:a83f59b830d8cb8f1bdec2de",
+            "kind": "character_system_text",
+            "source_text": "买衣服的时候\n我们很容易达成共识呢~……",
+            "source_fingerprint": "94562e9c5b142efbb789d251170b1caae0cb82e6888f9755e27fec8b57a48dc1",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "70021"
+            ],
+            "target_text": "Lúc đi mua quần áo,\nchúng ta dễ đồng ý với nhau ghê~……",
+            "reviewed": true
+          },
+          {
+            "entry_index": 66,
+            "uid": "zhcn:e9ec67bf5fa0a09f3c40d1f8",
+            "kind": "character_system_text",
+            "source_text": "这是学生的基本服装！",
+            "source_fingerprint": "634c7d4f10eff57cecef73e5105bf5a7491a180046dd9763b4e25ae7eb120543",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71004"
+            ],
+            "target_text": "Đây là trang phục cơ bản của học sinh!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 67,
+            "uid": "zhcn:cd93a3c34032771c05a97ad1",
+            "kind": "character_system_text",
+            "source_text": "宣传宣传！",
+            "source_fingerprint": "8d9ef0ba405135b0d0fe54b61017bf6436b14af521ff0915f1c6a1c0b0c6dae6",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71008"
+            ],
+            "target_text": "Quảng bá, quảng bá!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 68,
+            "uid": "zhcn:149e75d8f2a0c8273b888bf3",
+            "kind": "character_system_text",
+            "source_text": "地方偶像，火山！在此登场呗☆",
+            "source_fingerprint": "371f58f78709f41a75a6eff3a609488d08103ec2db4314fae1622057b387db09",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71009"
+            ],
+            "target_text": "Idol địa phương, Tarumae! Tui xuất hiện rồi nha☆",
+            "reviewed": true
+          },
+          {
+            "entry_index": 69,
+            "uid": "zhcn:75c6219cc26edc335b1cd09f",
+            "kind": "character_system_text",
+            "source_text": "衣着得体，\r\n这就是可爱的秘诀呗☆",
+            "source_fingerprint": "f315d76b23d804bf82a58b6336b2d9f1c87ca9b24f808d119cd816b0e470b971",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71010"
+            ],
+            "target_text": "Ăn mặc chỉn chu,\r\nđó là bí quyết đáng yêu đó nha☆",
+            "reviewed": true
+          },
+          {
+            "entry_index": 70,
+            "uid": "zhcn:2821921a38b28bbf38934ee3",
+            "kind": "character_system_text",
+            "source_text": "这件服装很可爱……问题在于，\r\n要怎么与苫小牧的宣传做连结……",
+            "source_fingerprint": "e56ddb8fd8ae308331c590c33470d32d301257fe478174d8150dbaebf57a4325",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71014"
+            ],
+            "target_text": "Bộ đồ này dễ thương lắm……vấn đề là\r\nlàm sao gắn nó với việc quảng bá Tomakomai đây……",
+            "reviewed": true
+          },
+          {
+            "entry_index": 71,
+            "uid": "zhcn:0c3acb225a508e429551df49",
+            "kind": "character_system_text",
+            "source_text": "花楸树与天鹅……\r\n满满都是苫小牧的象征呢！",
+            "source_fingerprint": "c376cc66cf3f1d5226704b926e7fad2d13b47745f389d4fcb48b8a7d1ded2a96",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71015"
+            ],
+            "target_text": "Cây thanh lương trà và thiên nga……\r\ntoàn là biểu tượng của Tomakomai đấy!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 72,
+            "uid": "zhcn:c15aec95821e33cc225e31bb",
+            "kind": "character_system_text",
+            "source_text": "从苫小牧出发，\n北港火山来了哒呗~♪",
+            "source_fingerprint": "c7056aa86eb45e37e1133aa3aa144ed5eeeac68b4cc0c6a77b195d96b3883e78",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71016"
+            ],
+            "target_text": "Xuất phát từ Tomakomai,\nHokko Tarumae đến rồi đây nha~♪",
+            "reviewed": true
+          },
+          {
+            "entry_index": 73,
+            "uid": "zhcn:19a52136606835089bf8f6d3",
+            "kind": "character_system_text",
+            "source_text": "地方偶像的话果然还得是\n王道可爱系泳装对吧♪",
+            "source_fingerprint": "8b3ed48c989fc5b47a75d23735f8f40636214d1e513c23a85bcb014e3252a1ed",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71017"
+            ],
+            "target_text": "Đã là idol địa phương thì đúng là\nphải mặc đồ bơi kiểu đáng yêu kinh điển nhỉ♪",
+            "reviewed": true
+          },
+          {
+            "entry_index": 74,
+            "uid": "zhcn:1ae7cd6940e367856471dba5",
+            "kind": "character_system_text",
+            "source_text": "侬的打扮是不是非常漂亮呀☆",
+            "source_fingerprint": "2e374854b283062654270a059a6af9abf47401e168d29d69154d62f03299f17e",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71018"
+            ],
+            "target_text": "Tui ăn diện thế này có đẹp lắm không nè☆",
+            "reviewed": true
+          },
+          {
+            "entry_index": 75,
+            "uid": "zhcn:592dbe30a60e9b1fa4a6edfc",
+            "kind": "character_system_text",
+            "source_text": "这衣服真口爱吶～☆\r\n……嗯～好像有点太装模作样了？",
+            "source_fingerprint": "ad3487996d765743d1b53c8f5217f37d20da3b9ba75ac9aa4d8b13bc5dc65c96",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "71019"
+            ],
+            "target_text": "Bộ này xinh quớ đi～☆\r\n……ừm～hình như hơi điệu quá nhỉ?",
+            "reviewed": true
+          },
+          {
+            "entry_index": 76,
+            "uid": "zhcn:975dd0a4b4e9b68c8061212f",
+            "kind": "character_system_text",
+            "source_text": "辛苦了。",
+            "source_fingerprint": "2f747fdfd41fdd19d5e6205e2563472ecb3e45190ea9201c283e895272ee13e6",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "80000"
+            ],
+            "target_text": "Vất vả rồi.",
+            "reviewed": true
+          },
+          {
+            "entry_index": 77,
+            "uid": "zhcn:abfdaa71dc5857fa50389d75",
+            "kind": "character_system_text",
+            "source_text": "活动任务的话看这边♪\r\n一起炒热圣诞节的气氛呗～～！\r\n……这种感觉怎么样？",
+            "source_fingerprint": "fe5a70929f04d0a1f74d60a902719b5601858f08ccc8635718e8c123e13996f0",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "80002"
+            ],
+            "target_text": "Nhiệm vụ sự kiện thì xem bên này nhé♪\r\nCùng khuấy động không khí Giáng Sinh nha～～！\r\n……Cảm giác thế này thì sao?",
+            "reviewed": true
+          },
+          {
+            "entry_index": 78,
+            "uid": "zhcn:c801e3ff9565dfa01c228c61",
+            "kind": "character_system_text",
+            "source_text": "早安！\r\n今天也要尽可能向大家宣传\r\n苫小牧的美妙之处！",
+            "source_fingerprint": "ddbf98e8a2a8a2be2751b8b4924b6d741e99ec113f1538979b72520901830de5",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "90000"
+            ],
+            "target_text": "Chào buổi sáng!\r\nHôm nay tôi cũng sẽ cố hết sức giới thiệu\r\ncho mọi người vẻ đẹp của Tomakomai!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 79,
+            "uid": "zhcn:bf6de6f093f6780177017f6b",
+            "kind": "character_system_text",
+            "source_text": "宛如降落在宇多内湖的天鹅！\r\n北港火山，今天也华丽地登场♪\r\n……是的，你好。",
+            "source_fingerprint": "9d64cf6ce61a91eba6f2a63a6f6f36c4e45722f3f355cf8922790ef583899c8f",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "90001"
+            ],
+            "target_text": "Tựa thiên nga đáp xuống hồ Utonai!\r\nHokko Tarumae hôm nay cũng lộng lẫy xuất hiện♪\r\n……Vâng, xin chào.",
+            "reviewed": true
+          }
+        ]
+      },
+      "semantic": [
+        {
+          "entry_index": 60,
+          "uid": "zhcn:98de26b82d3489df1d562958",
+          "source_fingerprint": "c7056aa86eb45e37e1133aa3aa144ed5eeeac68b4cc0c6a77b195d96b3883e78",
+          "source_text": "从苫小牧出发，\n北港火山来了哒呗~♪",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "70016"
+          ],
+          "original_target": "Xuất phát từ Tomakomai,\nHokko Tarumae đến rồi đây nha~♪",
+          "candidate_target": "Xuất phát từ Tomakomai,\nHokko Tarumae đến rồi đây nha~♪",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 61,
+          "uid": "zhcn:b5b4ac77a6954cb6080a67b1",
+          "source_fingerprint": "8b3ed48c989fc5b47a75d23735f8f40636214d1e513c23a85bcb014e3252a1ed",
+          "source_text": "地方偶像的话果然还得是\n王道可爱系泳装对吧♪",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "70017"
+          ],
+          "original_target": "Đã là idol địa phương thì đương nhiên\nphải là đồ bơi đáng yêu chuẩn chính thống nhỉ♪",
+          "candidate_target": "Đã là idol địa phương thì đúng là\nphải mặc đồ bơi kiểu đáng yêu kinh điển nhỉ♪",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 62,
+          "uid": "zhcn:37480fc9af4fb5f13ad54782",
+          "source_fingerprint": "2e374854b283062654270a059a6af9abf47401e168d29d69154d62f03299f17e",
+          "source_text": "侬的打扮是不是非常漂亮呀☆",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "70018"
+          ],
+          "original_target": "Tui ăn diện thế này có đẹp lắm không nè☆",
+          "candidate_target": "Tui ăn diện thế này có đẹp lắm không nè☆",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 63,
+          "uid": "zhcn:5f735dddb76cca9a5c9ab14c",
+          "source_fingerprint": "ad3487996d765743d1b53c8f5217f37d20da3b9ba75ac9aa4d8b13bc5dc65c96",
+          "source_text": "这衣服真口爱吶～☆\r\n……嗯～好像有点太装模作样了？",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "70019"
+          ],
+          "original_target": "Bộ này xinh quớ đi～☆\r\n……ừm～hình như hơi làm màu quá?",
+          "candidate_target": "Bộ này xinh quớ đi～☆\r\n……ừm～hình như hơi điệu quá nhỉ?",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 64,
+          "uid": "zhcn:49afb31a9dd37f698b8f7583",
+          "source_fingerprint": "387a69fe6cc36864840d56988bd64499584c8b21a8d3875d57e602cd410f1c69",
+          "source_text": "休息模式，对吧。",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "70020"
+          ],
+          "original_target": "Chế độ nghỉ ngơi, nhỉ.",
+          "candidate_target": "Chế độ nghỉ ngơi, nhỉ.",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 65,
+          "uid": "zhcn:a83f59b830d8cb8f1bdec2de",
+          "source_fingerprint": "94562e9c5b142efbb789d251170b1caae0cb82e6888f9755e27fec8b57a48dc1",
+          "source_text": "买衣服的时候\n我们很容易达成共识呢~……",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "70021"
+          ],
+          "original_target": "Lúc đi mua quần áo,\nchúng ta dễ đồng ý với nhau ghê~……",
+          "candidate_target": "Lúc đi mua quần áo,\nchúng ta dễ đồng ý với nhau ghê~……",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 66,
+          "uid": "zhcn:e9ec67bf5fa0a09f3c40d1f8",
+          "source_fingerprint": "634c7d4f10eff57cecef73e5105bf5a7491a180046dd9763b4e25ae7eb120543",
+          "source_text": "这是学生的基本服装！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71004"
+          ],
+          "original_target": "Đây là trang phục cơ bản của học sinh!",
+          "candidate_target": "Đây là trang phục cơ bản của học sinh!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 67,
+          "uid": "zhcn:cd93a3c34032771c05a97ad1",
+          "source_fingerprint": "8d9ef0ba405135b0d0fe54b61017bf6436b14af521ff0915f1c6a1c0b0c6dae6",
+          "source_text": "宣传宣传！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71008"
+          ],
+          "original_target": "Quảng bá, quảng bá!",
+          "candidate_target": "Quảng bá, quảng bá!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 68,
+          "uid": "zhcn:149e75d8f2a0c8273b888bf3",
+          "source_fingerprint": "371f58f78709f41a75a6eff3a609488d08103ec2db4314fae1622057b387db09",
+          "source_text": "地方偶像，火山！在此登场呗☆",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71009"
+          ],
+          "original_target": "Idol địa phương, Tarumae! Xuất hiện đây nha☆",
+          "candidate_target": "Idol địa phương, Tarumae! Tui xuất hiện rồi nha☆",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 69,
+          "uid": "zhcn:75c6219cc26edc335b1cd09f",
+          "source_fingerprint": "f315d76b23d804bf82a58b6336b2d9f1c87ca9b24f808d119cd816b0e470b971",
+          "source_text": "衣着得体，\r\n这就是可爱的秘诀呗☆",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71010"
+          ],
+          "original_target": "Ăn mặc chỉn chu,\r\nđó là bí quyết đáng yêu đó nha☆",
+          "candidate_target": "Ăn mặc chỉn chu,\r\nđó là bí quyết đáng yêu đó nha☆",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 70,
+          "uid": "zhcn:2821921a38b28bbf38934ee3",
+          "source_fingerprint": "e56ddb8fd8ae308331c590c33470d32d301257fe478174d8150dbaebf57a4325",
+          "source_text": "这件服装很可爱……问题在于，\r\n要怎么与苫小牧的宣传做连结……",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71014"
+          ],
+          "original_target": "Bộ đồ này dễ thương lắm……vấn đề là\r\nlàm sao gắn nó với việc quảng bá Tomakomai đây……",
+          "candidate_target": "Bộ đồ này dễ thương lắm……vấn đề là\r\nlàm sao gắn nó với việc quảng bá Tomakomai đây……",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 71,
+          "uid": "zhcn:0c3acb225a508e429551df49",
+          "source_fingerprint": "c376cc66cf3f1d5226704b926e7fad2d13b47745f389d4fcb48b8a7d1ded2a96",
+          "source_text": "花楸树与天鹅……\r\n满满都是苫小牧的象征呢！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71015"
+          ],
+          "original_target": "Cây thanh lương trà và thiên nga……\r\ntoàn là biểu tượng của Tomakomai đấy!",
+          "candidate_target": "Cây thanh lương trà và thiên nga……\r\ntoàn là biểu tượng của Tomakomai đấy!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 72,
+          "uid": "zhcn:c15aec95821e33cc225e31bb",
+          "source_fingerprint": "c7056aa86eb45e37e1133aa3aa144ed5eeeac68b4cc0c6a77b195d96b3883e78",
+          "source_text": "从苫小牧出发，\n北港火山来了哒呗~♪",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71016"
+          ],
+          "original_target": "Xuất phát từ Tomakomai,\nHokko Tarumae đến rồi đây nha~♪",
+          "candidate_target": "Xuất phát từ Tomakomai,\nHokko Tarumae đến rồi đây nha~♪",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 73,
+          "uid": "zhcn:19a52136606835089bf8f6d3",
+          "source_fingerprint": "8b3ed48c989fc5b47a75d23735f8f40636214d1e513c23a85bcb014e3252a1ed",
+          "source_text": "地方偶像的话果然还得是\n王道可爱系泳装对吧♪",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71017"
+          ],
+          "original_target": "Đã là idol địa phương thì đương nhiên\nphải là đồ bơi đáng yêu chuẩn chính thống nhỉ♪",
+          "candidate_target": "Đã là idol địa phương thì đúng là\nphải mặc đồ bơi kiểu đáng yêu kinh điển nhỉ♪",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 74,
+          "uid": "zhcn:1ae7cd6940e367856471dba5",
+          "source_fingerprint": "2e374854b283062654270a059a6af9abf47401e168d29d69154d62f03299f17e",
+          "source_text": "侬的打扮是不是非常漂亮呀☆",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71018"
+          ],
+          "original_target": "Tui ăn diện thế này có đẹp lắm không nè☆",
+          "candidate_target": "Tui ăn diện thế này có đẹp lắm không nè☆",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 75,
+          "uid": "zhcn:592dbe30a60e9b1fa4a6edfc",
+          "source_fingerprint": "ad3487996d765743d1b53c8f5217f37d20da3b9ba75ac9aa4d8b13bc5dc65c96",
+          "source_text": "这衣服真口爱吶～☆\r\n……嗯～好像有点太装模作样了？",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "71019"
+          ],
+          "original_target": "Bộ này xinh quớ đi～☆\r\n……ừm～hình như hơi làm màu quá?",
+          "candidate_target": "Bộ này xinh quớ đi～☆\r\n……ừm～hình như hơi điệu quá nhỉ?",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 76,
+          "uid": "zhcn:975dd0a4b4e9b68c8061212f",
+          "source_fingerprint": "2f747fdfd41fdd19d5e6205e2563472ecb3e45190ea9201c283e895272ee13e6",
+          "source_text": "辛苦了。",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "80000"
+          ],
+          "original_target": "Vất vả rồi.",
+          "candidate_target": "Vất vả rồi.",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 77,
+          "uid": "zhcn:abfdaa71dc5857fa50389d75",
+          "source_fingerprint": "fe5a70929f04d0a1f74d60a902719b5601858f08ccc8635718e8c123e13996f0",
+          "source_text": "活动任务的话看这边♪\r\n一起炒热圣诞节的气氛呗～～！\r\n……这种感觉怎么样？",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "80002"
+          ],
+          "original_target": "Nhiệm vụ sự kiện thì xem bên này nhé♪\r\nCùng khuấy động không khí Giáng Sinh nha～～！\r\n……Cảm giác thế này thì sao?",
+          "candidate_target": "Nhiệm vụ sự kiện thì xem bên này nhé♪\r\nCùng khuấy động không khí Giáng Sinh nha～～！\r\n……Cảm giác thế này thì sao?",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 78,
+          "uid": "zhcn:c801e3ff9565dfa01c228c61",
+          "source_fingerprint": "ddbf98e8a2a8a2be2751b8b4924b6d741e99ec113f1538979b72520901830de5",
+          "source_text": "早安！\r\n今天也要尽可能向大家宣传\r\n苫小牧的美妙之处！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "90000"
+          ],
+          "original_target": "Chào buổi sáng!\r\nHôm nay tôi cũng sẽ cố hết sức giới thiệu\r\ncho mọi người vẻ đẹp của Tomakomai!",
+          "candidate_target": "Chào buổi sáng!\r\nHôm nay tôi cũng sẽ cố hết sức giới thiệu\r\ncho mọi người vẻ đẹp của Tomakomai!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 79,
+          "uid": "zhcn:bf6de6f093f6780177017f6b",
+          "source_fingerprint": "9d64cf6ce61a91eba6f2a63a6f6f36c4e45722f3f355cf8922790ef583899c8f",
+          "source_text": "宛如降落在宇多内湖的天鹅！\r\n北港火山，今天也华丽地登场♪\r\n……是的，你好。",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "90001"
+          ],
+          "original_target": "Tựa thiên nga đáp xuống Hồ Utonai!\r\nHokko Tarumae, hôm nay cũng lộng lẫy xuất hiện♪\r\n……Vâng, xin chào.",
+          "candidate_target": "Tựa thiên nga đáp xuống hồ Utonai!\r\nHokko Tarumae hôm nay cũng lộng lẫy xuất hiện♪\r\n……Vâng, xin chào.",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        }
+      ]
+    },
+    {
+      "task_id": "batch-01471-s01",
+      "manifest": {
+        "schema_version": 1,
+        "status": "draft_pending_exact_serial_revalidation",
+        "import_allowed": false,
+        "epoch": "zhcn-67f8551f7780",
+        "task_id": "batch-01471-s01",
+        "snapshot": "de13a88fd7259583538741798564bb8ff9337f20",
+        "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "original_marker": {
+          "path": "work/parallel/zhcn-67f8551f7780/completed/b0014/batch-01471-s01.json",
+          "git_blob": "1226e89cd932a368595c05f4a16f32bfa8e38979"
+        },
+        "original_result": {
+          "path": "work/parallel/zhcn-67f8551f7780/results/b0014/batch-01471-s01.json",
+          "git_blob": "af9770398dfe83ef5e7afdea9d67ec79bc07a3ba"
+        },
+        "source_batch": {
+          "path": "work/source_batches/batch-01471.json",
+          "git_blob": "ff90e0ff5f0aab423741ea5af163dcb7940ba2d5"
+        },
+        "policy_snapshot": "de13a88fd7259583538741798564bb8ff9337f20",
+        "glossary_tree": "1f41c8cdd12b21ed11f5e70ee924c0bd014d6cc5",
+        "guard_source_tree": "5c88beb9ca491c1614c9774e82a3ed5898261a16",
+        "global_context_blobs": {
+          "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+          "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+        },
+        "candidate_result_sha256": "be955d7ac4735440a1245c9d9e5b5aa37c1250e17602e08a3bd15145298d57c5",
+        "reviewer_id": "sol-review2-independent-character-voice-qa-20261228",
+        "origin_worker_id": "claude-code-20261227",
+        "review_decisions": [
+          {
+            "uid": "zhcn:454fecc7688732a6864bb7d5",
+            "entry_index": 20,
+            "source_fingerprint": "291b34501b538ac9198517d5c05293428a821468a86a17e8bef9769b8407cb2c",
+            "original_target_sha256": "3e80f0ddbef06a8c9f328c631d534ca3ecec8b6c3ce14171860d9fde5ae24cd9",
+            "candidate_target_sha256": "3e80f0ddbef06a8c9f328c631d534ca3ecec8b6c3ce14171860d9fde5ae24cd9",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:58c530fc7717bc683d24adbf",
+            "entry_index": 21,
+            "source_fingerprint": "86da1b53b8e9030921223d1116840eec3ad77bbe410b4f3802da0abd63a8d247",
+            "original_target_sha256": "6c897112ff992a9c8a1eb47873e025c56b2ddc69f55178fb49854f788bfeba67",
+            "candidate_target_sha256": "6c897112ff992a9c8a1eb47873e025c56b2ddc69f55178fb49854f788bfeba67",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:9304ae0d31b9d11cb61eac28",
+            "entry_index": 22,
+            "source_fingerprint": "7b58d964d17854a803d16140a894079104ae8c9281e306d5f49a7ec42fc0837d",
+            "original_target_sha256": "fc5a8a7575061c2d9b9f8846328aa394e384c4681a729010b44d09c6b68fa2c4",
+            "candidate_target_sha256": "fc5a8a7575061c2d9b9f8846328aa394e384c4681a729010b44d09c6b68fa2c4",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:73a0eae23b739fb746fc1a7d",
+            "entry_index": 23,
+            "source_fingerprint": "5a21f57a704713b0e0547eda1d5f195085fe35dc2a178654fc76af755f771c30",
+            "original_target_sha256": "1ea628e87d15e5dafb36c7430b00a25ba0e05e6255bb31a88d5d2665acf90b4e",
+            "candidate_target_sha256": "1ea628e87d15e5dafb36c7430b00a25ba0e05e6255bb31a88d5d2665acf90b4e",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:33428257c733d69826037af1",
+            "entry_index": 24,
+            "source_fingerprint": "8d02ae8c4fd21b7fcd4adb0b15f571da0e04207aa8d7cb8218b1f8ba5a1f7701",
+            "original_target_sha256": "0e29475eaa0a506ceaa1dceb6d45d122aa6b49828b728851630f90bf4db73e4f",
+            "candidate_target_sha256": "0e29475eaa0a506ceaa1dceb6d45d122aa6b49828b728851630f90bf4db73e4f",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:09e5657db58e353b0119c208",
+            "entry_index": 25,
+            "source_fingerprint": "25c16e66abc5b837fc82c1fefa107b42f28dc557580d4052d290b3f3df32671b",
+            "original_target_sha256": "6546aadfa7dff5630afaa4164fc94ce249dacfe9dbb34e2e41fbe8e2a5f3de04",
+            "candidate_target_sha256": "6546aadfa7dff5630afaa4164fc94ce249dacfe9dbb34e2e41fbe8e2a5f3de04",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:47aa68a3ff0d05f76128038d",
+            "entry_index": 26,
+            "source_fingerprint": "48b32a7f6f40b91369804e5f0aafa84958f9cf01cf15b674db709cc2cedbaa93",
+            "original_target_sha256": "b1c3eb5f599f26fb4c51f713fcd4818a8adff84adec8089ec8e3d1ecfb54ae44",
+            "candidate_target_sha256": "b1c3eb5f599f26fb4c51f713fcd4818a8adff84adec8089ec8e3d1ecfb54ae44",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:3c736f7b14f8d931eecaa6bc",
+            "entry_index": 27,
+            "source_fingerprint": "70cf5af384b541c95e8c097e3524903e779ce3bb87c95addd7d74ba0114e8ffa",
+            "original_target_sha256": "1be413ebc826f9d99bdb809c58eadf7bdd1e926b73dbe510d4d3b17e36e09a51",
+            "candidate_target_sha256": "1be413ebc826f9d99bdb809c58eadf7bdd1e926b73dbe510d4d3b17e36e09a51",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:f75e4f185a5a8ded00710b40",
+            "entry_index": 28,
+            "source_fingerprint": "3544133244f2cf3e0b3c97454e07f00d999c935a330d93e7cbfe89060ef44884",
+            "original_target_sha256": "c54bf6b56eec00c76cf3d473e785926e4c2f27e1c18a78b6c832dea127d14e14",
+            "candidate_target_sha256": "c54bf6b56eec00c76cf3d473e785926e4c2f27e1c18a78b6c832dea127d14e14",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:b5332c011b23a90f20c9965e",
+            "entry_index": 29,
+            "source_fingerprint": "25c16e66abc5b837fc82c1fefa107b42f28dc557580d4052d290b3f3df32671b",
+            "original_target_sha256": "6546aadfa7dff5630afaa4164fc94ce249dacfe9dbb34e2e41fbe8e2a5f3de04",
+            "candidate_target_sha256": "6546aadfa7dff5630afaa4164fc94ce249dacfe9dbb34e2e41fbe8e2a5f3de04",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:49c902c95b64153247f6db57",
+            "entry_index": 30,
+            "source_fingerprint": "ad0f1608ea63c5ab16003cbefb50699d1581606229007e05857f92dfa757a06d",
+            "original_target_sha256": "a30ecdea43723a7ca36d68137ab89920523afac32ec2cc06edf2fede7ac4837f",
+            "candidate_target_sha256": "8b52da55f52f817bad8c6d8a26a63169fadba6c9cf3febedc8a7d7942e0c7dad",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:dae44a9774e8480002667b4f",
+            "entry_index": 31,
+            "source_fingerprint": "121d965e1ab52758bb886cf996751025b12b23856153870031c6dc3fe140c3a8",
+            "original_target_sha256": "fb7430e33ada50252b8cf0dced7455cd950b6a2affdff3906bbacad6d669c3e8",
+            "candidate_target_sha256": "7f647fa8cb33a64f5ddadfbafc5df5860bb59405920a1b4a6d5e13fe136583cb",
+            "current_target_sha256": null,
+            "semantic_decision": "revise",
+            "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+          },
+          {
+            "uid": "zhcn:d6c87c5ae1bb273b32c412f7",
+            "entry_index": 32,
+            "source_fingerprint": "25c16e66abc5b837fc82c1fefa107b42f28dc557580d4052d290b3f3df32671b",
+            "original_target_sha256": "6546aadfa7dff5630afaa4164fc94ce249dacfe9dbb34e2e41fbe8e2a5f3de04",
+            "candidate_target_sha256": "6546aadfa7dff5630afaa4164fc94ce249dacfe9dbb34e2e41fbe8e2a5f3de04",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:cd90e8e97eb840a50735b3eb",
+            "entry_index": 33,
+            "source_fingerprint": "86f3b8dd24ec452898589b3bdbb4398eb7fdff612739a18305ee726fefec55cf",
+            "original_target_sha256": "370ea7d39f3adba84c790e4ce936e34431139563f1fe800cfe7b4ab4b2a13298",
+            "candidate_target_sha256": "370ea7d39f3adba84c790e4ce936e34431139563f1fe800cfe7b4ab4b2a13298",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:80a1a6fc45aa60df7a802238",
+            "entry_index": 34,
+            "source_fingerprint": "913490b159d3410e47308c7fb164c370379035bab73f29add3c585c8e05b7e90",
+            "original_target_sha256": "0be2e211d89dd5f0d0d52ef237c393b02d40011ee5d94e8c48115c8d97d972ee",
+            "candidate_target_sha256": "0be2e211d89dd5f0d0d52ef237c393b02d40011ee5d94e8c48115c8d97d972ee",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:4c4b51593e25a90d83fb2cac",
+            "entry_index": 35,
+            "source_fingerprint": "f97a88fa8265e36a54bd9ab1a11e4af23fd08c37f249c451be09ca2cefc6832a",
+            "original_target_sha256": "f84684f43a99f6550bfc0b931ab93640fbc4eb6d9c57449588f19229e2cfe2bd",
+            "candidate_target_sha256": "f84684f43a99f6550bfc0b931ab93640fbc4eb6d9c57449588f19229e2cfe2bd",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:05d58f6b8d13e566feee1069",
+            "entry_index": 36,
+            "source_fingerprint": "92b387312f47bb25577c9bfc4f741ac5bc14f32af72a524ffea2d5c810ee8bff",
+            "original_target_sha256": "71fba9be0a20ca27124d93b19403ab35f1c5f1f7ea72b5ecb0a3c302ef31ec51",
+            "candidate_target_sha256": "71fba9be0a20ca27124d93b19403ab35f1c5f1f7ea72b5ecb0a3c302ef31ec51",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:7290e264394ba0232afd6ef1",
+            "entry_index": 37,
+            "source_fingerprint": "984b91c42587792257f43c66f48a344ff80a714d3e1f2ea6ea1a716f52b6def1",
+            "original_target_sha256": "44b120bc03a2b03835d59cf87c7faf3f8de8bb35e66564092dc2a4ceaaeb6c64",
+            "candidate_target_sha256": "44b120bc03a2b03835d59cf87c7faf3f8de8bb35e66564092dc2a4ceaaeb6c64",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:047bd1633c71e57059ffd086",
+            "entry_index": 38,
+            "source_fingerprint": "287d97c73ebb2f405da8baeac98c3cc1b1422e95bc1663d10bd5057ddd84c7d0",
+            "original_target_sha256": "28b70f64f0eeb29d1cafa1158f8efa4fc19f3297c49e63739e52d71afd34617e",
+            "candidate_target_sha256": "28b70f64f0eeb29d1cafa1158f8efa4fc19f3297c49e63739e52d71afd34617e",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          },
+          {
+            "uid": "zhcn:4dc093bf73ca2a1ac5267de4",
+            "entry_index": 39,
+            "source_fingerprint": "632f58f86a32cfb029ee032d79324dafe4873e18376c6fef2c97f09e65a581ca",
+            "original_target_sha256": "839a8b7947d05ab76fe2238426fc1d83b77d8496d3f33a4ba08286e443a2dff5",
+            "candidate_target_sha256": "839a8b7947d05ab76fe2238426fc1d83b77d8496d3f33a4ba08286e443a2dff5",
+            "current_target_sha256": null,
+            "semantic_decision": "keep",
+            "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+          }
+        ],
+        "deterministic_qa": {
+          "operations": 20,
+          "errors": [],
+          "passed": true
+        },
+        "approver": null,
+        "approval_ref": null
+      },
+      "candidate": {
+        "schema_version": 1,
+        "epoch": "zhcn-67f8551f7780",
+        "task_id": "batch-01471-s01",
+        "batch": 1471,
+        "shard": 1,
+        "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+        "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+        "status": "complete",
+        "shard_start": 20,
+        "shard_end_exclusive": 40,
+        "translated_count": 20,
+        "entries": [
+          {
+            "entry_index": 20,
+            "uid": "zhcn:454fecc7688732a6864bb7d5",
+            "kind": "character_system_text",
+            "source_text": "糟糕！",
+            "source_fingerprint": "291b34501b538ac9198517d5c05293428a821468a86a17e8bef9769b8407cb2c",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20042"
+            ],
+            "target_text": "Chết rồi!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 21,
+            "uid": "zhcn:58c530fc7717bc683d24adbf",
+            "kind": "character_system_text",
+            "source_text": "咦？",
+            "source_fingerprint": "86da1b53b8e9030921223d1116840eec3ad77bbe410b4f3802da0abd63a8d247",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20043"
+            ],
+            "target_text": "Ủa?",
+            "reviewed": true
+          },
+          {
+            "entry_index": 22,
+            "uid": "zhcn:9304ae0d31b9d11cb61eac28",
+            "kind": "character_system_text",
+            "source_text": "我们走吧！",
+            "source_fingerprint": "7b58d964d17854a803d16140a894079104ae8c9281e306d5f49a7ec42fc0837d",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20046"
+            ],
+            "target_text": "Chúng ta đi thôi!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 23,
+            "uid": "zhcn:73a0eae23b739fb746fc1a7d",
+            "kind": "character_system_text",
+            "source_text": "享受大海……♪",
+            "source_fingerprint": "5a21f57a704713b0e0547eda1d5f195085fe35dc2a178654fc76af755f771c30",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20047"
+            ],
+            "target_text": "Tận hưởng biển cả……♪",
+            "reviewed": true
+          },
+          {
+            "entry_index": 24,
+            "uid": "zhcn:33428257c733d69826037af1",
+            "kind": "character_system_text",
+            "source_text": "托你的福，我为苫小牧做出了贡献！",
+            "source_fingerprint": "8d02ae8c4fd21b7fcd4adb0b15f571da0e04207aa8d7cb8218b1f8ba5a1f7701",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20049"
+            ],
+            "target_text": "Nhờ có cậu, tôi đã đóng góp được cho Tomakomai!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 25,
+            "uid": "zhcn:09e5657db58e353b0119c208",
+            "kind": "character_system_text",
+            "source_text": "非常感谢支持！",
+            "source_fingerprint": "25c16e66abc5b837fc82c1fefa107b42f28dc557580d4052d290b3f3df32671b",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20050"
+            ],
+            "target_text": "Vô cùng cảm ơn sự ủng hộ!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 26,
+            "uid": "zhcn:47aa68a3ff0d05f76128038d",
+            "kind": "character_system_text",
+            "source_text": "要合作呗☆",
+            "source_fingerprint": "48b32a7f6f40b91369804e5f0aafa84958f9cf01cf15b674db709cc2cedbaa93",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "20051"
+            ],
+            "target_text": "Hợp tác nha☆",
+            "reviewed": true
+          },
+          {
+            "entry_index": 27,
+            "uid": "zhcn:3c736f7b14f8d931eecaa6bc",
+            "kind": "character_system_text",
+            "source_text": "我不会输的！",
+            "source_fingerprint": "70cf5af384b541c95e8c097e3524903e779ce3bb87c95addd7d74ba0114e8ffa",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "2030"
+            ],
+            "target_text": "Tôi sẽ không thua đâu!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 28,
+            "uid": "zhcn:f75e4f185a5a8ded00710b40",
+            "kind": "character_system_text",
+            "source_text": "大家一起绽放光芒吧！",
+            "source_fingerprint": "3544133244f2cf3e0b3c97454e07f00d999c935a330d93e7cbfe89060ef44884",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "2031"
+            ],
+            "target_text": "Mọi người cùng tỏa sáng nào!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 29,
+            "uid": "zhcn:b5332c011b23a90f20c9965e",
+            "kind": "character_system_text",
+            "source_text": "非常感谢支持！",
+            "source_fingerprint": "25c16e66abc5b837fc82c1fefa107b42f28dc557580d4052d290b3f3df32671b",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "2032"
+            ],
+            "target_text": "Vô cùng cảm ơn sự ủng hộ!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 30,
+            "uid": "zhcn:49c902c95b64153247f6db57",
+            "kind": "character_system_text",
+            "source_text": "无论跑步或演唱会，状态都调整得\r\n很完美……这样就能尽情宣传了。\r\n再来就只要专心取胜！",
+            "source_fingerprint": "ad0f1608ea63c5ab16003cbefb50699d1581606229007e05857f92dfa757a06d",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "2033"
+            ],
+            "target_text": "Dù chạy đua hay biểu diễn, tôi đều chuẩn bị\r\nthể trạng tốt nhất……vậy là thỏa sức quảng bá rồi.\r\nGiờ chỉ cần tập trung giành chiến thắng!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 31,
+            "uid": "zhcn:dae44a9774e8480002667b4f",
+            "kind": "character_system_text",
+            "source_text": "无论是作为地方偶像、苫小牧\r\n观光大使，还是参赛的选手……\r\n我现在都是无敌的！",
+            "source_fingerprint": "121d965e1ab52758bb886cf996751025b12b23856153870031c6dc3fe140c3a8",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "2034"
+            ],
+            "target_text": "Dù là idol địa phương, đại sứ du lịch\r\nTomakomai hay tuyển thủ thi đấu……\r\ntôi của bây giờ chẳng ai đánh bại được!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 32,
+            "uid": "zhcn:d6c87c5ae1bb273b32c412f7",
+            "kind": "character_system_text",
+            "source_text": "非常感谢支持！",
+            "source_fingerprint": "25c16e66abc5b837fc82c1fefa107b42f28dc557580d4052d290b3f3df32671b",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "2035"
+            ],
+            "target_text": "Vô cùng cảm ơn sự ủng hộ!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 33,
+            "uid": "zhcn:cd90e8e97eb840a50735b3eb",
+            "kind": "character_system_text",
+            "source_text": "加油呗☆",
+            "source_fingerprint": "86f3b8dd24ec452898589b3bdbb4398eb7fdff612739a18305ee726fefec55cf",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "23015"
+            ],
+            "target_text": "Cố lên nha☆",
+            "reviewed": true
+          },
+          {
+            "entry_index": 34,
+            "uid": "zhcn:80a1a6fc45aa60df7a802238",
+            "kind": "character_system_text",
+            "source_text": "下次……一定要拿下C位！",
+            "source_fingerprint": "913490b159d3410e47308c7fb164c370379035bab73f29add3c585c8e05b7e90",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "30000"
+            ],
+            "target_text": "Lần sau……nhất định phải giành vị trí center!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 35,
+            "uid": "zhcn:4c4b51593e25a90d83fb2cac",
+            "kind": "character_system_text",
+            "source_text": "勉强及格……得留下更深印象……！",
+            "source_fingerprint": "f97a88fa8265e36a54bd9ab1a11e4af23fd08c37f249c451be09ca2cefc6832a",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "30001"
+            ],
+            "target_text": "Chỉ vừa đủ đạt……phải để lại ấn tượng sâu hơn……！",
+            "reviewed": true
+          },
+          {
+            "entry_index": 36,
+            "uid": "zhcn:05d58f6b8d13e566feee1069",
+            "kind": "character_system_text",
+            "source_text": "这样根本没有宣传效果……",
+            "source_fingerprint": "92b387312f47bb25577c9bfc4f741ac5bc14f32af72a524ffea2d5c810ee8bff",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "30002"
+            ],
+            "target_text": "Thế này thì chẳng quảng bá được gì cả……",
+            "reviewed": true
+          },
+          {
+            "entry_index": 37,
+            "uid": "zhcn:7290e264394ba0232afd6ef1",
+            "kind": "character_system_text",
+            "source_text": "我没有脸见故乡的大家……！",
+            "source_fingerprint": "984b91c42587792257f43c66f48a344ff80a714d3e1f2ea6ea1a716f52b6def1",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "30003"
+            ],
+            "target_text": "Tôi không còn mặt mũi nào gặp mọi người ở quê……！",
+            "reviewed": true
+          },
+          {
+            "entry_index": 38,
+            "uid": "zhcn:047bd1633c71e57059ffd086",
+            "kind": "character_system_text",
+            "source_text": "将胜利的荣耀献给故乡！",
+            "source_fingerprint": "287d97c73ebb2f405da8baeac98c3cc1b1422e95bc1663d10bd5057ddd84c7d0",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "30004"
+            ],
+            "target_text": "Xin dâng vinh quang chiến thắng cho quê hương!",
+            "reviewed": true
+          },
+          {
+            "entry_index": 39,
+            "uid": "zhcn:4dc093bf73ca2a1ac5267de4",
+            "kind": "character_system_text",
+            "source_text": "感谢支持！侬是苫小牧之星，火山☆",
+            "source_fingerprint": "632f58f86a32cfb029ee032d79324dafe4873e18376c6fef2c97f09e65a581ca",
+            "source_path": "character_system_text_dict.json",
+            "json_path": [
+              "1099",
+              "30005"
+            ],
+            "target_text": "Cảm ơn đã ủng hộ! Tui là ngôi sao Tomakomai, Tarumae☆",
+            "reviewed": true
+          }
+        ]
+      },
+      "semantic": [
+        {
+          "entry_index": 20,
+          "uid": "zhcn:454fecc7688732a6864bb7d5",
+          "source_fingerprint": "291b34501b538ac9198517d5c05293428a821468a86a17e8bef9769b8407cb2c",
+          "source_text": "糟糕！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20042"
+          ],
+          "original_target": "Chết rồi!",
+          "candidate_target": "Chết rồi!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 21,
+          "uid": "zhcn:58c530fc7717bc683d24adbf",
+          "source_fingerprint": "86da1b53b8e9030921223d1116840eec3ad77bbe410b4f3802da0abd63a8d247",
+          "source_text": "咦？",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20043"
+          ],
+          "original_target": "Ủa?",
+          "candidate_target": "Ủa?",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 22,
+          "uid": "zhcn:9304ae0d31b9d11cb61eac28",
+          "source_fingerprint": "7b58d964d17854a803d16140a894079104ae8c9281e306d5f49a7ec42fc0837d",
+          "source_text": "我们走吧！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20046"
+          ],
+          "original_target": "Chúng ta đi thôi!",
+          "candidate_target": "Chúng ta đi thôi!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 23,
+          "uid": "zhcn:73a0eae23b739fb746fc1a7d",
+          "source_fingerprint": "5a21f57a704713b0e0547eda1d5f195085fe35dc2a178654fc76af755f771c30",
+          "source_text": "享受大海……♪",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20047"
+          ],
+          "original_target": "Tận hưởng biển cả……♪",
+          "candidate_target": "Tận hưởng biển cả……♪",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 24,
+          "uid": "zhcn:33428257c733d69826037af1",
+          "source_fingerprint": "8d02ae8c4fd21b7fcd4adb0b15f571da0e04207aa8d7cb8218b1f8ba5a1f7701",
+          "source_text": "托你的福，我为苫小牧做出了贡献！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20049"
+          ],
+          "original_target": "Nhờ có cậu, tôi đã đóng góp được cho Tomakomai!",
+          "candidate_target": "Nhờ có cậu, tôi đã đóng góp được cho Tomakomai!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 25,
+          "uid": "zhcn:09e5657db58e353b0119c208",
+          "source_fingerprint": "25c16e66abc5b837fc82c1fefa107b42f28dc557580d4052d290b3f3df32671b",
+          "source_text": "非常感谢支持！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20050"
+          ],
+          "original_target": "Vô cùng cảm ơn sự ủng hộ!",
+          "candidate_target": "Vô cùng cảm ơn sự ủng hộ!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 26,
+          "uid": "zhcn:47aa68a3ff0d05f76128038d",
+          "source_fingerprint": "48b32a7f6f40b91369804e5f0aafa84958f9cf01cf15b674db709cc2cedbaa93",
+          "source_text": "要合作呗☆",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "20051"
+          ],
+          "original_target": "Hợp tác nha☆",
+          "candidate_target": "Hợp tác nha☆",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 27,
+          "uid": "zhcn:3c736f7b14f8d931eecaa6bc",
+          "source_fingerprint": "70cf5af384b541c95e8c097e3524903e779ce3bb87c95addd7d74ba0114e8ffa",
+          "source_text": "我不会输的！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "2030"
+          ],
+          "original_target": "Tôi sẽ không thua đâu!",
+          "candidate_target": "Tôi sẽ không thua đâu!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 28,
+          "uid": "zhcn:f75e4f185a5a8ded00710b40",
+          "source_fingerprint": "3544133244f2cf3e0b3c97454e07f00d999c935a330d93e7cbfe89060ef44884",
+          "source_text": "大家一起绽放光芒吧！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "2031"
+          ],
+          "original_target": "Mọi người cùng tỏa sáng nào!",
+          "candidate_target": "Mọi người cùng tỏa sáng nào!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 29,
+          "uid": "zhcn:b5332c011b23a90f20c9965e",
+          "source_fingerprint": "25c16e66abc5b837fc82c1fefa107b42f28dc557580d4052d290b3f3df32671b",
+          "source_text": "非常感谢支持！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "2032"
+          ],
+          "original_target": "Vô cùng cảm ơn sự ủng hộ!",
+          "candidate_target": "Vô cùng cảm ơn sự ủng hộ!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 30,
+          "uid": "zhcn:49c902c95b64153247f6db57",
+          "source_fingerprint": "ad0f1608ea63c5ab16003cbefb50699d1581606229007e05857f92dfa757a06d",
+          "source_text": "无论跑步或演唱会，状态都调整得\r\n很完美……这样就能尽情宣传了。\r\n再来就只要专心取胜！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "2033"
+          ],
+          "original_target": "Dù là chạy hay concert, trạng thái đều đã chỉnh\r\nhoàn hảo……vậy là quảng bá thỏa thích được rồi.\r\nGiờ chỉ cần chuyên tâm giành chiến thắng!",
+          "candidate_target": "Dù chạy đua hay biểu diễn, tôi đều chuẩn bị\r\nthể trạng tốt nhất……vậy là thỏa sức quảng bá rồi.\r\nGiờ chỉ cần tập trung giành chiến thắng!",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 31,
+          "uid": "zhcn:dae44a9774e8480002667b4f",
+          "source_fingerprint": "121d965e1ab52758bb886cf996751025b12b23856153870031c6dc3fe140c3a8",
+          "source_text": "无论是作为地方偶像、苫小牧\r\n观光大使，还是参赛的选手……\r\n我现在都是无敌的！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "2034"
+          ],
+          "original_target": "Dù là idol địa phương, đại sứ du lịch\r\nTomakomai hay tuyển thủ thi đấu……\r\ntôi bây giờ đều vô địch!",
+          "candidate_target": "Dù là idol địa phương, đại sứ du lịch\r\nTomakomai hay tuyển thủ thi đấu……\r\ntôi của bây giờ chẳng ai đánh bại được!",
+          "decision": "revise",
+          "reason": "Sửa nghĩa hoặc diễn đạt tự nhiên theo speech profile 1099, bảo toàn các tên, thuật ngữ/tokens đặc biệt và cấu trúc."
+        },
+        {
+          "entry_index": 32,
+          "uid": "zhcn:d6c87c5ae1bb273b32c412f7",
+          "source_fingerprint": "25c16e66abc5b837fc82c1fefa107b42f28dc557580d4052d290b3f3df32671b",
+          "source_text": "非常感谢支持！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "2035"
+          ],
+          "original_target": "Vô cùng cảm ơn sự ủng hộ!",
+          "candidate_target": "Vô cùng cảm ơn sự ủng hộ!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 33,
+          "uid": "zhcn:cd90e8e97eb840a50735b3eb",
+          "source_fingerprint": "86f3b8dd24ec452898589b3bdbb4398eb7fdff612739a18305ee726fefec55cf",
+          "source_text": "加油呗☆",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "23015"
+          ],
+          "original_target": "Cố lên nha☆",
+          "candidate_target": "Cố lên nha☆",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 34,
+          "uid": "zhcn:80a1a6fc45aa60df7a802238",
+          "source_fingerprint": "913490b159d3410e47308c7fb164c370379035bab73f29add3c585c8e05b7e90",
+          "source_text": "下次……一定要拿下C位！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "30000"
+          ],
+          "original_target": "Lần sau……nhất định phải giành vị trí center!",
+          "candidate_target": "Lần sau……nhất định phải giành vị trí center!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 35,
+          "uid": "zhcn:4c4b51593e25a90d83fb2cac",
+          "source_fingerprint": "f97a88fa8265e36a54bd9ab1a11e4af23fd08c37f249c451be09ca2cefc6832a",
+          "source_text": "勉强及格……得留下更深印象……！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "30001"
+          ],
+          "original_target": "Chỉ vừa đủ đạt……phải để lại ấn tượng sâu hơn……！",
+          "candidate_target": "Chỉ vừa đủ đạt……phải để lại ấn tượng sâu hơn……！",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 36,
+          "uid": "zhcn:05d58f6b8d13e566feee1069",
+          "source_fingerprint": "92b387312f47bb25577c9bfc4f741ac5bc14f32af72a524ffea2d5c810ee8bff",
+          "source_text": "这样根本没有宣传效果……",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "30002"
+          ],
+          "original_target": "Thế này thì chẳng quảng bá được gì cả……",
+          "candidate_target": "Thế này thì chẳng quảng bá được gì cả……",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 37,
+          "uid": "zhcn:7290e264394ba0232afd6ef1",
+          "source_fingerprint": "984b91c42587792257f43c66f48a344ff80a714d3e1f2ea6ea1a716f52b6def1",
+          "source_text": "我没有脸见故乡的大家……！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "30003"
+          ],
+          "original_target": "Tôi không còn mặt mũi nào gặp mọi người ở quê……！",
+          "candidate_target": "Tôi không còn mặt mũi nào gặp mọi người ở quê……！",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 38,
+          "uid": "zhcn:047bd1633c71e57059ffd086",
+          "source_fingerprint": "287d97c73ebb2f405da8baeac98c3cc1b1422e95bc1663d10bd5057ddd84c7d0",
+          "source_text": "将胜利的荣耀献给故乡！",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "30004"
+          ],
+          "original_target": "Xin dâng vinh quang chiến thắng cho quê hương!",
+          "candidate_target": "Xin dâng vinh quang chiến thắng cho quê hương!",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        },
+        {
+          "entry_index": 39,
+          "uid": "zhcn:4dc093bf73ca2a1ac5267de4",
+          "source_fingerprint": "632f58f86a32cfb029ee032d79324dafe4873e18376c6fef2c97f09e65a581ca",
+          "source_text": "感谢支持！侬是苫小牧之星，火山☆",
+          "source_path": "character_system_text_dict.json",
+          "json_path": [
+            "1099",
+            "30005"
+          ],
+          "original_target": "Cảm ơn đã ủng hộ! Tui là ngôi sao Tomakomai, Tarumae☆",
+          "candidate_target": "Cảm ơn đã ủng hộ! Tui là ngôi sao Tomakomai, Tarumae☆",
+          "decision": "keep",
+          "reason": "Đối chiếu nguyên văn và speech profile 1099; giữ đúng ý/nhịp giọng và dấu."
+        }
+      ]
+    }
+  ],
+  "held_rows": 0,
+  "held_items": []
+}
