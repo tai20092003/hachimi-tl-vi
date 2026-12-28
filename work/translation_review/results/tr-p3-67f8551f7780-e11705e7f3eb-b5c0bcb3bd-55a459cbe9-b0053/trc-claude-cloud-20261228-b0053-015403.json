@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "status": "partial",
+  "status": "complete",
   "plan_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9",
   "batch_id": "tr-p3-67f8551f7780-e11705e7f3eb-b5c0bcb3bd-55a459cbe9-b0053",
   "claim_id": "trc-claude-cloud-20261228-b0053-015403",
   "worker_id": "claude-cloud-20261228",
-  "reviewed_at": "2026-12-28T01:54:51.601Z",
-  "completed_count": 10,
+  "reviewed_at": "2026-12-28T01:55:39.771Z",
+  "completed_count": 20,
   "decisions": [
     {
       "uid": "zhcn:1fe5fc43972725a8afc5883d",
@@ -106,6 +106,166 @@
       "action": "keep",
       "reason": "Đủ hai vế, cụm nhân vật khớp tên Condition 142/103",
       "terminology_basis": "友情训练 = Friendship Training; 熬夜 = Night Owl; 懒惰成性 = Slacker",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:71fceddf91511ae6d71ae0f0",
+      "source_fingerprint": "40ed1d40f67d8e893e3a72ad38979bbfe8c7198c4ad80b97196ae08cf46e1e78",
+      "current_fingerprint": "ae191650b92ac991bf482fdb0d9ecca346c326d0a592764712407a83fea35520",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "defer",
+      "reason": "Sapporo・Hakodate đúng; nhận Power nghe như thưởng chỉ số, trong khi 获得力量 ở đây có vẻ là được fan tiếp sức; chưa có bằng chứng trong repo về phần thưởng, và lịch sử từng khoá Power",
+      "terminology_basis": "比赛 = Cuộc đua; 力量 ở Fan Promise chưa chốt nghĩa",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "能够与粉丝再会，获得力量",
+        "suggested_target_vi": "có thể gặp lại fan và được tiếp thêm sức mạnh",
+        "concept": "力量 trong mô tả Condition Fan Promise là sức mạnh tinh thần từ fan, không phải nhãn chỉ số Power",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "Câu kể việc gặp lại fan rồi được tiếp sức, không nêu chỉ số hay lượng tăng; cần chủ dự án xác nhận phần thưởng thật rồi thêm ngoại lệ cho stat.power hoặc giữ Power.",
+        "confidence": "medium"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:af012fc1596a4921cf677834",
+      "source_fingerprint": "1fec347e91f5d8fb17f060a31e1bb1dbff2e7b99e6e0d6ef5866bf8adf579121",
+      "current_fingerprint": "72757b6cb90116e3545f4bb427ee4e62d872049628cbc44a027e4ef8c77ada8a",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "defer",
+      "reason": "Fukushima・Niigata・Morioka đúng; nhận Power nghe như thưởng chỉ số, trong khi 获得力量 ở đây có vẻ là được fan tiếp sức; chưa có bằng chứng trong repo về phần thưởng, và lịch sử từng khoá Power",
+      "terminology_basis": "比赛 = Cuộc đua; 力量 ở Fan Promise chưa chốt nghĩa",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "能够与粉丝再会，获得力量",
+        "suggested_target_vi": "có thể gặp lại fan và được tiếp thêm sức mạnh",
+        "concept": "力量 trong mô tả Condition Fan Promise là sức mạnh tinh thần từ fan, không phải nhãn chỉ số Power",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "Câu kể việc gặp lại fan rồi được tiếp sức, không nêu chỉ số hay lượng tăng; cần chủ dự án xác nhận phần thưởng thật rồi thêm ngoại lệ cho stat.power hoặc giữ Power.",
+        "confidence": "medium"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9d6ee8dc21d5f71afcb3b2cf",
+      "source_fingerprint": "f57411bbb6f14a0cbc3706ad83dace14ac71e190ca435c499138b5c9502d5c93",
+      "current_fingerprint": "0d2cc5aa9aa5916ea7e391f172abc6788ce044b4d8692136a4f1f6d356afdf32",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "defer",
+      "reason": "Nakayama・Funabashi đúng; nhận Power nghe như thưởng chỉ số, trong khi 获得力量 ở đây có vẻ là được fan tiếp sức; chưa có bằng chứng trong repo về phần thưởng, và lịch sử từng khoá Power",
+      "terminology_basis": "比赛 = Cuộc đua; 力量 ở Fan Promise chưa chốt nghĩa",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "能够与粉丝再会，获得力量",
+        "suggested_target_vi": "có thể gặp lại fan và được tiếp thêm sức mạnh",
+        "concept": "力量 trong mô tả Condition Fan Promise là sức mạnh tinh thần từ fan, không phải nhãn chỉ số Power",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "Câu kể việc gặp lại fan rồi được tiếp sức, không nêu chỉ số hay lượng tăng; cần chủ dự án xác nhận phần thưởng thật rồi thêm ngoại lệ cho stat.power hoặc giữ Power.",
+        "confidence": "medium"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:9d4741acfb6b471668ab4224",
+      "source_fingerprint": "1328f47ef30f3089a90d9c1ed04ff759e3b0408a85891bfef4e3bd89608856fb",
+      "current_fingerprint": "8afae982fa2987db0b4bcf7954ddba73290e9c5b491b586cb39454eabc0317fe",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "defer",
+      "reason": "Kyoto・Hanshin đúng; nhận Power nghe như thưởng chỉ số, trong khi 获得力量 ở đây có vẻ là được fan tiếp sức; chưa có bằng chứng trong repo về phần thưởng, và lịch sử từng khoá Power",
+      "terminology_basis": "比赛 = Cuộc đua; 力量 ở Fan Promise chưa chốt nghĩa",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "能够与粉丝再会，获得力量",
+        "suggested_target_vi": "có thể gặp lại fan và được tiếp thêm sức mạnh",
+        "concept": "力量 trong mô tả Condition Fan Promise là sức mạnh tinh thần từ fan, không phải nhãn chỉ số Power",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "Câu kể việc gặp lại fan rồi được tiếp sức, không nêu chỉ số hay lượng tăng; cần chủ dự án xác nhận phần thưởng thật rồi thêm ngoại lệ cho stat.power hoặc giữ Power.",
+        "confidence": "medium"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:836a7e2304a0c2a139688305",
+      "source_fingerprint": "db7afb64a52c9dbcb779af8041c080cfc2265323d0c058c44c6ff5ca87245c1d",
+      "current_fingerprint": "f299ba29638c8fceaa1e9519dd850bdc3abecb76563006d39d834734de6b8e10",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "defer",
+      "reason": "Kokura đúng; nhận Power nghe như thưởng chỉ số, trong khi 获得力量 ở đây có vẻ là được fan tiếp sức; chưa có bằng chứng trong repo về phần thưởng, và lịch sử từng khoá Power",
+      "terminology_basis": "比赛 = Cuộc đua; 力量 ở Fan Promise chưa chốt nghĩa",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "能够与粉丝再会，获得力量",
+        "suggested_target_vi": "có thể gặp lại fan và được tiếp thêm sức mạnh",
+        "concept": "力量 trong mô tả Condition Fan Promise là sức mạnh tinh thần từ fan, không phải nhãn chỉ số Power",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "Câu kể việc gặp lại fan rồi được tiếp sức, không nêu chỉ số hay lượng tăng; cần chủ dự án xác nhận phần thưởng thật rồi thêm ngoại lệ cho stat.power hoặc giữ Power.",
+        "confidence": "medium"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:e6aacc6c90227d01995dba27",
+      "source_fingerprint": "2912c0550ce62ab8a1968b26c464a4649457389d9e24aef83b8f2b76fafc0847",
+      "current_fingerprint": "742f9194241d2c00c32c409a7b28889643f8b17ecfb78b2ced770968063bd144",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Đúng ý cơ thể chưa tới thời kỳ 本格化 và đôi khi mệt khi thi đấu; giữ đúng \"đôi khi\"",
+      "terminology_basis": "比赛 = Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:35b13d48852526ab2af75eeb",
+      "source_fingerprint": "5a67be79e9fd3ffbe3d5f79274d91c6775d517555b6637518c49ff447eee784e",
+      "current_fingerprint": "ed7b510b75c01aa0432b7a076cf826f497417345dcf0244690660b35f7b05069",
+      "item_context_sha256": "757cfefb355027874ae60a8455546fa1ceb5c67f39b6ca58cb7bcff1ce3e572f",
+      "action": "keep",
+      "reason": "Đúng điều kiện phủ định (không ở trạng thái Practice Poor), vế tương phản về đôi chân đủ ý",
+      "terminology_basis": "不擅长练习 = Practice Poor; 比赛 = Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:3e38b5fad98e634a79cdcec7",
+      "source_fingerprint": "3904790e8a2ab159f80e8d57e97323ab101b756899ac193c5cdd45854aae780c",
+      "current_fingerprint": "64d74413185e6c1cf68ee59f07bdbc108585a65014c8174aace983dc64ff09f7",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "defer",
+      "reason": "Kawasaki đúng; nhận Power nghe như thưởng chỉ số, trong khi 获得力量 ở đây có vẻ là được fan tiếp sức; chưa có bằng chứng trong repo về phần thưởng, và lịch sử từng khoá Power",
+      "terminology_basis": "比赛 = Cuộc đua; 力量 ở Fan Promise chưa chốt nghĩa",
+      "canonical_finding": {
+        "kind": "context_rule",
+        "source_zh_cn": "能够与粉丝再会，获得力量",
+        "suggested_target_vi": "có thể gặp lại fan và được tiếp thêm sức mạnh",
+        "concept": "力量 trong mô tả Condition Fan Promise là sức mạnh tinh thần từ fan, không phải nhãn chỉ số Power",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "Câu kể việc gặp lại fan rồi được tiếp sức, không nêu chỉ số hay lượng tăng; cần chủ dự án xác nhận phần thưởng thật rồi thêm ngoại lệ cho stat.power hoặc giữ Power.",
+        "confidence": "medium"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d2e5525a27d1f08bb822dc7d",
+      "source_fingerprint": "fa626433f1e3c1b593457255f1b8fda6fb2f0cb1ade06b44c71aab33cb77b2dc",
+      "current_fingerprint": "74d0b99673f6e0b69c28b0c8dbc4b10c79cdb48ea3c3cef10cd77ad970438b21",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "最后一冠 = danh hiệu cuối cùng, 英雄之力 là sức mạnh anh hùng, không phải chỉ số",
+      "terminology_basis": "比赛 = Cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:45e352992fac54f9d5d51e50",
+      "source_fingerprint": "cf543ef9b3ab719b566e2ad388d3b535f9fc743d099ac18749c408b7195ace68",
+      "current_fingerprint": "f6af269f9f53b4038770bbc4bc519e5427f91c5c1b02eb3b8b0147681fba040f",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Đủ ba ý: chân đang trưởng thành, thiếu ổn định khi chịu tải nặng, mệt khi thi đấu",
+      "terminology_basis": "比赛 = Cuộc đua",
       "confidence": "high"
     }
   ]
