@@ -1,0 +1,1344 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e",
+  "batch_id": "tr-p3-67f8551f7780-0704458a6cee-b5c0bcb3bd-3d4de1220e-b0002",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:7b4b9d9159ece48de253e949",
+      "source_batch": 157,
+      "entry_index": 77,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "30"
+      ],
+      "key": null,
+      "source_text": "克服激战获得英里重赏比赛7胜以上的话\\n能够与结下誓言的少女再会，获得力量",
+      "source_fingerprint": "ccea8e6d2cee80b14bce291e659975a0f5eee547cc27cc8e02ee897b75ce18db",
+      "current_text": "Nếu vượt qua những trận chiến khốc liệt và giành từ 7 chiến thắng trở lên ở các cuộc đua trọng thưởng Mile\\nCó thể gặp lại cô gái đã cùng lập lời thề và nhận Power",
+      "current_fingerprint": "e463a38a6a0ede9b155b0800d83a2b9593d9c536a136bac2e2555d36457542fb",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_calque_risk",
+        "community_term_mismatch"
+      ],
+      "risk_score": 19,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        },
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        },
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "matched_aliases": [
+            "重赏"
+          ],
+          "accepted_present": false,
+          "forbidden_present": true,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ab0470d0786ccc27d5d45b2d8b1a8c7c996a51ff57ed33be4790c7da74f9ec1e"
+    },
+    {
+      "uid": "zhcn:a67992f13915f974a5af91b3",
+      "source_batch": 161,
+      "entry_index": 39,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "10030301"
+      ],
+      "key": null,
+      "source_text": "载歌载舞,喜乐无边",
+      "source_fingerprint": "72c5677a935977719d6057d85df32b5a390d4bbb892452a76bb12b39eae088ab",
+      "current_text": "Ca Múa Tưng Bừng, Niềm Vui Vô Tận",
+      "current_fingerprint": "b09f5e66c1e756e72f6633090f7c7f195344bf370a6fb422a62681d94ca360bf",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch",
+        "absence_risk"
+      ],
+      "risk_score": 16,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "skill.dec28.teio_kabukanraku",
+          "preferred": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+          "accepted": [
+            "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "载歌载舞,喜乐无边"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact JP 歌舞歓楽や、ああをかし: https://umamusu.wiki/Game:Skills/120031 and https://umamusu.wiki/Game:Skills/920031; keep both standalone titles and align linked factor/Spark punctuation variants."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "afbc38badbc2b3dbfa64ddd135a0348bcd2cb01c6e6ab05b9ef9a064b4db6a7f"
+    },
+    {
+      "uid": "zhcn:669473beb3ac951f1fac8eb6",
+      "source_batch": 161,
+      "entry_index": 40,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "10030302"
+      ],
+      "key": null,
+      "source_text": "载歌载舞,喜乐无边",
+      "source_fingerprint": "72c5677a935977719d6057d85df32b5a390d4bbb892452a76bb12b39eae088ab",
+      "current_text": "Ca Múa Tưng Bừng, Niềm Vui Vô Tận",
+      "current_fingerprint": "b09f5e66c1e756e72f6633090f7c7f195344bf370a6fb422a62681d94ca360bf",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch",
+        "absence_risk"
+      ],
+      "risk_score": 16,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "skill.dec28.teio_kabukanraku",
+          "preferred": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+          "accepted": [
+            "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "载歌载舞,喜乐无边"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact JP 歌舞歓楽や、ああをかし: https://umamusu.wiki/Game:Skills/120031 and https://umamusu.wiki/Game:Skills/920031; keep both standalone titles and align linked factor/Spark punctuation variants."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "afbc38badbc2b3dbfa64ddd135a0348bcd2cb01c6e6ab05b9ef9a064b4db6a7f"
+    },
+    {
+      "uid": "zhcn:9ba68bdd93366da2cffd102f",
+      "source_batch": 161,
+      "entry_index": 41,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "10030303"
+      ],
+      "key": null,
+      "source_text": "载歌载舞,喜乐无边",
+      "source_fingerprint": "72c5677a935977719d6057d85df32b5a390d4bbb892452a76bb12b39eae088ab",
+      "current_text": "Ca Múa Tưng Bừng, Niềm Vui Vô Tận",
+      "current_fingerprint": "b09f5e66c1e756e72f6633090f7c7f195344bf370a6fb422a62681d94ca360bf",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch",
+        "absence_risk"
+      ],
+      "risk_score": 16,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "skill.dec28.teio_kabukanraku",
+          "preferred": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+          "accepted": [
+            "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "载歌载舞,喜乐无边"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact JP 歌舞歓楽や、ああをかし: https://umamusu.wiki/Game:Skills/120031 and https://umamusu.wiki/Game:Skills/920031; keep both standalone titles and align linked factor/Spark punctuation variants."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "afbc38badbc2b3dbfa64ddd135a0348bcd2cb01c6e6ab05b9ef9a064b4db6a7f"
+    },
+    {
+      "uid": "zhcn:570c1f64be4e9354eaf34c43",
+      "source_batch": 182,
+      "entry_index": 30,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "2033801"
+      ],
+      "key": null,
+      "source_text": "加速领放架势",
+      "source_fingerprint": "fef857dd47eb91e69786e7eb7b6213d17d55b6fe222432ee7c8e858ff4ba490a",
+      "current_text": "Tư thế tăng tốc Front Runner",
+      "current_fingerprint": "39bc3ac1e92c331432b338eade5480b80d20c465e630f034ce6de942da0871f4",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.style.front_runner",
+          "preferred": "Front Runner",
+          "accepted": [
+            "Front Runner",
+            "Front"
+          ],
+          "forbidden": [
+            "Nige"
+          ],
+          "matched_aliases": [
+            "领放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; Front is acceptable in cramped UI."
+        },
+        {
+          "id": "skill.dec28.front_runner_acceleration",
+          "preferred": "Thế bứt tốc Front Runner",
+          "accepted": [
+            "Thế bứt tốc Front Runner"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "加速领放架势"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact JP 逃げ切り体勢, https://umamusu.wiki/Game:Skills/203382; retain live standalone and Spark, align factor names."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "7f217246e32049cb36a58190c3ae825530083a6b807755398512aa37e0e79f95"
+    },
+    {
+      "uid": "zhcn:97e01d3facc57255bb50f974",
+      "source_batch": 182,
+      "entry_index": 31,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "2033802"
+      ],
+      "key": null,
+      "source_text": "加速领放架势",
+      "source_fingerprint": "fef857dd47eb91e69786e7eb7b6213d17d55b6fe222432ee7c8e858ff4ba490a",
+      "current_text": "Tư thế tăng tốc Front Runner",
+      "current_fingerprint": "39bc3ac1e92c331432b338eade5480b80d20c465e630f034ce6de942da0871f4",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.style.front_runner",
+          "preferred": "Front Runner",
+          "accepted": [
+            "Front Runner",
+            "Front"
+          ],
+          "forbidden": [
+            "Nige"
+          ],
+          "matched_aliases": [
+            "领放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; Front is acceptable in cramped UI."
+        },
+        {
+          "id": "skill.dec28.front_runner_acceleration",
+          "preferred": "Thế bứt tốc Front Runner",
+          "accepted": [
+            "Thế bứt tốc Front Runner"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "加速领放架势"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact JP 逃げ切り体勢, https://umamusu.wiki/Game:Skills/203382; retain live standalone and Spark, align factor names."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "7f217246e32049cb36a58190c3ae825530083a6b807755398512aa37e0e79f95"
+    },
+    {
+      "uid": "zhcn:2925fbcabc66d3647940edcd",
+      "source_batch": 182,
+      "entry_index": 32,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "147",
+        "2033803"
+      ],
+      "key": null,
+      "source_text": "加速领放架势",
+      "source_fingerprint": "fef857dd47eb91e69786e7eb7b6213d17d55b6fe222432ee7c8e858ff4ba490a",
+      "current_text": "Tư thế tăng tốc Front Runner",
+      "current_fingerprint": "39bc3ac1e92c331432b338eade5480b80d20c465e630f034ce6de942da0871f4",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.style.front_runner",
+          "preferred": "Front Runner",
+          "accepted": [
+            "Front Runner",
+            "Front"
+          ],
+          "forbidden": [
+            "Nige"
+          ],
+          "matched_aliases": [
+            "领放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; Front is acceptable in cramped UI."
+        },
+        {
+          "id": "skill.dec28.front_runner_acceleration",
+          "preferred": "Thế bứt tốc Front Runner",
+          "accepted": [
+            "Thế bứt tốc Front Runner"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "加速领放架势"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact JP 逃げ切り体勢, https://umamusu.wiki/Game:Skills/203382; retain live standalone and Spark, align factor names."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "7f217246e32049cb36a58190c3ae825530083a6b807755398512aa37e0e79f95"
+    },
+    {
+      "uid": "zhcn:1176d373155c2d5c342558ee",
+      "source_batch": 201,
+      "entry_index": 63,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "150",
+        "30286"
+      ],
+      "key": null,
+      "source_text": "吉兆招福巧克力来福",
+      "source_fingerprint": "5c9bdf7b8b02846d3093a2e1bd31b8b7b86b12f0750b922e2f023c2f2ede0274",
+      "current_text": "Sô-cô-la chiêu phúc của Symboli Kris S",
+      "current_fingerprint": "959610fb909c60ae3f49b3ca351faba63ccd66cc0feca7cf463a36589b846d99",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 11,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "support.dec28.fukukitaru_30286",
+          "preferred": "Sô-cô-la Điềm Lành Chiêu Phúc",
+          "accepted": [
+            "Sô-cô-la Điềm Lành Chiêu Phúc"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "吉兆招福巧克力来福"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Cygames JP https://umamusume.jp/news/detail?id=3536 identifies Matikanefukukitaru SSR [吉兆招福チョコ来たる]. Exact card identity https://gametora.com/ja/umamusume/supports/30286-matikanefukukitaru."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "26f4492a75b2e7c57068138185bea2d6bd626d60d01eec676af26feca5da0e04"
+    },
+    {
+      "uid": "zhcn:1f9870669032bd7350eea5a9",
+      "source_batch": 236,
+      "entry_index": 60,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1513"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲上佳时与马娘对话",
+      "source_fingerprint": "091fde585891d4f93814af1a63224c7ca54d57b6b53e9a068b4d02b8625e118c",
+      "current_text": "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Khá tốt",
+      "current_fingerprint": "daba01e06f5bc966dff655834baa3e0c7e91ad6c3bd852cfa4a8675b50143dbd",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch",
+        "source_bridge_term"
+      ],
+      "risk_score": 14,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "mood.dec28.good",
+          "preferred": "Mood ở mức Good",
+          "accepted": [
+            "Mood ở mức Good"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "干劲上佳"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "5a0eb2edd62d0b1ebe0bb234afe7ef6875adf4ac61a86da3d065c601c598d9f6"
+    },
+    {
+      "uid": "zhcn:64af675d8d8568cafd9d56dd",
+      "source_batch": 236,
+      "entry_index": 61,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1514"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲不佳时与马娘对话",
+      "source_fingerprint": "93535066517c2d2dc16ee0d2eda1c0bfc6e95ac9bf2d8b0cfc0972586ef0cf4c",
+      "current_text": "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Kém",
+      "current_fingerprint": "fb756ad38614ac3f9680854b0a02eba69f90f99a8911343d66111d1461b14430",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch",
+        "source_bridge_term"
+      ],
+      "risk_score": 14,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "mood.dec28.bad",
+          "preferred": "Mood ở mức Bad",
+          "accepted": [
+            "Mood ở mức Bad"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "干劲不佳"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "04d0385805bb5e8dadbf638e9cf9e7a07d43465a2614c0eafc423fba1a97d888"
+    },
+    {
+      "uid": "zhcn:f4d7065bf3c72624430a1a8c",
+      "source_batch": 236,
+      "entry_index": 62,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1515"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲极差时与马娘对话",
+      "source_fingerprint": "bbc3e6817bf971c2a7743baa50ab5c2c378e3dd2c1e18a0fd49a01a5623084cb",
+      "current_text": "Khi trò chuyện với Mã Nương trong lượt Cuộc đua mục tiêu lúc Mood Cực tệ",
+      "current_fingerprint": "6a8a929c96ec0ca7daf2b031208352d5c70ef88d1230bf8b78ec6b8dbe53a42d",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch",
+        "source_bridge_term"
+      ],
+      "risk_score": 14,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "mood.dec28.awful",
+          "preferred": "Mood ở mức Awful",
+          "accepted": [
+            "Mood ở mức Awful"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "干劲极差"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "82c791ac43a5bced3f49fdefca35984d591ee0228d04ac130644f1a19419addb"
+    },
+    {
+      "uid": "zhcn:d908acb4542ba80dc86fa1a8",
+      "source_batch": 236,
+      "entry_index": 63,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1516"
+      ],
+      "key": null,
+      "source_text": "干劲上佳时与马娘对话",
+      "source_fingerprint": "5a52f9b70df430a6c6423b8a063fb13d17d1bced1298fdcfbdb53869f9c3e684",
+      "current_text": "Khi trò chuyện với Mã Nương lúc Mood Khá tốt",
+      "current_fingerprint": "2006ab5144fa4447ad8736438100013c6c486b9d735fbd95690b34ba77c30407",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch",
+        "source_bridge_term"
+      ],
+      "risk_score": 14,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "mood.dec28.good",
+          "preferred": "Mood ở mức Good",
+          "accepted": [
+            "Mood ở mức Good"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "干劲上佳"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ea997184411bfc040afd4b4ac129127d0c429cc42750f212ac1b05ac7093393a"
+    },
+    {
+      "uid": "zhcn:c2c73cc9d5fb06dec76edaf0",
+      "source_batch": 236,
+      "entry_index": 65,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1518"
+      ],
+      "key": null,
+      "source_text": "干劲稍差时与马娘对话",
+      "source_fingerprint": "6b65704770a940936f02d40468ce8854e9c76f3c5d2d0cf6a605ec3a28515361",
+      "current_text": "Khi trò chuyện với Mã Nương lúc Mood Hơi kém",
+      "current_fingerprint": "1424dbd54c213dacf8e7b3b7aeb7654bd607536c9c661a83df6f967e34455d9a",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch",
+        "source_bridge_term"
+      ],
+      "risk_score": 14,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "mood.dec28.bad_variant",
+          "preferred": "Mood ở mức Bad",
+          "accepted": [
+            "Mood ở mức Bad"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "干劲稍差"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "1668576470834376a9d379a92c88cc1bb972ff91f64c9bf20fb89678a3f47133"
+    },
+    {
+      "uid": "zhcn:e72e6858adf41254b1b864d9",
+      "source_batch": 239,
+      "entry_index": 15,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10030301"
+      ],
+      "key": null,
+      "source_text": "速度上限、耐力上限和智力上限提升 ,\\n能获得「载歌载舞 喜乐无边」技能折扣的因子",
+      "source_fingerprint": "1f622e41ea285d7eb17e5760f5dd7388b43680472fb05db6b2a03997cdc89fa0",
+      "current_text": "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+      "current_fingerprint": "75ed68b5a369c9165a8c5b0cb0c81be7a24e8c16ae4f6bee014680bf74a9c8e7",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch",
+        "absence_risk"
+      ],
+      "risk_score": 13,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.dec28.teio_kabukanraku",
+          "preferred": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+          "accepted": [
+            "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "载歌载舞 喜乐无边"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact JP 歌舞歓楽や、ああをかし: https://umamusu.wiki/Game:Skills/120031 and https://umamusu.wiki/Game:Skills/920031; keep both standalone titles and align linked factor/Spark punctuation variants."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "193140d0b6f9bb0a871df83fccde961e75413b75c9fd27603f30c5e80b911fdf"
+    },
+    {
+      "uid": "zhcn:c4bd07da5822b68f1939104a",
+      "source_batch": 239,
+      "entry_index": 16,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10030302"
+      ],
+      "key": null,
+      "source_text": "速度上限、耐力上限和智力上限提升 ,\\n能获得「载歌载舞 喜乐无边」技能折扣的因子",
+      "source_fingerprint": "1f622e41ea285d7eb17e5760f5dd7388b43680472fb05db6b2a03997cdc89fa0",
+      "current_text": "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+      "current_fingerprint": "75ed68b5a369c9165a8c5b0cb0c81be7a24e8c16ae4f6bee014680bf74a9c8e7",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch",
+        "absence_risk"
+      ],
+      "risk_score": 13,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.dec28.teio_kabukanraku",
+          "preferred": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+          "accepted": [
+            "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "载歌载舞 喜乐无边"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact JP 歌舞歓楽や、ああをかし: https://umamusu.wiki/Game:Skills/120031 and https://umamusu.wiki/Game:Skills/920031; keep both standalone titles and align linked factor/Spark punctuation variants."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "193140d0b6f9bb0a871df83fccde961e75413b75c9fd27603f30c5e80b911fdf"
+    },
+    {
+      "uid": "zhcn:e3ff098602cbcb4f006713f0",
+      "source_batch": 239,
+      "entry_index": 17,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "10030303"
+      ],
+      "key": null,
+      "source_text": "速度上限、耐力上限和智力上限提升 ,\\n能获得「载歌载舞 喜乐无边」技能折扣的因子",
+      "source_fingerprint": "1f622e41ea285d7eb17e5760f5dd7388b43680472fb05db6b2a03997cdc89fa0",
+      "current_text": "Giới hạn Speed, Stamina và Wit tăng,\\nSpark giúp nhận giảm giá cho Skill 「Ca múa tưng bừng, niềm vui vô tận」",
+      "current_fingerprint": "75ed68b5a369c9165a8c5b0cb0c81be7a24e8c16ae4f6bee014680bf74a9c8e7",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch",
+        "absence_risk"
+      ],
+      "risk_score": 13,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.speed.context",
+          "preferred": "Speed",
+          "accepted": [
+            "Speed"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "速度上限"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Narrow player-facing Speed stat contexts. No global forbidden Tốc độ token is used here because the same sentence may also describe literal/max/running speed."
+        },
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        },
+        {
+          "id": "common.stat.wit",
+          "preferred": "Wit",
+          "accepted": [
+            "Wit"
+          ],
+          "forbidden": [
+            "Trí tuệ"
+          ],
+          "matched_aliases": [
+            "智力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Wit stat label. The zh-CN alias 智力 is context-sensitive and must not canonicalize ordinary compounds such as 智力扣 (a disentanglement puzzle/toy)."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "common.spark.inheritance_description",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Pinned text_data category 172 is inheritance-description content; 因子 there is the Spark mechanic. Item scope prevents unrelated review IDs from reopening."
+        },
+        {
+          "id": "skill.dec28.teio_kabukanraku",
+          "preferred": "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ",
+          "accepted": [
+            "Ca Vũ Hoan Lạc, Ôi Tuyệt Mỹ"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "载歌载舞 喜乐无边"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact JP 歌舞歓楽や、ああをかし: https://umamusu.wiki/Game:Skills/120031 and https://umamusu.wiki/Game:Skills/920031; keep both standalone titles and align linked factor/Spark punctuation variants."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "193140d0b6f9bb0a871df83fccde961e75413b75c9fd27603f30c5e80b911fdf"
+    }
+  ]
+}
