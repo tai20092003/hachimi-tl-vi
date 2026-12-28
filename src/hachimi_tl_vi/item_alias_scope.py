@@ -186,6 +186,10 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
         "c9c5e969aa83e6c0969f8543bce7e4b101d242c9b1a663232bd04ca7793f6cb8",
         (("追踪者们", ("reviewed.skill_name.40cce25e1bad",)),),
     ),
+    ("character_system_text_dict.json", "1052", "91027"): (
+        "2132077b7f95dbbcf694010d7e3a474aed32e2f707db1c5f39059b3bf0ec3d95",
+        (("长距离接力赛", ("common.distance.long", "distance.long",)),),
+    ),
     ("character_system_text_dict.json", "1054", "92005"): (
         "cc21a598f27ef2c674a230ab97e535baae6c67a3f9cda72d18373418b4919fb8",
         (("悪を差し", ("common.style.late_surger",)),),
@@ -398,6 +402,22 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
         "12a4f666382f05d442078e02b1c89327598289b9a4b55dd0259fe87d20192d02",
         (("踏实与诚实跑法", ("common.style", "style.generic",)),),
     ),
+    ("race_jikkyo_comment_dict.json", "4011"): (
+        "080c2d03735740816f5170b9ca4ab5ac395fce6bca4fcd33112a9eff8febc20b",
+        (("化作力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "4013"): (
+        "a8e91eef3d49017827505201a26b4bb9d6cc7422c08090622609a0a72a376fda",
+        (("化作力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("race_jikkyo_comment_dict.json", "4029"): (
+        "010b5e5dbbb0f27ad4061c86bb072dd3d8733eab76cf49cd8d28b0e35351441f",
+        (("取胜的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "1047"): (
+        "dcd02ea1b84adbf430b273974c144df4ecf48e5f9b6898c21c2c4da69264de91",
+        (("积蓄着力量", ("common.stat.power", "stat.power",)),),
+    ),
     ("race_jikkyo_message_dict.json", "117"): (
         "617fc09090eea480c6bd8aa6142d789bbb2aaeb539bd2c6a7290751518aeec6e",
         (("从后方追赶", ("common.style.end_closer", "style.oikomi",)),),
@@ -418,6 +438,22 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
         "6bf4e8fab59543b94c3cecd1e781d50713e95a259275f274381d45f30e1adbc2",
         (("朝着领先行进", ("common.style.pace_chaser", "style.senko",)),),
     ),
+    ("race_jikkyo_message_dict.json", "231"): (
+        "32e2f5d9058fd39a977f9426091df69226fc932fa40e7c83a916201f7e32d06c",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "236"): (
+        "74db2ed6f57737e6fc7b77aeae73317689f6b3669bdae2091448a243a49f290a",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "238"): (
+        "e4272159a66c7f6febac9b95a6acd2ceb7821bbfd37b9e767d5750730df077ca",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "36"): (
+        "40a4d54cc93c2d2d6f890710bacf638327b5792640c541666c6cbeddae4d1d19",
+        (("化作力量", ("common.stat.power", "stat.power",)),),
+    ),
     ("race_jikkyo_message_dict.json", "4127"): (
         "73ca67739f52297810880c6b6100fb56a08d8faa7f772a40c580d2a6ba93e2d1",
         (("未曾亮出过底牌", ("reviewed.skill_name.46ce9dcd16db",)),),
@@ -429,6 +465,10 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
     ("race_jikkyo_message_dict.json", "4183"): (
         "9db14647707ccab60f5f3f0b041a86ee627ebe79279a47f2e7640ed4f10cfe73",
         (("正在追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "49"): (
+        "5333e4aaf7844c8fe3c5858260b2c57bc8dbd2723163efe070deafa317b0ec5c",
+        (("积蓄力量", ("common.stat.power", "stat.power",)),),
     ),
     ("race_jikkyo_message_dict.json", "5043"): (
         "75e2bb0037c0421a36e4cc7637140078fa426a5fce40b139d9071bd7a2aff16f",
@@ -477,6 +517,50 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
     ("race_jikkyo_message_dict.json", "6352"): (
         "205f2eeb08f29ee71922564f69f3fec191532459db3395b2cc0300d86dd79151",
         (("正在追赶", ("common.style.end_closer", "style.oikomi",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6446"): (
+        "14e98f600c5c0bf1caef18f82f9cf718aa7f93c1ed59f1a6243458b48521bde9",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6447"): (
+        "2e73bc24f92997ac836c43ecf879e712d70c76e898eaa04bd73721f018c15376",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6448"): (
+        "ce032374f145d56bc2d49a987cea17382d202e698cb8671fbaa3d1de1a44afb6",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6449"): (
+        "1aca95ac198164ea713f9181b2e044942160374b5e1f462a8294e8c5a9ec5215",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6450"): (
+        "a032ec01d4112bf901008e374656335cae3bd63a0ee8ef4acb4aef9a02dc9425",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6457"): (
+        "20d07d8466ec00adb1c2c93991f0a101c351f6362cb9fd6a3fe6c7244978658b",
+        (("出色跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6460"): (
+        "64498bde8322fd2d1b159b3569fe1d72b1433840a10f5fbc3d85f1fb242a425f",
+        (("极佳跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6461"): (
+        "bd068611e1a8eed078b138a30d07c955341053de294355f42f0171ecf020b979",
+        (("压倒性的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6466"): (
+        "a7da0d9abe78f07b08c8b650c8da4d05f093ff64e12b9890be991cd1864838be",
+        (("最棒的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6468"): (
+        "dd1848c5a76d5b723ea59c98c665b35eb3fb37f21c32ba3ec41fce360393c976",
+        (("跑法和生活方式", ("common.style", "style.generic",)),),
+    ),
+    ("race_jikkyo_message_dict.json", "6504"): (
+        "09270caa138f482c0f7e0e0dd2a89606e031337155ca5f40a4e0ab0873d92396",
+        (("精彩的跑法", ("common.style", "style.generic",)),),
     ),
     ("race_jikkyo_message_dict.json", "916"): (
         "e6e86b0b4120455cb2f720a1e1ef2e591e54904bb076dc529780abbf0d6e62bf",
@@ -561,6 +645,10 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
     ("text_data_dict.json", "204", "1314"): (
         "5e18e29c2964d6c5f79d54d9fdb871c3fb0d3890c8e30b57efa71c67ec73d07d",
         (("どんな追い込みを", ("common.style.end_closer",)),),
+    ),
+    ("text_data_dict.json", "205", "715"): (
+        "3c8000d64f7ebe6cfc0c8093cdd4c9a7ddb46e79342b45742928cb4b623d2d86",
+        (("自信与干劲", ("common.state.mood", "state.mood", "state.motivation",)),),
     ),
     ("text_data_dict.json", "231", "1579"): (
         "0ba384e7ce5364cf74b543b16a9d949d46a5fa1da68d2f24e65e7f6733489ea1",
@@ -673,6 +761,10 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
     ("text_data_dict.json", "88", "30027"): (
         "063f4ecc23e259d702bf920fda5f8bc5e17ff51938e10ae59b1f780bc400992e",
         (("充满力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "88", "30028"): (
+        "7818f03754a7efb322fb03b6f58a7c6c7c056b753f35b31a74a99bbbd2f8e32d",
+        (("耀眼宝石", ("currency.jewel",)),),
     ),
     ("text_data_dict.json", "88", "30032"): (
         "28aabb7eda604b88f91e958e54b14dd80e9be3d36e94eb3f5a82405ebfd9d580",
