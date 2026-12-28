@@ -1,16 +1,296 @@
 {
   "schema_version": 1,
-  "status": "partial",
   "epoch": "zhcn-67f8551f7780",
   "task_id": "batch-00251-s02",
   "batch": 251,
   "shard": 2,
   "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
-  "source_queue_git_commit": "ba3815ed06a2a9bb3fddb38a6e1ea7ca64506da2",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "worker_id": "claude-cloud-20261228",
+  "status": "complete",
   "shard_start": 40,
   "shard_end_exclusive": 60,
-  "translated_count": 0,
-  "entries": [],
-  "blocked_at_entry_index": 0,
-  "block_reason": "Entries in this shard are text_data category 172 Spark/inheritance descriptions of the form 能获得「<Skill>」技能折扣的因子, quoting Skill titles 前途无量 (200712), 加快节奏 (200722), 誓不罢休 (200732), 深呼吸 (200742), 弯里横 (200752), and 诡计（前） (200771), all explicitly status=reviewed_deferred in glossary/terminology_review_queue.json with no locked/observed canonical Vietnamese target. Only 第二体力槽 (200762, entries 14-16) has an applied lock (target_vi: Dạ dày dự phòng in glossary/term_registry.json id reviewed.skill_name.458a6674e9a7), but it is not reachable before the first blocking entry under sequential processing. Do not invent skill-title translations for deferred titles; this shard needs canonical skill-name resolution first."
+  "translated_count": 20,
+  "entries": [
+    {
+      "entry_index": 40,
+      "uid": "zhcn:8ef5644f4a392235baa5a9e5",
+      "kind": "text_data",
+      "source_text": "能获得「前途无量」技能折扣的因子",
+      "source_fingerprint": "d0c6fd10b8210fb45454c30afe503a4b57548931e884840e17a73df3f67aaa56",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007102"
+      ],
+      "target_text": "Spark giúp giảm giá Skill 「Tương lai rộng mở」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 41,
+      "uid": "zhcn:e3dfba16cf61fc09e1398fd9",
+      "kind": "text_data",
+      "source_text": "能获得「前途无量」技能折扣的因子",
+      "source_fingerprint": "d0c6fd10b8210fb45454c30afe503a4b57548931e884840e17a73df3f67aaa56",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007103"
+      ],
+      "target_text": "Spark giúp giảm giá Skill 「Tương lai rộng mở」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 42,
+      "uid": "zhcn:dc80490c19f4a6928c9939c8",
+      "kind": "text_data",
+      "source_text": "能获得「加快节奏」技能折扣的因子",
+      "source_fingerprint": "2773f8680a672d6dac915577ed011c8f192601680487dc4a6ba096ae029195cf",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007201"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Đẩy Nhanh Tiết Tấu」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 43,
+      "uid": "zhcn:e5d34f81cab6aeac476b3808",
+      "kind": "text_data",
+      "source_text": "能获得「加快节奏」技能折扣的因子",
+      "source_fingerprint": "2773f8680a672d6dac915577ed011c8f192601680487dc4a6ba096ae029195cf",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007202"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Đẩy Nhanh Tiết Tấu」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 44,
+      "uid": "zhcn:8812fe1e1be827af15f78a29",
+      "kind": "text_data",
+      "source_text": "能获得「加快节奏」技能折扣的因子",
+      "source_fingerprint": "2773f8680a672d6dac915577ed011c8f192601680487dc4a6ba096ae029195cf",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007203"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Đẩy Nhanh Tiết Tấu」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 45,
+      "uid": "zhcn:ff874808043622a99805f1b4",
+      "kind": "text_data",
+      "source_text": "能获得「誓不罢休」技能折扣的因子",
+      "source_fingerprint": "3d1eba3a1bb5b448ca0b76d20f9f59f4010133878c7299f59322d8ea26ecfdcc",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007301"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Quyết Không Bỏ Cuộc」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 46,
+      "uid": "zhcn:cf5b88a44e50f0b93422d7c3",
+      "kind": "text_data",
+      "source_text": "能获得「誓不罢休」技能折扣的因子",
+      "source_fingerprint": "3d1eba3a1bb5b448ca0b76d20f9f59f4010133878c7299f59322d8ea26ecfdcc",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007302"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Quyết Không Bỏ Cuộc」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 47,
+      "uid": "zhcn:a0eb5c616f639406d4e18acd",
+      "kind": "text_data",
+      "source_text": "能获得「誓不罢休」技能折扣的因子",
+      "source_fingerprint": "3d1eba3a1bb5b448ca0b76d20f9f59f4010133878c7299f59322d8ea26ecfdcc",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007303"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Quyết Không Bỏ Cuộc」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 48,
+      "uid": "zhcn:a1297c5d732a24beecbfbada",
+      "kind": "text_data",
+      "source_text": "能获得「深呼吸」技能折扣的因子",
+      "source_fingerprint": "5b0ca6cc564c39435277dfd42818e6cd94e20726a18d3047bf42e88e2d5ef52d",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007401"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Hít Thở Sâu」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 49,
+      "uid": "zhcn:60edc325bcde0b0a876edbbe",
+      "kind": "text_data",
+      "source_text": "能获得「深呼吸」技能折扣的因子",
+      "source_fingerprint": "5b0ca6cc564c39435277dfd42818e6cd94e20726a18d3047bf42e88e2d5ef52d",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007402"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Hít Thở Sâu」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 50,
+      "uid": "zhcn:67c8454a049ce5421e10b15f",
+      "kind": "text_data",
+      "source_text": "能获得「深呼吸」技能折扣的因子",
+      "source_fingerprint": "5b0ca6cc564c39435277dfd42818e6cd94e20726a18d3047bf42e88e2d5ef52d",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007403"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Hít Thở Sâu」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 51,
+      "uid": "zhcn:03d0d0b6372642deb843dde5",
+      "kind": "text_data",
+      "source_text": "能获得「弯里横」技能折扣的因子",
+      "source_fingerprint": "a6d0b5284516cfdcd9cb946076ab4751028d45d1a42c9b92b8edc88259f8e925",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007501"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Lách Ngang Khúc Cua」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 52,
+      "uid": "zhcn:4e8c9034c75bfbff9b29508a",
+      "kind": "text_data",
+      "source_text": "能获得「弯里横」技能折扣的因子",
+      "source_fingerprint": "a6d0b5284516cfdcd9cb946076ab4751028d45d1a42c9b92b8edc88259f8e925",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007502"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Lách Ngang Khúc Cua」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 53,
+      "uid": "zhcn:9d1b75f001d332f7de3d9fca",
+      "kind": "text_data",
+      "source_text": "能获得「弯里横」技能折扣的因子",
+      "source_fingerprint": "a6d0b5284516cfdcd9cb946076ab4751028d45d1a42c9b92b8edc88259f8e925",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007503"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Lách Ngang Khúc Cua」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 54,
+      "uid": "zhcn:31608e55c68604ed871bbf28",
+      "kind": "text_data",
+      "source_text": "能获得「第二体力槽」技能折扣的因子",
+      "source_fingerprint": "47c26f96632ea3dc15cacc9fb66c2ec54c32dc89a6c3452663cf4cb6a3288000",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007601"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Dạ dày dự phòng」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 55,
+      "uid": "zhcn:f6154d3e432f35efb65d8ac2",
+      "kind": "text_data",
+      "source_text": "能获得「第二体力槽」技能折扣的因子",
+      "source_fingerprint": "47c26f96632ea3dc15cacc9fb66c2ec54c32dc89a6c3452663cf4cb6a3288000",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007602"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Dạ dày dự phòng」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 56,
+      "uid": "zhcn:84796b54dc25c5adec3afce9",
+      "kind": "text_data",
+      "source_text": "能获得「第二体力槽」技能折扣的因子",
+      "source_fingerprint": "47c26f96632ea3dc15cacc9fb66c2ec54c32dc89a6c3452663cf4cb6a3288000",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007603"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Dạ dày dự phòng」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 57,
+      "uid": "zhcn:424c00d112e8f07626eebf8d",
+      "kind": "text_data",
+      "source_text": "能获得「诡计（前）」技能折扣的因子",
+      "source_fingerprint": "07b33e2baf4e7cd43a2abd4be83ce1641784b89b4ca0c81696034cc6cd1b8164",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007701"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Mưu Kế (Trước)」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 58,
+      "uid": "zhcn:085b2061cd137f5f89902863",
+      "kind": "text_data",
+      "source_text": "能获得「诡计（前）」技能折扣的因子",
+      "source_fingerprint": "07b33e2baf4e7cd43a2abd4be83ce1641784b89b4ca0c81696034cc6cd1b8164",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007702"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Mưu Kế (Trước)」",
+      "reviewed": true
+    },
+    {
+      "entry_index": 59,
+      "uid": "zhcn:8691413c85d94b80b3d49e27",
+      "kind": "text_data",
+      "source_text": "能获得「诡计（前）」技能折扣的因子",
+      "source_fingerprint": "07b33e2baf4e7cd43a2abd4be83ce1641784b89b4ca0c81696034cc6cd1b8164",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "172",
+        "2007703"
+      ],
+      "target_text": "Spark giúp giảm chi phí học Skill 「Mưu Kế (Trước)」",
+      "reviewed": true
+    }
+  ]
 }
