@@ -12,10 +12,10 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 | Current phase | **retrospective_translation_review** |
 | Primary integration lane | **Retrospective translation Audit Round 1** — stage **mass_review** (`main`) |
 | Canonical parallelism | **ON** — domain work parallel / integration serial; 0 active-or-claimable domain lanes, 0 ready for integration, 7 canonical domains complete; configured domain-worker cap 5 |
-| Pinned source coverage | **91,220 / 1,158,825 (7.87%)** — 1,067,605 remaining |
-| Current translation wave | **91,220 / 131,560 (69.34%)** — 40,340 queued remaining |
-| Reviewed external import | **8,240 entries / 412 shards** actually imported; **0 owner approval records** (manual only; not readiness) |
-| Held translation candidates | **40,160 entries / 2,008 shards** — not counted as worker-complete or merged |
+| Pinned source coverage | **94,820 / 1,158,825 (8.18%)** — 1,064,005 remaining |
+| Current translation wave | **94,820 / 131,560 (72.07%)** — 36,740 queued remaining |
+| Reviewed external import | **11,840 entries / 592 shards** actually imported; **0 owner approval records** (manual only; not readiness) |
+| Held translation candidates | **36,560 entries / 1,828 shards** — not counted as worker-complete or merged |
 | Deferred pinned entries | **1,027,265** — these must be promoted in later deterministic waves, not ignored |
 | Translation Audit Round 1 | **19,520 / 19,520 entries reviewed at least once (100.00%)** — ledger keep/revise/defer **14,968/4,519/33**; 19,484 / 19,520 currently resolved (99.82%); current generation **2 / 2 batches (100.00%)**, 0 merged decisions; 36 unresolved; gate **REVIEW ACTIVE / TRANSLATION OPEN** |
 | Partial review carry | **0** batches; **0** items require fresh review; **0** invalid partial markers excluded |
