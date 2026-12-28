@@ -10,6 +10,21 @@ import hashlib
 from typing import Any
 
 _VERIFIED_ITEM_ALIAS_SPANS = {
+    ('205', '235'): ('a1941a5e4e6a11a945f40d68a3c7f417b1333b35d6ae9de893eafe6c21f6057a', '自己的力量', ('stat.power', 'common.stat.power')),
+    ('184', '1118'): ('1415fc7039f6685293b00ae8c401721957d38d4a7624aa68309fc7b06e77c10a', '先行开始', ('style.senko', 'common.style.pace_chaser')),
+    ('205', '418'): ('a1941a5e4e6a11a945f40d68a3c7f417b1333b35d6ae9de893eafe6c21f6057a', '自己的力量', ('stat.power', 'common.stat.power')),
+    ('205', '52'): ('a1941a5e4e6a11a945f40d68a3c7f417b1333b35d6ae9de893eafe6c21f6057a', '自己的力量', ('stat.power', 'common.stat.power')),
+
+    # Narrow reviewed narrative/event title compound contexts.
+    ('181', '801096002'): ('da4f3a57139316bf3020929fb60071d1e4c4eaebc1d1dc5427a205e65d6c2245', '躲避球比赛', ('race.generic',)),
+    ('181', '830294001'): ('cfe09791b9a12b4394534a6b4b21dd71a45a53672b9a5cc34391f2e1b56dd916', '力量', ('stat.power', 'common.stat.power')),
+    ('181', '830022001'): ('d60e8080dfd5797c671c2708c2a9cc0132ed0de80bd0b5f67682fdcbfe36627f', '力量', ('stat.power', 'common.stat.power')),
+    ('181', '820065002'): ('86545b0d6e8ce9d3b8fd8c4e34010b739d26279f0989db0674f1eebef2e8d8e8', '蒲公英里', ('common.distance.mile', 'distance.mile')),
+    ('181', '830214002'): ('1763ca8fdaa52bc660a19fdfb81d60f0956c7637847b5551f0895da43711ed67', '眼差し', ('common.style.late_surger',)),
+    ('181', '400000113'): ('7054fcad23bab75c11ce2b7ded3fc61dc7ad2906b8bf5ea8e332bcead4f2f0ef', '差し入れ', ('common.style.late_surger',)),
+    ('181', '400002121'): ('326e8833104c7fe42a758144acdc4acd58bcdfcf8f2cd1f82e0523c672c4cd62', '差し入れ', ('common.style.late_surger',)),
+
+
     ('48', '10071'): ('c4f47551096c00a4eab46568f70391d450f2cdec61f285379fe4021cd894bb7b', '长距离冲刺', ('distance.long', 'common.distance.long')),
     ('48', '10091'): ('5159bc7c73dc7243415e3f78030362cfd7827c05ebc38e8b7781df2f7736d226', '成为第一的力量', ('stat.power', 'common.stat.power')),
     ('48', '100071'): ('c4f47551096c00a4eab46568f70391d450f2cdec61f285379fe4021cd894bb7b', '长距离冲刺', ('distance.long', 'common.distance.long')),
@@ -75,14 +90,32 @@ _VERIFIED_ITEM_ALIAS_SPANS = {
 }
 
 
+# Separate file namespace: exact voice roles must not bleed into text_data keys.
+_VERIFIED_CHARACTER_SYSTEM_ALIAS_SPANS = {
+    **{(cid, '12'): ('0cfce02d59976c4a687f79d00d7894df0b5a6c879fbee1d653e3f267a88ff06d',
+                    'ウマ娘、プリティーダービー！', ('world.umamusume','common.world.umamusume'))
+       for cid in ('1054','1063','1080','1082','1094','1102','1108','1116','1120','1124')},
+    ('1069','91004'): ('e0093514e0709c32c150948d0f5ad83775ac5f1391093b63ce73ca92600f1823',
+                      '宝石箱', ('currency.jewel','common.currency.jewel')),
+    ('1080','91006'): ('bcb10499339a247d1db44f3dc2346703cd4ca67e0e7e2c34e5128de499e28b46',
+                      '冷却ファン', ('reviewed.skill_name.6cac16b39789',)),
+    ('1112','91015'): ('382238c7337795613090a4294d68f5af86f7f3ed851ca9514d7531308fd9445a',
+                      '丑毛衣比赛', ('race.generic',)),
+}
+
 def verified_item_alias_spans(
     source: str, term_id: str, *,
     source_path: str | None = None, json_path: list[Any] | None = None,
 ) -> tuple[str, ...]:
     path = tuple(map(str, json_path or []))
-    if source_path != "text_data_dict.json" or len(path) != 2:
+    if len(path) != 2:
         return ()
-    record = _VERIFIED_ITEM_ALIAS_SPANS.get(path)
+    if source_path == "text_data_dict.json":
+        record = _VERIFIED_ITEM_ALIAS_SPANS.get(path)
+    elif source_path == "character_system_text_dict.json":
+        record = _VERIFIED_CHARACTER_SYSTEM_ALIAS_SPANS.get(path)
+    else:
+        return ()
     if record is None:
         return ()
     fingerprint, span, allowed_rule_ids = record
