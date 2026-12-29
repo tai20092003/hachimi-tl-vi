@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved merging the independently reviewed held shards of worker claude-code-20261227 on 2026-12-29T04:45Z.",
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01382-s01",
+  "snapshot": "7a56d4df553f975fb04a377ffe44e4ede3c1e537",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0013/batch-01382-s01.json",
+    "git_blob": "33754145b667d501e8cf5fc17f752ad3853411d8"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0013/batch-01382-s01.json",
+    "git_blob": "900699e10f4017e79cf5868a4aebee569282822e"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01382.json",
+    "git_blob": "83444363904bfea8c0cb698d1da670a6437ad035"
+  },
+  "policy_snapshot": "7a56d4df553f975fb04a377ffe44e4ede3c1e537",
+  "glossary_tree": "87ac5f562a2e5b2197188ad4754c8ba9bbfd6e83",
+  "guard_source_tree": "c4a23e2e81cdb3b425ca8083d853e84e83f62695",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "1c5796200a8345b82f5e5c05b68eb1bd114ed43d0c2ad0a2fe78cc54d209344c",
+  "reviewer_id": "claude-cloud-20261228-independent",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:6dafb0a59c57bcf72a12e158",
+      "entry_index": 20,
+      "source_fingerprint": "4674267c307a12cae7f1e7f560ce3e76d581aa23a0ae3d206e5815a50ca0c3ca",
+      "original_target_sha256": "3dedac3b768d399f167fd0c93997a8905394f18f41f5dbfb1390840717b6d441",
+      "candidate_target_sha256": "2a043c2368b8d762c057ff98a1d75fdf1f6a5c7153f2532b3811b113d92cc195",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:c4ba3a61b926c6a76256e75c",
+      "entry_index": 21,
+      "source_fingerprint": "038ad0a87385e3cce44defafce3ad8cac0fcc6cb83e7f69ae48e4c6ee57d0ade",
+      "original_target_sha256": "e36596d21b52255c4c5948e6cf7a6eb64c5a7faeda42fc5587d8d4c12c124c32",
+      "candidate_target_sha256": "e36596d21b52255c4c5948e6cf7a6eb64c5a7faeda42fc5587d8d4c12c124c32",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:3be3209695ca7a807bc86d99",
+      "entry_index": 22,
+      "source_fingerprint": "c2d0e4cdb9e0e64feed2718238db6f9f21f20324e5b2cc8fd275876d5226d6d4",
+      "original_target_sha256": "c12777122524902824a5699276840886dbb96311485cea232d29f2255001b3f6",
+      "candidate_target_sha256": "c12777122524902824a5699276840886dbb96311485cea232d29f2255001b3f6",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:f750bccf8c63643e4ea8da52",
+      "entry_index": 23,
+      "source_fingerprint": "c5a3b3e0aee394cbb4a946b6e0c5d880412fc035470cfce2c0cab1c241ae26e4",
+      "original_target_sha256": "df8a86726397ed83b53e31e902a614c982ef8354fe66a58261feaa88ce0c0d19",
+      "candidate_target_sha256": "df8a86726397ed83b53e31e902a614c982ef8354fe66a58261feaa88ce0c0d19",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:e65da39559b1e75d5baae3ba",
+      "entry_index": 24,
+      "source_fingerprint": "b7b33ea05f47264e8b0c8ab822fe3578a0e4662f8a34ef951995fde7e424518d",
+      "original_target_sha256": "ff87028032ddf67b7d36727ba8e349fc73798bd1d510c0f2c17bf81b1577a36d",
+      "candidate_target_sha256": "47bfa450ab151853ab94ffbda4973b107fae527bccb5a85a1593b85de5f35ef7",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "决胜服 thống nhất là trang phục đua"
+    },
+    {
+      "uid": "zhcn:1aa028fd2c620d77403fa024",
+      "entry_index": 25,
+      "source_fingerprint": "241bc54f9fd160c2a00ef0e9f3f64fe805e72fbc0023ad5b9e438bc744fb1fe1",
+      "original_target_sha256": "323a8b8942371ca07f22fc868367627993da7a865d21d7562adcda564c1db866",
+      "candidate_target_sha256": "323a8b8942371ca07f22fc868367627993da7a865d21d7562adcda564c1db866",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:13a3b1865e513570e0297a3b",
+      "entry_index": 26,
+      "source_fingerprint": "0cc83de707ef4f5c125e9c2d856466429af8f2b7e67c9c493c45483f170c3b03",
+      "original_target_sha256": "22f6e450f8df860914f5e4262a1a571ed6eb679424d78bdda520a6fce0533228",
+      "candidate_target_sha256": "22f6e450f8df860914f5e4262a1a571ed6eb679424d78bdda520a6fce0533228",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:1c4b25aea5132a577b4fb580",
+      "entry_index": 27,
+      "source_fingerprint": "26b254fa30e1ecbd5cb86444f48b76e455b331998c2a284a1a1b126048504269",
+      "original_target_sha256": "d416bd53a8e13dfb1e8573146dedfc9b3417fb86305727fc033bbaaf1fb74068",
+      "candidate_target_sha256": "d416bd53a8e13dfb1e8573146dedfc9b3417fb86305727fc033bbaaf1fb74068",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:88a1252df0c1e0a701463a50",
+      "entry_index": 28,
+      "source_fingerprint": "cf980965482c807bd6ceba0c5ec53507f13043ba0c7ca6ab92147b1081e11ec6",
+      "original_target_sha256": "c0171fd00ffecbaf631df528fe2d2e55e3adf40a1181f3ee3accd354143a4435",
+      "candidate_target_sha256": "c0171fd00ffecbaf631df528fe2d2e55e3adf40a1181f3ee3accd354143a4435",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:d27f3c21033db163f101c074",
+      "entry_index": 29,
+      "source_fingerprint": "7590896c35626bf5a9b1d9344e6188d286e26f9e7f66fe84900e61c24c409857",
+      "original_target_sha256": "e6dbe2682f7f2e08e73d8c43dd5eef943f5bb2d144a0f127af11a65912b67f88",
+      "candidate_target_sha256": "e6dbe2682f7f2e08e73d8c43dd5eef943f5bb2d144a0f127af11a65912b67f88",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:d88920dc0cf678d2ad88de5f",
+      "entry_index": 30,
+      "source_fingerprint": "24ea66df4d96676feeb255b85c5bfb466927db0f6bad9d571025487e163b1eee",
+      "original_target_sha256": "c1f9e71fc352ae8cbc597f5b27d76368ae046dae855ecf67b3a71814887ad71f",
+      "candidate_target_sha256": "b94047aee94c7f6f26a529203072a9a8498ac5106203fc2bda43a8ad20a06902",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:09a346ffe56adbbf5e3a421b",
+      "entry_index": 31,
+      "source_fingerprint": "c5b7a6d4bf2423d253a7f64054988d5a84ef1091cf4d567abdabe0582d90affa",
+      "original_target_sha256": "dd962209e151a1b907c508f76688b3b4db85bec0b8e501d6f964d9a0bf88fae0",
+      "candidate_target_sha256": "dd962209e151a1b907c508f76688b3b4db85bec0b8e501d6f964d9a0bf88fae0",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:0b3d8e5a22e2b959bcd7afa3",
+      "entry_index": 32,
+      "source_fingerprint": "b953841c6237f6f93550f5268f577fd573201293558ed014b9eb53c636e0c0c4",
+      "original_target_sha256": "23ed70734c6cb622cf6705b4ea6a2e401c1502f70fb5a6b62a637af83f63360d",
+      "candidate_target_sha256": "23ed70734c6cb622cf6705b4ea6a2e401c1502f70fb5a6b62a637af83f63360d",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:e040843cc98ab6899b5c60a5",
+      "entry_index": 33,
+      "source_fingerprint": "0683b26876b7801f89a78d1cc5c3ac21b728c712a35b209519a86b5a72a8b0b3",
+      "original_target_sha256": "54bad52846dd3071fe5832742d9649c510e7ce7306dafe4bc73349be7faaf6e1",
+      "candidate_target_sha256": "02deae41b221bacfbdda2f47d4054479f6bdbb3303fe67a7649b9e56d4ec3a0b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:f551751784bbf586ed6afffe",
+      "entry_index": 34,
+      "source_fingerprint": "02d4b3a741ad37c7a63bf7c96e6c507d640e5bed8a346829836621b92b573f7c",
+      "original_target_sha256": "a534b603fdd7de67d635c2245c895100bb713ae3246e55b11ce55c7c0e5de918",
+      "candidate_target_sha256": "a534b603fdd7de67d635c2245c895100bb713ae3246e55b11ce55c7c0e5de918",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:8d94715a258b2b71122556c0",
+      "entry_index": 35,
+      "source_fingerprint": "a5ed0478aab64899a12438161716e44c02ee56a907a8d6a0c7d569b67f71d544",
+      "original_target_sha256": "3b881983bb7c368fbe3cbecd3ceffc14fa6e4e6310a4aa4725736f73d2b52949",
+      "candidate_target_sha256": "3b881983bb7c368fbe3cbecd3ceffc14fa6e4e6310a4aa4725736f73d2b52949",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:25f069472f47c1107f2fa2c6",
+      "entry_index": 36,
+      "source_fingerprint": "a0c3ed41df22c645d909afda90ba78b6263bb8b15e4dcfcb2fdbb9294b95c919",
+      "original_target_sha256": "a73a683821670fe545069cc524b66807b91106f21517666151eb3a92f64eaaad",
+      "candidate_target_sha256": "a73a683821670fe545069cc524b66807b91106f21517666151eb3a92f64eaaad",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:e1e79e8f3dc1dccab3a97e65",
+      "entry_index": 37,
+      "source_fingerprint": "3b4189439439a83ce1df532eef62c2258c00b282b08a0eaaec0bfcef1f10b782",
+      "original_target_sha256": "b5b3cd6daee04fab6ee9d2b33498858759aafff22aea4905ba958b9fa521075c",
+      "candidate_target_sha256": "b5b3cd6daee04fab6ee9d2b33498858759aafff22aea4905ba958b9fa521075c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:da9b7b02ebefde3d65b39276",
+      "entry_index": 38,
+      "source_fingerprint": "c32d2d76e6ae547faafbe80c8f530f068bea5a2d9f0585a486833e27e78d815a",
+      "original_target_sha256": "96ff6fabf79e86ae15d957307176c4e514c1c36f5aa7d889ea3deb1e935f3718",
+      "candidate_target_sha256": "96ff6fabf79e86ae15d957307176c4e514c1c36f5aa7d889ea3deb1e935f3718",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:f6a42bcd1c56b33225262e8d",
+      "entry_index": 39,
+      "source_fingerprint": "459086b3cdce609a4f66a28b9d4f00708580e42de935ae4d32483baaf0fd59fd",
+      "original_target_sha256": "6d3e8701c7f250226a5fa05b6247962bc2b028e3e7adab3171a339382da4ec99",
+      "candidate_target_sha256": "6d3e8701c7f250226a5fa05b6247962bc2b028e3e7adab3171a339382da4ec99",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    }
+  ]
+}

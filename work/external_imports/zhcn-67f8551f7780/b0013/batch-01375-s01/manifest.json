@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved merging the independently reviewed held shards of worker claude-code-20261227 on 2026-12-29T04:45Z.",
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01375-s01",
+  "snapshot": "7a56d4df553f975fb04a377ffe44e4ede3c1e537",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0013/batch-01375-s01.json",
+    "git_blob": "a294464bc69e7140b6366a156f6d012496a4f5fd"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0013/batch-01375-s01.json",
+    "git_blob": "3a7f37bd1b948f7e0fab1d8891f1b1f322229191"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01375.json",
+    "git_blob": "5b741cf5ba67af8a547ee786851be9393ba59251"
+  },
+  "policy_snapshot": "7a56d4df553f975fb04a377ffe44e4ede3c1e537",
+  "glossary_tree": "87ac5f562a2e5b2197188ad4754c8ba9bbfd6e83",
+  "guard_source_tree": "c4a23e2e81cdb3b425ca8083d853e84e83f62695",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "9519e3cc1aac9f702d98a4d334fbd46d3caa710eb3a203858d7ed24589621bc0",
+  "reviewer_id": "claude-cloud-20261228-independent",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:141dda1d4d1bf44962678f88",
+      "entry_index": 20,
+      "source_fingerprint": "20a631f29fa005d650c5c504d88b39ef73860e2b1a3bfab9ccd1b5358d0fe94e",
+      "original_target_sha256": "d0c7251dfe5e84dc1ec088c5cf95144d9a44277130c735fb229429b98fe187e8",
+      "candidate_target_sha256": "8beeb54f5d199d441de2fc30d1baf75ae59ff62a4af90f68a151d1a11711217f",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:0e7a93580a0289b81da47303",
+      "entry_index": 21,
+      "source_fingerprint": "5ba86adf00c4689d176eafbed96f7c0eb5519e6fd7149d024f092c653877fecd",
+      "original_target_sha256": "2991e6f4379b8cd485faf986f60127b37020ac4f0d2a1013d3bf86a166a0a9c6",
+      "candidate_target_sha256": "e4aab261431b525c9e5a90b2597cffc371d503f46e0da4398a91a3bf941499a9",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:3305d9a77bd2b4e887401f4b",
+      "entry_index": 22,
+      "source_fingerprint": "0b89d3d21efc23f9f5b5dd751acc168fbba9125c5320617c2857daf73c9d2b22",
+      "original_target_sha256": "75526e0a97e934567eb04b4e5e451584cb3dcfeadf161cc2b447b1b3d6a2e9c0",
+      "candidate_target_sha256": "75526e0a97e934567eb04b4e5e451584cb3dcfeadf161cc2b447b1b3d6a2e9c0",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:27f77b19bb01b01b66f8b020",
+      "entry_index": 23,
+      "source_fingerprint": "2fc95187e016339a3ed9eb6051e773fe5896327440129395113d75b1fbba2fd6",
+      "original_target_sha256": "964afda47c8736fb8395097f9a3c90a141865bb6f19284e13ddf416521ce0cf2",
+      "candidate_target_sha256": "964afda47c8736fb8395097f9a3c90a141865bb6f19284e13ddf416521ce0cf2",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:0134013c085e0baa02008185",
+      "entry_index": 24,
+      "source_fingerprint": "ac4125be6509d6f53fd8826c8ac8f530dcd667fd88d56e385babc2403c867aab",
+      "original_target_sha256": "19c72eb6571010037de23d3198cab3c08b611bfda1a0e31e93e25e08e1076e66",
+      "candidate_target_sha256": "19c72eb6571010037de23d3198cab3c08b611bfda1a0e31e93e25e08e1076e66",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:9a4a4542c6899bac6477f06f",
+      "entry_index": 25,
+      "source_fingerprint": "5a92bca39ea59e6d5e8bc7dca39d88f2f498a01c9680a4d98f17227b1375ffb4",
+      "original_target_sha256": "b2295b105babfeaecf1eabac36741efb60b41a48ca9357792c5b1d771acd2fb7",
+      "candidate_target_sha256": "a3d354088ff480ce5f023806c93878cb3b0aa151d55b4f8855fe1c6693ca4cdc",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:c49de8e21a719c78bb8cf013",
+      "entry_index": 26,
+      "source_fingerprint": "24dcf6c6a336b74886b99b833ad7c6fbef90c3322f81e1c6a1b8d5f6ffd2f3b1",
+      "original_target_sha256": "ee1a132d39398fb6da7e62cc6f2a4ef393f423902dabd0a0071464827a8bdcb2",
+      "candidate_target_sha256": "ee1a132d39398fb6da7e62cc6f2a4ef393f423902dabd0a0071464827a8bdcb2",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:076267a60c646e1a5b627566",
+      "entry_index": 27,
+      "source_fingerprint": "05d767bfece6751bbc770fe9e9a29ee1db0c10654b6993056b593c9a39120459",
+      "original_target_sha256": "848190effb46a6603a70ea2aacfa0aa00615baf2d034b411212c2a648c2ba1f0",
+      "candidate_target_sha256": "afdea2c38693e51040e823bea387ab98e8bcca57cdff42d8514c18e734607c89",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:744d729eb2efabc63e3fbf7f",
+      "entry_index": 28,
+      "source_fingerprint": "bd34af9b95c8e51919495be90d3ed6d2ecea3c2da4b8ba9fa2ea57f209ff0aa0",
+      "original_target_sha256": "646622ca5f46be2378b33d7d463b54be2173d2bfd04321045fedd21f65c5175c",
+      "candidate_target_sha256": "646622ca5f46be2378b33d7d463b54be2173d2bfd04321045fedd21f65c5175c",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:74b404e07fe5973e1db35c43",
+      "entry_index": 29,
+      "source_fingerprint": "7017658616b39b4eb4f8968e8d83381c2674b3eeccd7cb1192108a2e256af31f",
+      "original_target_sha256": "f50755e76e5218594e625715816644eaef06b031765cdf1ef42667128fbdc90f",
+      "candidate_target_sha256": "1479afcea075cf41f4cba9bfeb791b1f07b6dc02d1ecd10ebadf1c12bdc1b6a0",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:cdb3866c370f0d38bb06d8a4",
+      "entry_index": 30,
+      "source_fingerprint": "a41806e690aa353779b777614de32fb03e1bad5674b61ab7510eb7ac3e067e9c",
+      "original_target_sha256": "f223c2ace44424874e89a4f86cf8d02c01f149705ece70d950f03eddcf6bc4e3",
+      "candidate_target_sha256": "f223c2ace44424874e89a4f86cf8d02c01f149705ece70d950f03eddcf6bc4e3",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:3eb89e5930459ca8ee26cda7",
+      "entry_index": 31,
+      "source_fingerprint": "145138968889384eddee1fa89353834f380a2f42a92c8e99e1c7462c31a3de76",
+      "original_target_sha256": "ccd45f56fca1122b7d190d198fc9b1a81a786bf011d24c9bb60b08d427ff2741",
+      "candidate_target_sha256": "ccd45f56fca1122b7d190d198fc9b1a81a786bf011d24c9bb60b08d427ff2741",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:6374a68cd08375a209b72e8c",
+      "entry_index": 32,
+      "source_fingerprint": "c71a1bfeff5a9cdcf7195c37975846922dc23dd82400d76abae1a3db9178977d",
+      "original_target_sha256": "e8e0a1417137fcfe2033be637969073c83c4cb56c99dc171309e37d4d791f46e",
+      "candidate_target_sha256": "43f4723f61856e1f381d1befb811b59c013b340b58fe1c0a8a4a0bc0d2feb0e9",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:c7449d7b98a0b5168e2e7eb9",
+      "entry_index": 33,
+      "source_fingerprint": "41cd2ccbaaa9c75dcb3bc0827b33906f5d1421ae2e86480977043789df292f03",
+      "original_target_sha256": "61e7b67b44e36fd215fd6a7e60a72c60e7ec2fd952c6f738490127e024b0c2fe",
+      "candidate_target_sha256": "61e7b67b44e36fd215fd6a7e60a72c60e7ec2fd952c6f738490127e024b0c2fe",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:698bc03c58466a179877aa3b",
+      "entry_index": 34,
+      "source_fingerprint": "8f0b0a053ac7787b9b847abc6c02661212c43c3b6d6a6827371be9439003161a",
+      "original_target_sha256": "92175b371b2e43f4643a616665e5c3be1b89d8ad52772a604b406ed4a7bd655f",
+      "candidate_target_sha256": "92175b371b2e43f4643a616665e5c3be1b89d8ad52772a604b406ed4a7bd655f",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:a942c18e8f122071fc672b32",
+      "entry_index": 35,
+      "source_fingerprint": "b0f36af4496cd7709bedc913dcfbd1030547d8ab917fc78e9b050f716a77341d",
+      "original_target_sha256": "ebe970c274b754eccff192482036068287efab1d4f65635faf8998e26d51443e",
+      "candidate_target_sha256": "ebe970c274b754eccff192482036068287efab1d4f65635faf8998e26d51443e",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:57ab9bd17612220d05e9faca",
+      "entry_index": 36,
+      "source_fingerprint": "8d4d511149587261544dc776236cf0fe3fbf5f957d90113ce1dff4400e0b0d97",
+      "original_target_sha256": "1b5433e7cda66793284d6be81c92077075f4a61ad39cb40466fbcfce91ab85e1",
+      "candidate_target_sha256": "1b5433e7cda66793284d6be81c92077075f4a61ad39cb40466fbcfce91ab85e1",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:3e521d817331c1da552d4a75",
+      "entry_index": 37,
+      "source_fingerprint": "f867988e2676be35b523a58ce099715173a6b68d96495b121821d36a33f62ed7",
+      "original_target_sha256": "d41f959984c231044ce03fd97c1885ff8d067a2ee117530f16907b0551c48168",
+      "candidate_target_sha256": "cb96b6c2b26080e7cdc80efd8bfe73c353f3fd8f6c371626ed704413d7dba2c8",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu kéo âm ー của tiếng Nhật còn sót, đọc như lỗi; dùng ～ như các lô khác của cùng nhân vật"
+    },
+    {
+      "uid": "zhcn:8a93d28d09e665edfb43b4e2",
+      "entry_index": 38,
+      "source_fingerprint": "a14b8e73f9526fc9ca876404b86ddbf00d8a774315984e1447af722a89c0f46d",
+      "original_target_sha256": "bde157d70566dc33470fa0b35e6d10ba00c1a36f56140152204f11b4ee11769a",
+      "candidate_target_sha256": "bde157d70566dc33470fa0b35e6d10ba00c1a36f56140152204f11b4ee11769a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:575615245cb49854ab125a24",
+      "entry_index": 39,
+      "source_fingerprint": "1b32b4295b6ba6812526ba6f0185de821fba0e7c7b334b211ecf02f3f4869ff0",
+      "original_target_sha256": "87bd2d90972c4bc14a48ed4eb39591ac57dd02014a37756744a512c239b5a69a",
+      "candidate_target_sha256": "87bd2d90972c4bc14a48ed4eb39591ac57dd02014a37756744a512c239b5a69a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    }
+  ]
+}
