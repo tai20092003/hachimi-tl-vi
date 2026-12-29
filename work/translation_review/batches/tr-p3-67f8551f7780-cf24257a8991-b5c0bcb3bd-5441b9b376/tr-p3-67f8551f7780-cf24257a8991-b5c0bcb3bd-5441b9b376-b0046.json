@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-5441b9b376",
+  "batch_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-5441b9b376-b0046",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:bf8ac80454a9666a6f45a0ce",
+      "source_batch": 102,
+      "entry_index": 61,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding408033"
+      ],
+      "key": "TeamBuilding408033",
+      "source_text": "签约赛",
+      "source_fingerprint": "41c60e1c00336662f6764a920a7ced8dcffc67cebd9b2449ef4e427e8f4862fe",
+      "current_text": "Scout Race",
+      "current_fingerprint": "bc8e750c1ef7c92f12a0c90c8e5ae598eddf301f888821f142ec8d104a5171f6",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "84aa5cd920e712d2b789f02a04f2f3d63550737a7f08c378f397ce347dbdc71d"
+    },
+    {
+      "uid": "zhcn:1cabf7aa8d6b2aec79261be3",
+      "source_batch": 102,
+      "entry_index": 63,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding408035"
+      ],
+      "key": "TeamBuilding408035",
+      "source_text": "队长适应性确认",
+      "source_fingerprint": "d825acd5a8898a575172350cedc142c70fd81f6db122646001bb39401ff83f13",
+      "current_text": "Xác nhận Aptitude Đội trưởng",
+      "current_fingerprint": "288e09fdca68a364702b520d743845ec8deb80403609f54ccf9357662ab80e3f",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.aptitude.zhcn_variant",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [
+            "Độ thích nghi",
+            "độ thích nghi",
+            "Thích nghi",
+            "thích nghi"
+          ],
+          "matched_aliases": [
+            "适应性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN localize UI uses 适应性 and 资质 as variants for the player-facing Aptitude system. Scope is restricted to localize_dict so generic adaptability prose elsewhere is not captured."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "04ac5df1cb9e5db8bb2eddd75dc0743d96a14d03e85f5b7ae2cea30931b3e190"
+    },
+    {
+      "uid": "zhcn:12481abfbb71792d652be50b",
+      "source_batch": 102,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding408041"
+      ],
+      "key": "TeamBuilding408041",
+      "source_text": "没有重试限制",
+      "source_fingerprint": "3a7865ef9026cd5ca271d42ae7983cb6d248c619c0265ff775fe3755eb044a46",
+      "current_text": "Thử lại không giới hạn",
+      "current_fingerprint": "ecce0a33f15b709ccbac9f1127a8597f434a5fe18d1a931855fd9215843554bc",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:2ac09fce7869ad7071c8de75",
+      "source_batch": 102,
+      "entry_index": 74,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding408046"
+      ],
+      "key": "TeamBuilding408046",
+      "source_text": "不能超过回复上限使用",
+      "source_fingerprint": "81b3479901654dbd01590dac987497294f6398009c1c96e34caeb7a6866f43ed",
+      "current_text": "Không thể dùng quá giới hạn hồi phục",
+      "current_fingerprint": "7dfe09d963d22dd7bafc79a6dac66ece00110a74fe12eac266c80d23d53e821c",
+      "risk_flags": [
+        "very_long_target",
+        "exceeds_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:0d06d3d088f5a271e1e12755",
+      "source_batch": 103,
+      "entry_index": 1,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424002"
+      ],
+      "key": "TeamBuilding424002",
+      "source_text": "队伍编组",
+      "source_fingerprint": "99c08a5b1126b668938408e8079bca9719e0abe271a353c832506e842df7c0ad",
+      "current_text": "Xếp đội",
+      "current_fingerprint": "0b4804e12ec6e8f6f9e0d8288ac4823ab6cdcfc81c12cdf4dba1dac3fcefc536",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:05b87075c683d95a645beb48",
+      "source_batch": 103,
+      "entry_index": 12,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424108"
+      ],
+      "key": "TeamBuilding424108",
+      "source_text": "请选择要签约的\n对方队伍的赛马娘",
+      "source_fingerprint": "211d5f199e33d8ffe89f95fbdd7308bb39af8c49d005bff58db4e03645cecb3f",
+      "current_text": "Chọn Mã Nương muốn Scout\ntừ đội đối phương",
+      "current_fingerprint": "d7b980e4240785dd958b02c9ac5360bb42cac3e45f2b4b3cbd88753c60851f30",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a2ea49872dce3cf4ea1290aa604a5759d1f0b23e05f6aa4966a635d4bab84ea4"
+    },
+    {
+      "uid": "zhcn:18451dc87edb00bfba12d6b1",
+      "source_batch": 103,
+      "entry_index": 13,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424109"
+      ],
+      "key": "TeamBuilding424109",
+      "source_text": "请选择要替换的\n自己队伍的赛马娘",
+      "source_fingerprint": "f7d9ecfd15050b4d4207ed0dc2bf21f096a63f03688f61011dc45c91e04572cc",
+      "current_text": "Chọn Mã Nương muốn thay\ntrong đội mình",
+      "current_fingerprint": "b438ae0ad1cb5e43b6afe85d5923c40acf066bc069a7e6953dc863554e7aff03",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:633802d26ad88068d1fe4f8b",
+      "source_batch": 103,
+      "entry_index": 25,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424121"
+      ],
+      "key": "TeamBuilding424121",
+      "source_text": "队长变更完成",
+      "source_fingerprint": "a513a28e76009daae8eeeb8005bba5c4e8b5dac607ffd924004d39d48f030ed8",
+      "current_text": "Đã đổi Đội trưởng",
+      "current_fingerprint": "79b79e2833d322459ba1a2c311938143dd68929d5bcd4a08cbdb1e4f169535e4",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:341ed361f12d9a54836faa61",
+      "source_batch": 103,
+      "entry_index": 26,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424122"
+      ],
+      "key": "TeamBuilding424122",
+      "source_text": "队长已变更",
+      "source_fingerprint": "a30a0dd2cde666770091dbb0d651ff5489db08199cf16e4629f9f6d5c6531d75",
+      "current_text": "Đã đổi Đội trưởng",
+      "current_fingerprint": "79b79e2833d322459ba1a2c311938143dd68929d5bcd4a08cbdb1e4f169535e4",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:635f665f960941e5972b6868",
+      "source_batch": 103,
+      "entry_index": 29,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424202"
+      ],
+      "key": "TeamBuilding424202",
+      "source_text": "{0}连胜中\n 签约Pt  +{1}％",
+      "source_fingerprint": "8e0b86d32fa8abf3e5002b20a529f880be5bdf23a08817509572b92b7413079e",
+      "current_text": "Chuỗi thắng {0}\n Scout Points  +{1}％",
+      "current_fingerprint": "be04725b82534e99f8fec8655274acb683f8ff2c09b11c4678e5ff8c6da5682d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.83aa8186e118",
+          "target_vi": "Scout",
+          "matched_aliases": [
+            "签约"
+          ],
+          "present": true
+        },
+        {
+          "id": "reviewed.terminology.e08c9bf0aea1",
+          "target_vi": "Scout Points",
+          "matched_aliases": [
+            "签约Pt"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "4e655b01735a7c1f6e26fb8ca42e325733314e38cc11549ca09741eda8f1aa7b"
+    },
+    {
+      "uid": "zhcn:8378e5a61aa6061d39bb971b",
+      "source_batch": 103,
+      "entry_index": 42,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424301"
+      ],
+      "key": "TeamBuilding424301",
+      "source_text": "队伍\n轨迹",
+      "source_fingerprint": "c567c39073caf83db355e32e8285d4ba50af3ef0301440b71a00d307e11d47f2",
+      "current_text": "Team\nHistory",
+      "current_fingerprint": "d86be75e184badb99cd39da3c41989a0511e0ed6679bb95bab11079c9a1e49e0",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:3028452bc00cbb9590456a4a",
+      "source_batch": 103,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424304"
+      ],
+      "key": "TeamBuilding424304",
+      "source_text": "{0}连胜中",
+      "source_fingerprint": "093cd92a566565ce8d2e03749d3154fb4377e6277efa1e639d6f28d625d9d97f",
+      "current_text": "Chuỗi thắng {0}",
+      "current_fingerprint": "47e9331119c78c197ab2084daa73eb3f801c0350e687d0d82ac4116a08c3ddcd",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:e24eafdd1becb3cb9777a4d2",
+      "source_batch": 103,
+      "entry_index": 46,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424305"
+      ],
+      "key": "TeamBuilding424305",
+      "source_text": "评价点到达奖励",
+      "source_fingerprint": "15dc7174952244f27e93ae3cf36ffc585257929fb1e92e5fd27686267c8fd628",
+      "current_text": "Thưởng mốc Điểm đánh giá",
+      "current_fingerprint": "c9f9eff452ed79e719dae8bc7a7b6b0c4f8a28f4e321347e004a95a31a165aa3",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f64d1003909dde47a714a7a3",
+      "source_batch": 103,
+      "entry_index": 63,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding424404"
+      ],
+      "key": "TeamBuilding424404",
+      "source_text": "参加活动报酬",
+      "source_fingerprint": "9cf656b4ac55ac7cc2467e5c330f09d57ab58d48a8d8dda14b043efde756ae85",
+      "current_text": "Thưởng tham gia sự kiện",
+      "current_fingerprint": "de8912e9a3a859b434b21bcd4f86853d6b1cd381de0047b7dca428469367c575",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b9f4512396b23cc60b7425a9",
+      "source_batch": 103,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding467001"
+      ],
+      "key": "TeamBuilding467001",
+      "source_text": "<color=#FF911C>活动专用</color>技能",
+      "source_fingerprint": "d0a67a165802b833ca73c82f21ea5dcd5066b02578ff01db48f94c79afe7c383",
+      "current_text": "Skill <color=#FF911C>riêng của sự kiện</color>",
+      "current_fingerprint": "7e87f69384a0d083ff14475f919adc336b212ef98fe66295bad2c681442d540f",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1386ca3819704974ee19a5b5081d84ea264215fa3b33e0ec7713a531b3cf8c72"
+    },
+    {
+      "uid": "zhcn:c5f99635b7a00ef425801210",
+      "source_batch": 103,
+      "entry_index": 71,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamBuilding619001"
+      ],
+      "key": "TeamBuilding619001",
+      "source_text": "已登记全部队员",
+      "source_fingerprint": "f2169f6e823590c4f99ddcdd496776cece42bf1bf8c5d457cbdbc0953872264e",
+      "current_text": "Đã đăng ký tất cả",
+      "current_fingerprint": "2739c241a4d1b92b052fd2571f6b66022e2d30560d2cc4c83f1da285b3199bd4",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:1064facb55d4207555acf7ce",
+      "source_batch": 104,
+      "entry_index": 33,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0059"
+      ],
+      "key": "TeamStadium0059",
+      "source_text": "队伍加成",
+      "source_fingerprint": "ed5b668c96cd8c87ca3f438e5ad9e62026bc42b436325be0e43c101135ed752c",
+      "current_text": "Bonus đội",
+      "current_fingerprint": "3edfb877b379b9c9a11a15f14bc4bd8674b5e3aba6bc44d367b1250500d3910e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:31d713accda4f83b5c9db17b",
+      "source_batch": 104,
+      "entry_index": 62,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0098"
+      ],
+      "key": "TeamStadium0098",
+      "source_text": "参赛后显示",
+      "source_fingerprint": "6e181bc0844db89b3ea42c455f756c13ac18ef5e5b21ae17b98d74534de2f5a5",
+      "current_text": "Hiện sau khi tham gia",
+      "current_fingerprint": "ad867436c34ddfd4625e8b251a0d6f4330a1a0ad5f16253e4877f5f05710b2be",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:0e8646fb3bd1a0bcdcb7fdf1",
+      "source_batch": 104,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0101"
+      ],
+      "key": "TeamStadium0101",
+      "source_text": "加成明细",
+      "source_fingerprint": "d50fb0dafdb60fe08807205b824bdb50093f1a77c3f4cfe968529ed0c0c1cf23",
+      "current_text": "Chi tiết bonus",
+      "current_fingerprint": "d5e8fa77546bac9da0813d1beed6b9852e5ebff8cdbb6c14edd58760b20a2f80",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f5bfd827c2199728d04ae906",
+      "source_batch": 105,
+      "entry_index": 2,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium511001"
+      ],
+      "key": "TeamStadium511001",
+      "source_text": "支援\n声援加成",
+      "source_fingerprint": "57293d0fbfb229e939465bd1d8fc23ab059c58dd9530a042b666e2b1ac9aa0af",
+      "current_text": "Hỗ trợ\nBonus cổ vũ",
+      "current_fingerprint": "7c52fcf3267e05e8c3e854b1af05ab7e4c0ebe48c8d788d23b09c8ded3011298",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

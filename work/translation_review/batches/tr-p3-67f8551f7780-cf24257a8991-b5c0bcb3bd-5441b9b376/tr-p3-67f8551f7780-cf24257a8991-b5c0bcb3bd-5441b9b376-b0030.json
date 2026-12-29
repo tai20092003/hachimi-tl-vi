@@ -1,0 +1,570 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-5441b9b376",
+  "batch_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-5441b9b376-b0030",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:66a6d639e7a2f7df4b90b1ca",
+      "source_batch": 79,
+      "entry_index": 0,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc508010"
+      ],
+      "key": "SingleModeScenarioArc508010",
+      "source_text": "L'Arc专用",
+      "source_fingerprint": "6ee20c1823c3eb0f4f110d71682177b87743fea16fbbdcc59660a73cdab74fdf",
+      "current_text": "Riêng cho L'Arc",
+      "current_fingerprint": "519de0c98aed3ae5471459ce3feea749a3c2b155824fc0ea1afc86bc058bddd2",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:428b83cd1b7dd7e9157bb56b",
+      "source_batch": 79,
+      "entry_index": 1,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc508011"
+      ],
+      "key": "SingleModeScenarioArc508011",
+      "source_text": "目标期待度不足",
+      "source_fingerprint": "212bac5671c500b4ac55f7ff81dd61e3e139ba66dc6d997ac9743d963c894f0e",
+      "current_text": "Thiếu mức kỳ vọng mục tiêu",
+      "current_fingerprint": "b8044f786ba2b3dff69cfb212ba77c0bff3c100342dca42613f2561820c968f2",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:315395c0ce935804347af163",
+      "source_batch": 79,
+      "entry_index": 16,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc508028"
+      ],
+      "key": "SingleModeScenarioArc508028",
+      "source_text": "比赛对手成员",
+      "source_fingerprint": "4a04d23bdd222fcf54caf8bb6e7f7569f468285c453f91afa6dfe0ca99179fda",
+      "current_text": "Đối thủ trong cuộc đua",
+      "current_fingerprint": "95236a28ce5d0d7c1c875845f2cf10c0130568723c3211d8b5fed7c307a8f4dd",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:adb7c02262cc4c683168c47d",
+      "source_batch": 79,
+      "entry_index": 23,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425008"
+      ],
+      "key": "SingleModeScenarioBreeders425008",
+      "source_text": "包含适应性不符的比赛",
+      "source_fingerprint": "beded13c2ba98de0411b81546f31c742a2716457408271400c684a7ccd883556",
+      "current_text": "Gồm cuộc đua không hợp Aptitude",
+      "current_fingerprint": "5e8800c3ed8d482fea6e6a9ebb7638ad5b45353ceb8b9d2406e5515dd3d4a909",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.aptitude.zhcn_variant",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [
+            "Độ thích nghi",
+            "độ thích nghi",
+            "Thích nghi",
+            "thích nghi"
+          ],
+          "matched_aliases": [
+            "适应性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN localize UI uses 适应性 and 资质 as variants for the player-facing Aptitude system. Scope is restricted to localize_dict so generic adaptability prose elsewhere is not captured."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d007fdbb8e6c7fac2766ece74918fa2ec6b46d574780803353d26afac7aa4798"
+    },
+    {
+      "uid": "zhcn:33be89e28b2297734de5078e",
+      "source_batch": 79,
+      "entry_index": 27,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425017"
+      ],
+      "key": "SingleModeScenarioBreeders425017",
+      "source_text": "评价效果一览",
+      "source_fingerprint": "297a0f450b062b72a19baac08430feaddc9f7dee9599abcf94c80680b3c17d7c",
+      "current_text": "Hiệu ứng Rating",
+      "current_fingerprint": "b4f2210cc8324d564824485f24c9e782e531494acffd07b989c949e6121100f5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:8ef0bc85cdae9fd4ec286d7f",
+      "source_batch": 79,
+      "entry_index": 36,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425029"
+      ],
+      "key": "SingleModeScenarioBreeders425029",
+      "source_text": "举办 回顾会",
+      "source_fingerprint": "a3c1b92470956846e84439198f23e3270d6e68798e548a36e32f512117863350",
+      "current_text": "Tổ chức tổng kết",
+      "current_fingerprint": "b020791a892516a4faeadde9cf8834ac3e5eec1b5dc6fe89b0e65f476325ab42",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c21e0912a2ebbcf5d6f3fd78",
+      "source_batch": 79,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425034"
+      ],
+      "key": "SingleModeScenarioBreeders425034",
+      "source_text": "<color=#FF6D26>获得了胜利</color>",
+      "source_fingerprint": "96408cbc95d1e29ae37342fd2e78f8ecb084f857b08f7ae70d2da70c8655492d",
+      "current_text": "<color=#FF6D26>đã chiến thắng</color>",
+      "current_fingerprint": "f4856abb346a09f1cc2fe4c636c8a096be1cfefdc7ecba0a550b2384982cab0a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:197775ce57c484783bce0f04",
+      "source_batch": 79,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425041"
+      ],
+      "key": "SingleModeScenarioBreeders425041",
+      "source_text": "持有DP",
+      "source_fingerprint": "61574e16f7c76225897a9ab1bedb90ea098d5303f8d67c3ef7904ca0bf2d20da",
+      "current_text": "DP đang có",
+      "current_fingerprint": "810209619df202c5c7c95664261c723a4814107a42c5843585229984b9316ed9",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c30e685697564befe39b0af7",
+      "source_batch": 79,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425043"
+      ],
+      "key": "SingleModeScenarioBreeders425043",
+      "source_text": "目标队伍评价",
+      "source_fingerprint": "38fcb0c9374b5c27e7cb0d1313ff20bc667e76a2e30397ca7c6bd9df76c45042",
+      "current_text": "Team Rating mục tiêu",
+      "current_fingerprint": "4899a65cf32333e419374ff701925e65d4adae60c49c8b76ce2b6431d352c99b",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:13fe36bc2c18c1d569446830",
+      "source_batch": 79,
+      "entry_index": 50,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425046"
+      ],
+      "key": "SingleModeScenarioBreeders425046",
+      "source_text": "成员评价中\n<color=#ff911c>最低的评价</color>将成为队伍评价",
+      "source_fingerprint": "2c02a8cbc23f70d697fea65335d0dca07ea12d6099a2ef7fe19dcafe38b9ea68",
+      "current_text": "Trong Rating của các thành viên,\n<color=#ff911c>Rating thấp nhất</color> sẽ là Team Rating",
+      "current_fingerprint": "fc79e9787120d0e646aa7909ac3b54771b439b290fe79c2346e781a14673e58e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:51ab59afed24ff2e91deab20",
+      "source_batch": 79,
+      "entry_index": 59,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425056"
+      ],
+      "key": "SingleModeScenarioBreeders425056",
+      "source_text": "DREAMS训练效果一览",
+      "source_fingerprint": "475c147fdcc2d5684cdcda1684c686dcf7e25d6059805d31a1e805d83d0e53be",
+      "current_text": "Hiệu ứng Huấn luyện DREAMS",
+      "current_fingerprint": "7d5287411b7f94cb448e606c5c8dd1d06bdc1d513116b11a662ab00d59fa833a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:cfd9c4c5c01dd44272cc5695",
+      "source_batch": 79,
+      "entry_index": 62,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425059"
+      ],
+      "key": "SingleModeScenarioBreeders425059",
+      "source_text": "作战会议确认",
+      "source_fingerprint": "18c93db51653eec6a363d55d31e62fc9df2be93f3c15686203e710dc193287a6",
+      "current_text": "Xác nhận họp chiến thuật",
+      "current_fingerprint": "057a41a4a3b8adeebdfa48db1ce387d089106647073d95e19ffe294bf9575e9e",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:7a689e49e30a7cd4ed79fe56",
+      "source_batch": 79,
+      "entry_index": 64,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425061"
+      ],
+      "key": "SingleModeScenarioBreeders425061",
+      "source_text": "所需DP不足",
+      "source_fingerprint": "36ca573cbe1be60f3e882a628fe3052ecb3a11c47b0722bd2b3c01dd9b690956",
+      "current_text": "Thiếu DP cần dùng",
+      "current_fingerprint": "a57ae8eb6729930d6afe28d99a3e9670afea5b8e40bef2fdf8fb04d90313e2b4",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:76168747f64c6a4e80f16641",
+      "source_batch": 79,
+      "entry_index": 75,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425072"
+      ],
+      "key": "SingleModeScenarioBreeders425072",
+      "source_text": "当前的优先顺序设置",
+      "source_fingerprint": "a9636ffbc491d652d718c2ccf93246d228c0c3fb0c691c39c33f8dac79164796",
+      "current_text": "Thứ tự ưu tiên hiện tại",
+      "current_fingerprint": "19bb4a929f39d310a55313ffbb7a4de2168051fb886a35ee45ed2dcd7b936dde",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:6bd826bca78ed51791f19453",
+      "source_batch": 80,
+      "entry_index": 1,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425078"
+      ],
+      "key": "SingleModeScenarioBreeders425078",
+      "source_text": "上限未解锁",
+      "source_fingerprint": "9d37519130c5981742f36f001225d3f0d6fed61d09ace6d51bcb741f2cf7d422",
+      "current_text": "Chưa mở giới hạn",
+      "current_fingerprint": "e80d133dd4ca02f83ad65cf09ce3ca827ab3ad755b114c9df4616d41cdc558d7",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:21193962cbc74e1840258a11",
+      "source_batch": 80,
+      "entry_index": 2,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425079"
+      ],
+      "key": "SingleModeScenarioBreeders425079",
+      "source_text": "{0}<color=#FF6D26>获得了胜利</color>",
+      "source_fingerprint": "9ab55a4e8c8bc8cd1d80f6ac3fef0e0947d2c532b3b2f5322754124f645857f5",
+      "current_text": "{0} <color=#FF6D26>đã chiến thắng</color>",
+      "current_fingerprint": "d803df825ac57ddb0acb17e8e731dab6bc25598cad4fd23342d585d27769b0a4",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b7054dd810ffff7c4e17dec3",
+      "source_batch": 80,
+      "entry_index": 3,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425080"
+      ],
+      "key": "SingleModeScenarioBreeders425080",
+      "source_text": "有可以提升等级的队伍参数",
+      "source_fingerprint": "71d0e748de7a39961b97c6b7fee7c0bbc30d5c63e0003bb631ff42f49571cf2e",
+      "current_text": "Có thông số đội có thể nâng cấp",
+      "current_fingerprint": "15f50c1cf0ac92d9d87eb3e1d8435917eeefb1652c21d50ad56ab0d123ce4200",
+      "risk_flags": [
+        "increase_direction_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b1b5d312f5b4b84306abff93",
+      "source_batch": 80,
+      "entry_index": 4,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425081"
+      ],
+      "key": "SingleModeScenarioBreeders425081",
+      "source_text": "选择中\n效果一览",
+      "source_fingerprint": "7de43f318e77a1494905213676b1274cdb694c474d51c7389855a73f6108b113",
+      "current_text": "Các hiệu ứng\nđang chọn",
+      "current_fingerprint": "8032523d68a1a8fa397b296bc9c187924f8aa9c576053238efaa5cebb0d5a23d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:dc5851a329cb3193735113c2",
+      "source_batch": 80,
+      "entry_index": 6,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425083"
+      ],
+      "key": "SingleModeScenarioBreeders425083",
+      "source_text": "队伍参数效果一览",
+      "source_fingerprint": "c6b86c1a3bf69dee621fa89b40754121941de7bca519959ad9c5b440cdfa0af0",
+      "current_text": "Các hiệu ứng Thông số đội",
+      "current_fingerprint": "b5fcf8005eebe118cfcb8997fa01a417dbf072ad548b024d00bd55541b187c66",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:2c8c68574af8c250d9599351",
+      "source_batch": 80,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioBreeders425084"
+      ],
+      "key": "SingleModeScenarioBreeders425084",
+      "source_text": "效果\n一览",
+      "source_fingerprint": "b39f9d8b74ac5897068b39ff249e892fa824eab16640e14f94d4ca628e787374",
+      "current_text": "Danh sách\nhiệu ứng",
+      "current_fingerprint": "67cf565188baf5cfffdff7a0faee29adfb7cca2bf7769356dde9032ebf726b2f",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}
