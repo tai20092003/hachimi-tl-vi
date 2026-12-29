@@ -1,0 +1,731 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-e3f32be43588-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-e3f32be43588-b5c0bcb3bd-5838b65596-b0003",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:8406f3fbbe3567fb8c456bf3",
+      "source_batch": 75,
+      "entry_index": 3,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode508070"
+      ],
+      "key": "SingleMode508070",
+      "source_text": "未获得灵感",
+      "source_fingerprint": "544ffd7e3fde4421d0d4803966ea30d03351074d3c11c072250b6c9fe57562c3",
+      "current_text": "Chưa có Hint",
+      "current_fingerprint": "2d42845be31aec7e70c3b7e2bccd88ac717e5f00e365db376a2117468c640c0c",
+      "risk_flags": [
+        "canonical_finding"
+      ],
+      "risk_score": 40,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [
+        {
+          "finding_id": "cf-8619f0d90e53ef32",
+          "status": "open",
+          "source_zh_cn": "未获得灵感",
+          "match_mode": "exact",
+          "source_paths": [
+            "localize_dict.json"
+          ],
+          "key_exact": [],
+          "json_path_prefixes": [],
+          "suggested_targets_vi": [
+            "Chưa nhận Inspiration"
+          ],
+          "concepts": [
+            "Trạng thái chưa nhận Inspiration trong nhật ký kế thừa"
+          ],
+          "kinds": [
+            "context_rule"
+          ],
+          "review_action": "",
+          "review_target_vi": ""
+        }
+      ],
+      "item_context_sha256": "a1fc0c7d1df70b0db8b9a824a9e42faf51d4ca4446cb9abdd43e52e646bd5a8f"
+    },
+    {
+      "uid": "zhcn:990ba230ba29b8f00238e30b",
+      "source_batch": 106,
+      "entry_index": 77,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608005"
+      ],
+      "key": "TrainerSkill608005",
+      "source_text": "发动能力时如果能力Pt不足，\n似乎可以<color=#ff911c>使用宝石购买</color>哦！",
+      "source_fingerprint": "b44c55021575758000c9a4c334ff1138f87ae0fa4bf845312fdaf86550ffa803",
+      "current_text": "Khi kích hoạt mà không đủ Pt Năng lực,\nhình như có thể <color=#ff911c>dùng Jewel để mua</color> đấy!",
+      "current_fingerprint": "0646159594bfcabb748ae68ba8a40784db2b88701034b1c3d74535a40f33b3ed",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa"
+    },
+    {
+      "uid": "zhcn:4e80154e154759be0e1c0bd7",
+      "source_batch": 106,
+      "entry_index": 78,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608006"
+      ],
+      "key": "TrainerSkill608006",
+      "source_text": "延长上限",
+      "source_fingerprint": "bc700c686c210865f3d971e87d3ef3d3faf94976c93dbed7a5c9e38dd84b0dc2",
+      "current_text": "Hạn tối đa",
+      "current_fingerprint": "1ad0c091ea366c70ea443125702fbc95a4bedeeae9c547c2ca77acfcee43efb6",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:8a63aeaa5b5f8cf29132e173",
+      "source_batch": 106,
+      "entry_index": 79,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608007"
+      ],
+      "key": "TrainerSkill608007",
+      "source_text": "停止发动训练员能力",
+      "source_fingerprint": "266bcd78aa47e6469b78b0f569945498b6e99bd25f4840ba4cc6a2db565a0e42",
+      "current_text": "Dừng bật Năng lực Trainer",
+      "current_fingerprint": "978361170e1525f8671eb995c7de84347255dc701fcc03de671f9bb2cb25fbb3",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:bff4e0b251e52171b5280460",
+      "source_batch": 107,
+      "entry_index": 1,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608009"
+      ],
+      "key": "TrainerSkill608009",
+      "source_text": "为了处理{0}返还，将返回标题画面",
+      "source_fingerprint": "114467de060d1da10a274a9618799d462f2b6c94a68f43d7e10845add4ca5f6d",
+      "current_text": "Để xử lý hoàn trả {0}, sẽ về màn hình tiêu đề",
+      "current_fingerprint": "0ac7d98493a1900a9f99f897a9796deb6e8d6e18f657d850c1e34c2fa9477540",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:262a0f1e7bf2063a541b1fcd",
+      "source_batch": 107,
+      "entry_index": 2,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608010"
+      ],
+      "key": "TrainerSkill608010",
+      "source_text": "发动警告",
+      "source_fingerprint": "2a04b04d8b900d0f99167a67b14aab96420270971c39508c160a3a0700eb33fb",
+      "current_text": "Cảnh báo bật",
+      "current_fingerprint": "67bf90a88754eac806761a385daedbc9d33ba34802dd5e4a1bdc4582e2de7069",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:558358f1b31021d261c58ea3",
+      "source_batch": 107,
+      "entry_index": 4,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608012"
+      ],
+      "key": "TrainerSkill608012",
+      "source_text": "以下内容正在维护中",
+      "source_fingerprint": "c7e057d719866a52dd1d89cfe8596d24c9c0737db8a70aa412f52849f1baec4b",
+      "current_text": "Nội dung sau đang bảo trì",
+      "current_fingerprint": "4f03614e693e0715a508baadc7de8ba2580635e14ff49433ae2a49000011934e",
+      "risk_flags": [
+        "upper_bound_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:92e3c46094a2edee716cd2c1",
+      "source_batch": 107,
+      "entry_index": 5,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608013"
+      ],
+      "key": "TrainerSkill608013",
+      "source_text": "确定要\n发动训练员能力吗？",
+      "source_fingerprint": "f5cfaefd7e3a6174c1cb04d44d8db5ce97cef70631d931cd288fcb4997a409f6",
+      "current_text": "Bạn chắc muốn\nkích hoạt Năng lực Trainer?",
+      "current_fingerprint": "f3d0af9fa53d8417a4c30300227e1cca322fdd0d77bca193c4de817c57c313fc",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:ab6818bbdcd13787281b2e0e",
+      "source_batch": 107,
+      "entry_index": 6,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608014"
+      ],
+      "key": "TrainerSkill608014",
+      "source_text": "返还{0}",
+      "source_fingerprint": "957284d389166f2c9527b324930eb9a07c8e917aa10d38d1c31f5c922915da64",
+      "current_text": "Trả lại {0}",
+      "current_fingerprint": "2c7393406ec1ab14fb4c9f366b9485d10103a6d5c02f723f506643741e351038",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:3afb913481109b9d175928cf",
+      "source_batch": 107,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608015"
+      ],
+      "key": "TrainerSkill608015",
+      "source_text": "根据各训练员能力的剩余时间，\n已将相应的{0}发送至礼物箱",
+      "source_fingerprint": "72107cdd92e1c5e8c9dbf4c182bb2a05c137277d6eb5d4aba813af55e07db54e",
+      "current_text": "Theo thời gian còn lại của Năng lực Trainer,\n{0} tương ứng đã được gửi vào Hộp quà",
+      "current_fingerprint": "6f1aadb722549ae930e90feadb5368bea1d6b5c57a974d223a57ae8f21c7a1ed",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:b33a20cc4bd16161d3f56e5b",
+      "source_batch": 107,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608017"
+      ],
+      "key": "TrainerSkill608017",
+      "source_text": "发动选择确认",
+      "source_fingerprint": "ab0c1c4bd9847b550258d1b3e3edf0b0c2f6f5cf1add1de0dd2df34d9fe3afbc",
+      "current_text": "Xác nhận chọn bật",
+      "current_fingerprint": "1a298a1ab52d4430cfb3a07c0579661a2b378331c85514572090903787399ff5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:38683171de8ec65c4193feeb",
+      "source_batch": 107,
+      "entry_index": 11,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608019"
+      ],
+      "key": "TrainerSkill608019",
+      "source_text": "确定前往发动次数选择吗？",
+      "source_fingerprint": "a4a6166fe4d122fa84ec243b7799fa27fdfce9d5b28081115c2587d296411f61",
+      "current_text": "Đến phần chọn số lần kích hoạt?",
+      "current_fingerprint": "1449257e84df62134d1677b5863b4a5e9da4de678d3b7bd21d8787779d23e4ae",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:052c9f174c016ba2cbdc9ec5",
+      "source_batch": 107,
+      "entry_index": 12,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608020"
+      ],
+      "key": "TrainerSkill608020",
+      "source_text": "训练员能力发动选择确认",
+      "source_fingerprint": "61509a3110da19d7ec3a11abace26feca4c6ab0ed54994d7216a881e5d4f8c6e",
+      "current_text": "Xác nhận chọn bật Năng lực Trainer",
+      "current_fingerprint": "3f39c4e60ed11cd28bc54388c983933a6e2dd47541c0e299fcdaa475bc072535",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:709253f7031ef2543b7bce03",
+      "source_batch": 107,
+      "entry_index": 13,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608021"
+      ],
+      "key": "TrainerSkill608021",
+      "source_text": "关闭此选项后，当选择发动的训练员能力中包含在即将开始的内容中无效的能力时，将不再显示确认弹窗",
+      "source_fingerprint": "6fcb990bb62d683f3cd36140b7764398b079c5334cd7d90160842763e0a9322f",
+      "current_text": "Khi tắt mục này, nếu Năng lực Trainer được chọn có năng lực không có hiệu lực trong nội dung sắp bắt đầu, cửa sổ xác nhận sẽ không hiện",
+      "current_fingerprint": "2b6082583b8a5ed4f5df10834a65457714b643027685f3a390530e5e4d755795",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:78f2ea7b5b016524c17bdefb",
+      "source_batch": 107,
+      "entry_index": 14,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill6480001"
+      ],
+      "key": "TrainerSkill6480001",
+      "source_text": "训练员能力效果",
+      "source_fingerprint": "0ddaffccd7dc24411e3594ed5fa2beb53444c6f24ae0145766d76149cd2cfa4b",
+      "current_text": "Năng lực của Trainer",
+      "current_fingerprint": "4458ab611a7e975809c0b65eb815b19b55a498d3799cb015ff57b6c4560c5ed9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:38160fdfd18aaa9f8aba0494",
+      "source_batch": 107,
+      "entry_index": 15,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill6480002"
+      ],
+      "key": "TrainerSkill6480002",
+      "source_text": "与各继承赛马娘的契合度加成{0}",
+      "source_fingerprint": "15d283392a25de7ce63b41b452d7df23ceb558a928321b7d045d11940dd56843",
+      "current_text": "Bonus tương hợp từng Mã Nương kế thừa {0}",
+      "current_fingerprint": "47b585fc4125b8f2411f785717361f4a24218979d7973e030f8eea62b3c236c0",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:3621e214c306d8b82154b6ba",
+      "source_batch": 107,
+      "entry_index": 18,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080003"
+      ],
+      "key": "TrainingChallenge4080003",
+      "source_text": "报名中",
+      "source_fingerprint": "01ee8028ec8325afad2428b350aefa1bf98a7feedb1924d413577a8d9ca7c1b2",
+      "current_text": "Ghi danh",
+      "current_fingerprint": "aebe52098d6a757219d324a058bc3dc022e8c1bdf2aa1ac3bfaa92f1a162ba4d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:9b4cde338b18a3f8ae420d8d",
+      "source_batch": 107,
+      "entry_index": 20,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080005"
+      ],
+      "key": "TrainingChallenge4080005",
+      "source_text": "报名的赛马娘在报名后仅可更改{0}次",
+      "source_fingerprint": "68fb754560e906837188d315c315e357aba23246ff3261b2997849528fb276e9",
+      "current_text": "Chỉ có thể đổi Mã Nương đã đăng ký tối đa {0} lần",
+      "current_fingerprint": "c7b84cc620c495d7543d5852bfef6f0b9698c37d5922a3a2629b62fe83e46f8c",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:5cf913223b51479c4af5aea3",
+      "source_batch": 107,
+      "entry_index": 21,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080006"
+      ],
+      "key": "TrainingChallenge4080006",
+      "source_text": "选择报名赛马娘",
+      "source_fingerprint": "2520a089ba5be7730edfd958fa5bf49798e060a0642bf0619e712ac2922a6b2f",
+      "current_text": "Chọn Uma đăng ký",
+      "current_fingerprint": "f3287e8fc64e0c8e7ce55f8894955db6228b61d7640ec5da507d3e3cfd809532",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:4d82d89be80f1f3eef383970",
+      "source_batch": 107,
+      "entry_index": 25,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4080010"
+      ],
+      "key": "TrainingChallenge4080010",
+      "source_text": "<atlas=PreIn sprite=utx_ico_notice_00/>报名之前获得的分数不会反映在排行榜上",
+      "source_fingerprint": "263f7ed50c4ab748599c1c218c36ed1d3442e0857ecc25b77a8bdd673f905212",
+      "current_text": "<atlas=PreIn sprite=utx_ico_notice_00/>Điểm nhận trước khi đăng ký không được tính trên BXH",
+      "current_fingerprint": "677c81662ccb1ddffb5610f94973eebcce294b3e87d7a8f0dbfc34817d116e71",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

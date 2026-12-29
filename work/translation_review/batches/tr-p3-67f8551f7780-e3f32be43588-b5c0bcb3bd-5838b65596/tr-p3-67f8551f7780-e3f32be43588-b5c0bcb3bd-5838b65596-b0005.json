@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-e3f32be43588-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-e3f32be43588-b5c0bcb3bd-5838b65596-b0005",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:5e302fc39317d2d3d2be4a8e",
+      "source_batch": 119,
+      "entry_index": 22,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "233"
+      ],
+      "key": null,
+      "source_text": "外脆内糯的特制蜂蜜枫糖浆比司吉。\\n使用后TP恢复5。",
+      "source_fingerprint": "08221410170f8acc4b2f6882fdd2dddfc99db49797da73b9a6c0e52ee5bfad36",
+      "current_text": "Bánh quy mật ong siro phong đặc chế,\\nngoài giòn trong dẻo. Khi dùng, hồi 5 TP.",
+      "current_fingerprint": "cc1ca80b04ae6dd9e719ef4ae36b7f3edee8e9eac5bd8302aae1b253e2ad804b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:673eb92f7cd6579eb5be4ac3",
+      "source_batch": 119,
+      "entry_index": 26,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "256"
+      ],
+      "key": null,
+      "source_text": "每位进入殿堂的赛马娘都有自己的故事！\\n使用30个宝石，可增加5个\\n进入殿堂的赛马娘的登记数。",
+      "source_fingerprint": "6d6e99452fe0ce8fe46c852686fd9bce975f518438815072ae403427330e72d5",
+      "current_text": "Mỗi Mã Nương vào Điện Danh Vọng đều có chuyện riêng!\\nDùng 30 Jewel để tăng thêm 5\\nsuất đăng ký Mã Nương vào Điện Danh Vọng.",
+      "current_fingerprint": "0d3e453173ad88a235a72ada5d261eddd15263bbd4377b6c8d7d585c324a25df",
+      "risk_flags": [
+        "community_term",
+        "canonical_finding"
+      ],
+      "risk_score": 42,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [
+        {
+          "finding_id": "cf-c090224ad4df72cd",
+          "status": "open",
+          "source_zh_cn": "进入殿堂的赛马娘",
+          "match_mode": "contains",
+          "source_paths": [
+            "text_data_dict.json"
+          ],
+          "key_exact": [],
+          "json_path_prefixes": [
+            [
+              "10"
+            ]
+          ],
+          "suggested_targets_vi": [
+            "Veteran Umamusume"
+          ],
+          "concepts": [
+            "Cách viết zh-CN khác của 殿堂入りウマ娘 (nhân vật đã hoàn thành Career và được lưu lại)"
+          ],
+          "kinds": [
+            "source_bridge"
+          ],
+          "review_action": "",
+          "review_target_vi": ""
+        }
+      ],
+      "item_context_sha256": "309663555cde0ca6f2699229d21997d5ed24b577e8dc09cde765905756e53184"
+    },
+    {
+      "uid": "zhcn:4beeebd3df9e26d291e0f40e",
+      "source_batch": 119,
+      "entry_index": 27,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "257"
+      ],
+      "key": null,
+      "source_text": "爱丽速子的研究成果总结报告。\\n可用于因子强化。",
+      "source_fingerprint": "5c775f0c346a6a3aaed75d1de8f7c916ff9c2b203111c35cf7d3c50732b1b564",
+      "current_text": "Báo cáo kết quả nghiên cứu của Agnes Tachyon.\\nDùng cho Spark Enhancement.",
+      "current_fingerprint": "925777736b7233a56297c9ad5b5bf3dce85516276f02b9d039c165be1be1ceca",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "character.agnes_tachyon",
+          "target_vi": "Agnes Tachyon",
+          "matched_aliases": [
+            "爱丽速子"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "legacy.spark_enhancement",
+          "preferred": "Spark Enhancement",
+          "accepted": [
+            "Spark Enhancement"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "Tăng cường Nhân tố",
+            "tăng cường Nhân tố"
+          ],
+          "matched_aliases": [
+            "因子强化"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Project inheritance terminology uses Spark for 因子. The reusable Agnes Tachyon research mechanic 因子强化 is therefore Spark Enhancement rather than a literal Nhân tố label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d42d6b208b56546a8c0ca8339fa7ac4088374697b93dbc1a8e997f8e544ffb13"
+    },
+    {
+      "uid": "zhcn:5384e799701d63320c6d2933",
+      "source_batch": 119,
+      "entry_index": 31,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "260"
+      ],
+      "key": null,
+      "source_text": "1张可用1次，不消费宝石进行重新获得因子的票券。\\n可于未购买重新获得因子通行证时使用。",
+      "source_fingerprint": "1534dbae4c8f107d0e8716f724cae40436ae07f6b9e8664447fcf60ae85e5544",
+      "current_text": "Mỗi 1 vé cho phép nhận lại Spark 1 lần mà không tốn Jewel.\\nDùng được khi chưa mua Thẻ nhận lại Spark.",
+      "current_fingerprint": "137922313bfe262debb5e1ee809bf7436a9228cfb73f5642f3e126dbc60e2fbe",
+      "risk_flags": [
+        "canonical_finding"
+      ],
+      "risk_score": 40,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [
+        {
+          "finding_id": "cf-5f54a072e5fa1fee",
+          "status": "open",
+          "source_zh_cn": "重新获得因子通行证",
+          "match_mode": "contains",
+          "source_paths": [
+            "text_data_dict.json"
+          ],
+          "key_exact": [],
+          "json_path_prefixes": [
+            [
+              "10"
+            ]
+          ],
+          "suggested_targets_vi": [
+            "Thẻ nhận lại Spark"
+          ],
+          "concepts": [
+            "Tên thẻ có thời hạn mua trong cửa hàng để nhận lại Spark, khác với vé dùng một lần 23/260 Vé nhận lại Spark"
+          ],
+          "kinds": [
+            "system_label"
+          ],
+          "review_action": "",
+          "review_target_vi": ""
+        }
+      ],
+      "item_context_sha256": "07cb81ec90e22fb60ac00dc435731d2c103c66d2f2af26b20991586452972e15"
+    }
+  ]
+}
