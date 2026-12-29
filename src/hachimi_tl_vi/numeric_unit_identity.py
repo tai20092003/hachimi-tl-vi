@@ -213,11 +213,19 @@ def _verified_skill_title_target(source: str, source_path: str | None, json_path
     return row[1] if row is not None and source == row[0] else None
 
 
+# "Lv100次" is 100 level-ups ("raise vegetable levels 100 times in total"), not
+# level 100. The native extractor skips digits glued to "Lv", so a correct target
+# that says "100 lần" looked like an invented number.
+_VERIFIED_LEVEL_UP_COUNTS = {"在农田中累计提升蔬菜Lv100次": "100"}
+
+
 def is_verified_unit_scope(
     source: str, *, source_path: str | None = None, json_path: list[Any] | None = None,
 ) -> bool:
     return _verified_skill_title_target(source, source_path, json_path) is not None or _verified_horsepower_spark_scope(source, source_path, json_path) or verified_mission_threshold_value(source, source_path=source_path, json_path=json_path) is not None or (
         source_path == "localize_dict.json" and source in _HISTORICAL_JRA_CLASSES
+    ) or (
+        source_path == "text_data_dict.json" and source in _VERIFIED_LEVEL_UP_COUNTS
     ) or (
         source == _TITLE and source_path == "text_data_dict.json"
         and tuple(map(str, json_path or [])) == ("181", "501007703")
@@ -244,6 +252,8 @@ def verified_unit_equivalence(
         return _mission_target_matches_value(target, mission_value)
     if source_path == "localize_dict.json" and source in _HISTORICAL_JRA_CLASSES:
         return target.strip().casefold() == _HISTORICAL_JRA_CLASSES[source].casefold()
+    if source_path == "text_data_dict.json" and source in _VERIFIED_LEVEL_UP_COUNTS:
+        return numeric_token_counts(target) == Counter([_VERIFIED_LEVEL_UP_COUNTS[source]]) and "lần" in target
     if source != _TITLE or source_path != "text_data_dict.json":
         return False
     if tuple(map(str, json_path or [])) != ("181", "501007703"):

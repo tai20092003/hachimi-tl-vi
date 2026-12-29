@@ -226,3 +226,17 @@ def test_ui_term_matching_respects_rule_scope() -> None:
             if m["forbidden_present"] or (m["require_accepted"] and not m["accepted_present"])
         ]
         assert bad == [], (key, bad)
+
+
+def test_ui_plan_script_runs_directly_without_installed_package() -> None:
+    import os
+    import subprocess
+    import sys
+
+    root = Path(__file__).resolve().parents[1]
+    env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+    done = subprocess.run(
+        [sys.executable, "scripts/build_ui_review_plan.py", "--help"],
+        cwd=root, env=env, capture_output=True, text=True,
+    )
+    assert done.returncode == 0, done.stderr

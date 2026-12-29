@@ -5,7 +5,13 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import sys
 from typing import Any
+
+# The plan workflow runs this file directly, without installing the package.
+_SRC = str(Path(__file__).resolve().parents[1] / "src")
+if _SRC not in sys.path:
+    sys.path.insert(0, _SRC)
 
 try:
     from scripts.ui_review_common import (
