@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519",
+  "batch_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519-b0011",
+  "claim_id": "trc-claude-cloud-20261228-b0011-052606",
+  "worker_id": "claude-cloud-20261228",
+  "reviewed_at": "2026-12-29T05:27:02.370Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:b5309dba84887d4fbf79dd83",
+      "source_fingerprint": "105a56aa0ffa927a65ea0a25702929a4f9bbf5cc6686fbc88b5316bc9c721eda",
+      "current_fingerprint": "ca61f7850d13138a52348cf569ba037a0b0beef50a427f7452db7e6e6f3209eb",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Nhãn giờ bắt đầu đua, khớp các câu \"đến giờ bắt đầu\" ở RoomMatch0019/0055.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:460253dbbe9226d53f71d96d",
+      "source_fingerprint": "4ea60268d7583d54d78351ba1dc92a11c82b758e9dd1daaa495d7e7a83edcb62",
+      "current_fingerprint": "95497280aa380edc5f94db2199ab4617814fef36d05edf654ac6bfac976a6611",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Nhãn số người của phòng riêng; bỏ \"trong\" không mất nghĩa.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:14759226f2728b1025993a32",
+      "source_fingerprint": "2b842b411b964b59f50521101314bb57197def1d4b6ab8590e2c31da8bdbcea0",
+      "current_fingerprint": "ffcbf29368870576d5e40ea1a6f0992224ed861f9f65d11e3bb506687a2e79fc",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "马场状态 = tình trạng mặt sân, nhãn ngắn \"Mặt sân\" khớp RoomMatch0171; giữ dấu ・.",
+      "terminology_basis": "马场 → Mặt sân (RoomMatch0171)",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:fabc47a719c9c654768d7105",
+      "source_fingerprint": "68c7b144834ea223a663e4aa9f666a627540b2d4999a5f135669d60eb70d2c0d",
+      "current_fingerprint": "cae4a0b574427ee32fbc112d9a0347469deaae970d3e63123c3f0495629db6d7",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Lời nhắc chọn cuộc đua để tổ chức; bỏ \"Hãy\" vẫn rõ lời yêu cầu.",
+      "terminology_basis": "比赛 → cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:2e066d2eabe36cc82a20d28c",
+      "source_fingerprint": "903770a81568d13af953df1200322e51351fad049f45042fa1e055d527a2bca0",
+      "current_fingerprint": "be0f0b86b627b32783dbde1ab8f5d374b07bd1f8a41d119f31881786c51bc152",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đủ ba mục mùa, thời tiết, mặt sân đúng thứ tự; dấu ・ chỉ để tách mục vì mỗi mục tiếng Việt có dấu cách.",
+      "terminology_basis": "马场 → Mặt sân (RoomMatch0171)",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:cd5e1a8e28725672ac8de70b",
+      "source_fingerprint": "b8725737cdb9018d7fd14bdef115ac083872575b91e1f5439eafc3d9a9279753",
+      "current_fingerprint": "de383fe709191c7ede53e5ec2203e8d5f4adc570540d14e317b9ad14d7cc22b8",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đủ {0} và đơn vị người; CLB thống nhất với RoomMatch0011/0049.",
+      "terminology_basis": "社团 → CLB",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:72b44daff2a039d5208c069b",
+      "source_fingerprint": "3da67c7f6afcd039a067fc5065cca4627f657f81bca4a4b4245812b6e0d38c8b",
+      "current_fingerprint": "622fada632ad28cf06bc690c5d0c6c9c0220088158ca6722ab0124093294a915",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "相互关注 = theo dõi nhau như RoomMatch0142; giữ {0} người.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:51f959a5ed9ffabc84e695ec",
+      "source_fingerprint": "81cdb05cbb8ac8bc70a5632d7a8cc0d356a7540ca18d985c23ec0d61aa1ac25f",
+      "current_fingerprint": "aafa4ae90cbd3c14a762348e7e1313aca35a23faf4db740e01bd262f6b999ccb",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Chia sẻ cho CLB, trật tự tiếng Việt tự nhiên; giữ một xuống dòng.",
+      "terminology_basis": "社团 → CLB",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:d848960e0c9a2ce279d87e46",
+      "source_fingerprint": "ffda4e915e54ef996e70b8b874d91a614295dcaf665cb659b9fe0d0a5285c967",
+      "current_fingerprint": "1c03f5eedfa93c6e891cd7537b0289352e7cf03ff6dc76ed357f78108fc8259b",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Chia sẻ lên SNS, đúng đích chia sẻ; giữ một xuống dòng.",
+      "terminology_basis": "SNS giữ nguyên",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:da4c68479d923fa776a017e3",
+      "source_fingerprint": "ce09dd96bb3f0f7c29951fff91eb20955a05fe66288e4fe1a626ba082e6847dd",
+      "current_fingerprint": "227da4c76c4a30e49920f06340c55b56d3b1440f063c3ab2f60d5cb9d1a0b14d",
+      "item_context_sha256": "2d4a708b9f8992ac05e92902a09b71ca5704193e4240f565f1da42aab813ebb6",
+      "action": "keep",
+      "reason": "提前 = sớm hơn dự kiến; dòng sau bảo chờ nên \"dời sớm hơn\" hợp lý, không nói đua đã chạy.",
+      "terminology_basis": "房间竞赛 → Room Match; 比赛 → cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b2ebd67ac0ff69bb31534e85",
+      "source_fingerprint": "bf25d670bf8bb7a2aec9968c5f3a03e38a7993c68074a88eed182ba824bf0216",
+      "current_fingerprint": "0b9af9306324cf4fa280d73cb215b90d64744d8313c304f249f0b916f73aa08c",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Giữ điều kiện chưa bắt đầu và phủ định chưa thể dự; đúng chủ thể cuộc đua.",
+      "terminology_basis": "比赛 → cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:afd38f2c5b2629000f6ab4e9",
+      "source_fingerprint": "10b80ab237ca912236d6e54ce05b8218158822901e08bef3737e5560adcc9e56",
+      "current_fingerprint": "595b1569e2cf725d03b1cd130e4e6b48ff0541566d7620c432fba2fb72a034a5",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Giữ điều kiện chưa bắt đầu và phủ định chưa thể xem; song song với RoomMatch0062.",
+      "terminology_basis": "比赛 → cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:193b84b92e7209936e88b140",
+      "source_fingerprint": "f52255beb2cd8acb76f9f9773d5b9ba9461eca02d733e062c37bfed33ff4d06c",
+      "current_fingerprint": "da7974261971cbb1f35d4d84dc2876f704f25ac5fdb483bff20994483ad1b7ab",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "保存数已达上限 = số cuộc đua lưu được đã tới giới hạn; câu ngắn vẫn đủ.",
+      "terminology_basis": "比赛 → cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:8ccb06537376b3ec480426ae",
+      "source_fingerprint": "64eb769ef9d86bd6c9bcdc22fdc17bb2bd54d9c24cc8268b7bd1c125ee50d875",
+      "current_fingerprint": "28d6466d09e3fd526005586ce42c52a45b83484bf26379909a3d2008787d0f9a",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Đếm số lượt đăng ký, khớp RoomMatch0165 \"Số đăng ký {0} / {1}\".",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:aa189981335a8661c9f89d88",
+      "source_fingerprint": "fd8d072d890e9cff3a4dc4aadde06f81221ea8dedf11fc0b8d6dd91cca30b2d5",
+      "current_fingerprint": "bd309f76afed6b525b436e18aa6d5749e5fdc869ca82cad2c9de0f4c2f294497",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "Bảng thứ hạng sau cuộc đua, trùng Race0086 và Champions0028.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:53cf4bebf33abd172764d0c9",
+      "source_fingerprint": "7de1d531dba97a89d114342998db7e517cc041acdab2e308bfdc6be1a718b537",
+      "current_fingerprint": "f9ae9b72d0c8eeb9644210729ac2beedb6381797381fa8e7cf71ff360ad00ea7",
+      "item_context_sha256": null,
+      "action": "keep",
+      "reason": "\"Còn {0}\" đứng trước thời lượng nên đủ nghĩa thời gian còn lại; giữ {0}.",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1e79055d26d9ee8dfec200c9",
+      "source_fingerprint": "6641c5b3e7de3694b14613baae886c3cb09725a4f546992178512cf53899baff",
+      "current_fingerprint": "2bc66fbb108244c5e1723ef672dd0211136230c35c764ea2b11371cc20eca729",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Danh sách cuộc đua thể hiện bằng số nhiều \"Các\"; đủ nghĩa.",
+      "terminology_basis": "比赛 → cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:38c8106ef739481e6221d1f5",
+      "source_fingerprint": "653b78d0cc932a2c00cdcf850fd91b25315cb7bf8c0e8d77b33dcd9373ca65e9",
+      "current_fingerprint": "16bf3d407c4ddd087bd4b630c290a8d641c5f5b5462c52b99671fd352124ce74",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "Gộp hai tab RoomMatch0133 và 0134 (đã đăng ký, đã lưu); giữ dấu ・.",
+      "terminology_basis": "比赛 → cuộc đua",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:b0e09f2ea16e603063678c67",
+      "source_fingerprint": "61f7ee041cd9da0ad0c46323fba65c20ace3db32babbf7179a2e3cade62f4c6f",
+      "current_fingerprint": "7384b8bf80e589bb26f521ca847110330dd80340b05b60c3ef1e1a482ab72f2a",
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0",
+      "action": "keep",
+      "reason": "Đủ chủ thể, ý \"có thể\" và hai hành động; hai cặp thẻ màu và xuống dòng nguyên vẹn, 取消开赛 = hủy cuộc đua.",
+      "terminology_basis": "训练员 → Trainer",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:19e23866441212fdd32025f8",
+      "source_fingerprint": "0ff270299d73d4ed93eafddecef9bd19e6cbb31be282f49017b11fb765320089",
+      "current_fingerprint": "14c4b54cfd06ece97e30a5f291abcd929c0c17250533f553cb2b595d48367f22",
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c",
+      "action": "keep",
+      "reason": "预定 = sắp; giữ phủ định và hai vế tham gia・xem.",
+      "terminology_basis": "比赛 → cuộc đua",
+      "confidence": "high"
+    }
+  ]
+}
