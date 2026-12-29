@@ -20,7 +20,7 @@ Pipeline dịch tiếng Việt độc lập cho **Uma Musume Pretty Derby JP** t
 | Translation Audit Round 1 | **19,520 / 19,520 entries reviewed at least once (100.00%)** — ledger keep/revise/defer **15,071/4,448/1**; 18,516 / 19,520 currently resolved (94.86%); current generation **0 / 51 batches (0.00%)**, 0 merged decisions; 1,004 unresolved; gate **REVIEW ACTIVE / TRANSLATION OPEN** |
 | Partial review carry | **0** batches; **0** items require fresh review; **0** invalid partial markers excluded |
 | Audit merge backlog | **0 completed batch** awaiting bounded reconciliation (normally ≤5 min) |
-| UI review | **8,460 / 0 reviewed items (0.00%)** |
+| UI review | **0 / 19 reviewed items (0.00%)** |
 | Context curation | Speech **100.00%**, terminology **99.60%** |
 | Active worker claims | **0** |
 
