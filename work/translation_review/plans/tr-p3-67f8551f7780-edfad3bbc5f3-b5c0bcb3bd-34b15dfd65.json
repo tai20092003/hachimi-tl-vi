@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-edfad3bbc5f3-b5c0bcb3bd-34b15dfd65",
+  "generated_at": "2026-12-29T06:02:19.042724Z",
+  "lease_minutes": 45,
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "item_scoped_policy_sha256": "34b15dfd658c6b15f86577505feeefb106cf45d83201aa42af4ad7b297b2dace",
+  "scope_snapshot_sha256": "edfad3bbc5f38d87b726288104af55626aadd3dc7b0afb04c2a952479727a4d8",
+  "candidate_count": 6,
+  "batch_count": 1,
+  "canonical_merged_batch_count": 244,
+  "review_generation": "retrospective-canonical-full-review",
+  "worker_context_mode": "embedded-first-lazy-extra",
+  "batch_size": 20,
+  "supersedes_policy_versions": [
+    1,
+    2
+  ],
+  "batches": [
+    {
+      "batch_id": "tr-p3-67f8551f7780-edfad3bbc5f3-b5c0bcb3bd-34b15dfd65-b0001",
+      "batch_path": "work/translation_review/batches/tr-p3-67f8551f7780-edfad3bbc5f3-b5c0bcb3bd-34b15dfd65/tr-p3-67f8551f7780-edfad3bbc5f3-b5c0bcb3bd-34b15dfd65-b0001.json",
+      "item_count": 6,
+      "risk_score": 131,
+      "hard_violation_count": 0,
+      "source_batches": [
+        32,
+        75,
+        83,
+        119,
+        138
+      ]
+    }
+  ],
+  "decision_actions": [
+    "keep",
+    "revise",
+    "defer"
+  ],
+  "protocol": "TRANSLATION_REVIEW.md",
+  "defer_policy": "defer remains unresolved in the audit gate; it does not globally freeze the separate new-translation lane",
+  "source_bridge_policy": "Manual bridge terms plus generated curation-backed lossy-source risks are enforced item-by-item; unresolved lossy bridge sources defer until canonicalized."
+}
