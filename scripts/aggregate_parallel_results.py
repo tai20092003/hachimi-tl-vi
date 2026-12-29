@@ -246,6 +246,93 @@ def quarantine_invalid_completion(
 
 
 
+def template_slot(document: Any, path: list[str]) -> tuple[list[str | int], Any]:
+    """Resolve a pinned string path in an existing template: (typed path, value).
+
+    Pinned locators spell list positions as strings; the writer needs integers.
+    A slot that does not exist gives an empty path.
+    """
+    typed: list[str | int] = []
+    for key in path:
+        try:
+            step: str | int = int(key) if isinstance(document, list) else key
+            document = document[step]
+        except (KeyError, IndexError, TypeError, ValueError):
+            return [], None
+        typed.append(step)
+    return typed, document
+
+
+def identity_indexes(entries: Any) -> list[int]:
+    """Positions of upstream pack name/description entries in a pinned batch."""
+    if not isinstance(entries, list):
+        return []
+    return [
+        index for index, entry in enumerate(entries)
+        if isinstance(entry, dict) and entry.get("source_path") == "info.json"
+        and entry.get("json_path") in (["name"], ["description"])
+    ]
+
+
+def reviewed_asset_split_errors(repo_root: Path, epoch: dict[str, Any], batch: int, source_batch: dict[str, Any]) -> list[str]:
+    """Empty only when a committed, reviewed split covers this exact pinned batch.
+
+    The record names the identity entries that stay untouched and every upstream
+    template (with its original SHA-256) that the asset entries are written into.
+    """
+    path = repo_root / "work" / "asset_splits" / str(epoch["epoch"]) / f"batch-{batch:05d}.json"
+    if not path.exists():
+        return ["no reviewed source/asset split"]
+    try:
+        split = load_json(path)
+    except (OSError, ValueError) as exc:
+        return [f"unreadable source/asset split: {exc}"]
+    errors: list[str] = []
+    entries = source_batch["entries"]
+    expected = {
+        "schema_version": 1, "status": "reviewed_complete", "epoch": epoch["epoch"], "batch": batch,
+        "source_commit": epoch["source_commit"], "source_queue_git_commit": epoch["source_queue_git_commit"],
+        "preserved_identity_entries": [
+            {"entry_index": i, "uid": entries[i]["uid"], "json_path": entries[i]["json_path"]} for i in identity_indexes(entries)
+        ],
+    }
+    errors += [f"split {key} mismatch" for key, value in expected.items() if split.get(key) != value]
+    if not split.get("reviewer_id") or not split.get("approval_ref"):
+        errors.append("split has no reviewer or approval reference")
+    needed = {e["source_path"] for e in entries if str(e.get("source_path", "")).startswith("assets/")}
+    if set(split.get("templates") or {}) != needed:
+        errors.append("split template list mismatch")
+    slots = {i: e for i, e in enumerate(entries) if str(e.get("source_path", "")).startswith("assets/")}
+    for row in split.get("revised_targets") or []:
+        index = row.get("entry_index") if isinstance(row, dict) else None
+        if (index not in slots or row.get("uid") != slots[index]["uid"] or not str(row.get("target_text") or "").strip()
+                or not row.get("original_target_sha256") or not row.get("reason")):
+            errors.append("split revised target is invalid")
+    if any(not (e.get("source_path") == "info.json" or str(e.get("source_path", "")).startswith("assets/")) for e in entries):
+        errors.append("split batch mixes other sources")
+    return errors
+
+
+def apply_split_revisions(repo_root: Path, epoch: dict[str, Any], batch: int, result: dict[str, Any]) -> list[str]:
+    """Put the split's reviewed target texts into the result before exact QA runs on it.
+
+    Returns the revisions whose original text no longer matches, so the caller
+    can hold the shard instead of merging text nobody reviewed.
+    """
+    split = load_json(repo_root / "work" / "asset_splits" / str(epoch["epoch"]) / f"batch-{batch:05d}.json")
+    rows = {row["entry_index"]: row for row in split.get("revised_targets") or []}
+    stale: list[str] = []
+    for entry in result.get("entries", []):
+        row = rows.get(entry.get("entry_index"))
+        if row and entry.get("uid") == row["uid"]:
+            digest = hashlib.sha256(str(entry.get("target_text")).encode("utf-8")).hexdigest()
+            if digest == row["original_target_sha256"]:
+                entry["target_text"] = row["target_text"]
+            else:
+                stale.append(f"split revision {row['entry_index']} does not match the submitted text")
+    return stale
+
+
 def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False) -> dict[str, Any]:
     parallel_root = repo_root / "work" / "parallel"
     localized_root = repo_root / "localized_data"
@@ -349,16 +436,17 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
         # description. Hold every shard of that exact batch until identity
         # entries are split by a separately reviewed source/asset migration.
         pinned_entries = source_batch.get("entries")
-        if isinstance(pinned_entries, list) and any(
-            isinstance(entry, dict)
-            and entry.get("source_path") == "info.json"
-            and entry.get("json_path") in (["name"], ["description"])
-            for entry in pinned_entries
-        ):
+        preserved_identity = identity_indexes(pinned_entries)
+        split_errors = reviewed_asset_split_errors(repo_root, epoch, batch, source_batch) if preserved_identity else []
+        if preserved_identity and split_errors:
             report["pending_tasks"].append({
                 "task_id": marker.get("task_id"),
                 "reasons": ["pinned batch contains project identity metadata; explicit source/asset split required"],
             })
+            continue
+        stale_revisions = apply_split_revisions(repo_root, epoch, batch, result) if preserved_identity else []
+        if stale_revisions:
+            report["pending_tasks"].append({"task_id": marker.get("task_id"), "reasons": stale_revisions})
             continue
 
         operations, errors = validate_result(
@@ -379,6 +467,12 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
                     report["requeued_invalid_tasks"].append(marker.get("task_id"))
             continue
 
+        # A reviewed split keeps this project's own pack name and description.
+        kept_identity = 0
+        if preserved_identity:
+            kept_identity = sum(op["source_path"] == "info.json" for op in operations)
+            operations = [op for op in operations if op["source_path"] != "info.json"]
+
         locators = {
             (op["source_path"], json.dumps(op["json_path"], ensure_ascii=False, separators=(",", ":")))
             for op in operations
@@ -398,6 +492,18 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
                     blocked.append(f"source template not present for {op['source_path']}")
                 else:
                     task_docs[target_path] = {}
+        if preserved_identity and not blocked:
+            # The template must still hold the pinned source text at every written slot.
+            for op, source_text in zip(operations, (
+                pinned_entries[index]["source_text"]
+                for index in range(int(result["shard_start"]), int(result["shard_end_exclusive"]))
+                if index not in preserved_identity
+            )):
+                target_path = localized_root / op["source_path"]
+                typed_path, value = template_slot(docs.get(target_path, task_docs.get(target_path)), op["json_path"])
+                op["json_path"] = typed_path
+                if not typed_path or value != source_text:
+                    blocked.append(f"template text differs from pinned source in {op['source_path']}")
         if blocked:
             report["pending_tasks"].append({"task_id": marker.get("task_id"), "reasons": sorted(set(blocked))})
             continue
@@ -418,6 +524,10 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
             "entry_count": len(operations),
             "aggregated_at": datetime.now(timezone.utc).isoformat(),
         }
+        if kept_identity:
+            # Resolved by the project's own info.json; the upstream text is never applied.
+            aggregated_marker["entry_count"] += kept_identity
+            aggregated_marker["project_identity_entries_preserved"] = kept_identity
         if import_provenance is not None:
             aggregated_marker.update({"origin": IMPORT_ORIGIN, "import_provenance": import_provenance})
             imported_locators.update(locators)
