@@ -15926,6 +15926,59 @@
       "last_seen_at": "2026-09-01T06:58:00Z"
     },
     {
+      "finding_id": "cf-5f54a072e5fa1fee",
+      "status": "open",
+      "source_zh_cn": "重新获得因子通行证",
+      "match_mode": "contains",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "10"
+        ]
+      ],
+      "kinds": [
+        "system_label"
+      ],
+      "concepts": [
+        "Tên thẻ có thời hạn mua trong cửa hàng để nhận lại Spark, khác với vé dùng một lần 23/260 Vé nhận lại Spark"
+      ],
+      "suggested_targets_vi": [
+        "Thẻ nhận lại Spark"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "Cùng một sản phẩm đang có bốn tên: Thẻ nhận lại Spark (SingleMode539035), Vé Nhận lại Spark (text_data 42/107, 49/107, 49/164), Thẻ nhận lại Nhân tố (42/164), Vé thông hành Nhận lại Spark (10/260); tên Vé Nhận lại Spark còn trùng với vé dùng một lần 23/260."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:5384e799701d63320c6d2933",
+          "plan_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519",
+          "batch_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519-b0050",
+          "claim_id": "trc-claude-cloud-20261228-b0050-054047",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "10",
+            "260"
+          ],
+          "source_text": "1张可用1次，不消费宝石进行重新获得因子的票券。\\n可于未购买重新获得因子通行证时使用。",
+          "current_text": "Mỗi 1 vé cho phép nhận lại Spark 1 lần mà không tốn Jewel.\\nDùng được khi chưa mua Vé thông hành Nhận lại Spark.",
+          "proposed_text": null,
+          "reported_at": "2026-12-29T05:41:36.246Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-29T05:41:36.246Z",
+      "last_seen_at": "2026-12-29T05:41:36.246Z"
+    },
+    {
       "finding_id": "cf-5f92ce6e499363dd",
       "status": "open",
       "source_zh_cn": "以攻为守",
@@ -23932,6 +23985,54 @@
       },
       "first_seen_at": "2026-09-05T08:04:00Z",
       "last_seen_at": "2026-09-05T08:04:00Z"
+    },
+    {
+      "finding_id": "cf-8619f0d90e53ef32",
+      "status": "open",
+      "source_zh_cn": "未获得灵感",
+      "match_mode": "exact",
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [],
+      "kinds": [
+        "context_rule"
+      ],
+      "concepts": [
+        "Trạng thái chưa nhận Inspiration trong nhật ký kế thừa"
+      ],
+      "suggested_targets_vi": [
+        "Chưa nhận Inspiration"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "SingleMode508070 nằm cạnh 508071–508074 (第{0}次 {1}, {0}提升了) có vẻ là nhật ký kế thừa; 290/90135102 dịch 通过继承获得灵感 là Nhận Inspiration. Cần xác nhận màn hình."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:8406f3fbbe3567fb8c456bf3",
+          "plan_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519",
+          "batch_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519-b0025",
+          "claim_id": "trc-claude-cloud-20261228-b0025-053959",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "localize_dict.json",
+          "json_path": [
+            "SingleMode508070"
+          ],
+          "source_text": "未获得灵感",
+          "current_text": "Chưa có Skill Hint",
+          "proposed_text": null,
+          "reported_at": "2026-12-29T05:40:47.649Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-29T05:40:47.649Z",
+      "last_seen_at": "2026-12-29T05:40:47.649Z"
     },
     {
       "finding_id": "cf-8758bee3b2929016",
@@ -34401,6 +34502,59 @@
       },
       "first_seen_at": "2026-08-31T10:12:00Z",
       "last_seen_at": "2026-08-31T10:19:40Z"
+    },
+    {
+      "finding_id": "cf-c090224ad4df72cd",
+      "status": "open",
+      "source_zh_cn": "进入殿堂的赛马娘",
+      "match_mode": "contains",
+      "source_paths": [
+        "text_data_dict.json"
+      ],
+      "key_exact": [],
+      "json_path_prefixes": [
+        [
+          "10"
+        ]
+      ],
+      "kinds": [
+        "source_bridge"
+      ],
+      "concepts": [
+        "Cách viết zh-CN khác của 殿堂入りウマ娘 (nhân vật đã hoàn thành Career và được lưu lại)"
+      ],
+      "suggested_targets_vi": [
+        "Veteran Umamusume"
+      ],
+      "confidence_levels": [
+        "medium"
+      ],
+      "reasons": [
+        "殿堂赛马娘 đã khoá là Veteran Umamusume, nhưng biến thể 进入殿堂的赛马娘 chưa có alias nên cùng một hệ thống đang mang hai tên: Veteran Umamusume và Mã Nương vào Điện Danh Vọng (Character0063, 0325, 0328, 570001, 626003; text_data 10/256)."
+      ],
+      "evidence_count": 1,
+      "evidence": [
+        {
+          "uid": "zhcn:673eb92f7cd6579eb5be4ac3",
+          "plan_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519",
+          "batch_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519-b0050",
+          "claim_id": "trc-claude-cloud-20261228-b0050-054047",
+          "worker_id": "claude-cloud-20261228",
+          "source_path": "text_data_dict.json",
+          "json_path": [
+            "10",
+            "256"
+          ],
+          "source_text": "每位进入殿堂的赛马娘都有自己的故事！\\n使用30个宝石，可增加5个\\n进入殿堂的赛马娘的登记数。",
+          "current_text": "Mỗi Mã Nương đã vào Điện Danh Vọng đều có câu chuyện riêng!\\nDùng 30 Jewel để tăng thêm 5\\nsuất đăng ký Mã Nương vào Điện Danh Vọng.",
+          "proposed_text": null,
+          "reported_at": "2026-12-29T05:41:36.246Z"
+        }
+      ],
+      "canonical_resolution": null,
+      "review_resolution": null,
+      "first_seen_at": "2026-12-29T05:41:36.246Z",
+      "last_seen_at": "2026-12-29T05:41:36.246Z"
     },
     {
       "finding_id": "cf-c0936acad5f22c2f",
