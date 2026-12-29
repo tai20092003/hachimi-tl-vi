@@ -54,6 +54,8 @@ Do not put generated data and hand-authored notes in separate conflicting record
 
 ### Unresolved source identities
 
+Names merged with an owner-approved provisional spelling are listed in `work/orchestration/provisional_names_20261229.json` until Japanese game data confirms them.
+
 Any character/NPC name present in the pinned source category 6 but not resolvable from the structured roster is written to `unresolved_source_characters`. Workers must not invent a Vietnamese semantic translation for these names. A reviewer can map them later.
 
 ## Character Speech Bible
