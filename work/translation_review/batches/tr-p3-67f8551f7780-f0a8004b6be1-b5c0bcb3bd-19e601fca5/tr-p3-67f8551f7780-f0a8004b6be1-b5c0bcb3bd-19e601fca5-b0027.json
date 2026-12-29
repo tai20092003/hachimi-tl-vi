@@ -1,0 +1,1184 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f0a8004b6be1-b5c0bcb3bd-19e601fca5",
+  "batch_id": "tr-p3-67f8551f7780-f0a8004b6be1-b5c0bcb3bd-19e601fca5-b0027",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:a1d8ebfcbe7229161af958d9",
+      "source_batch": 113,
+      "entry_index": 45,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "1",
+        "9651"
+      ],
+      "key": null,
+      "source_text": "因子指定通行证的有效期限已过",
+      "source_fingerprint": "261e59a72ad5f5d86ef2ec95683e7a74472983c79f93bd43ce83df3b69b3e7d0",
+      "current_text": "Thẻ chỉ định Spark đã hết hạn",
+      "current_fingerprint": "85e8574a07734344a5a50627510435af652c1f9b751961c4a52e2253542f4e69",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:7a45a546d163d5f2ff4b9444",
+      "source_batch": 117,
+      "entry_index": 67,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "113"
+      ],
+      "key": null,
+      "source_text": "可在★3必得赛马娘奖池第１R\\n进行抽奖的抽奖券。\\n可在奖池一览中使用。",
+      "source_fingerprint": "84659426bd8ae37b4eddef3178f8f58366c1e10af0054e9824e2e21f88d1be4d",
+      "current_text": "Vé để Chiêu mộ một lượt trong\\nđợt đảm bảo Mã Nương ★3 - １R.\\nDùng trong Danh sách Chiêu mộ.",
+      "current_fingerprint": "e6cbf447dc3e02727365b01a21ae3ea0afced505c0444bab9837f5d292323262",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "219357b3b85482b03a0ad58207c9db2e44ef158d30ab3459c3b084d5fe696db9"
+    },
+    {
+      "uid": "zhcn:fa7eca5071a86ce8e083dbaa",
+      "source_batch": 117,
+      "entry_index": 70,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "116"
+      ],
+      "key": null,
+      "source_text": "将赛马娘的干劲变为绝好调。\\n可在团队竞技场等场合中使用。",
+      "source_fingerprint": "7a683af0def98ee38dd2babf91101e68d86004db7150ec4fec47ac747b605cd5",
+      "current_text": "Nâng Mood của Mã Nương lên Great.\\nCó thể dùng trong Team Trials và các chế độ khác.",
+      "current_fingerprint": "ed043f70c660b91664933f0ff8d291a35e9a65f6af71fa0d46bfc850bcad725f",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.system_label.b71bef4b1ba2",
+          "target_vi": "Team Trials",
+          "matched_aliases": [
+            "团队竞技场"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "state.mood.great.text_data",
+          "preferred": "Great",
+          "accepted": [
+            "Great"
+          ],
+          "forbidden": [
+            "Tuyệt hảo",
+            "Rất tốt"
+          ],
+          "matched_aliases": [
+            "绝好调"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The canonical player-facing Mood ladder already defines JP 絶好調 / zh-CN 绝好调 as Great (Race0634). Reuse the same fixed gameplay state in text_data requirements and descriptions; the full state token is specific enough to match without promoting generic 好调 prose."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "9bf9490ce6078d6b35d7be1b484cd5558cdabe34fa109966f58129a34bcf5ae2"
+    },
+    {
+      "uid": "zhcn:8963af4ccd311f47ee9211d3",
+      "source_batch": 117,
+      "entry_index": 79,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "133"
+      ],
+      "key": null,
+      "source_text": "用于解开与赛马娘之间的回忆的书签。\\n可解锁过去举办的剧情活动。",
+      "source_fingerprint": "b85995f105c67473020ef313d83fdcaf7efb27f281f019ee086c08c6204fa960",
+      "current_text": "Dấu trang mở khóa ký ức với Mã Nương.\\nMở khóa được Sự kiện Cốt truyện đã tổ chức.",
+      "current_fingerprint": "960a7b3aa03313ef480ef6d5ea8639a2f98bb9a34df386606f78144acdf11e74",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:5f115202f59aa98705241bfc",
+      "source_batch": 118,
+      "entry_index": 1,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "135"
+      ],
+      "key": null,
+      "source_text": "可在★2以上必得赛马娘奖池第１R\\n进行抽奖的抽奖券。\\n可在奖池一览中使用。",
+      "source_fingerprint": "851d95820f0f29e24cd5f35661824e3aec1d39b6b129616c56bd366dfbc3f434",
+      "current_text": "Vé để Chiêu mộ một lượt trong\\nđợt đảm bảo Mã Nương ★2 trở lên - １R.\\nDùng trong Danh sách Chiêu mộ.",
+      "current_fingerprint": "a30042fcef794ec2129e547a49a730d702ac6ac3bdf8bc3fc7b856d191ca2167",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "219357b3b85482b03a0ad58207c9db2e44ef158d30ab3459c3b084d5fe696db9"
+    },
+    {
+      "uid": "zhcn:bbbe7d2a1175332cc722e713",
+      "source_batch": 118,
+      "entry_index": 15,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "150"
+      ],
+      "key": null,
+      "source_text": "据说是可以激发出超越极限力量的\\n金色力量石的碎片。\\n可在商店中兑换金色解放结晶。",
+      "source_fingerprint": "d3213df138faae49a6347cdbaaafb696b9f94d9ca0e058d8f321241a2cd5ff2d",
+      "current_text": "Mảnh đá sức mạnh sắc vàng, được cho là\\nkhơi dậy được sức mạnh vượt giới hạn.\\nĐổi Tinh thể Giải phóng Vàng ở cửa hàng.",
+      "current_fingerprint": "7c1665b52c2f93bc3d9ec5ae5485d9d05d887cc7f3d5d30443fe582b6bc47152",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:9783e8abbcb09a2087e819ee",
+      "source_batch": 118,
+      "entry_index": 23,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "159"
+      ],
+      "key": null,
+      "source_text": "参与竞速嘉年华后可以获得。\\n可在商店中兑换各种物品。",
+      "source_fingerprint": "22f0b2733a4b45cc6be16b016dac9d10d8d3e6469eaf402fa5d386387a935505",
+      "current_text": "Nhận được khi tham gia Race Carnival.\\nĐổi được nhiều vật phẩm trong Cửa hàng.",
+      "current_fingerprint": "b0dbf85ddbb8597d0d0cbc4061eefdb994a26375019ccf46fb0d7373e9b953f3",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d3845f5827d1331ef298c42b",
+      "source_batch": 118,
+      "entry_index": 29,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "165"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Vé chọn Support Card yêu thích trong\\ndanh sách để đổi lấy Support Card SSR.",
+      "current_fingerprint": "0b7c26033a27444a010b75ad1cfc80461abadd70ebb649f209182c4e69b3fc28",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:71c428a6292e70fd9ec847c7",
+      "source_batch": 118,
+      "entry_index": 42,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "178"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Vé chọn Support Card yêu thích trong\\ndanh sách để đổi lấy Support Card SSR.",
+      "current_fingerprint": "0b7c26033a27444a010b75ad1cfc80461abadd70ebb649f209182c4e69b3fc28",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:1fca7870b4806cd369483aba",
+      "source_batch": 118,
+      "entry_index": 59,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "195"
+      ],
+      "key": null,
+      "source_text": "爱丽速子的研究成果总结报告。\\n可用于因子强化。",
+      "source_fingerprint": "5c775f0c346a6a3aaed75d1de8f7c916ff9c2b203111c35cf7d3c50732b1b564",
+      "current_text": "Báo cáo kết quả nghiên cứu của Agnes Tachyon.\\nDùng cho Spark Enhancement.",
+      "current_fingerprint": "925777736b7233a56297c9ad5b5bf3dce85516276f02b9d039c165be1be1ceca",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "character.agnes_tachyon",
+          "target_vi": "Agnes Tachyon",
+          "matched_aliases": [
+            "爱丽速子"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "legacy.spark_enhancement",
+          "preferred": "Spark Enhancement",
+          "accepted": [
+            "Spark Enhancement"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "Tăng cường Nhân tố",
+            "tăng cường Nhân tố"
+          ],
+          "matched_aliases": [
+            "因子强化"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Project inheritance terminology uses Spark for 因子. The reusable Agnes Tachyon research mechanic 因子强化 is therefore Spark Enhancement rather than a literal Nhân tố label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d42d6b208b56546a8c0ca8339fa7ac4088374697b93dbc1a8e997f8e544ffb13"
+    },
+    {
+      "uid": "zhcn:ceff14bd8b96af8957bca52d",
+      "source_batch": 118,
+      "entry_index": 61,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "197"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Vé chọn Support Card yêu thích trong\\ndanh sách để đổi lấy Support Card SSR.",
+      "current_fingerprint": "0b7c26033a27444a010b75ad1cfc80461abadd70ebb649f209182c4e69b3fc28",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:7617244b89fdf6762e01e24c",
+      "source_batch": 118,
+      "entry_index": 73,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "203"
+      ],
+      "key": null,
+      "source_text": "爱丽速子的研究成果总结报告。\\n可用于因子强化。",
+      "source_fingerprint": "5c775f0c346a6a3aaed75d1de8f7c916ff9c2b203111c35cf7d3c50732b1b564",
+      "current_text": "Báo cáo kết quả nghiên cứu của Agnes Tachyon.\\nDùng cho Spark Enhancement.",
+      "current_fingerprint": "925777736b7233a56297c9ad5b5bf3dce85516276f02b9d039c165be1be1ceca",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "character.agnes_tachyon",
+          "target_vi": "Agnes Tachyon",
+          "matched_aliases": [
+            "爱丽速子"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "legacy.spark_enhancement",
+          "preferred": "Spark Enhancement",
+          "accepted": [
+            "Spark Enhancement"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "Tăng cường Nhân tố",
+            "tăng cường Nhân tố"
+          ],
+          "matched_aliases": [
+            "因子强化"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Project inheritance terminology uses Spark for 因子. The reusable Agnes Tachyon research mechanic 因子强化 is therefore Spark Enhancement rather than a literal Nhân tố label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d42d6b208b56546a8c0ca8339fa7ac4088374697b93dbc1a8e997f8e544ffb13"
+    },
+    {
+      "uid": "zhcn:1d8ef5b272bd01c61bd8e298",
+      "source_batch": 118,
+      "entry_index": 75,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "205"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Vé chọn Support Card yêu thích trong\\ndanh sách để đổi lấy Support Card SSR.",
+      "current_fingerprint": "0b7c26033a27444a010b75ad1cfc80461abadd70ebb649f209182c4e69b3fc28",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:e5c67f27f46ec3c6594dbbd7",
+      "source_batch": 118,
+      "entry_index": 77,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "207"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Vé chọn Support Card yêu thích trong\\ndanh sách để đổi lấy Support Card SSR.",
+      "current_fingerprint": "0b7c26033a27444a010b75ad1cfc80461abadd70ebb649f209182c4e69b3fc28",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:2e11209b9a7bb09af4c00f93",
+      "source_batch": 118,
+      "entry_index": 78,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "208"
+      ],
+      "key": null,
+      "source_text": "爱丽速子的研究成果总结报告。\\n可用于因子强化。",
+      "source_fingerprint": "5c775f0c346a6a3aaed75d1de8f7c916ff9c2b203111c35cf7d3c50732b1b564",
+      "current_text": "Báo cáo kết quả nghiên cứu của Agnes Tachyon.\\nDùng cho Spark Enhancement.",
+      "current_fingerprint": "925777736b7233a56297c9ad5b5bf3dce85516276f02b9d039c165be1be1ceca",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "character.agnes_tachyon",
+          "target_vi": "Agnes Tachyon",
+          "matched_aliases": [
+            "爱丽速子"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "legacy.spark_enhancement",
+          "preferred": "Spark Enhancement",
+          "accepted": [
+            "Spark Enhancement"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "Tăng cường Nhân tố",
+            "tăng cường Nhân tố"
+          ],
+          "matched_aliases": [
+            "因子强化"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Project inheritance terminology uses Spark for 因子. The reusable Agnes Tachyon research mechanic 因子强化 is therefore Spark Enhancement rather than a literal Nhân tố label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d42d6b208b56546a8c0ca8339fa7ac4088374697b93dbc1a8e997f8e544ffb13"
+    },
+    {
+      "uid": "zhcn:3708fc7dba340020bb1529a1",
+      "source_batch": 119,
+      "entry_index": 1,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "211"
+      ],
+      "key": null,
+      "source_text": "可在商店中兑换各种支援卡的兑换券。",
+      "source_fingerprint": "1e17a22be0b10a446b2561743ff4184de8df8d951155a91c95a2ee9800f835c8",
+      "current_text": "Vé đổi nhiều loại Support Card tại Cửa hàng.",
+      "current_fingerprint": "e3da57828eca567511487373fc417ba6c07440640395f3c11cfd3cd6718cc159",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:b741bc6c9b8aac33e5c2993d",
+      "source_batch": 119,
+      "entry_index": 2,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "212"
+      ],
+      "key": null,
+      "source_text": "爱丽速子的研究成果总结报告。\\n可用于因子强化。",
+      "source_fingerprint": "5c775f0c346a6a3aaed75d1de8f7c916ff9c2b203111c35cf7d3c50732b1b564",
+      "current_text": "Báo cáo kết quả nghiên cứu của Agnes Tachyon.\\nDùng cho Spark Enhancement.",
+      "current_fingerprint": "925777736b7233a56297c9ad5b5bf3dce85516276f02b9d039c165be1be1ceca",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "character.agnes_tachyon",
+          "target_vi": "Agnes Tachyon",
+          "matched_aliases": [
+            "爱丽速子"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "legacy.spark_enhancement",
+          "preferred": "Spark Enhancement",
+          "accepted": [
+            "Spark Enhancement"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "Tăng cường Nhân tố",
+            "tăng cường Nhân tố"
+          ],
+          "matched_aliases": [
+            "因子强化"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Project inheritance terminology uses Spark for 因子. The reusable Agnes Tachyon research mechanic 因子强化 is therefore Spark Enhancement rather than a literal Nhân tố label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d42d6b208b56546a8c0ca8339fa7ac4088374697b93dbc1a8e997f8e544ffb13"
+    },
+    {
+      "uid": "zhcn:5a96046db6575759277d6b3d",
+      "source_batch": 119,
+      "entry_index": 4,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "214"
+      ],
+      "key": null,
+      "source_text": "在名单中选出你喜欢的支援卡\\n可以用于兑换SSR支援卡的兑换券。",
+      "source_fingerprint": "3adab6c2762fdda3012cd48586ec09aee7d93897e33a7789b1ddab530650c172",
+      "current_text": "Vé chọn Support Card yêu thích trong\\ndanh sách để đổi lấy Support Card SSR.",
+      "current_fingerprint": "0b7c26033a27444a010b75ad1cfc80461abadd70ebb649f209182c4e69b3fc28",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:039b1253295aa48189499b2f",
+      "source_batch": 119,
+      "entry_index": 14,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "224"
+      ],
+      "key": null,
+      "source_text": "爱丽速子的研究成果总结报告。\\n可用于因子强化。",
+      "source_fingerprint": "5c775f0c346a6a3aaed75d1de8f7c916ff9c2b203111c35cf7d3c50732b1b564",
+      "current_text": "Báo cáo kết quả nghiên cứu của Agnes Tachyon.\\nDùng cho Spark Enhancement.",
+      "current_fingerprint": "925777736b7233a56297c9ad5b5bf3dce85516276f02b9d039c165be1be1ceca",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "character.agnes_tachyon",
+          "target_vi": "Agnes Tachyon",
+          "matched_aliases": [
+            "爱丽速子"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "legacy.spark_enhancement",
+          "preferred": "Spark Enhancement",
+          "accepted": [
+            "Spark Enhancement"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "Tăng cường Nhân tố",
+            "tăng cường Nhân tố"
+          ],
+          "matched_aliases": [
+            "因子强化"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Project inheritance terminology uses Spark for 因子. The reusable Agnes Tachyon research mechanic 因子强化 is therefore Spark Enhancement rather than a literal Nhân tố label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d42d6b208b56546a8c0ca8339fa7ac4088374697b93dbc1a8e997f8e544ffb13"
+    },
+    {
+      "uid": "zhcn:c7232be5976894017adf4c2c",
+      "source_batch": 119,
+      "entry_index": 15,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "10",
+        "225"
+      ],
+      "key": null,
+      "source_text": "爱丽速子的研究成果总结报告。\\n可用于因子强化。",
+      "source_fingerprint": "5c775f0c346a6a3aaed75d1de8f7c916ff9c2b203111c35cf7d3c50732b1b564",
+      "current_text": "Báo cáo kết quả nghiên cứu của Agnes Tachyon.\\nDùng cho Spark Enhancement.",
+      "current_fingerprint": "925777736b7233a56297c9ad5b5bf3dce85516276f02b9d039c165be1be1ceca",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "character.agnes_tachyon",
+          "target_vi": "Agnes Tachyon",
+          "matched_aliases": [
+            "爱丽速子"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "legacy.spark_enhancement",
+          "preferred": "Spark Enhancement",
+          "accepted": [
+            "Spark Enhancement"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "Tăng cường Nhân tố",
+            "tăng cường Nhân tố"
+          ],
+          "matched_aliases": [
+            "因子强化"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Project inheritance terminology uses Spark for 因子. The reusable Agnes Tachyon research mechanic 因子强化 is therefore Spark Enhancement rather than a literal Nhân tố label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d42d6b208b56546a8c0ca8339fa7ac4088374697b93dbc1a8e997f8e544ffb13"
+    }
+  ]
+}

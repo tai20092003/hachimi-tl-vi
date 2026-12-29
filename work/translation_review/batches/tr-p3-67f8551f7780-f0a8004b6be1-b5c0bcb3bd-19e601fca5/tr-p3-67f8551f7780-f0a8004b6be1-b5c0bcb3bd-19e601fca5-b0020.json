@@ -1,0 +1,1032 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f0a8004b6be1-b5c0bcb3bd-19e601fca5",
+  "batch_id": "tr-p3-67f8551f7780-f0a8004b6be1-b5c0bcb3bd-19e601fca5-b0020",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:8406f3fbbe3567fb8c456bf3",
+      "source_batch": 75,
+      "entry_index": 3,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode508070"
+      ],
+      "key": "SingleMode508070",
+      "source_text": "未获得灵感",
+      "source_fingerprint": "544ffd7e3fde4421d0d4803966ea30d03351074d3c11c072250b6c9fe57562c3",
+      "current_text": "Chưa nhận Inspiration",
+      "current_fingerprint": "9ecddb685616b00f7e51561c4d9a8457f376e310c49518540d85a629f73e18d5",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common_ui.inheritance_log.no_inspiration",
+          "preferred": "Chưa nhận Inspiration",
+          "accepted": [
+            "Chưa nhận Inspiration"
+          ],
+          "forbidden": [
+            "Hint"
+          ],
+          "matched_aliases": [
+            "未获得灵感"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "SingleMode508070 closes the inheritance block SingleMode508037-508069 and heads its log (508071 第{0}次 {1}, 508073 {0}提升了): 灵感 is the inheritance event Inspiration, not a Skill Hint."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d7ec42ca8c6280c14888a9fba34faa7c462c48cc4a6558a1cc8ed7ea05939d59"
+    },
+    {
+      "uid": "zhcn:06f4166537a922fa76de8586",
+      "source_batch": 75,
+      "entry_index": 37,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode539031"
+      ],
+      "key": "SingleMode539031",
+      "source_text": "重新获得因子通行证生效中",
+      "source_fingerprint": "d8fc938e25c9d4514ab18df15a8b27c0d1f7ca898e9675a24b1eb09899823282",
+      "current_text": "Thẻ nhận lại Spark đang có hiệu lực",
+      "current_fingerprint": "c0c1017172842fc4aaf00a0ec2bef7bd8bac86716224c67841cf1e01550e1043",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        },
+        {
+          "id": "common_ui.spark_reroll_pass",
+          "preferred": "Thẻ nhận lại Spark",
+          "accepted": [
+            "Thẻ nhận lại Spark"
+          ],
+          "forbidden": [
+            "Vé thông hành Nhận lại Spark"
+          ],
+          "matched_aliases": [
+            "重新获得因子通行证"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The timed shop pass (通行证). It is a different product from the single-use ticket 重新获得因子票券 (Vé nhận lại Spark), so the two must not share a name."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "2cb6853b0956dda4aa100d5f91e3cc9dc292ef208b37d7b9106bd8402a2dd1ff"
+    },
+    {
+      "uid": "zhcn:3de7bdc6801aa06485ce5f83",
+      "source_batch": 75,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode539035"
+      ],
+      "key": "SingleMode539035",
+      "source_text": "重新获得因子通行证",
+      "source_fingerprint": "5223c4e9ab21291560b2addb0c392b889b8681a4372f10cbbfc72e4a174de95e",
+      "current_text": "Thẻ nhận lại Spark",
+      "current_fingerprint": "6abf8c8843b5c53f38965a8ea37f432edca17fe76ef8f2e8f46a77e4f91b682a",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        },
+        {
+          "id": "common_ui.spark_reroll_pass",
+          "preferred": "Thẻ nhận lại Spark",
+          "accepted": [
+            "Thẻ nhận lại Spark"
+          ],
+          "forbidden": [
+            "Vé thông hành Nhận lại Spark"
+          ],
+          "matched_aliases": [
+            "重新获得因子通行证"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The timed shop pass (通行证). It is a different product from the single-use ticket 重新获得因子票券 (Vé nhận lại Spark), so the two must not share a name."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "2cb6853b0956dda4aa100d5f91e3cc9dc292ef208b37d7b9106bd8402a2dd1ff"
+    },
+    {
+      "uid": "zhcn:9ad97cd5145df0f3084d6e6b",
+      "source_batch": 75,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode539039"
+      ],
+      "key": "SingleMode539039",
+      "source_text": "重新获得因子通行证的有效期已过",
+      "source_fingerprint": "12a5a2a4abe7d3c3d0464e53c8863a7dafc2cd01d0908cc53e6a1ab0d60080b8",
+      "current_text": "Thẻ nhận lại Spark đã hết hạn",
+      "current_fingerprint": "76c82e384750bcdc85667fbff3f7df3964aeb63b63ad743589f46ed082aff658",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        },
+        {
+          "id": "common_ui.spark_reroll_pass",
+          "preferred": "Thẻ nhận lại Spark",
+          "accepted": [
+            "Thẻ nhận lại Spark"
+          ],
+          "forbidden": [
+            "Vé thông hành Nhận lại Spark"
+          ],
+          "matched_aliases": [
+            "重新获得因子通行证"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The timed shop pass (通行证). It is a different product from the single-use ticket 重新获得因子票券 (Vé nhận lại Spark), so the two must not share a name."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "2cb6853b0956dda4aa100d5f91e3cc9dc292ef208b37d7b9106bd8402a2dd1ff"
+    },
+    {
+      "uid": "zhcn:e82604aba57478499a529d32",
+      "source_batch": 75,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode539041"
+      ],
+      "key": "SingleMode539041",
+      "source_text": "可通过使用{1}个{0}或购买重新获得因子通行证\n来重新获得因子",
+      "source_fingerprint": "084c014132d3c2910e78ec543650e9a359b1f12761e2260ebf3adf0b4075b5a2",
+      "current_text": "Có thể dùng {1} {0} hoặc mua Thẻ nhận lại Spark\nđể nhận lại Spark",
+      "current_fingerprint": "0f205b2a84aeb49157beb97b714c951ab3c2f4e23f3d5c170448a760b2417b38",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        },
+        {
+          "id": "common_ui.spark_reroll_pass",
+          "preferred": "Thẻ nhận lại Spark",
+          "accepted": [
+            "Thẻ nhận lại Spark"
+          ],
+          "forbidden": [
+            "Vé thông hành Nhận lại Spark"
+          ],
+          "matched_aliases": [
+            "重新获得因子通行证"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The timed shop pass (通行证). It is a different product from the single-use ticket 重新获得因子票券 (Vé nhận lại Spark), so the two must not share a name."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "2cb6853b0956dda4aa100d5f91e3cc9dc292ef208b37d7b9106bd8402a2dd1ff"
+    },
+    {
+      "uid": "zhcn:fc01910bc9ffd2003d19d949",
+      "source_batch": 76,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode608023"
+      ],
+      "key": "SingleMode608023",
+      "source_text": "养成中的赛马娘",
+      "source_fingerprint": "ee0a9d9280f201bf59f2ed1be49de55d69752a2ba116649230fb1d6a8fa65f04",
+      "current_text": "Mã Nương ở Career",
+      "current_fingerprint": "587346522077d9429a0d60e64e0bd25ceb4e9f7b31b17816d404bdb529d93c78",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:a4941be30c6248ce07e93374",
+      "source_batch": 76,
+      "entry_index": 21,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode648003"
+      ],
+      "key": "SingleMode648003",
+      "source_text": "赛马娘契合度",
+      "source_fingerprint": "5ecb667402bce01f87fda1b59c1e2a91bf884b4913f65f298912c4c440c9ef6d",
+      "current_text": "Độ tương hợp Uma",
+      "current_fingerprint": "8e8f03a1f2e1509f3f31d88fdb677aa8223347b77a1958ac719c502d180493d6",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:ebaba8f28ff8b83bcb8911af",
+      "source_batch": 76,
+      "entry_index": 50,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode661031"
+      ],
+      "key": "SingleMode661031",
+      "source_text": "第1位 继承赛马娘",
+      "source_fingerprint": "e3911b570f3df3bda3ed5706e837baf814159390b283228e26d40bd74ce4d301",
+      "current_text": "Mã Nương kế thừa 1",
+      "current_fingerprint": "fdc58eb442224e697867603f8478bdc11117999509d33abeb15596a227ea0af7",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:362707cc9f6a51fa39fbfffd",
+      "source_batch": 76,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode661032"
+      ],
+      "key": "SingleMode661032",
+      "source_text": "第2位 继承赛马娘",
+      "source_fingerprint": "938fd5655d84776eb3a816846ecbce7dbb2d03f81515d94c53e7bbe0dee028de",
+      "current_text": "Mã Nương kế thừa 2",
+      "current_fingerprint": "df237036b46e75f234b176ada1b1f2cd235941ac12c2c528a6bdf643788ff33f",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:24f2787291e42d5639966fa7",
+      "source_batch": 76,
+      "entry_index": 58,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode699006"
+      ],
+      "key": "SingleMode699006",
+      "source_text": "关闭此选项后，在部分赛马娘剧本的特殊回合执行「比赛」时，将不再显示确认信息。",
+      "source_fingerprint": "2285c08790b1c01c0571aba9f395fde7dd2a4a9a705935de83acbb88c3564bf6",
+      "current_text": "Khi tắt, chọn「Cuộc đua」ở lượt đặc biệt của một số kịch bản Mã Nương sẽ không hiện thông báo xác nhận nữa.",
+      "current_fingerprint": "7b46cc06840b931c6b150c304e3ae5395f34fabba0dd39bf2e03352866844393",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d22f4c7e6484091e5100cccca7d0566159dd9cb26c8b848d2ff798c4e65c4a68"
+    },
+    {
+      "uid": "zhcn:3c69393c51e0c62816dcac5f",
+      "source_batch": 76,
+      "entry_index": 64,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode699012"
+      ],
+      "key": "SingleMode699012",
+      "source_text": "开启此项后，在进行同名赛马娘的育成时，将默认沿用上次育成完成时的作战设定",
+      "source_fingerprint": "17cbf2d37158412c81fcc05c3c76d930da49f4062eca5715d2315422c90c4649",
+      "current_text": "Khi bật, huấn luyện Mã Nương cùng tên sẽ mặc định dùng lại chiến thuật lúc hoàn tất Career trước",
+      "current_fingerprint": "3e587c779d83ff70b319e301bb7ac1701fff19ecde9af0c691f064ae6c3c6eb8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:6d6b36c4d024636d2223dcab",
+      "source_batch": 77,
+      "entry_index": 18,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode718002"
+      ],
+      "key": "SingleMode718002",
+      "source_text": "请输入想要筛选的赛马娘名称",
+      "source_fingerprint": "d1e0baf2f18815888296aca5c430ef1b166d895f4f5ddc83c561650c3bfe97c3",
+      "current_text": "Hãy nhập tên Mã Nương muốn lọc",
+      "current_fingerprint": "526432bf25cfa7a81316a9f2038d4290890c678cdf8d5a65acac4c8de6f38add",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:d95d0465435f2757ac3da1e8",
+      "source_batch": 77,
+      "entry_index": 23,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode718007"
+      ],
+      "key": "SingleMode718007",
+      "source_text": "没有符合筛选条件的赛马娘\n请尝试刷新、更改筛选条件\n或重新搜索",
+      "source_fingerprint": "c01f8b0081145cd564b02193cd0d50349cc3ca26d55dcfd15fabb56ce9a4ff23",
+      "current_text": "Không có Mã Nương hợp bộ lọc\nHãy làm mới, đổi bộ lọc\nhoặc tìm lại",
+      "current_fingerprint": "c39bd959c9a3b88298fe5e8a3d0fe0df3a8a5dad0664303a7690ae97429d34c4",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:6fec32ce775f6116f51dc4f4",
+      "source_batch": 78,
+      "entry_index": 18,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioArc0015"
+      ],
+      "key": "SingleModeScenarioArc0015",
+      "source_text": "没有可参加SS竞赛的赛马娘",
+      "source_fingerprint": "36d6a6fa6378e3e5d7847034c0370f11e74428b71c26308f393bc7f5f4644b3f",
+      "current_text": "Không có Mã Nương dự được SS Match",
+      "current_fingerprint": "53ab5c750beb1f910399a8645c5a3bcd96eb230518ae4b67f7739c633ac5cb15",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:91fc6748a8d60c7176516416",
+      "source_batch": 81,
+      "entry_index": 38,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioCook425003"
+      ],
+      "key": "SingleModeScenarioCook425003",
+      "source_text": "一起制作料理的赛马娘",
+      "source_fingerprint": "4df2f113f85365475fff7b959caf4202365529840e7d9fcb354c514076a2a204",
+      "current_text": "Mã Nương cùng nấu ăn",
+      "current_fingerprint": "cb415f290aff553a285173358976fe3048205aaf40049c6508475d9aad7e14b5",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:36dd56874eabfc37fea6398f",
+      "source_batch": 82,
+      "entry_index": 2,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioCook425059"
+      ],
+      "key": "SingleModeScenarioCook425059",
+      "source_text": "赛马娘们已成为制作料理的伙伴",
+      "source_fingerprint": "46401a52e06dd92a04d7a0e5e21b4582ebd3d88ccae946ebc8273897e8b98644",
+      "current_text": "Các Mã Nương đã thành bạn nấu ăn",
+      "current_fingerprint": "6238bda03f271124c7fd45e12eb14850a6850197265ced1a26b22934ef3dda84",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:605101ee62a40a4a9edf912e",
+      "source_batch": 84,
+      "entry_index": 1,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioFree419077"
+      ],
+      "key": "SingleModeScenarioFree419077",
+      "source_text": "训练中登场的赛马娘和角色重置了",
+      "source_fingerprint": "f237546adbf0500d89838c71996e3671bdf1f57eb3a6e1b87c629aeab60cfeb4",
+      "current_text": "Mã Nương và nhân vật huấn luyện đã xếp lại",
+      "current_fingerprint": "71aac92b05d03873421b40a203518203049d2dafe4a2b3acbdfc9c4eacd06256",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:0e4436d3f703fd22b2ce776b",
+      "source_batch": 84,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioFree425018"
+      ],
+      "key": "SingleModeScenarioFree425018",
+      "source_text": "参加比赛，获取成绩点数吧\n选择与赛马娘适性相符的比赛很重要哦",
+      "source_fingerprint": "9a49614126b5f14da6ed937546ad0b6b3e42dd057214b8725a51298b091f522d",
+      "current_text": "Hãy tham gia cuộc đua để nhận Điểm thành tích\nĐiều quan trọng là chọn cuộc đua phù hợp với Aptitude của Mã Nương",
+      "current_fingerprint": "d6bce5fb7812320058d2e1c6d05311e036b417616677b0331b720e592f3494a5",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.aptitude",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "适性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version system term."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6558d4d8087d1656525f2ca80383b6c0ab0dc70a230eab2e47344b294999cb40"
+    },
+    {
+      "uid": "zhcn:02fbc6a9e17eb204295e6f57",
+      "source_batch": 87,
+      "entry_index": 59,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioMecha194045"
+      ],
+      "key": "SingleModeScenarioMecha194045",
+      "source_text": "机械赛马娘详情",
+      "source_fingerprint": "ec29f3ac36a45ee38aa163ecca117fc2b9457de23a6b8b67f3aebf9a8128be8d",
+      "current_text": "Xem Mecha Mã Nương",
+      "current_fingerprint": "4dc7836c2407a6a071bd8eb916af58aa84e2339dd86af45d1dc53baaa1b997f0",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    },
+    {
+      "uid": "zhcn:8c588c066b27aaa5ca310397",
+      "source_batch": 87,
+      "entry_index": 70,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleModeScenarioMecha194057"
+      ],
+      "key": "SingleModeScenarioMecha194057",
+      "source_text": "对机械赛马娘的效果",
+      "source_fingerprint": "22086f776934da6550e15c34f876d95068dfd51d36abfba9bd9e79d1fbd112a1",
+      "current_text": "Hiệu ứng Mecha Mã Nương",
+      "current_fingerprint": "8043fd91a3c6404e1f81d80cd4b0dfd7e82a8f0e2665613d29fd3fd6d2295d4a",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "46dc539eb0b99ea8d3684db30a4a2eb33e4f3ff8a5dc938f8f944f10000f6131"
+    }
+  ]
+}
