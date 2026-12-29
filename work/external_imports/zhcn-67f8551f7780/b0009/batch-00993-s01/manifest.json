@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved merging the independently reviewed held shards of worker claude-code-20261227 on 2026-12-29T06:11Z (final 123 shards, 2,460 entries).",
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-00993-s01",
+  "snapshot": "52f8e9489f455339ac53430834773fc9040c512c",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0009/batch-00993-s01.json",
+    "git_blob": "69fdc805e29762dc0c6b808a265e8bab2303ef99"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0009/batch-00993-s01.json",
+    "git_blob": "7f44e81bb74049b9db592a4978c435ba6cbca81b"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-00993.json",
+    "git_blob": "e3e77a0272109ae9be3757bd3006da07af1028b7"
+  },
+  "policy_snapshot": "52f8e9489f455339ac53430834773fc9040c512c",
+  "glossary_tree": "0c2d1f9aa991115ba1883396275c268db5092ab4",
+  "guard_source_tree": "c225251d78475f304dedcf0085824aa9816418bb",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "bc6c6c8bbe7744369635a49a921385336bac07f19c5a7e3299532e9be90d3379",
+  "reviewer_id": "claude-cloud-20261228-independent",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:509fdfe17ecc77a9ea77f114",
+      "entry_index": 20,
+      "source_fingerprint": "1c05f6d8c284b27e933dc9eebed9da0f08e7c8b9fe838bf627049017695b0f10",
+      "original_target_sha256": "f3fc3ebfac584823cc7e53f599d3e877584a9515b34cfea6979e7f82d03d00de",
+      "candidate_target_sha256": "1069859eec70e074b323835ab818449747c35da68b3ddad8b256c09296df4c24",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đơn vị vạn/ức là chữ Hán Việt; đổi sang triệu, giá trị giữ nguyên."
+    },
+    {
+      "uid": "zhcn:042d8e2eb11237b102448417",
+      "entry_index": 21,
+      "source_fingerprint": "a1acc328505833166389beab6f48152edb952f7e68eb448f0d9ce5a27bf407e2",
+      "original_target_sha256": "50d041350a138795d07b2a8f4e261377b8ab30e938279bb0ae0f90640b30bb79",
+      "candidate_target_sha256": "50d041350a138795d07b2a8f4e261377b8ab30e938279bb0ae0f90640b30bb79",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:941ef9c328a51b1d203d1f65",
+      "entry_index": 22,
+      "source_fingerprint": "2ecae619f73e95f4bbaea0c9e83d0fdfb632ded5c2483146f181548254b5a017",
+      "original_target_sha256": "e8d887f395277ec7484b6de3898b0bcb7376382459d72724b88091b25036a6f2",
+      "candidate_target_sha256": "bf538c1fdfb73e2eebfbe08f4711c0fcd415df85ef6a33934e64db0944eb0108",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "赛马娘故事 là tên mục 'Câu chuyện Mã Nương' trong game; 'truyện Mã Nương' lệch nhãn và lệch các dòng cùng mẫu"
+    },
+    {
+      "uid": "zhcn:daf098d9f08ffcb997b16cb5",
+      "entry_index": 23,
+      "source_fingerprint": "61bad219a011ee78a94d31fe2ecee2a128155b32a88a6a3dc8d8765f51d3cd3c",
+      "original_target_sha256": "388afb58cb78bb507af22c49afcb70ddd3cac5c61ac9d07e5818c3852fd5743b",
+      "candidate_target_sha256": "4cdc314abda5c3e2c8b2e2ea7fda6db9cd7dc6e21df4acc3a09186377f056961",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Tên chuẩn Sakura Chiyono O dùng dấu cách không ngắt như characters.json và các dòng đã gộp"
+    },
+    {
+      "uid": "zhcn:ca079ea5193a84eb1c2c3129",
+      "entry_index": 24,
+      "source_fingerprint": "811d97197e3a0e9181c6bde4f955bd1f65337ec38f18081e617f87eb0df72e77",
+      "original_target_sha256": "e8883e5c3c4e7ca5d10fee4dbe66457441b10edfe2c99e676fb699c98bbb6bb5",
+      "candidate_target_sha256": "82ecd727461728f6e0c6b64581c703bf6971b4e014e10893f55548971b6079a3",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Tên chuẩn Sakura Chiyono O dùng dấu cách không ngắt như characters.json và các dòng đã gộp"
+    },
+    {
+      "uid": "zhcn:cab7c8baf579c36b50d67506",
+      "entry_index": 25,
+      "source_fingerprint": "bb47234b6043af5bde814aef09a86c03ea3d19bd41243f64f0356d9c424ffebf",
+      "original_target_sha256": "bce23d6971f16fe7d2c493a4595f2cbae7cc2a04f36318f06aad9fd8f53374e9",
+      "candidate_target_sha256": "c9dc9440430cdb4551f6c6e30a3654abe879268baa47398c4aae3c892af5e7b1",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Tên chuẩn Sakura Chiyono O dùng dấu cách không ngắt như characters.json và các dòng đã gộp"
+    },
+    {
+      "uid": "zhcn:65146102697aa77901a3d785",
+      "entry_index": 26,
+      "source_fingerprint": "f12a29565f876c378ff0dadd109d1626dc4b703967e278677d9e6f00168665c4",
+      "original_target_sha256": "6e533d2c413dae8d809390c1c48a2e1e7707640e032243b6590c66218d953ed5",
+      "candidate_target_sha256": "7c8763b74f7169dd6914dae1eea32417f9bd83ad781a7bca5f5ad01d08d41c3e",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Tên chuẩn Sakura Chiyono O dùng dấu cách không ngắt như characters.json và các dòng đã gộp"
+    },
+    {
+      "uid": "zhcn:0c575812072ee344b7e3d545",
+      "entry_index": 27,
+      "source_fingerprint": "f72ef88fec21a898a908a40f3680c85272fd209376b1d39b6204b186b622b560",
+      "original_target_sha256": "920e0d799c4d7071d0fd3b8c98115c72c905b430e8c030482c21072c09ecaaed",
+      "candidate_target_sha256": "05abcb28283540cd1e0aaa691d6ae2bacab60d008538bc50aea47ea5859a5376",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "赛马娘故事 là tên mục 'Câu chuyện Mã Nương' trong game; 'truyện Mã Nương' lệch nhãn và lệch các dòng cùng mẫu"
+    },
+    {
+      "uid": "zhcn:807df722e1f9c3a92d5f5f39",
+      "entry_index": 28,
+      "source_fingerprint": "6292636d42ad310d59166d95c661aa68bdae944279a84e8caae574ab3ee7b30f",
+      "original_target_sha256": "9c66f0fbfe0fe8296d865cf737090f5b85e83089ff093dd1423b2e93b546c5bd",
+      "candidate_target_sha256": "d4c7eecff3b6d70e90000960a9fd2e6fd7abdfc81b47bcd3ee621852074305b3",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đơn vị vạn/ức là chữ Hán Việt; đổi sang triệu, giá trị giữ nguyên."
+    },
+    {
+      "uid": "zhcn:5d64cbcc2592e5eac7bb5cc1",
+      "entry_index": 29,
+      "source_fingerprint": "1eba1b681b48a21c8391bcdf002d87baf3b7ea2dc7c9d18d082d28e84c1a4002",
+      "original_target_sha256": "9eb59fce81b668dcf44363a73256c4d8b62edd429765a09a1821d8cebf4feeae",
+      "candidate_target_sha256": "18f4d9e001f09bf84d9d92c9a738c3de27ff80593078d53007c022bc1fee127a",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đơn vị vạn/ức là chữ Hán Việt; đổi sang triệu, giá trị giữ nguyên."
+    },
+    {
+      "uid": "zhcn:6a93653b4f20158a731e8b70",
+      "entry_index": 30,
+      "source_fingerprint": "f7ae604fbac5020f4434239f04d061080ce30fb9cbed84b5fb738143c8fda171",
+      "original_target_sha256": "ec3c7e5a9457179fb4cee56bc76ea3726ea90fcc5837dfbf2b1d674d492409eb",
+      "candidate_target_sha256": "e5527858d93f96dc185cf2fb021ad5478711abbe26ddab6cdc10217c8339c193",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đơn vị vạn/ức là chữ Hán Việt; đổi sang triệu, giá trị giữ nguyên."
+    },
+    {
+      "uid": "zhcn:9e0648aa7f9a8c6273a65a19",
+      "entry_index": 31,
+      "source_fingerprint": "4ddc96e0c5fe8d8649e8b0a8167ffba5c4dbd9dd7fec81f5539c9a3b44dcb1cf",
+      "original_target_sha256": "c687310616feb8cb6f6907ceb152ed41c7d3724b941432050253e7ac235206e7",
+      "candidate_target_sha256": "c687310616feb8cb6f6907ceb152ed41c7d3724b941432050253e7ac235206e7",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:d82983dead9eba1ff934c836",
+      "entry_index": 32,
+      "source_fingerprint": "d0c3304465f5fe35e03a4392a3cdd49abd42bcc3e22d6ec514ec50ead7b2333e",
+      "original_target_sha256": "e359ed4d772eb5415b238ac3e0d8bd159d3f3f7078e8ccc1235627f7d970a49b",
+      "candidate_target_sha256": "c2a26079e71dd82ee602bd8801fcf900df81f55aa07a617f502244a8114a1043",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "赛马娘故事 là tên mục 'Câu chuyện Mã Nương' trong game; 'truyện Mã Nương' lệch nhãn và lệch các dòng cùng mẫu"
+    },
+    {
+      "uid": "zhcn:4ae30f5c07fe34299a845a4b",
+      "entry_index": 33,
+      "source_fingerprint": "3b4714e4db59dd61d161df2dfff833db6bec24607d2af0f4098358e8db3ee4d5",
+      "original_target_sha256": "8e40704b00f71140d7d445c2406bbec34d43a4910f8c90f001fc5d2c24a8ff2b",
+      "candidate_target_sha256": "1f93ddad207681c8deb224fed604caa97c351abee7dc745c4dc12b2b931c394f",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đơn vị vạn/ức là chữ Hán Việt; đổi sang triệu, giá trị giữ nguyên."
+    },
+    {
+      "uid": "zhcn:858171b46604bfd897387002",
+      "entry_index": 34,
+      "source_fingerprint": "ba15a46f60f73d643fd8a38a47d0ff606f1813493d0e7d89dd9eba00f55c9061",
+      "original_target_sha256": "522aad9d1a14d166db3f6502862142c9a69ea941dd351090c4a86b9a0527e390",
+      "candidate_target_sha256": "9db3a67145879eba7af2efcbf060c93e6045abd9a81612322a5da8258bd299ed",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đơn vị vạn/ức là chữ Hán Việt; đổi sang triệu, giá trị giữ nguyên."
+    },
+    {
+      "uid": "zhcn:d05cec28caacfac66fafc7ff",
+      "entry_index": 35,
+      "source_fingerprint": "e64d8d0437c7308fc8321760f8f17dd817326bf48281e7bb9eb4a7a9a9cf6c2f",
+      "original_target_sha256": "d3d435d3d63dc422f9dfab2cd1a581cc884fb5f9dfd678168a4c1755a981b0bd",
+      "candidate_target_sha256": "e31b4456ac892bda7ec247766c159087fbebbc4cb13c27b362f4143718d2555f",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đơn vị vạn/ức là chữ Hán Việt; đổi sang triệu, giá trị giữ nguyên."
+    },
+    {
+      "uid": "zhcn:45cca85bc4fd97c506e025ef",
+      "entry_index": 36,
+      "source_fingerprint": "3dfd98ea1097df7e0074b40dd4cc13fbc8e2e6d0f52911a20c23957431bdefa4",
+      "original_target_sha256": "ca3bb30a1c2c3b8dd1a126fbe64341a72ef6968c8accd2eba1d47ac8ce5e1ca9",
+      "candidate_target_sha256": "ca3bb30a1c2c3b8dd1a126fbe64341a72ef6968c8accd2eba1d47ac8ce5e1ca9",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:94892bc63e28be5f13acb27d",
+      "entry_index": 37,
+      "source_fingerprint": "a6eaafd917532752d73e7a11b0d620f93236da72282c463a338e37ed5a853eac",
+      "original_target_sha256": "977564bd326aa9cb35ffb22c19e3810e0332a1464e3c99bee73a031742b0dc21",
+      "candidate_target_sha256": "dc5bb3f0e24781f0fa58d660f896a5d93e753eb16089074adae0c7e2c20703d9",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "赛马娘故事 là tên mục 'Câu chuyện Mã Nương' trong game; 'truyện Mã Nương' lệch nhãn và lệch các dòng cùng mẫu"
+    },
+    {
+      "uid": "zhcn:f360cb08701c99451642a9ad",
+      "entry_index": 38,
+      "source_fingerprint": "84f1f94d763294774fa70910b124637f4435d329eb1f453d48fd91d68dc393cf",
+      "original_target_sha256": "258c7235371b4bd5c484ee4f6d32cf912397613919a7148f06c43fc4068fa0b7",
+      "candidate_target_sha256": "939112bd549237403e094bc6bb529638bc315d34dd358885643a6128e5ed5c9d",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đơn vị vạn/ức là chữ Hán Việt; đổi sang triệu, giá trị giữ nguyên."
+    },
+    {
+      "uid": "zhcn:29cee5ec83e72b675e0df9dc",
+      "entry_index": 39,
+      "source_fingerprint": "b6357d2b6403953ab9c8b9fd12104ebe39a331659515047af4317e8caef2a151",
+      "original_target_sha256": "dd725c1538e3f302df5fea87a1b4b67c844c8e546f3f5e6b9116d115b000d578",
+      "candidate_target_sha256": "b05316a54066c9d92ea98d235f5cbdf2312909a19a0b0faec351ae37f165d955",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "Đơn vị vạn/ức là chữ Hán Việt; đổi sang triệu, giá trị giữ nguyên."
+    }
+  ]
+}
