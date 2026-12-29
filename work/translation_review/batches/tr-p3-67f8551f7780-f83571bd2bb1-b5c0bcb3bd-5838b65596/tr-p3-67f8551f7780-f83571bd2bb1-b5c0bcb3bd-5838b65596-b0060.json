@@ -1,0 +1,602 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0060",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:7d0fe3075f20ed60f8f04ec9",
+      "source_batch": 42,
+      "entry_index": 10,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame408043"
+      ],
+      "key": "Outgame408043",
+      "source_text": "没有已解锁散步演出的赛马娘",
+      "source_fingerprint": "ef9bfaa2fe6833e21120c05e1e5978f44c6acfca7accc761e736b9fbd8663d01",
+      "current_text": "Không có Mã Nương nào đã mở cảnh dạo",
+      "current_fingerprint": "df6adc569cf3278a29bbc5428a2ec6ae4eae439ea58004825fb62b13954d4b92",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:e19fdcc26f7a74adf8ac2504",
+      "source_batch": 42,
+      "entry_index": 12,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame408045"
+      ],
+      "key": "Outgame408045",
+      "source_text": "现在购买高级通行证，\n即可立即获得以下奖励！",
+      "source_fingerprint": "2242370d2d8228baf9f91a1ddfd13c72e9c823415c56217730e29f3f67e7e8ec",
+      "current_text": "Mua Premium Pass ngay,\nnhận ngay các thưởng sau!",
+      "current_fingerprint": "dbd67ff43c3086c2cf69aa53f590e843775223e28731cd84775e88a0fd3186f8",
+      "risk_flags": [
+        "upper_bound_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:5208acb2d83d84ee8c8b77d5",
+      "source_batch": 42,
+      "entry_index": 14,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame408047"
+      ],
+      "key": "Outgame408047",
+      "source_text": "是否购买高级通行证？",
+      "source_fingerprint": "4da5007bfd0414fec8cd9836613bc54407e8a269ddd39356cd15a24faf4abddc",
+      "current_text": "Mua Premium Pass?",
+      "current_fingerprint": "36e9a187345ec788548422581e62f1c00b7ce47a6e2616413a585d2d3520dce5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:32ea6e2b61c175f7fc018d2d",
+      "source_batch": 42,
+      "entry_index": 17,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame419001"
+      ],
+      "key": "Outgame419001",
+      "source_text": "育成中的比赛服装设定",
+      "source_fingerprint": "a9441587726bf6ddfc936721e8664168f00f5ee037061e7033fd3db4832db037",
+      "current_text": "Trang phục Cuộc đua ở Career",
+      "current_fingerprint": "0f84ea57cc4888a4f573fd2c6b1c64a3c6d22ea1c56e38babb9a032e9f321f8a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:ba49288c091a1d5cb07c68c9",
+      "source_batch": 42,
+      "entry_index": 18,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame419002"
+      ],
+      "key": "Outgame419002",
+      "source_text": "ＧⅡ以下的比赛穿着体操服",
+      "source_fingerprint": "40c56e831e35507ae856053f59449e8a670e42b4a767bc502cc54261bb918f42",
+      "current_text": "Đồ thể dục ở cuộc đua GⅡ trở xuống",
+      "current_fingerprint": "287a7f1600546fb8a5019338b5703db474da907d2ade66d25736f80d7317cd2c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:aec4a5d25daa7b1db7a777be",
+      "source_batch": 42,
+      "entry_index": 22,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame419102"
+      ],
+      "key": "Outgame419102",
+      "source_text": "活动生效",
+      "source_fingerprint": "2431f46328629a29aedce918a3b61639e5acc739af2568aa95aeac8fc6f7665e",
+      "current_text": "Sự kiện: bật",
+      "current_fingerprint": "1a6d2b5f9538db1c2bf7d4b6066ca5c03a0c4947ff1e5d46815a9ade0d5e1126",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:7723f50ae377c88f2525023e",
+      "source_batch": 42,
+      "entry_index": 25,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame419105"
+      ],
+      "key": "Outgame419105",
+      "source_text": "要去抽签吗？",
+      "source_fingerprint": "a48d0cd9655be78b8c0bb38e27ee6ff6df0f4f2950c0c34215ff8d07fdc38b9b",
+      "current_text": "Đi bốc thăm?",
+      "current_fingerprint": "f1040b9b33f07b9bad22f4287eab8ec56e98a7ece5afe1129156ac874c93275f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:4c9c2f65b95e571ff3456fc2",
+      "source_batch": 42,
+      "entry_index": 26,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame419106"
+      ],
+      "key": "Outgame419106",
+      "source_text": "<color=#FF911C>{0}</color>已生效！",
+      "source_fingerprint": "bddb4854b77f5ad23409257fad64241c41e2c4dcf7acc57e23e032c2dc7983ce",
+      "current_text": "<color=#FF911C>{0}</color> đã bật!",
+      "current_fingerprint": "67c85dd577950d7c638671e5ef52e97efe08e05ad7b1b748c120c24bf147bbc9",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ceb89bdfd2ddbc17d0e4052c",
+      "source_batch": 42,
+      "entry_index": 28,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame419108"
+      ],
+      "key": "Outgame419108",
+      "source_text": "抽签结果不会改变活动的内容",
+      "source_fingerprint": "a767f9571c6f7ceedc6ef0ef20f2d7e00a328652503a8771d32037a24668ff6b",
+      "current_text": "Kết quả bốc thăm không đổi nội dung sự kiện",
+      "current_fingerprint": "827e0f3373ce6d86fcc8cd1c4e46a6e302d212fa22bc6043763ade0700e3b933",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:fd922efa78c5289285d0f308",
+      "source_batch": 42,
+      "entry_index": 30,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame424002"
+      ],
+      "key": "Outgame424002",
+      "source_text": "要转换所选物品获得{0}吗？",
+      "source_fingerprint": "a45a2bd803c8509eca9f2599fc67f762ec9aeba91cc3e024b6c8067079fe4f9b",
+      "current_text": "Đổi vật phẩm đã chọn để nhận {0}?",
+      "current_fingerprint": "9c8d79948648e2d55d10b09a04448e13acbe291e9734dd10934d9710d9f6e09a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:fb8c737bad91357a299c5cfd",
+      "source_batch": 42,
+      "entry_index": 32,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame424004"
+      ],
+      "key": "Outgame424004",
+      "source_text": "{0}达到了拥有上限而无法转换",
+      "source_fingerprint": "8fba5d36f629efb294d07be9fbe36463f5c5107e76e997b79b4ed36a61fc5c2f",
+      "current_text": "{0} đã đạt tối đa, không thể chuyển đổi",
+      "current_fingerprint": "b0016b51d7ade6c84163bf1d1915bc7273ab466c01dd063796aab2b1338f0273",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f57793e26e98d3a6f954d11c",
+      "source_batch": 42,
+      "entry_index": 35,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame424007"
+      ],
+      "key": "Outgame424007",
+      "source_text": "只有一部分强化素材可以转换",
+      "source_fingerprint": "bc6e9c5b1852dae78c64f4d7318b2da1627cb0e02f794d9c9429b422dcf02001",
+      "current_text": "Chỉ đổi được một số nguyên liệu cường hóa",
+      "current_fingerprint": "9d40a3b3addff20ad0de75e67574e0e55a7d4c79a9f8259478b0b5da4baa6298",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:3f4d02917de7f77bfcec45b2",
+      "source_batch": 42,
+      "entry_index": 39,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame424101"
+      ],
+      "key": "Outgame424101",
+      "source_text": "已解锁演出",
+      "source_fingerprint": "da12793cce955799ca91f0023a4eba44d1dde178b07ed574680247d6df302f97",
+      "current_text": "Cảnh đã mở",
+      "current_fingerprint": "1a3f85230e61ae1de58009ae853383cdbb15ea88eca89b82786874adc29a6761",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:2e1c04c909ed3072c512d204",
+      "source_batch": 42,
+      "entry_index": 42,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame424105"
+      ],
+      "key": "Outgame424105",
+      "source_text": "散步登录奖励每天积累量表1次",
+      "source_fingerprint": "b9bccbe9163374d9bd34521352688159f8d8e316085b1fb1f5545bfc833bd9ac",
+      "current_text": "Quà đăng nhập nạp thanh dạo 1 lần/ngày",
+      "current_fingerprint": "aea10d8a0483512debe4e9a584c77013c090d73d9896fc99cf87647edf64fc62",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ebe9791847270f6b4f58c468",
+      "source_batch": 42,
+      "entry_index": 43,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame424106"
+      ],
+      "key": "Outgame424106",
+      "source_text": "散步量表不能积累至超过MAX",
+      "source_fingerprint": "a47217772913ae064515f5e714e52353d9da83b3f8d1c54e2b485347fcc120cf",
+      "current_text": "Thanh Đi dạo không thể vượt quá MAX",
+      "current_fingerprint": "3e745c073dc2806c6ef310c89a978f970011cb2f510d3516f5a3017cf489dfef",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:607340577ef930e96352601b",
+      "source_batch": 42,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame467002"
+      ],
+      "key": "Outgame467002",
+      "source_text": "服装变更",
+      "source_fingerprint": "00a5744f8892fa481ee0cc4fbff1e2f646d66bebbdbfd70e2a82f0034f4b9c06",
+      "current_text": "Đổi đồ",
+      "current_fingerprint": "4ee94bd4a04bc3603057a51f0feba84a58f7299532e07be4a0c055d09aa81993",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:12d1493ceb29da843af35a23",
+      "source_batch": 42,
+      "entry_index": 49,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame467006"
+      ],
+      "key": "Outgame467006",
+      "source_text": "要重置服装变更\n设定吗？",
+      "source_fingerprint": "d568665953a7cebe72f92ac345a692ad9320f45d2ba88df345f075f9c79ab9fa",
+      "current_text": "Đặt lại cài đặt\nđổi trang phục?",
+      "current_fingerprint": "8eed071e610950225589cb07086dd63a3af5136f76ad7cc528b639fc9c37cc39",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:e6854eba7f6d1c2451e2428f",
+      "source_batch": 42,
+      "entry_index": 50,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame467007"
+      ],
+      "key": "Outgame467007",
+      "source_text": "要重置所有育成赛马娘的\n服装变更设定吗？",
+      "source_fingerprint": "610734913395ccfaa2930fbcce3caee3380a19cf7016496297a75dbd071d9b9d",
+      "current_text": "Đặt lại cài đặt đổi trang phục\ncủa tất cả Trainee?",
+      "current_fingerprint": "a6c864c5e060a6520274436ebcd0c4da7f727ce94fded359bd3dd7af05bf05de",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "matched_aliases": [
+            "育成赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "4a46f58513e575ce268d90c1f05779dca1304867f3c97fa5b0e96e00d2cdede0"
+    },
+    {
+      "uid": "zhcn:191b8e61b27a98cb8a442a5b",
+      "source_batch": 42,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame467009"
+      ],
+      "key": "Outgame467009",
+      "source_text": "已重置服装变更设定",
+      "source_fingerprint": "cd219cb30b3780d2dd68aff598650c9432411dd9cc18ef712d39cdc5223284bb",
+      "current_text": "Đã đặt lại đổi trang phục",
+      "current_fingerprint": "9ef7c059701eb44c451d919727e6035e8669824b9dc5602e3d59699c2f3aca42",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a3adf8a17ea28c385867de43",
+      "source_batch": 42,
+      "entry_index": 54,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame467011"
+      ],
+      "key": "Outgame467011",
+      "source_text": "没有变更服装的赛马娘",
+      "source_fingerprint": "bebe8088263df1bc1dc789501ad9675fafd51ad58d253205f09878b4ef078d0b",
+      "current_text": "Chưa có Mã Nương đổi đồ",
+      "current_fingerprint": "c19fac77ec975ffcdf58a3e054677c51a4d4f6550874e49fc7bfbaebfc887776",
+      "risk_flags": [
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    }
+  ]
+}

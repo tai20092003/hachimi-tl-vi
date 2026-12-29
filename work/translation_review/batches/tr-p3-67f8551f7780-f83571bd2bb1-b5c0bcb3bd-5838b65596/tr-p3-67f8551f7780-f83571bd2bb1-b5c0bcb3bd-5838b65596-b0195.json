@@ -1,0 +1,1150 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0195",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:dcb712f6e6c00c4bc84416ad",
+      "source_batch": 142,
+      "entry_index": 9,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "130",
+        "80"
+      ],
+      "key": null,
+      "source_text": "华丽的三冠赛马娘",
+      "source_fingerprint": "bd91bdef5345257b06dc6efbc554b67da8010c48541bc935901f9f856952121c",
+      "current_text": "Uma Triple Crown hoa lệ",
+      "current_fingerprint": "e368f502adc5147f0242f5ea4fb9ddcecdfb69b16c014c77bf006c90f7e6cde3",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.system_label.1e2d530a6eb9",
+          "target_vi": "Triple Crown",
+          "matched_aliases": [
+            "三冠"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "world.umamusume.shorthand.text130",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic zh-CN shorthand 马娘 refers to the same world/species concept as 赛马娘 in this text-data category. Reuse the repository's established Vietnamese world term Mã Nương, but keep the rule category-scoped so unrelated proper-name or source-bridge uses elsewhere are not broadened automatically."
+        },
+        {
+          "id": "common.world.umamusume.training_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 130 uses 马娘 inside generic horse-girl/training labels such as 自主训练赛马娘. Resolve the short-token finding to Mã Nương only in this category, while keeping the collision-prone 马娘 alias out of global scope."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1c8b65650952b53bb715181243a3b2f93237c7897939bfd27240fe4cd31578b6"
+    },
+    {
+      "uid": "zhcn:7d2c81901a64fee331f5209c",
+      "source_batch": 142,
+      "entry_index": 27,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "10"
+      ],
+      "key": null,
+      "source_text": "使用作战[领放]或[先行]在GⅡ或GⅠ级别的比赛中以3马身以上的差距取得胜利合计6次",
+      "source_fingerprint": "252d4d880de73a525ec91761c16f663bb6fac857e3d34ae4380f21822a0fe49d",
+      "current_text": "Dùng [Front Runner] hoặc [Pace Chaser] thắng tổng cộng 6 Cuộc đua G2 hoặc G1 với cách biệt ít nhất 3 thân ngựa",
+      "current_fingerprint": "2f39071e0a1e6d62cd89801a0d0ecf96a5f6eea1379331a07254c154bf9aa95e",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.style.front_runner",
+          "preferred": "Front Runner",
+          "accepted": [
+            "Front Runner",
+            "Front"
+          ],
+          "forbidden": [
+            "Nige"
+          ],
+          "matched_aliases": [
+            "领放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; Front is acceptable in cramped UI."
+        },
+        {
+          "id": "common.style.pace_chaser",
+          "preferred": "Pace Chaser",
+          "accepted": [
+            "Pace Chaser",
+            "Pace"
+          ],
+          "forbidden": [
+            "Senko"
+          ],
+          "matched_aliases": [
+            "先行"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; Pace is acceptable in cramped UI."
+        },
+        {
+          "id": "common.race_grade.g1",
+          "preferred": "G1",
+          "accepted": [
+            "G1"
+          ],
+          "forbidden": [
+            "GⅠ"
+          ],
+          "matched_aliases": [
+            "GⅠ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        },
+        {
+          "id": "common.race_grade.g2",
+          "preferred": "G2",
+          "accepted": [
+            "G2"
+          ],
+          "forbidden": [
+            "GⅡ"
+          ],
+          "matched_aliases": [
+            "GⅡ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "98da0a3137c00af8a40717df02a886c69eeb0fdb8dba40107e6d09a8eb768f8c"
+    },
+    {
+      "uid": "zhcn:f88a67deb8460317b184893f",
+      "source_batch": 142,
+      "entry_index": 32,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "104"
+      ],
+      "key": null,
+      "source_text": "取得希望锦标的胜利，并取得有马纪念（第二年、第三年）两连霸",
+      "source_fingerprint": "1b083be327ad117942746b5915a63a0db75c423eb1c64ee6e21eccc3882739ec",
+      "current_text": "Thắng Hopeful Stakes và vô địch Arima Kinen hai năm liên tiếp (năm thứ hai và thứ ba)",
+      "current_fingerprint": "332e2e8b8e7c3cce256c5ffdedd5d1ad4aa094a96f85a65cba7d3f53e2ff7bba",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:eedc5a1b8e6d4fff07e9b319",
+      "source_batch": 142,
+      "entry_index": 72,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "142"
+      ],
+      "key": null,
+      "source_text": "从育成过程中曾称霸经典三冠的赛马娘与\\n曾称霸三后冠的赛马娘身上继承心意",
+      "source_fingerprint": "c6060c97d577cf17de0119c43ebca15c827ead3c4fb7ead567092098969d50ee",
+      "current_text": "Kế thừa tâm ý từ một Mã Nương từng chinh phục Classic Triple Crown và\\nmột Mã Nương từng chinh phục Triple Tiara trong quá trình huấn luyện",
+      "current_fingerprint": "56845f9713b980addd13f6d0dbbde336d7dc53bb61f68322a9740afa8fe72355",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.terminology.9f541f7b6e30",
+          "target_vi": "Triple Tiara",
+          "matched_aliases": [
+            "三后冠"
+          ],
+          "present": true
+        },
+        {
+          "id": "reviewed.system_label.296c3252778e",
+          "target_vi": "Classic Triple Crown",
+          "matched_aliases": [
+            "经典三冠"
+          ],
+          "present": true
+        },
+        {
+          "id": "reviewed.system_label.1e2d530a6eb9",
+          "target_vi": "Triple Crown",
+          "matched_aliases": [
+            "三冠"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "f5032ba55ada75d4b917c839a037a6d5204b1acae13ad531125cb98c516c8310"
+    },
+    {
+      "uid": "zhcn:063af87bd038f60eb5e8554b",
+      "source_batch": 142,
+      "entry_index": 76,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "146"
+      ],
+      "key": null,
+      "source_text": "从育成过程中曾以无败状态于皋月赏、日本德比、菊花赏\\n获胜的赛马娘身上继承心意，\\n并以无败状态取得皋月赏、日本德比、菊花赏胜利",
+      "source_fingerprint": "4d2e4ddf464701e1964e6ca87b0b4bfc3bfd9e296606a4b33ceb0962b104e7d3",
+      "current_text": "Kế thừa tâm ý từ Mã Nương từng bất bại thắng Satsuki Sho, Japanese Derby\\nvà Kikuka Sho trong quá trình huấn luyện,\\nrồi bất bại thắng Satsuki Sho, Japanese Derby và Kikuka Sho",
+      "current_fingerprint": "e39136a266c4ec280b76fcad594ae54a2a8a10eb18a3e0fc78a702b7ddce73aa",
+      "risk_flags": [
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:143c736f8c61d477eb1ddb51",
+      "source_batch": 143,
+      "entry_index": 2,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "151"
+      ],
+      "key": null,
+      "source_text": "全部比赛均取得前两名，并取得菊花赏、天皇赏(春)、宝冢纪念的胜利，\\n完成所有育成目标",
+      "source_fingerprint": "54e7886d918f4484a80af4419398c2628d4b9df54fb6c31531442c3a293fef04",
+      "current_text": "Vào hai hạng đầu ở mọi cuộc đua, thắng Kikuka Sho, Tenno Sho (Spring), Takarazuka Kinen,\\nvà hoàn thành toàn bộ mục tiêu Career",
+      "current_fingerprint": "1e8812f4e65e9ce9b97d3a7ac8f2de46fa6fc79e4fcefa86451a3c2c8c6345df",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:739cd8f52d3ba676a2b6fa30",
+      "source_batch": 143,
+      "entry_index": 3,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "152"
+      ],
+      "key": null,
+      "source_text": "同时触发三个人的青春杯特训的情况下完成育成\\n※青春杯～团队默契绽光芒～限定",
+      "source_fingerprint": "e16ca45610ce87c52261a0cbc99345ade28aa47c720fb57d78e0a82c83764619",
+      "current_text": "Xong Career khi kích hoạt Huấn luyện đặc biệt Aoharu Cup cho 3 người cùng lúc\\n※Chỉ dành cho Aoharu Cup ～Đồng đội ăn ý tỏa sáng～",
+      "current_fingerprint": "2652631d526ef608b1801d38933fa5b91382fa4d2bb50a5b71e70c1f2fd2de5e",
+      "risk_flags": [
+        "very_long_target",
+        "numeric_token_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:4694d1d5acaa3018be6b2cf5",
+      "source_batch": 143,
+      "entry_index": 8,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "160"
+      ],
+      "key": null,
+      "source_text": "使用作战“追赶”在皋月赏的最终直线超越四人以上取得胜利，\\n使用作战“追赶”取得 天皇赏（春） 胜利，\\n基础属性“根性”在1200以上",
+      "source_fingerprint": "604e8ceada28bd575a06c440b2d78029fed164308e1d069672b4f476ec1823cc",
+      "current_text": "Dùng “End Closer” vượt ít nhất bốn người ở đoạn thẳng cuối Satsuki Sho để thắng,\\ndùng “End Closer” thắng Tenno Sho (Spring),\\nchỉ số cơ bản “Guts” đạt từ 1200 trở lên",
+      "current_fingerprint": "17b762cdf055279405e6274298f21318610acc2d6da685bd7a773c6701b65a11",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.guts",
+          "preferred": "Guts",
+          "accepted": [
+            "Guts"
+          ],
+          "forbidden": [
+            "Ý chí"
+          ],
+          "matched_aliases": [
+            "根性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label."
+        },
+        {
+          "id": "common.style.end_closer",
+          "preferred": "End Closer",
+          "accepted": [
+            "End Closer",
+            "End"
+          ],
+          "forbidden": [
+            "Oikomi"
+          ],
+          "matched_aliases": [
+            "追赶"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; End is acceptable in cramped UI."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "307af36ce9d33fa3a404e2e5d8914c48dc8fd69570eaee155398dab001ff0191"
+    },
+    {
+      "uid": "zhcn:8034e717669dec302347d3c8",
+      "source_batch": 143,
+      "entry_index": 13,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "165"
+      ],
+      "key": null,
+      "source_text": "保持连胜并取得包括春季天皇赏、宝冢纪念、\\n有马纪念在内的9次重赏胜利。",
+      "source_fingerprint": "069bc87d1c6195dca46580e1c4d2edb0852ade8f57b353577bcaea48b1033a6a",
+      "current_text": "Giữ chuỗi thắng và thắng 9 Cuộc đua graded, gồm Tenno Sho (Spring),\\nTakarazuka Kinen, Arima Kinen.",
+      "current_fingerprint": "1e4bf14e7eb4b2c51e6a13a8135cfce635b11bb815ead8f06b2e47a0ec48f134",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "matched_aliases": [
+            "重赏"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1d854c805173cd6e75bed21c55d610bb455e8ca84aaf752ab454d8044ef68fb6"
+    },
+    {
+      "uid": "zhcn:8570d15a3838d5a9685e8bfe",
+      "source_batch": 143,
+      "entry_index": 16,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "168"
+      ],
+      "key": null,
+      "source_text": "继承的种马取得过高松宫纪念的胜利；\\n在无败状态下取得橡树大赛、秋华赏、伊丽莎白女王杯的胜利",
+      "source_fingerprint": "6875d7272e333793fe15245f0cec228d3a0c9af87053630de7fb30f12cad8f45",
+      "current_text": "Mã Nương nguồn kế thừa đã từng thắng Takamatsunomiya Kinen;\\nThắng Japanese Oaks, Shuka Sho và Queen Elizabeth II Cup trong trạng thái bất bại",
+      "current_fingerprint": "bf1c43bc3242c8720fe61741d7483d32b1a4b63314a0ff887c0089983fe4c72d",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:fad2f678f910db78a1c1c1c1",
+      "source_batch": 143,
+      "entry_index": 21,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "172"
+      ],
+      "key": null,
+      "source_text": "以人气第1及无败状态取得秋华赏、伊丽莎白女王杯、\\n第二年有马纪念的胜利；\\n在秋华赏中以至少3又1/2马位的领先距离取得胜利",
+      "source_fingerprint": "54f1cec8ee26573bf996dee2fd10e4ef212c2105b22a1ef9653e8e3ed4aec417",
+      "current_text": "Hạng 1 yêu thích, bất bại: thắng Shuka Sho, Queen Elizabeth II Cup,\\nArima Kinen năm thứ hai;\\nthắng Shuka Sho cách biệt ít nhất 3 1/2 thân",
+      "current_fingerprint": "17f05e3f9579fc33c32e019d78aa821a4e717ed8adabbecb3032464a0ba36d41",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a5be4bc8a50e6937584cb59f",
+      "source_batch": 143,
+      "entry_index": 22,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "173"
+      ],
+      "key": null,
+      "source_text": "取得包含春季天皇赏、第三年宝冢纪念、\\n第三年秋季天皇赏在内的8次重赏（包含所有GⅠ/GⅡ/GⅢ赛事）胜利；\\n粉丝数达到240000以上。",
+      "source_fingerprint": "136094b68f63cdc38a664e2379424b4f83b1cb1b48e3a097ca8e27b1d9b1cd68",
+      "current_text": "Thắng 8 Cuộc đua graded (gồm mọi Cuộc đua G1/G2/G3), có Tenno Sho (Spring),\\nTakarazuka Kinen năm thứ ba, Tenno Sho (Autumn) năm thứ ba;\\nSố fan từ 240000 trở lên.",
+      "current_fingerprint": "dc71f17cad675072516d229a766f83bcd9b98ebb1ecc039c109ec3954bced18d",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "赛事"
+          ],
+          "present": true
+        },
+        {
+          "id": "progress.fans",
+          "target_vi": "Số fan",
+          "matched_aliases": [
+            "粉丝数"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.race_grade.g1",
+          "preferred": "G1",
+          "accepted": [
+            "G1"
+          ],
+          "forbidden": [
+            "GⅠ"
+          ],
+          "matched_aliases": [
+            "GⅠ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        },
+        {
+          "id": "common.race_grade.g2",
+          "preferred": "G2",
+          "accepted": [
+            "G2"
+          ],
+          "forbidden": [
+            "GⅡ"
+          ],
+          "matched_aliases": [
+            "GⅡ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        },
+        {
+          "id": "common.race_grade.g3",
+          "preferred": "G3",
+          "accepted": [
+            "G3"
+          ],
+          "forbidden": [
+            "GⅢ"
+          ],
+          "matched_aliases": [
+            "GⅢ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        },
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "matched_aliases": [
+            "重赏"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a90ff813c6f0d829dc7fbfde8a46cbd75d0981429d21e9b536bd997ab307174c"
+    },
+    {
+      "uid": "zhcn:5c3269835128f087680b12ef",
+      "source_batch": 143,
+      "entry_index": 25,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "176"
+      ],
+      "key": null,
+      "source_text": "以人气第1取得皋月赏、日本德比、宝冢纪念的胜利；\\n战胜好歌剧、成田路、名将怒涛各3次以上",
+      "source_fingerprint": "e49a54a1dfdeaa4025df7a241f76d89645b328682152586ca594dd11a96c5471",
+      "current_text": "Hạng 1 yêu thích, thắng Satsuki Sho, Japanese Derby, Takarazuka Kinen;\\nĐánh bại T.M. Opera O, Narita Top Road, Meisho Doto mỗi người từ 3 lần",
+      "current_fingerprint": "c63468877cc7e0a8197a4355b0eaec898e4e59ef4727c80db5b07827b3d6a181",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "character.tm_opera_o",
+          "target_vi": "T.M. Opera O",
+          "matched_aliases": [
+            "好歌剧"
+          ],
+          "present": true
+        },
+        {
+          "id": "character.narita_top_road",
+          "target_vi": "Narita Top Road",
+          "matched_aliases": [
+            "成田路"
+          ],
+          "present": true
+        },
+        {
+          "id": "character.meisho_doto",
+          "target_vi": "Meisho Doto",
+          "matched_aliases": [
+            "名将怒涛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "62d208f5dd6ddf2d728fd6776919928fbb0422474e67c752d313e77117e24180"
+    },
+    {
+      "uid": "zhcn:ca9002564ce3e3ace6402c24",
+      "source_batch": 143,
+      "entry_index": 34,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "184"
+      ],
+      "key": null,
+      "source_text": "获得1000个以上特殊商店专用币并完成育成\\n※Make a new track!!～巅峰赛开幕～限定",
+      "source_fingerprint": "30d87a31dcf89213a4ec3fc99817bd51d74eecf27a6578a111481faa2be58a5e",
+      "current_text": "Nhận ít nhất 1000 đồng xu Cửa hàng Đặc biệt và hoàn thành Career\\n※Chỉ dành cho Make a new track!! ～Start of the Climax～",
+      "current_fingerprint": "20e936948b7933cee4413173f90000e9a07bbdb34892caf062f9bf4397cd45de",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "scenario.trackblazer.start_of_the_climax",
+          "preferred": "Start of the Climax",
+          "accepted": [
+            "Start of the Climax"
+          ],
+          "forbidden": [
+            "Climax khai mạc",
+            "Khai mạc Climax"
+          ],
+          "matched_aliases": [
+            "巅峰赛开幕"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The zh-CN subtitle 巅峰赛开幕 is the localized bridge for JP クライマックス開幕 in the third Career scenario. The released Global scenario is Trackblazer: Start of the Climax, so preserve the player-facing Global subtitle Start of the Climax rather than the mixed Vietnamese calque Climax khai mạc."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "6de6729f1568f5c3135fb56952c80fbadb1dc97c6d7de44016f90995d92a35e8"
+    },
+    {
+      "uid": "zhcn:f9796df28642b32e74a73471",
+      "source_batch": 143,
+      "entry_index": 41,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "190"
+      ],
+      "key": null,
+      "source_text": "在取得「超凡赛马娘」称号的情况下，取得春季天皇赏、宝冢纪念、\\n日本杯、秋季天皇赏、大阪杯以及有马纪念中任意2场的胜利\\n※Make a new track!!～巅峰赛开幕～限定",
+      "source_fingerprint": "7fcd8f8adea2dc3ed845a9c6beed121e0ab5494829ba1f3432d0299a4d3faa85",
+      "current_text": "Có danh hiệu 「Mã Nương phi thường」, thắng 2 trong số: Tenno Sho (Spring),\\nTakarazuka Kinen, Japan Cup, Tenno Sho (Autumn), Osaka Hai, Arima Kinen\\n※Chỉ dành cho Make a new track!! ～Start of the Climax～",
+      "current_fingerprint": "31aa82a6cad7dadfe8ae1ab3478671249ebc15a58844c54257ca5df6130ce707",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "scenario.trackblazer.start_of_the_climax",
+          "preferred": "Start of the Climax",
+          "accepted": [
+            "Start of the Climax"
+          ],
+          "forbidden": [
+            "Climax khai mạc",
+            "Khai mạc Climax"
+          ],
+          "matched_aliases": [
+            "巅峰赛开幕"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The zh-CN subtitle 巅峰赛开幕 is the localized bridge for JP クライマックス開幕 in the third Career scenario. The released Global scenario is Trackblazer: Start of the Climax, so preserve the player-facing Global subtitle Start of the Climax rather than the mixed Vietnamese calque Climax khai mạc."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "f36a6d8bfe9190c392e9f25ed0c91f6816dfe11ad991ea2fb312cd11d93e8390"
+    },
+    {
+      "uid": "zhcn:73f2ed16ab14b6e84f54597a",
+      "source_batch": 144,
+      "entry_index": 37,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "259"
+      ],
+      "key": null,
+      "source_text": "获得短途马锦标（スプリンターズS）的胜利，\\n分别战胜大和赤骥、伏特加2次以上，\\n粉丝数达到320000人以上，达成所有育成目标完成育成",
+      "source_fingerprint": "058583ac87b2a6e0aadfcb1ea378da077e15318e6d2b20ffd17779b43ea5a2d1",
+      "current_text": "Thắng Sprinters Stakes,\\nđánh bại Daiwa Scarlet và Vodka ít nhất 2 lần mỗi người,\\nSố fan từ 320000 trở lên, đạt mọi mục tiêu và hoàn thành Career",
+      "current_fingerprint": "e9b60aa0049a0ef57e6df1c2d4f2e4cb562c13fb9f98cf553435001c4142a128",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "progress.fans",
+          "target_vi": "Số fan",
+          "matched_aliases": [
+            "粉丝数"
+          ],
+          "present": true
+        },
+        {
+          "id": "character.daiwa_scarlet",
+          "target_vi": "Daiwa Scarlet",
+          "matched_aliases": [
+            "大和赤骥"
+          ],
+          "present": true
+        },
+        {
+          "id": "character.vodka",
+          "target_vi": "Vodka",
+          "matched_aliases": [
+            "伏特加"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "cf21be902772bc34ae7d18a6ffb95237f27e954702ea71cb0c0bcab16a52b683"
+    },
+    {
+      "uid": "zhcn:0634531baca66af712e11438",
+      "source_batch": 144,
+      "entry_index": 47,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "268"
+      ],
+      "key": null,
+      "source_text": "使用「追赶」战术以人气第1获得皋月赏、日本德比、菊花赏、\\n天皇赏（秋）的胜利，其中菊花赏以3马身差以上获得胜利，\\n粉丝数达到320000人以上",
+      "source_fingerprint": "6cbc19b31f189d5e899afa551bc9b11a9a649298739c138f85f7b43479662774",
+      "current_text": "Dùng 「End Closer」, hạng 1 yêu thích: thắng Satsuki Sho, Japanese Derby,\\nKikuka Sho, Tenno Sho (Autumn); riêng Kikuka Sho cách biệt từ 3 thân,\\nSố fan từ 320000 trở lên",
+      "current_fingerprint": "83381b47aca93474e22f2eca6ed61ad50db1ea8b3df7b0fc73baa66535581714",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "progress.fans",
+          "target_vi": "Số fan",
+          "matched_aliases": [
+            "粉丝数"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.style.end_closer",
+          "preferred": "End Closer",
+          "accepted": [
+            "End Closer",
+            "End"
+          ],
+          "forbidden": [
+            "Oikomi"
+          ],
+          "matched_aliases": [
+            "追赶"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; End is acceptable in cramped UI."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "89ed16177801e11685b68c16117960b18901cb13c47eeaf17c873c1464ada1b8"
+    },
+    {
+      "uid": "zhcn:96f5535abb93f341cce5a2eb",
+      "source_batch": 145,
+      "entry_index": 23,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "318"
+      ],
+      "key": null,
+      "source_text": "所有试吃会与大丰食祭中让参加者获得顶级的满足\\n※收获！饱餐！大丰食祭限定",
+      "source_fingerprint": "447b14551ad86d34261c9f9d4d8ae436d897a786c2a91a33a3057d2c228b4bc8",
+      "current_text": "Mọi buổi nếm thử và Đại lễ hội Ẩm thực Bội thu đều đạt hài lòng cao nhất\\n※Chỉ dành cho Thu hoạch! No bụng! Đại lễ hội Ẩm thực Bội thu",
+      "current_fingerprint": "b06f4acfaddd65f8caca3ccaaf83edc3fc5bb4a4e2f72e7d444edceb195f765d",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:15bd0fa2e1b891b6d09608c7",
+      "source_batch": 145,
+      "entry_index": 49,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "341"
+      ],
+      "key": null,
+      "source_text": "从养成中获得GⅠ7胜以上的继承赛马娘处继承心愿，并分别至少战胜特别周、草上飞、神鹰、青云天空、圣王光环1次以上",
+      "source_fingerprint": "f11f04c70f0828c63789bae051d20d67a8e05cd2f32c3c2b9da7d315eadedc9e",
+      "current_text": "Kế thừa tâm ý từ Mã Nương thắng ít nhất 7 trận G1 khi huấn luyện, đánh bại Special Week, Grass Wonder, El Condor Pasa, Seiun Sky, King Halo mỗi người từ 1 lần",
+      "current_fingerprint": "a50af2e4ef0dc0dba6739aa9a55f164b330ba0d1ccce1d0d93dc15c411999a83",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "character.king_halo",
+          "target_vi": "King Halo",
+          "matched_aliases": [
+            "圣王光环"
+          ],
+          "present": true
+        },
+        {
+          "id": "character.el_condor_pasa",
+          "target_vi": "El Condor Pasa",
+          "matched_aliases": [
+            "神鹰"
+          ],
+          "present": true
+        },
+        {
+          "id": "character.grass_wonder",
+          "target_vi": "Grass Wonder",
+          "matched_aliases": [
+            "草上飞"
+          ],
+          "present": true
+        },
+        {
+          "id": "character.seiun_sky",
+          "target_vi": "Seiun Sky",
+          "matched_aliases": [
+            "青云天空"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "common.race_grade.g1",
+          "preferred": "G1",
+          "accepted": [
+            "G1"
+          ],
+          "forbidden": [
+            "GⅠ"
+          ],
+          "matched_aliases": [
+            "GⅠ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "49b3e2307a74b00f7e9daf993eee8233f71a23425290374337d5b8916b90992a"
+    },
+    {
+      "uid": "zhcn:7f3a5ee5d49af42d8f2ee908",
+      "source_batch": 145,
+      "entry_index": 64,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "131",
+        "355"
+      ],
+      "key": null,
+      "source_text": "赢得橡树大赛、伊丽莎白女王杯，且分别至少战胜机伶金花、创世驹、旺紫丁1次以上",
+      "source_fingerprint": "5037747eb9a70c9ba61707d2fd465e2d6a9e1ed22a446fc7f69c4dfef58dd0b2",
+      "current_text": "Thắng Japanese Oaks, Queen Elizabeth II Cup; hạ Curren Bouquetd'or, Chrono Genesis, Lucky Lilac mỗi người từ 1 lần",
+      "current_fingerprint": "a02b231e04746003ae4763c636ca295f3e0cb7cbc5263bdbc8b2efb3433367ae",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "character.lucky_lilac",
+          "target_vi": "Lucky Lilac",
+          "matched_aliases": [
+            "旺紫丁"
+          ],
+          "present": true
+        },
+        {
+          "id": "character.curren_bouquetdor",
+          "target_vi": "Curren Bouquetd'or",
+          "matched_aliases": [
+            "机伶金花"
+          ],
+          "present": true
+        },
+        {
+          "id": "character.chrono_genesis",
+          "target_vi": "Chrono Genesis",
+          "matched_aliases": [
+            "创世驹"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "3e84d9814a45ffa00fa7778278ffc6d1067b09a1c68c68aea99ef84d61145ebd"
+    }
+  ]
+}

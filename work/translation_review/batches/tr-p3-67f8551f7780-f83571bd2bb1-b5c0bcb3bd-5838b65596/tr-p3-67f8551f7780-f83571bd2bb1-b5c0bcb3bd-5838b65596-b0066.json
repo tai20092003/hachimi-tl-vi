@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0066",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:1854bb982004ed998fd9831d",
+      "source_batch": 45,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608032"
+      ],
+      "key": "Outgame608032",
+      "source_text": "前往训练通行证",
+      "source_fingerprint": "454bb691522ba50102f5b71e198d578aad082a0886aea4e53fbd9fdf930192cc",
+      "current_text": "Đến Thông hành",
+      "current_fingerprint": "e6c38dad12d9c96e0d047cbaa987641528a8eb3bda84f17558da2b669863f43c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:bda57305a47a8f440720018f",
+      "source_batch": 45,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608033"
+      ],
+      "key": "Outgame608033",
+      "source_text": "在训练通行证的统计期间最终日的\n5:00～11:59之间，不能购买高级通行证",
+      "source_fingerprint": "844fe8f7e74832726e91f7534b12f212b5810d997046e7aa54a7d1e096040a5a",
+      "current_text": "Ngày cuối kỳ thống kê Thông hành Huấn luyện,\ntừ 5:00～11:59 không thể mua Thông hành Cao cấp",
+      "current_fingerprint": "08184e2b018f891b9b3af637ed60f8b251cf2de2c80b34759502d4f0676b9c3f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:6ec9453359ef9948671a671a",
+      "source_batch": 45,
+      "entry_index": 46,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608038"
+      ],
+      "key": "Outgame608038",
+      "source_text": "Pick Up奖励一览",
+      "source_fingerprint": "6ca453a47e79c19d97da3654a117e166afc374f4ff37516cedcc6cfee6b3baf9",
+      "current_text": "Thưởng Pick Up",
+      "current_fingerprint": "a2b825f5e9c16c8c4e1999c54509cd0cff71b17289073bd3a1f7131a68f91369",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d8c1365870d52d1c5639b423",
+      "source_batch": 45,
+      "entry_index": 48,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608040"
+      ],
+      "key": "Outgame608040",
+      "source_text": "支援卡批量编组",
+      "source_fingerprint": "05b83256497808b46d4fce7cfa97e0b7a366dd70e6a055d12fd4ee9e8722ecb0",
+      "current_text": "Lập cả đội Support Card",
+      "current_fingerprint": "be2821c6ebbfc5fab94f9264e7411132f4234c8baa5c43fd77fcabb2311f8549",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:59c6e56ac230d26025b0f793",
+      "source_batch": 45,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608043"
+      ],
+      "key": "Outgame608043",
+      "source_text": "将放弃更改并移至其他页面\n确定吗？",
+      "source_fingerprint": "e60b59deec73ea2715b7a7183154695a248a5337e9951e83302ede79436c3580",
+      "current_text": "Hủy thay đổi và sang trang khác\nBạn chắc chắn chứ?",
+      "current_fingerprint": "4941243dcd9df23ac9472329814016b1f75dfb2115ee816a34847680fc78f725",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b0398bbd6560e16880c75c07",
+      "source_batch": 45,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608044"
+      ],
+      "key": "Outgame608044",
+      "source_text": "自主训练育成完成后，可获得{0}",
+      "source_fingerprint": "1e7a279a32ec09fce0d2af9fdffa89046a4394156d3ecff724cbaca53d03386e",
+      "current_text": "Sau khi xong huấn luyện tự chủ, có thể nhận {0}",
+      "current_fingerprint": "c2d8d70232e61d2ead8fa5c3c158c069379f24a702c50d09711dbaba0fd3b36d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:343ba3612a823467a925ffc0",
+      "source_batch": 45,
+      "entry_index": 53,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608045"
+      ],
+      "key": "Outgame608045",
+      "source_text": "批量编组",
+      "source_fingerprint": "09a3079b185201a8c0638d3edcf7d237031eb707cb5843244766a14801a021f4",
+      "current_text": "Lập cả đội",
+      "current_fingerprint": "0be634ff59aa7abd842a8b50b83c84c28275bbe4b9760a34342f48de4edbbc4d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c5ea6bdfffd2d0c6c035e4db",
+      "source_batch": 45,
+      "entry_index": 57,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608051"
+      ],
+      "key": "Outgame608051",
+      "source_text": "训练员指南的推荐技能",
+      "source_fingerprint": "ff1494b7b8075829ba715db34e82611d212ffa7d1e134fb5b44a6536db56db21",
+      "current_text": "Skill gợi ý ở Hướng dẫn Trainer",
+      "current_fingerprint": "dcc6eda6ed8a189b41eac81bb4028e3e06074fc6b09c34adfa99131207253754",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        },
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "5d7d3f4aa17d1448ee1c125dd2e5c079be2fca1de4a422dbd1f322d5e175d351"
+    },
+    {
+      "uid": "zhcn:364eb7dbb186b51a0728b200",
+      "source_batch": 45,
+      "entry_index": 60,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608054"
+      ],
+      "key": "Outgame608054",
+      "source_text": "技能一览",
+      "source_fingerprint": "1501704c6495703d35921b2818d5dfe3186902156ad3b76a993953224a692c73",
+      "current_text": "Xem Skill",
+      "current_fingerprint": "5e2219dab1fad820fa1dcc7fee547f10d36e4f8b6efeedeefeef4704bc6d73a8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1386ca3819704974ee19a5b5081d84ea264215fa3b33e0ec7713a531b3cf8c72"
+    },
+    {
+      "uid": "zhcn:604b5864519a2541a781568f",
+      "source_batch": 45,
+      "entry_index": 63,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608057"
+      ],
+      "key": "Outgame608057",
+      "source_text": "持有技能的效果",
+      "source_fingerprint": "4499026966c6fdbbd3c09597909c244a973874d5bedd9c6fd577dfce74cffc2c",
+      "current_text": "Hiệu ứng Skill sở hữu",
+      "current_fingerprint": "a334e90d64266dd4d5669ec1ce466d04f95753c30c6cd188e6da7efc6a64d0ae",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1386ca3819704974ee19a5b5081d84ea264215fa3b33e0ec7713a531b3cf8c72"
+    },
+    {
+      "uid": "zhcn:8d032d22e563f563861e0c45",
+      "source_batch": 45,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608063"
+      ],
+      "key": "Outgame608063",
+      "source_text": "从支援卡中搜索",
+      "source_fingerprint": "29b79b9bbbcde9191bf6d16b5fbdb2541acdf1d82063f576440bff3b3ecb646b",
+      "current_text": "Tìm ở Support Card",
+      "current_fingerprint": "84f26b0aef91202e3c0b54ea69df1468d30ccdb0bc21ae19c13881aa8e95cd0e",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:dcf009afb551cd66411e239a",
+      "source_batch": 45,
+      "entry_index": 71,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608066"
+      ],
+      "key": "Outgame608066",
+      "source_text": "身位向前",
+      "source_fingerprint": "2c7bbb6f367f636868ff17316bde760d599bcf0c39900c10128965252657ee29",
+      "current_text": "Vươn lên",
+      "current_fingerprint": "f89d0e91083c1c53f4948c9608337221a2fc2d11a137d2344a42d1448155e53c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:9b9f9c7574c260a49ce85aee",
+      "source_batch": 45,
+      "entry_index": 75,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608070"
+      ],
+      "key": "Outgame608070",
+      "source_text": "扩大视野",
+      "source_fingerprint": "ada9677ba202a243a9fc7f267566c370431f20eb1e2690bf971c14910f85f4e0",
+      "current_text": "Mở tầm nhìn",
+      "current_fingerprint": "80c0ffa6f37d4d1651aec23a5552d2e4a131689c3ccf209d5e7366cf8861180b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d86ddbaa73d0742ea3cb57b0",
+      "source_batch": 45,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608071"
+      ],
+      "key": "Outgame608071",
+      "source_text": "展现后劲",
+      "source_fingerprint": "507c88ee4e815df43c492f509dd92e00e9b84b6a8651a90476651cae16cae207",
+      "current_text": "Dồn sức cuối",
+      "current_fingerprint": "24e1eb2f772653f063086baf958b8f270e0179cebd7dd7df3c52c9d3f99c47a3",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:40f193f3497d7a1e1501273b",
+      "source_batch": 46,
+      "entry_index": 2,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608077"
+      ],
+      "key": "Outgame608077",
+      "source_text": "减益：视野",
+      "source_fingerprint": "d03f0d17d5c6145edd2e0ff42b4e3824a26c7be32178d270335599ad51c8d417",
+      "current_text": "Giảm: Tầm nhìn",
+      "current_fingerprint": "beed62db0f17ba78e0c5e22f1ee7da823aa3006b3d9fd891d7d504811789fa7c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ac6cb3d3b5bd2f2bff5205f2",
+      "source_batch": 46,
+      "entry_index": 3,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608078"
+      ],
+      "key": "Outgame608078",
+      "source_text": "未设置训练员指南",
+      "source_fingerprint": "9231f545f6804dea35a0fd21ee40780fe10a5f1388ed1d26bc9ecdf76be5a7f6",
+      "current_text": "Chưa đặt chỉ dẫn Trainer",
+      "current_fingerprint": "e362db924b81673de9cec2abba17944a33453640a2a46553b6d22668e241a601",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:9e1c38879daaec54736b2ada",
+      "source_batch": 46,
+      "entry_index": 6,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608081"
+      ],
+      "key": "Outgame608081",
+      "source_text": "关闭后，包含代表赛马娘及育成支援卡在内的训练员\n信息，将不会显示在搜索结果与推荐中",
+      "source_fingerprint": "d9ef628ec5e832e5ebb53c04332778eba368fd8c3e10a83a37856d2a63b991a7",
+      "current_text": "Khi tắt, thông tin Trainer, gồm Mã Nương đại diện và Support Card\nhuấn luyện, sẽ không xuất hiện trong kết quả tìm kiếm hay đề xuất",
+      "current_fingerprint": "164353de69000735dc95f3433739849dbc218a52a302f1ec7b5c6b8bf29efd33",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        },
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "487ba301acdf8d50597270fee9bdf9eb088f80e116e8d99ae22296a9094e1ac2"
+    },
+    {
+      "uid": "zhcn:1ff6a39cdee8b561ac5749d5",
+      "source_batch": 46,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608085"
+      ],
+      "key": "Outgame608085",
+      "source_text": "技能的效果",
+      "source_fingerprint": "70b9ebdb8a6d74147c96684d8d6542772354b746751b28dc1464b9ee9bb41a58",
+      "current_text": "Hiệu ứng Skill",
+      "current_fingerprint": "4503c0db17d7f7cd83a197365590afe169154bef04efec1156c34f1301a90afb",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1386ca3819704974ee19a5b5081d84ea264215fa3b33e0ec7713a531b3cf8c72"
+    },
+    {
+      "uid": "zhcn:9062946d7572fda0b8f3727a",
+      "source_batch": 46,
+      "entry_index": 10,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608086"
+      ],
+      "key": "Outgame608086",
+      "source_text": "技能的发动条件",
+      "source_fingerprint": "41f0c4635978b0836f161d48ef0f61573e8b75e72b01db15cc1aa9ac25c41820",
+      "current_text": "Điều kiện bật Skill",
+      "current_fingerprint": "09d4dc8f24b32cc70ac1572ba68ee6639fe091ece79e944640948416a8489efc",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1386ca3819704974ee19a5b5081d84ea264215fa3b33e0ec7713a531b3cf8c72"
+    },
+    {
+      "uid": "zhcn:b32d5a4f29870ee68740ed66",
+      "source_batch": 46,
+      "entry_index": 13,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame608089"
+      ],
+      "key": "Outgame608089",
+      "source_text": "可选技能",
+      "source_fingerprint": "cebe665bf460c762e92cb34f4fe6c8182c015271e4ca29b5d7b7e0a33035f03c",
+      "current_text": "Skill để chọn",
+      "current_fingerprint": "b7dc1887c119bdc2c49548faa3cf73ee24bdf3f64962e39c10bd2c7dfb38d9cb",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1386ca3819704974ee19a5b5081d84ea264215fa3b33e0ec7713a531b3cf8c72"
+    }
+  ]
+}

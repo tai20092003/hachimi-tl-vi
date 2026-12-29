@@ -1,0 +1,821 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0028",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:c35e683d21fc4c695520eade",
+      "source_batch": 21,
+      "entry_index": 62,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0059"
+      ],
+      "key": "Gacha0059",
+      "source_text": "可以兑换育成赛马娘兑换点数",
+      "source_fingerprint": "f39128487600ece8158363e55604c71be8bffd13432bd6e5a8de3372f944e0a1",
+      "current_text": "Exchange Points đổi Trainee",
+      "current_fingerprint": "988669117301fc875252e21433270e214d29f6bbc37b9bedecc50b015eba6536",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "career.ui.trainee.localize",
+          "preferred": "Trainee",
+          "accepted": [
+            "Trainee"
+          ],
+          "forbidden": [
+            "Uma Musume huấn luyện",
+            "Uma Musume Huấn luyện",
+            "Mã Nương huấn luyện",
+            "Mã Nương đang huấn luyện"
+          ],
+          "matched_aliases": [
+            "育成赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The full compound 育成赛马娘 denotes the established player-facing Trainee concept throughout localize UI labels and descriptions. Scope remains on the complete compound only, so bare 育成 and bare 赛马娘 keep their distinct Career/world meanings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "gacha.exchange_points",
+          "preferred": "Exchange Points",
+          "accepted": [
+            "Exchange Point",
+            "Exchange Points"
+          ],
+          "forbidden": [
+            "Điểm đổi",
+            "Điểm cần để đổi",
+            "Pt đổi",
+            "điểm đổi",
+            "điểm cần để đổi"
+          ],
+          "matched_aliases": [
+            "兑换点数"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "交換Pt",
+            "交換ポイント"
+          ],
+          "note": "兑换点数/兑换Pt in Gacha UI is the banner pity currency shown as Exchange Points in Global usage. Restrict to Gacha localize keys so generic shop exchanges or story language do not become a pity-currency match."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "4a46f58513e575ce268d90c1f05779dca1304867f3c97fa5b0e96e00d2cdede0"
+    },
+    {
+      "uid": "zhcn:30d9bfdd3881b590dc0f8cad",
+      "source_batch": 21,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0062"
+      ],
+      "key": "Gacha0062",
+      "source_text": "可以兑换支援卡兑换点数",
+      "source_fingerprint": "b1df9635981215838e13b87a35250ee96b44cb4a0b75ed3c233d49fee13459ee",
+      "current_text": "Exchange Points đổi Support Card",
+      "current_fingerprint": "12b10d7b5af50f1beefd5a0371fc3ab10983ed8494cbef08c15d9f27f8700a0e",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        },
+        {
+          "id": "gacha.exchange_points",
+          "preferred": "Exchange Points",
+          "accepted": [
+            "Exchange Point",
+            "Exchange Points"
+          ],
+          "forbidden": [
+            "Điểm đổi",
+            "Điểm cần để đổi",
+            "Pt đổi",
+            "điểm đổi",
+            "điểm cần để đổi"
+          ],
+          "matched_aliases": [
+            "兑换点数"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "交換Pt",
+            "交換ポイント"
+          ],
+          "note": "兑换点数/兑换Pt in Gacha UI is the banner pity currency shown as Exchange Points in Global usage. Restrict to Gacha localize keys so generic shop exchanges or story language do not become a pity-currency match."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:369b4c7f224ffa3ed6a79fbc",
+      "source_batch": 21,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0066"
+      ],
+      "key": "Gacha0066",
+      "source_text": "10连抽奖券",
+      "source_fingerprint": "2dd286ee1389198dc943aecff9dbb86cef53b7502be59a674a7fe1039992d8bd",
+      "current_text": "Scout Ticket 10x",
+      "current_fingerprint": "17ecf07027f6c91ec572dd87aa51081778618094004ac37e31861e26a9e3901d",
+      "risk_flags": [
+        "source_bridge_term"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "gacha.scout_ticket",
+          "preferred": "Scout Ticket",
+          "accepted": [
+            "Scout Ticket",
+            "Scout Tickets"
+          ],
+          "forbidden": [
+            "Vé Gacha",
+            "vé Gacha",
+            "vé gacha"
+          ],
+          "matched_aliases": [
+            "抽奖券"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "ガチャチケット"
+          ],
+          "note": "Gacha0065/0066 prove 抽奖券 as the generic Scout Ticket token, including the 10-pull ticket label. Scope to Gacha localize keys; named or event-specific ticket identities remain outside this generic lock."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:782cae85de906d3c4540c4fc",
+      "source_batch": 21,
+      "entry_index": 74,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0074"
+      ],
+      "key": "Gacha0074",
+      "source_text": "现在没有开放的奖池",
+      "source_fingerprint": "3d3d880064c1c0c076c65a5725e410d1737c2db25e1cc1cda1037120b5f551ea",
+      "current_text": "Không có Chiêu mộ đang mở",
+      "current_fingerprint": "06e0c26270f29eb812ef94ff798f8ef0e75df65253e92df0b9e3b0636922c07c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:d9c6e4a0da0330e186522975",
+      "source_batch": 21,
+      "entry_index": 78,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0078"
+      ],
+      "key": "Gacha0078",
+      "source_text": "附赠！",
+      "source_fingerprint": "2518b97dae1cf0a873b53936d5a780027eeb253f65c026c31a5875c6bb0dc627",
+      "current_text": "Quà kèm!",
+      "current_fingerprint": "21a9f6c247484d56776613596797d6b428618709db27dd4cecc60ca958fcd78a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:84a27a0675c9cb492d92ffb9",
+      "source_batch": 22,
+      "entry_index": 3,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0083"
+      ],
+      "key": "Gacha0083",
+      "source_text": "<atlas=PreIn sprite=utx_ico_notice_00/>{0}不足",
+      "source_fingerprint": "3101253e2d5ff185b2b6ade81587dda87223099aeb0ab000ad27f42cc38d7390",
+      "current_text": "<atlas=PreIn sprite=utx_ico_notice_00/>Thiếu {0}",
+      "current_fingerprint": "2b6b13f4cedfc75565fcd1735cb543d3b73846cfd9c3f9c674e0ef2d63796460",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:156798bac746aa2caf67dad4",
+      "source_batch": 22,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0088"
+      ],
+      "key": "Gacha0088",
+      "source_text": "请选择通过奖品获得的碎片。",
+      "source_fingerprint": "7c15ed5b2766c3a936098a115520fb1c005b1f0471780c4a4e44524dd6f45c8e",
+      "current_text": "Hãy chọn mảnh nhận từ phần thưởng.",
+      "current_fingerprint": "599287c0b125d7d9b292bfc686d2fbe6dfa1de4a912487aa6229696a94f1b48b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c41354a2f34c4ec5d6966859",
+      "source_batch": 22,
+      "entry_index": 13,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0096"
+      ],
+      "key": "Gacha0096",
+      "source_text": "奖池中登场的支援卡详情",
+      "source_fingerprint": "73393155327a3630ccb464b2cc87a5ec64ec4838cbead3d0fc8a0db77ad050d1",
+      "current_text": "Chi tiết Support Card Chiêu mộ",
+      "current_fingerprint": "90a60e7b8f92a2e1b500c76742f513997d732f9c069c586f952cdbb16caa017a",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:b3689eafc23bad164c3d14ff",
+      "source_batch": 22,
+      "entry_index": 14,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0097"
+      ],
+      "key": "Gacha0097",
+      "source_text": "可确认奖池中登场的支援卡能力",
+      "source_fingerprint": "13f2afa06f9788337e08664bb1ac2ff2116f5bb6965013d26dc92d16ffc03134",
+      "current_text": "Xem chỉ số Support Card trong Chiêu mộ",
+      "current_fingerprint": "25c25f0aec1ea853de06874382b9431d1d7f1b1fa831ac3aebcd7398342a724a",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "f0642d07ee89d8db529d15030c0ca2ab832c2cff0a4e9edb651c2d95fc056ab3"
+    },
+    {
+      "uid": "zhcn:7b58974f0f3f4adfcd3f85d1",
+      "source_batch": 22,
+      "entry_index": 16,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0099"
+      ],
+      "key": "Gacha0099",
+      "source_text": "现在无法选择这个奖品",
+      "source_fingerprint": "ef1b12a958dce960741af3279148627db190e67c38240f780e9d9b8d570f1bdb",
+      "current_text": "Hiện không thể chọn quà này",
+      "current_fingerprint": "6c1128edf6826855f1a0b039103c6ab5989730621d7fbe6b7d3998789d554efe",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:97140815ca87240461a5eb84",
+      "source_batch": 22,
+      "entry_index": 20,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0103"
+      ],
+      "key": "Gacha0103",
+      "source_text": "请选择奖品。",
+      "source_fingerprint": "64e4790a4de6f8e333840c11e1319a7e133c0de768b33441ce4e04b7d79faae9",
+      "current_text": "Hãy chọn quà.",
+      "current_fingerprint": "3bdc856468ea96b2b830798d2ad9da66f174e1ba359283bd1170b7f205dc5e28",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:06e0965e0b68333875557b5f",
+      "source_batch": 22,
+      "entry_index": 26,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0109"
+      ],
+      "key": "Gacha0109",
+      "source_text": "无期限",
+      "source_fingerprint": "47ed9a9426ceef8c7b011608c7bcfb918094c02a1f8eec2ceee4e215a6cf4ba6",
+      "current_text": "Không hạn",
+      "current_fingerprint": "c19b1dd3c301e6dde746c9a71f8f7c59b8b9d99e9d08e15650864fa737e92d26",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:427ad9e061f3b41779234072",
+      "source_batch": 22,
+      "entry_index": 27,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0110"
+      ],
+      "key": "Gacha0110",
+      "source_text": "现在没有开放的奖池。",
+      "source_fingerprint": "95bea03b30e186d37a1bcac44cb17dad2a8e8c58d76caa6ab8d11945c9d2bfb7",
+      "current_text": "Không có Chiêu mộ đang mở.",
+      "current_fingerprint": "7265d413a69f5ab0513e83eff48b72a2edc5a90586fdd36c8820f92583dc3e12",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:4e7331e177001701056af75b",
+      "source_batch": 22,
+      "entry_index": 28,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0111"
+      ],
+      "key": "Gacha0111",
+      "source_text": "抽奖日期",
+      "source_fingerprint": "5aa4571d69979ff7a13550109818fe4f7093f46daa03480017da899810683233",
+      "current_text": "Ngày quay",
+      "current_fingerprint": "003fa7f700778e4dbfe12e5c14f40fd13156e078e043cc3d9fddd403bf03914c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:0ca2bd7b9ba4550bf8f3f557",
+      "source_batch": 22,
+      "entry_index": 29,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha0112"
+      ],
+      "key": "Gacha0112",
+      "source_text": "由于最近没有抽奖所以没有记录",
+      "source_fingerprint": "964fba8c97d7f793a7c39163668c1ba8d9cceecedd9d040cbdba31fca6023d49",
+      "current_text": "Không có lịch sử vì gần đây chưa quay",
+      "current_fingerprint": "2b6eee125df2b89b1ead8489316ba1ec015280504bb616a4d12314bf490c68eb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:1b3a5ce527f536f69c4ea425",
+      "source_batch": 22,
+      "entry_index": 35,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha124003"
+      ],
+      "key": "Gacha124003",
+      "source_text": "10连",
+      "source_fingerprint": "12f2636df6b4c21b6acffc0f3055826c2b538ae474b71562c047b513586d0074",
+      "current_text": "10 lượt",
+      "current_fingerprint": "4f8a972ac2d11aa4b83d64a2e346ab6abd99975a54b6b43b8e0ac0f4ed5c4a92",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:6d15c7ea9b1ae415664733f7",
+      "source_batch": 22,
+      "entry_index": 38,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha124006"
+      ],
+      "key": "Gacha124006",
+      "source_text": "抽奖库存通知",
+      "source_fingerprint": "ece7d1eb5a58feb6f0a416517f0f95a5f169d54564a7ca6ec03fb1578b9e84e5",
+      "current_text": "Lượt Gacha còn lại",
+      "current_fingerprint": "e83b8fc34ac8d9e5a719c5a4fa7433b4ac33834c662d1913000f72ddf14843f5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:16d14606bc728324821883dc",
+      "source_batch": 22,
+      "entry_index": 42,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha400101"
+      ],
+      "key": "Gacha400101",
+      "source_text": "已使用",
+      "source_fingerprint": "9845c165151daee324a95af28d3fa2ace20fc333702ee552629338ef6ca5b382",
+      "current_text": "Đã dùng",
+      "current_fingerprint": "9db1bfcef0a63a9c224716e18be048a103733e6ecb1115ee2f4575c614ff110f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:96f86debbdc980e550e40d63",
+      "source_batch": 22,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha408005"
+      ],
+      "key": "Gacha408005",
+      "source_text": "印章奖励",
+      "source_fingerprint": "b8cbef903677bbeb267091c39d966f637c1840bc03f4e59ddcdbe941f3271f73",
+      "current_text": "Thưởng Stamp",
+      "current_fingerprint": "c137b1413eec16cc51bc4f51219b89821b599ace1b0a51ebc6881751ed2fb5dd",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "system.gacha_stamp",
+          "preferred": "Stamp",
+          "accepted": [
+            "Stamp"
+          ],
+          "forbidden": [
+            "印章"
+          ],
+          "matched_aliases": [
+            "印章"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Recurring Uma Musume gacha Stamp mechanic. The live Vietnamese UI already uses Stamp, and player-facing references identify the mechanic and its Stamp Sheet using the English loanword Stamp; keep that identity consistently across Stamp, Stamp Board and Stamp Reward UI."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "c71f6e14059fd62124a36b34460d6e75d0686b7871fff6b289fa7e3fe42a5afd"
+    },
+    {
+      "uid": "zhcn:4f27b1068f4ac4de49c8ce2f",
+      "source_batch": 22,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha408010"
+      ],
+      "key": "Gacha408010",
+      "source_text": "之后没有更多印章板了",
+      "source_fingerprint": "5139ad254a996f6a4a2e26c0f840e8ad86811adbb75836710382a299f3732808",
+      "current_text": "Không còn Bảng Stamp kế tiếp",
+      "current_fingerprint": "fc998aa3b6fe0d476340c65347374c6253290c68a1da04f87ac1e0ddd5a536dd",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "system.gacha_stamp",
+          "preferred": "Stamp",
+          "accepted": [
+            "Stamp"
+          ],
+          "forbidden": [
+            "印章"
+          ],
+          "matched_aliases": [
+            "印章"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Recurring Uma Musume gacha Stamp mechanic. The live Vietnamese UI already uses Stamp, and player-facing references identify the mechanic and its Stamp Sheet using the English loanword Stamp; keep that identity consistently across Stamp, Stamp Board and Stamp Reward UI."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "c71f6e14059fd62124a36b34460d6e75d0686b7871fff6b289fa7e3fe42a5afd"
+    }
+  ]
+}

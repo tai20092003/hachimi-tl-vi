@@ -1,0 +1,855 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0093",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:c3910a854bf67ec98d42eee5",
+      "source_batch": 64,
+      "entry_index": 43,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop511001"
+      ],
+      "key": "Shop511001",
+      "source_text": "要使用{0}\n兑换为所选物品吗？",
+      "source_fingerprint": "ef8dbf58c282cf2413c85c4da8d7e79d7d7164c606475f02b54803c174160acc",
+      "current_text": "Dùng {0}\nđổi lấy vật phẩm đã chọn?",
+      "current_fingerprint": "2dc9453a117d659e99ab96d8b940ca9fcbb3ce6cefb5cafd7288641c98b2c8a6",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c8b2d8bb82ac08bff608b421",
+      "source_batch": 64,
+      "entry_index": 44,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop511002"
+      ],
+      "key": "Shop511002",
+      "source_text": "已达到最大性能解放的支援卡将被送至保管室",
+      "source_fingerprint": "168959090c2aef15fda4b462114254a1f703812454085d0b71fb1bcce8803b79",
+      "current_text": "Support Card đạt Performance Release tối đa sẽ vào kho lưu trữ",
+      "current_fingerprint": "ba7282048ffca1dbc472ebdbf597e617c944257ce531eff4839ede618cda4ae5",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        },
+        {
+          "id": "support.performance_release.localize",
+          "preferred": "Performance Release",
+          "accepted": [
+            "Performance Release"
+          ],
+          "forbidden": [
+            "mở khóa tiềm năng",
+            "Mở khóa tiềm năng",
+            "giải phóng hiệu năng",
+            "Giải phóng hiệu năng"
+          ],
+          "matched_aliases": [
+            "性能解放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support-card progression system introduced with the 4.5th-anniversary support-card overhaul: JP 上限解放 was replaced by 性能解放, with support effects applied by release stage. Use Performance Release to distinguish this support-card mechanic from trainee Potential."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "7254c9060443f966392f1353b31fee15174ad20cab75995864cb7eca3cac6611"
+    },
+    {
+      "uid": "zhcn:cbd9954139b4d9d4fb6bb8be",
+      "source_batch": 64,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop511003"
+      ],
+      "key": "Shop511003",
+      "source_text": "<atlas=PreIn sprite=utx_ico_notice_00/><color=#ff4400>可从能够进行性能解放的支援卡中选择</color>",
+      "source_fingerprint": "e0908a9291711c14bc6429fa7bdfb67ec50af10a8df11d30789912200477fe0b",
+      "current_text": "<atlas=PreIn sprite=utx_ico_notice_00/><color=#ff4400>Chọn từ Support Card có thể Performance Release</color>",
+      "current_fingerprint": "6847593bc89c9408fd25fc0eddfb4f9a8307b3cdd06042f200c67d51c40a65ea",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        },
+        {
+          "id": "support.performance_release.localize",
+          "preferred": "Performance Release",
+          "accepted": [
+            "Performance Release"
+          ],
+          "forbidden": [
+            "mở khóa tiềm năng",
+            "Mở khóa tiềm năng",
+            "giải phóng hiệu năng",
+            "Giải phóng hiệu năng"
+          ],
+          "matched_aliases": [
+            "性能解放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support-card progression system introduced with the 4.5th-anniversary support-card overhaul: JP 上限解放 was replaced by 性能解放, with support effects applied by release stage. Use Performance Release to distinguish this support-card mechanic from trainee Potential."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "7254c9060443f966392f1353b31fee15174ad20cab75995864cb7eca3cac6611"
+    },
+    {
+      "uid": "zhcn:5e301a245aaeaf698a4a28aa",
+      "source_batch": 64,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop511005"
+      ],
+      "key": "Shop511005",
+      "source_text": "没有可进行性能解放的支援卡",
+      "source_fingerprint": "ea34e919fd39f41c5cb8c14ac6d33b24749b7ac17a0def427e687b2e1614f1fe",
+      "current_text": "Không có Support Card để Performance Release",
+      "current_fingerprint": "7308b4203318e994aad802c7bf8a18eba3eb6e3f395ea7d1dd0e64d3ab8991fb",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        },
+        {
+          "id": "support.performance_release.localize",
+          "preferred": "Performance Release",
+          "accepted": [
+            "Performance Release"
+          ],
+          "forbidden": [
+            "mở khóa tiềm năng",
+            "Mở khóa tiềm năng",
+            "giải phóng hiệu năng",
+            "Giải phóng hiệu năng"
+          ],
+          "matched_aliases": [
+            "性能解放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support-card progression system introduced with the 4.5th-anniversary support-card overhaul: JP 上限解放 was replaced by 性能解放, with support effects applied by release stage. Use Performance Release to distinguish this support-card mechanic from trainee Potential."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "7254c9060443f966392f1353b31fee15174ad20cab75995864cb7eca3cac6611"
+    },
+    {
+      "uid": "zhcn:153bc3b05b5e219773afa7ac",
+      "source_batch": 64,
+      "entry_index": 48,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop511006"
+      ],
+      "key": "Shop511006",
+      "source_text": "已达到最大性能解放，无法使用解放结晶",
+      "source_fingerprint": "f394b0fbf7960fb82764dfa185a46f00aa36f346c122a9b5c3ac25c01de8df00",
+      "current_text": "Đã Performance Release tối đa, không thể dùng Kết tinh",
+      "current_fingerprint": "c3d11497ff94353958063b6ece677c72f02cd6c36e3d893f5b3646b8ffd38fac",
+      "risk_flags": [
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "support.performance_release.localize",
+          "preferred": "Performance Release",
+          "accepted": [
+            "Performance Release"
+          ],
+          "forbidden": [
+            "mở khóa tiềm năng",
+            "Mở khóa tiềm năng",
+            "giải phóng hiệu năng",
+            "Giải phóng hiệu năng"
+          ],
+          "matched_aliases": [
+            "性能解放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support-card progression system introduced with the 4.5th-anniversary support-card overhaul: JP 上限解放 was replaced by 性能解放, with support effects applied by release stage. Use Performance Release to distinguish this support-card mechanic from trainee Potential."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1c086e135492722f18e52c4a2dc73ed58efed604e8fab0ffc380072cd6ccc565"
+    },
+    {
+      "uid": "zhcn:e3cd3e3c423161f880129afb",
+      "source_batch": 64,
+      "entry_index": 49,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop511007"
+      ],
+      "key": "Shop511007",
+      "source_text": "关于解放结晶",
+      "source_fingerprint": "add1357ad75c4ab143fa6d27706d796ec6129c2ba3e151629419345c3c937d7b",
+      "current_text": "Kết tinh mở khóa",
+      "current_fingerprint": "2809c76f1745504636ad7c1415aed70936c1f9d45a2666d2776ba04e5de6d9d0",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:fa8e8eb8801ae22dc3a81083",
+      "source_batch": 64,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop511009"
+      ],
+      "key": "Shop511009",
+      "source_text": "是否消耗{0}\n扩充开放上限？",
+      "source_fingerprint": "7e25977eefed4261356a1eae72fe3c60914aa13539824ad4a753a81de7dbed1f",
+      "current_text": "Tiêu {0} để nâng\ntrần mở khóa?",
+      "current_fingerprint": "89b9a8987848e87ea5f93f559b97ffb64f83552b0cdcf0193a38da14508f53ec",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a5d67551fbe44f993f140ea1",
+      "source_batch": 64,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop511010"
+      ],
+      "key": "Shop511010",
+      "source_text": "已扩充开放上限",
+      "source_fingerprint": "59645d4a3431c3ae7d094ffd925a5dfe3507fa7c5e52aa5ddad3bacacfb9bc11",
+      "current_text": "Đã nâng trần mở khóa",
+      "current_fingerprint": "0ae69ec8c8b6c7113e6db50dd6a672e25c9019b15db1f99f7560df6d22408f37",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:cba73eba5619bb9bad01d77f",
+      "source_batch": 64,
+      "entry_index": 53,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop511011"
+      ],
+      "key": "Shop511011",
+      "source_text": "没有交换对象",
+      "source_fingerprint": "6f1fb4a6be7c2f862d9829d658328980bed7902b2ebefd59eb33c4a6bf8695fb",
+      "current_text": "Không có gì để đổi",
+      "current_fingerprint": "c2e47d27fc1a183af9a0191385acbc4a131de3860a747288abaa0eebd285b931",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d4872878e4cfdf82e9d8921a",
+      "source_batch": 64,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608022"
+      ],
+      "key": "Shop608022",
+      "source_text": "没有可购买的商品",
+      "source_fingerprint": "e41298b0866b1f60377a59df775b1c028d99c9ebd9b0c7885d7d81ac13409f2e",
+      "current_text": "Không có hàng để mua",
+      "current_fingerprint": "84bccebc3d4469134b9d23c9a331cc9c11a6d2543542d0f7f881df187695a270",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:95be7ef939281708042517c0",
+      "source_batch": 64,
+      "entry_index": 66,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608023"
+      ],
+      "key": "Shop608023",
+      "source_text": "限定次数",
+      "source_fingerprint": "1824be8659d699b514ded9aea163128180af2e7d152d8a243b7eac5e02b12392",
+      "current_text": "Số lần tối đa",
+      "current_fingerprint": "a3f5c191bc6e4f0ebe8a6f6037dec0c2cf8f4c0180688e5efb048c309df243e5",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:e8e1dd3c8fbda5f96e0933d8",
+      "source_batch": 64,
+      "entry_index": 67,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608024"
+      ],
+      "key": "Shop608024",
+      "source_text": "支援卡持有情况",
+      "source_fingerprint": "92a3240b8f0e991a65c4ecd15c602f8cbfb0808caf3847405dd7090dc75ecbc7",
+      "current_text": "Support Card hiện có",
+      "current_fingerprint": "f4aa5f1501910d083c9766b6eb6cd0d0ca23bfef1f81741a24e61ecdf487f076",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:c164786a5c2f8c7b7cbb5160",
+      "source_batch": 64,
+      "entry_index": 68,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608025"
+      ],
+      "key": "Shop608025",
+      "source_text": "其他持有数量",
+      "source_fingerprint": "39aa05ef7dd352dbd7050df1ea75881842bc226c41ecdd7e82d44a1f07b7a099",
+      "current_text": "Số khác đang có",
+      "current_fingerprint": "858846bd3887d0a64159a513d9a634bab5fd3cd8ef5fe88ad0f8ac4b39c26628",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:296c5d12c4962cf9003cbab6",
+      "source_batch": 64,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608026"
+      ],
+      "key": "Shop608026",
+      "source_text": "预计购买数量",
+      "source_fingerprint": "9710ced50ad2e0a736eca136795aa8d68242bb1c2c350a58511f88bed4846675",
+      "current_text": "Số lượng sẽ mua",
+      "current_fingerprint": "d2765ead81902f5ada989715479babe2ba893cc949763f250569dde2747b1ab9",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:147c6b22bd01cd9f206a2cbe",
+      "source_batch": 64,
+      "entry_index": 71,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608028"
+      ],
+      "key": "Shop608028",
+      "source_text": "支援卡数量确认",
+      "source_fingerprint": "1b7f2d91234b6fc7cf8b3a58e26a2ef5fd71e226ec7536f1243f4cd32a1c00ec",
+      "current_text": "Xem số Support Card",
+      "current_fingerprint": "2ca791dfcee297f7f549ca2cf89defdc00ede3d1840021b755287a446e8e07b3",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:bb8e9ebfa638d1de18c25b70",
+      "source_batch": 64,
+      "entry_index": 72,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608029"
+      ],
+      "key": "Shop608029",
+      "source_text": "以下支援卡各包含1张",
+      "source_fingerprint": "0766d34504def2976814138227d51ced388a4a915f3f9c24cf9073212a2efe87",
+      "current_text": "1 bản mỗi Support Card sau",
+      "current_fingerprint": "95b51c6d87420187e7b00c4501b26bf220af19147b654f0e0e804e64611de455",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term",
+        "upper_bound_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:9119e8a07fe6c395d242d307",
+      "source_batch": 64,
+      "entry_index": 74,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608040"
+      ],
+      "key": "Shop608040",
+      "source_text": "无法显示商店界面\n可能是通信超时、充值受限，\n或未登录Steam。\n请确认充值限制和登录状态。\n\n如上述无问题，请检查网络状况，\n并重新进入商店界面。\n如果仍无法显示商店界面，\n请重启应用或设备。",
+      "source_fingerprint": "e284e9c5cd76f9601db445ad2ae3cca387848864d936e8f199c4e7af53157045",
+      "current_text": "Không thể hiển thị Cửa hàng\nCó thể do hết thời gian kết nối, bị giới hạn nạp,\nhoặc chưa đăng nhập Steam.\nHãy kiểm tra giới hạn nạp và trạng thái đăng nhập.\n\nNếu không có vấn đề, hãy kiểm tra kết nối mạng,\nrồi vào lại Cửa hàng.\nNếu vẫn không thể hiển thị Cửa hàng,\nhãy khởi động lại ứng dụng hoặc thiết bị.",
+      "current_fingerprint": "64bc6a5c9b3b4b0b9f4c85d41927047372e8dbcfc9b83d546bac90a9d22e1198",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d0c73c6e1d532e3a30f5e378",
+      "source_batch": 64,
+      "entry_index": 75,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608042"
+      ],
+      "key": "Shop608042",
+      "source_text": "是否确认详情？",
+      "source_fingerprint": "72d97be03785c22a151ff948891654ac290329165e74bfb8fc89c17a04d76ec9",
+      "current_text": "Xem chi tiết?",
+      "current_fingerprint": "eba133835f767ad5c7be35ee06754e2fc3dfc1f8ff1386f1eb459a437bd1e5d0",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:589efc7d4ec0636d4f316935",
+      "source_batch": 64,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop608043"
+      ],
+      "key": "Shop608043",
+      "source_text": "「{0}」即将过期\n如果想继续享受特权，请进行续期",
+      "source_fingerprint": "6c7ad41749adfdbec47e53d63de40436f1f3c7f00ba9303ee984afead7a4016c",
+      "current_text": "「{0}」sắp hết hạn\nĐể tiếp tục hưởng đặc quyền, hãy gia hạn",
+      "current_fingerprint": "811815c6402596cb06df2f4cae2a4853750c193a7aac0439e58079408af26df3",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c5a80d3e29e5723d08a260c9",
+      "source_batch": 65,
+      "entry_index": 0,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop626004"
+      ],
+      "key": "Shop626004",
+      "source_text": "有效期限",
+      "source_fingerprint": "7bd782d8c87407864576a744e8e6d518703c7e1eda67385821fb033ec128f88b",
+      "current_text": "Thời hạn",
+      "current_fingerprint": "7242fa69669d5a3888a2046d98c80140beb373bfc3a2806255dd9dd99ff97cb1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

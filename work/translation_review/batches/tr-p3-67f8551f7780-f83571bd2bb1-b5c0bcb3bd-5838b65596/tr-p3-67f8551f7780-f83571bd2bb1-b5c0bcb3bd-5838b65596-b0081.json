@@ -1,0 +1,725 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0081",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:2ee80b53bf9ad28e9df57407",
+      "source_batch": 56,
+      "entry_index": 2,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648049"
+      ],
+      "key": "RaceFitAssisrance648049",
+      "source_text": "设为目标",
+      "source_fingerprint": "376df1782ce1735ca1140efb9014424b52c4d7d6c3b3853c6efa559bec399eb4",
+      "current_text": "Đặt mục tiêu",
+      "current_fingerprint": "a6cfb2604bd9fb5ad281b9cce62c12222700ae798682b92b14d32982867f2459",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:fa1a0af19495b48a8c93460e",
+      "source_batch": 56,
+      "entry_index": 5,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648052"
+      ],
+      "key": "RaceFitAssisrance648052",
+      "source_text": "更新比赛列表",
+      "source_fingerprint": "4576da0b330e97edf10e9881cb7a7c0c4ea17320faf32c496b461bae8b81efe4",
+      "current_text": "Cập nhật cuộc đua",
+      "current_fingerprint": "5d65b4eebde5d30efac40cf41ad660a56d974d8f8264befd9fcb8dd4bee7509f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:680957ef571d8a9c748d8f7f",
+      "source_batch": 56,
+      "entry_index": 6,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648053"
+      ],
+      "key": "RaceFitAssisrance648053",
+      "source_text": "显示中的比赛活动已结束",
+      "source_fingerprint": "d20523683b1e3e03e10b9be9d2c40584dc4d6a3cd8561fc5fcee7f35044b9c11",
+      "current_text": "Sự kiện cuộc đua này đã hết",
+      "current_fingerprint": "b8a37ad49705552a4bfa7b694af177b66e12ee6c63c9c48c5f5dffbd8a38bd6c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:fc1977fa972a67a24c6276ec",
+      "source_batch": 56,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648054"
+      ],
+      "key": "RaceFitAssisrance648054",
+      "source_text": "已更新以下比赛的训练员指南",
+      "source_fingerprint": "db6c4493ddb91212da3629907e56eaf59617bd629061833b84d72c3d0b1ac5c4",
+      "current_text": "Đã cập nhật Hướng dẫn Trainer cho cuộc đua sau",
+      "current_fingerprint": "012c2f32e28beb55fdac67ed13e0ace0ed1e243a235d2312508fa4502b5ccdf9",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "upper_bound_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "a242b83aad2d4edaf9ef7f643bfe53fff0c55e07b5fc01b1dd9cb8f5393528d2"
+    },
+    {
+      "uid": "zhcn:f5a484d1493686d417968536",
+      "source_batch": 56,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648056"
+      ],
+      "key": "RaceFitAssisrance648056",
+      "source_text": "解除指南对象",
+      "source_fingerprint": "31f936b5e1442c684e242bb27db598ddb6bcd1d1eeba32dea573e6d6fd3605b3",
+      "current_text": "Bỏ khỏi hướng dẫn",
+      "current_fingerprint": "b6dd1babd6d9c3b1914da22dc2b319b979557de09b986f6359c601a382a07ce1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c2b4ca784da796e0f0741d4b",
+      "source_batch": 56,
+      "entry_index": 10,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648057"
+      ],
+      "key": "RaceFitAssisrance648057",
+      "source_text": "将显示中的比赛和作战设为指南对象",
+      "source_fingerprint": "a51fa90e0b2128d41eee8ce2d345fb4564741e225c4cccfa0f34c115d2579595",
+      "current_text": "Đặt cuộc đua và chiến thuật này vào hướng dẫn",
+      "current_fingerprint": "4e2abac8a8b6a7352aace5f22de232569d81ab8c6fca7e1ffed5d83f76749880",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:7de86f122de19bf72c5a8fcc",
+      "source_batch": 56,
+      "entry_index": 11,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648058"
+      ],
+      "key": "RaceFitAssisrance648058",
+      "source_text": "解除指南对象设定",
+      "source_fingerprint": "ea2235d6df17a604b4c361af9fbba3d22367c7acc4487524f0d0df8945bbf1a8",
+      "current_text": "Bỏ khỏi hướng dẫn",
+      "current_fingerprint": "b6dd1babd6d9c3b1914da22dc2b319b979557de09b986f6359c601a382a07ce1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ab96d4feb21e5b667024ac98",
+      "source_batch": 56,
+      "entry_index": 12,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648059"
+      ],
+      "key": "RaceFitAssisrance648059",
+      "source_text": "将显示中的比赛和作战变更为指南对象",
+      "source_fingerprint": "7d979d5ad3e4009c4897cbb92f74cb018e99c8e672a58e3c3bb2cd61db6debd0",
+      "current_text": "Đổi hướng dẫn sang cuộc đua và chiến thuật này",
+      "current_fingerprint": "6e9fdc49504f81cd37487c5046f264920268dfe0eae174610a73ec3b04c62ae0",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:60e65c7d7917c30f043ea85d",
+      "source_batch": 56,
+      "entry_index": 14,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648061"
+      ],
+      "key": "RaceFitAssisrance648061",
+      "source_text": "更新显示中的训练员指南",
+      "source_fingerprint": "60d287d8e7960af6f5a318c68602f38bf135025ff911ffe20621b9bed55c519e",
+      "current_text": "Cập nhật Hướng dẫn Trainer này",
+      "current_fingerprint": "7d5698da75e0a83364ed4ce79edb5cfa677036b451b4f3fce865ac65dd8a27d9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:42a21cb46c697c921a0be65a",
+      "source_batch": 56,
+      "entry_index": 15,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648062"
+      ],
+      "key": "RaceFitAssisrance648062",
+      "source_text": "选择训练员指南<color=#ff911c>推荐的剧情</color>",
+      "source_fingerprint": "6a8bd48644cb3f3a6c19c6bfea5c9ea0a3593aee06c607e144448db5d1dbf614",
+      "current_text": "Chọn <color=#ff911c>Scenario Hướng dẫn Trainer gợi ý</color>",
+      "current_fingerprint": "4897af5b9fc7a8833a7019e4d8e972e7e623dcfd453790541dd28b0ce6e17e1b",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:99da3b19f8b345757dc9f3a7",
+      "source_batch": 56,
+      "entry_index": 17,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance648064"
+      ],
+      "key": "RaceFitAssisrance648064",
+      "source_text": "作战",
+      "source_fingerprint": "deb0a0cc3b0b48a0ef9586a8cfd83758fbd055c44b48eca1354eb31a57ff2b46",
+      "current_text": "Lối chạy",
+      "current_fingerprint": "014d8028a3d2517a3577e3486e6f7bb70a4e9c0f3e1448aaec961620271b6442",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d561770b76270e118e0f96a7",
+      "source_batch": 56,
+      "entry_index": 23,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance661004"
+      ],
+      "key": "RaceFitAssisrance661004",
+      "source_text": "好友检索确认",
+      "source_fingerprint": "17ffce8a7aa361cc87959fcf008effa56e209d011fafba8bdb22bc4323a3e35e",
+      "current_text": "Xác nhận tìm bạn",
+      "current_fingerprint": "87036d28cd543272308336751f978dfaf2798bb0018a62f1b192a9f9197cf6d0",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:804f55a4927a19bd99f3f988",
+      "source_batch": 56,
+      "entry_index": 25,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance661006"
+      ],
+      "key": "RaceFitAssisrance661006",
+      "source_text": "如果跟随将推荐继承赛马娘设为代表的训练员\n将能租借该代表赛马娘",
+      "source_fingerprint": "41f752de135d91d5856934bb62198c7a682893c3b360c24e44de86a7eea6afa8",
+      "current_text": "Nếu theo dõi Trainer đặt Mã Nương kế thừa gợi ý làm đại diện,\nbạn có thể thuê Mã Nương đại diện đó",
+      "current_fingerprint": "341e69eb26210ebc3218bb9f85ea7e168fb418836add3953f04071c6a6a408b8",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        },
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d798360b4335b1f7c6883fac36b10b7c9b48318be91ed5832645e033ce497886"
+    },
+    {
+      "uid": "zhcn:e25179ae522905f7c8cce968",
+      "source_batch": 56,
+      "entry_index": 28,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance661009"
+      ],
+      "key": "RaceFitAssisrance661009",
+      "source_text": "已跟随{0}\n是否将代表赛马娘编为租借赛马娘？",
+      "source_fingerprint": "b8757c5f5fa00890224ad3d88370d4a6b1157326ef740b63166e0c2b9491f4c0",
+      "current_text": "Đã theo dõi {0}\nChọn Mã Nương đại diện làm Mã Nương thuê?",
+      "current_fingerprint": "5c785d6900486e4dd4f774220d4403d57ca6ae833de33bbf1a7f04155d5c0166",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:27288aca213b3c46a38121cf",
+      "source_batch": 56,
+      "entry_index": 29,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RaceFitAssisrance718001"
+      ],
+      "key": "RaceFitAssisrance718001",
+      "source_text": "搜索并借用",
+      "source_fingerprint": "1b5a2eca2754bd6d904d1fc96e8ea398ef0ef5bdd17e576b7538c2e49e12c679",
+      "current_text": "Tìm và thuê",
+      "current_fingerprint": "53fece2f56783e1f8758c49c33d97ed96e0c37a613412343eb5c4cbfbd94137a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ad91c5501f6dfacaecb4b212",
+      "source_batch": 56,
+      "entry_index": 35,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RatingRace408006"
+      ],
+      "key": "RatingRace408006",
+      "source_text": "每日{0}次不消费RP！",
+      "source_fingerprint": "25e21084434b13c88928f7347e91f2471ca1a6a8618c1ca2f40b7a6b44f2ac6c",
+      "current_text": "Mỗi ngày {0} lần không tốn RP!",
+      "current_fingerprint": "3aed5e09a4ead973fe63503247bc6fcd983281706b8da18465a57d730ed07b99",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:0af4f19e0d72158987651300",
+      "source_batch": 56,
+      "entry_index": 36,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RatingRace408007"
+      ],
+      "key": "RatingRace408007",
+      "source_text": "月度竞赛参赛中，无法移籍",
+      "source_fingerprint": "30c0c1f2b94ec02a972d8a17f133cf4abd0742046fbc8ccc4f9315c69f0e2547",
+      "current_text": "Đang dự Giải tháng, không thể chuyển",
+      "current_fingerprint": "c048339d6d80378135713f28a9c66a494e4dd237487ac308755499308c31190f",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:268470c7c3d4b3da5b2ad699",
+      "source_batch": 56,
+      "entry_index": 37,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RatingRace408008"
+      ],
+      "key": "RatingRace408008",
+      "source_text": "CLASS{0}以上，不能使用物品\n干劲为<color=#ff911c>绝好调</color>",
+      "source_fingerprint": "ba902c5a16baa02a1347e33e77f554b526023a79c904f05951156e5516eec137",
+      "current_text": "CLASS{0} trở lên không thể dùng vật phẩm\nMood là <color=#ff911c>Great</color>",
+      "current_fingerprint": "9d9c9cf0c3ee74894a43cdb5fb27096658f855624e1de693dcb451b381fcea8d",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "884b42235439616a57e550ef6950759bbfec3dc0694d49cfb6c524787daf1fca"
+    },
+    {
+      "uid": "zhcn:7146fa58d72c52930584dcdb",
+      "source_batch": 56,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RatingRace408013"
+      ],
+      "key": "RatingRace408013",
+      "source_text": "周末参赛获得周末Pt吧！",
+      "source_fingerprint": "21be92d57c830b06bd5129d5e6ef729d9d891e7b59f14d836ad3dcb5e124d05b",
+      "current_text": "Đua cuối tuần nhận Pt cuối tuần!",
+      "current_fingerprint": "66f65a2cf82ae1ae11ab1be7c4b2b7e4ddf2d57865f285fe2f32baa507a10c3e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:6256568710f5feea7a058130",
+      "source_batch": 56,
+      "entry_index": 42,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RatingRace408014"
+      ],
+      "key": "RatingRace408014",
+      "source_text": "最高CLASS {0} 后解锁",
+      "source_fingerprint": "e3a6d02a60473f2f84e72886324378037b184ad24971599485889f35b9c8e83b",
+      "current_text": "Mở khi CLASS cao nhất đạt {0}",
+      "current_fingerprint": "5a6a565f264a12e57e71d208f37e84675a75a99eb8a6cfafe185e98eddcc5cde",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

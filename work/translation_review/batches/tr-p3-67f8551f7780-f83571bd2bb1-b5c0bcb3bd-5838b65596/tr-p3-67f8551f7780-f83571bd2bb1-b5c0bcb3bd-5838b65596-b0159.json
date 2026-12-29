@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0159",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:1c633d29e2e6fdcbe4305baf",
+      "source_batch": 106,
+      "entry_index": 42,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194018"
+      ],
+      "key": "TrainerSkill194018",
+      "source_text": "非适用内容，因此没有效果",
+      "source_fingerprint": "cc9b0281ab6ad01d229c8940ca37af58c26f470491183626dee31c2455822968",
+      "current_text": "Không có hiệu lực do không áp dụng",
+      "current_fingerprint": "f7f19dc798b59eb16a158c13d002e7beb45f39504f2fecb2cfb4000f6e388773",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:cd1c3a15701b650e07eb821c",
+      "source_batch": 106,
+      "entry_index": 43,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194019"
+      ],
+      "key": "TrainerSkill194019",
+      "source_text": "无法继续提升",
+      "source_fingerprint": "624b22e5f2e16de66dd24f2b4a6ed46446dc2d679a45a30ccc4eb2c2837c9f2d",
+      "current_text": "Không thể tăng nữa",
+      "current_fingerprint": "b7bf8593ca3f02794fa2daf189adb6949045678667855b2cf42c8c7391ccea99",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:de924d624fe95e60b95f7c52",
+      "source_batch": 106,
+      "entry_index": 44,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194020"
+      ],
+      "key": "TrainerSkill194020",
+      "source_text": "没有发动中的训练员能力",
+      "source_fingerprint": "4c6803d6751f431f7442088bca13f253fc70d183e8519c4571c2de9c5e8d457a",
+      "current_text": "Không có Năng lực Trainer nào bật",
+      "current_fingerprint": "34bb44b7253c93f5be68d7dcf78af8fb2e9259a697cdfe99fce2784e2a08e127",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:c46791ab94f27d4b3f56e03c",
+      "source_batch": 106,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194021"
+      ],
+      "key": "TrainerSkill194021",
+      "source_text": "没有未发动的训练员能力",
+      "source_fingerprint": "76c918ff2c44d773839300b7f0353ababa183fc43ab6d9e6cf0d6509563efced",
+      "current_text": "Không có Năng lực Trainer chưa bật",
+      "current_fingerprint": "da74e84c460d264879feb7ac25f4d3434811252356f8d7af1603b534aff5ce19",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:5f52887145061db59d220a5c",
+      "source_batch": 106,
+      "entry_index": 46,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194022"
+      ],
+      "key": "TrainerSkill194022",
+      "source_text": "未发动",
+      "source_fingerprint": "422e02e71341ab13ad005c3be7dadbc48718961d3174b55a976a038d80832933",
+      "current_text": "Chưa bật",
+      "current_fingerprint": "e9ccb99f8da389372a3617abda02bb118932db7fa86fd7608fa9441b4e0166ce",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:4386341065eebf181eb9707a",
+      "source_batch": 106,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194023"
+      ],
+      "key": "TrainerSkill194023",
+      "source_text": "是否消耗{0}\n来发动训练员能力？",
+      "source_fingerprint": "3338f2785817a8dcae9645fa9bfb402107986a0b4cd4f370e29ace69543c9e39",
+      "current_text": "Tiêu hao {0}\nđể bật Năng lực Trainer?",
+      "current_fingerprint": "b3c60cda82a79ed86ec439dcbe8b804e738715b25dd7413a66d265015a25b87b",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:5a32be8f7897859326d51658",
+      "source_batch": 106,
+      "entry_index": 48,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194024"
+      ],
+      "key": "TrainerSkill194024",
+      "source_text": "已发动训练员能力",
+      "source_fingerprint": "b1fc75e000d7b6aa705e911f7ce84dd6ed2a2e2e3f4b5fbb2a2af499e45c083b",
+      "current_text": "Đã bật Năng lực Trainer",
+      "current_fingerprint": "687783330d0f177e5f3bdafd004a7a12ca6742e609cb6339e34cd980210ee323",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:71278117f37027833acdf763",
+      "source_batch": 106,
+      "entry_index": 50,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194026"
+      ],
+      "key": "TrainerSkill194026",
+      "source_text": "训练员能力的有效时间即将结束",
+      "source_fingerprint": "c69d44fcdcece20cef4d384ba32a2362fdc250bb5b326f3e09f9e7cc3f3f9e3e",
+      "current_text": "Năng lực Trainer sắp hết hiệu lực",
+      "current_fingerprint": "5e4f3e8f10376b6390b21f1a6343413764b94e3b5142ca4f589ff723174d46c7",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:ceafbbbf21200613be31d684",
+      "source_batch": 106,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194027"
+      ],
+      "key": "TrainerSkill194027",
+      "source_text": "训练员能力的有效时间已结束",
+      "source_fingerprint": "79335aeef6a053f07e733f86d56bc8d72bd2998132f25421029a2e375e134816",
+      "current_text": "Năng lực Trainer đã hết hiệu lực",
+      "current_fingerprint": "fe595953476643aeb47209cec8f84f9aa62ffa9a577ee2daea257d65dd9291ec",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:91bb240fa7ed43ec978a9c6e",
+      "source_batch": 106,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194028"
+      ],
+      "key": "TrainerSkill194028",
+      "source_text": "适用内容",
+      "source_fingerprint": "617deb3ff877a06bce39548145bd63a480417e95ea8c7f17daf0d82dbf1e2a43",
+      "current_text": "Áp dụng cho",
+      "current_fingerprint": "c6388dad4f5998aeafc86b5c70027098f94999ef41d784240e0bde9bc0dcecfb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:646a51d168103b27378ca052",
+      "source_batch": 106,
+      "entry_index": 53,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194029"
+      ],
+      "key": "TrainerSkill194029",
+      "source_text": "无法继续延长",
+      "source_fingerprint": "4e905cdd99071f68edca96ba5c5d0c80f0ecfd871caac3196fa304effda45abf",
+      "current_text": "Không thể gia hạn",
+      "current_fingerprint": "8b69a773c66a70260c538150fca918dbe81697951223b0e6f391578c13189367",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:61f7d7d9e324d5a9d7b264d8",
+      "source_batch": 106,
+      "entry_index": 55,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194031"
+      ],
+      "key": "TrainerSkill194031",
+      "source_text": "关闭此选项后，训练员能力有效时间即将结束时，将不再显示通知弹窗",
+      "source_fingerprint": "5e0eed46ca2aa4e5f4956edffa93455df680862402a3d495cedf316398f2b953",
+      "current_text": "Khi tắt mục này, cửa sổ thông báo sẽ không hiện khi Năng lực Trainer sắp hết hiệu lực",
+      "current_fingerprint": "2602d2592eaa5236ba7a54d2b232b0e5f01f7be3e71109df8819692162b96d92",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:f10d5917649fe4b4eee903d6",
+      "source_batch": 106,
+      "entry_index": 57,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194033"
+      ],
+      "key": "TrainerSkill194033",
+      "source_text": "关闭此选项后，训练员能力有效时间结束时，将不再显示通知弹窗",
+      "source_fingerprint": "5f8b465904cca6194eb0f54faca30ad00e6f37986cb0251de5560b0aa0c5efe0",
+      "current_text": "Khi tắt mục này, cửa sổ thông báo sẽ không hiện khi Năng lực Trainer hết hiệu lực",
+      "current_fingerprint": "338a5838bea20b49d7c2fd17fee4f4310a4f544b87397643cb7480debe9cd35e",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:ef2e6b9f8da4b6f9571d45e8",
+      "source_batch": 106,
+      "entry_index": 59,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194035"
+      ],
+      "key": "TrainerSkill194035",
+      "source_text": "常规育成",
+      "source_fingerprint": "ff371f639f1fa653351a9c03c2db718c8a8fd7cc4309a77ddb694a1d11eea8d2",
+      "current_text": "Career chuẩn",
+      "current_fingerprint": "06763e43f5f9c721be521aa70f58ebdd0e7b80a96b8230ce601641ecd4cb5298",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:3699982d2c92aab35838c9c2",
+      "source_batch": 106,
+      "entry_index": 63,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194039"
+      ],
+      "key": "TrainerSkill194039",
+      "source_text": "是否消耗 {1} 个{0}\n来购买不足的{2}？",
+      "source_fingerprint": "2edff12f9d634c75b29ea952f2be010cd52e1040f80489dcf93e74a58122d7cb",
+      "current_text": "Tiêu hao {1} {0}\nđể mua {2} còn thiếu?",
+      "current_fingerprint": "b86f0cbeb74aae2c1ab0cd240d192bd32c6f1d067b89d83bdbb81dc6bdafe581",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ce40db8d601681fb0e562262",
+      "source_batch": 106,
+      "entry_index": 68,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194044"
+      ],
+      "key": "TrainerSkill194044",
+      "source_text": "请选择<color=#ff911c>要发动的训练员能力</color>\n选择正在发动中的能力还可以延长生效时间哦！",
+      "source_fingerprint": "1f23d922d08412a44262719fb773ef1fce6674a81fe4bd02684369a11bd97725",
+      "current_text": "Hãy chọn <color=#ff911c>Năng lực Trainer muốn kích hoạt</color>\nChọn năng lực đang kích hoạt cũng có thể kéo dài hiệu lực!",
+      "current_fingerprint": "295027a9886c9e90fd1215c9735995c5bc428bf51c98529c55cec6a01ec0aed4",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:14b05b0487d88ef2c240673d",
+      "source_batch": 106,
+      "entry_index": 70,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194046"
+      ],
+      "key": "TrainerSkill194046",
+      "source_text": "训练员能力效果<color=#FF6D26>已发动！</color>",
+      "source_fingerprint": "33fc6539439cbab01f4f1153e13828417cf71d28d6cb23ec79e1eb509f785b2b",
+      "current_text": "Năng lực Trainer <color=#FF6D26>đã kích hoạt!</color>",
+      "current_fingerprint": "7faff5ac447326a2ab1bbedcad629c421782ecb0fe807da4f93a9d6eb51d9324",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:12a334bd04eb265a7a79f1d6",
+      "source_batch": 106,
+      "entry_index": 71,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill194047"
+      ],
+      "key": "TrainerSkill194047",
+      "source_text": "<color=#FF6D26>固有因子发动效果</color>！",
+      "source_fingerprint": "1340e9f8e71c18beede46e3bc4d59a5aaa2d06dc19bdb5c384f1c5f804436287",
+      "current_text": "<color=#FF6D26>Hiệu ứng Spark độc nhất</color>!",
+      "current_fingerprint": "312d173816474413cb2a0699417411db3bf3a650c5ea74f017f0e7311ed3db52",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ecd6bbd70d630f92e83b1f61845aee5faf40a4669bcaf358b194c4cbc31933f1"
+    },
+    {
+      "uid": "zhcn:e249668b7ec858dc08044a07",
+      "source_batch": 106,
+      "entry_index": 75,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608003"
+      ],
+      "key": "TrainerSkill608003",
+      "source_text": "有达到延长上限而无法选择的训练员能力",
+      "source_fingerprint": "17e0444ca6514ec058deafd59f1907c3984deeb40a99f199381d0fd761777742",
+      "current_text": "Có Năng lực Trainer không thể chọn do đã gia hạn tối đa",
+      "current_fingerprint": "6f2efb9a799a3f2b41c62fc95e85dd3858af846b33cb5ecaba421e060e7eabbc",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:c1e271bcacf1cb5f55192ad3",
+      "source_batch": 106,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainerSkill608004"
+      ],
+      "key": "TrainerSkill608004",
+      "source_text": "部分训练员能力<color=#ff911c>在某些内容中\n可能会无效</color>。发动时请注意！",
+      "source_fingerprint": "42b9c92626fdb96ad69f4f3a0bf5c754268fba6e0cbba2b4c33b2b5197420fbd",
+      "current_text": "Một số Năng lực Trainer <color=#ff911c>có thể không có\nhiệu lực ở vài nội dung</color>. Chú ý khi bật!",
+      "current_fingerprint": "7fda4c3cb77453985755140536917117c77f5f93cce1d3797890adcfa38c53e5",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    }
+  ]
+}

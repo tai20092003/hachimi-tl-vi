@@ -1,0 +1,685 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0013",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:59c70a1104b624e03ba93f2b",
+      "source_batch": 9,
+      "entry_index": 60,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701067"
+      ],
+      "key": "Character701067",
+      "source_text": "执行中",
+      "source_fingerprint": "5026a63b58cdf0483faf3524000def20a340fc2e3618285557950cf513caaf86",
+      "current_text": "Đang làm",
+      "current_fingerprint": "ae875642aa72f341387ab1fa9bfcca56f26781021963dc08a901fa3b7e391103",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:6639fd3fc59556387a6a9b64",
+      "source_batch": 9,
+      "entry_index": 61,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701068"
+      ],
+      "key": "Character701068",
+      "source_text": "正在执行批量获得，无法移籍",
+      "source_fingerprint": "123a484dc8736a415a2fc3fabf85988dd63984520db18a9535035331a1f76bf3",
+      "current_text": "Đang nhận loạt, không thể chuyển đi",
+      "current_fingerprint": "4f2e417df9e1bafad3cf74c4f5c8fbcffead050fdadb8bcda0f284c530cca204",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f04b28b109a84d6604163331",
+      "source_batch": 9,
+      "entry_index": 62,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701069"
+      ],
+      "key": "Character701069",
+      "source_text": "获得的因子数",
+      "source_fingerprint": "4dc03f85f1c0388618780f4a44b3e8f42676a0af003057040c3fe9c248518514",
+      "current_text": "Số Spark đã nhận",
+      "current_fingerprint": "edfd3c2dcc0ddcae0405dab6cf1b1bc2fd1826fe8e38999d96226943f019b846",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ecd6bbd70d630f92e83b1f61845aee5faf40a4669bcaf358b194c4cbc31933f1"
+    },
+    {
+      "uid": "zhcn:421d94c6c20992e34f76b57a",
+      "source_batch": 9,
+      "entry_index": 64,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701071"
+      ],
+      "key": "Character701071",
+      "source_text": "获得的赛马娘不满足条件",
+      "source_fingerprint": "e6e3ee7d820c19c0f0775b8f769fac179ec5722b2cf527d86d36c8ac315abb03",
+      "current_text": "Uma nhận được chưa đủ điều kiện",
+      "current_fingerprint": "e0baa3cd1f242704aaa3064260c47258c6e7d4f4049fac76cb338f931e411e7c",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:83897dde656a3b1b3a04ab49",
+      "source_batch": 9,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701072"
+      ],
+      "key": "Character701072",
+      "source_text": "使用{1}张<color=#FF911C>{0}</color>，\n必定获得为每位赛马娘指定的因子",
+      "source_fingerprint": "158ff8b4b6dbe251337842f532c897b4e4e54030d01104b8a7e0e9ab45eff536",
+      "current_text": "Dùng {1} <color=#FF911C>{0}</color>,\nchắc chắn nhận Spark đặt cho từng Mã Nương",
+      "current_fingerprint": "2d183ffe0404989393e405b6f5f76531d7d4b74c1ea40db996a25fea2a5c7b55",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "5ab88e9b229a6aab7d14b963b42ec6669866041bbadaf36565438923f1bffc43"
+    },
+    {
+      "uid": "zhcn:35e463d2d1f1663a4c20a12f",
+      "source_batch": 9,
+      "entry_index": 72,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701079"
+      ],
+      "key": "Character701079",
+      "source_text": "继续设置",
+      "source_fingerprint": "09f2f242ec31f123257bffec2c15b7f22c24e097dcff73cabedb4b1c927c8519",
+      "current_text": "Đặt tiếp tục",
+      "current_fingerprint": "179cece85204658323b4859dc2b8af4f8bc47986a74cdefdb5b56a2f4a7b2ffa",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ea148e09be95afe31b05acfa",
+      "source_batch": 9,
+      "entry_index": 73,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701080"
+      ],
+      "key": "Character701080",
+      "source_text": "使用闹钟进行继续",
+      "source_fingerprint": "4d1c983e791f433f128b688114f05085773b9265cc8b6e2b6422d49b1640c857",
+      "current_text": "Dùng Đồng hồ để tiếp tục",
+      "current_fingerprint": "ebc6291797dcda1cc90b1044403473c09cc69194ed04c0dc47b3a9254037c9fb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:471c43c1221831bbf9fdbf1a",
+      "source_batch": 9,
+      "entry_index": 74,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701081"
+      ],
+      "key": "Character701081",
+      "source_text": "开启此设置后，可以使用闹钟在比赛中\n进行继续\n<color=#FF911C>如果遇到无法继续的比赛，或闹钟\n数量不足时，则无法进行继续</color>",
+      "source_fingerprint": "f79fe64724f70f89e8f7c597aa3bd73af9263640fca9b1aa28ca34e56dfc0174",
+      "current_text": "Nếu bật, có thể dùng Đồng hồ báo thức\nđể tiếp tục trong cuộc đua\n<color=#FF911C>Nếu cuộc đua không cho tiếp tục hoặc thiếu\nĐồng hồ báo thức thì không thể tiếp tục</color>",
+      "current_fingerprint": "24eb094904cc62ae518a995db7c1827b2b1dbb5dc7ae9a4ebd79638e1326d90d",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:341703d4aaffb7531540c03e",
+      "source_batch": 9,
+      "entry_index": 75,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701082"
+      ],
+      "key": "Character701082",
+      "source_text": "出战资质较低的比赛时\n不使用闹钟",
+      "source_fingerprint": "6ebc4ab16918b116ba1e5f8565bf0f813ad96ebf78fb4f8b96999cc0c80d87f0",
+      "current_text": "Khi dự cuộc đua có Aptitude thấp\nkhông dùng Đồng hồ báo thức",
+      "current_fingerprint": "2b54f2964cab4324c3b8faa7676107da60b3b87ad3ff6fe9c38c5c27713ecb58",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.aptitude.zhcn_variant",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [
+            "Độ thích nghi",
+            "độ thích nghi",
+            "Thích nghi",
+            "thích nghi"
+          ],
+          "matched_aliases": [
+            "资质"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN localize UI uses 适应性 and 资质 as variants for the player-facing Aptitude system. Scope is restricted to localize_dict so generic adaptability prose elsewhere is not captured."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "d007fdbb8e6c7fac2766ece74918fa2ec6b46d574780803353d26afac7aa4798"
+    },
+    {
+      "uid": "zhcn:1afdedae1bb8a64181db1bd6",
+      "source_batch": 9,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701083"
+      ],
+      "key": "Character701083",
+      "source_text": "出战GⅡ及以下的比赛时\n不使用闹钟",
+      "source_fingerprint": "87f20490236b6c3469196c5b49fb082836361ac05440e7858d6483a6a27664ea",
+      "current_text": "Khi dự cuộc đua G2 trở xuống\nkhông dùng Đồng hồ báo thức",
+      "current_fingerprint": "a52fb72b949ee1cf3fe6a8ba06e5a22de01c88d55d61a7554c9407a6816ccb01",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.race_grade.g2",
+          "preferred": "G2",
+          "accepted": [
+            "G2"
+          ],
+          "forbidden": [
+            "GⅡ"
+          ],
+          "matched_aliases": [
+            "GⅡ"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Conventional player-facing race-grade formatting; source marker is unambiguous and applies globally."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "3ae70612982b96a8269fbe2fe15c77e21b0354233528393e2e91f975d2a200d7"
+    },
+    {
+      "uid": "zhcn:ffafe81d8230a069ff9f915a",
+      "source_batch": 9,
+      "entry_index": 77,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701084"
+      ],
+      "key": "Character701084",
+      "source_text": "每人最多可使用<color=#FF911C>{0}次闹钟</color>",
+      "source_fingerprint": "55b6f7f1c8e32d7e791634c915f369504f28f9b917502d8a0d0eeefd6d83734e",
+      "current_text": "Tối đa <color=#FF911C>{0} Đồng hồ báo thức</color>/người",
+      "current_fingerprint": "34b707b0da07579d6f2749eb7195d315e1ea2f723da996b98ec2c0f342deaf00",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:2c4000d8ce14482d3bd95266",
+      "source_batch": 9,
+      "entry_index": 78,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701085"
+      ],
+      "key": "Character701085",
+      "source_text": "※以最大消耗数显示",
+      "source_fingerprint": "18bca6c6d955a29c6eef736aaad280fdc75e80f87a9d551a59b41539193fd62a",
+      "current_text": "※Hiển thị mức tốn tối đa",
+      "current_fingerprint": "2d08055cef689acfba4efc459ed60fce6aeee1c89bc3c70bbf1c2f1699424eeb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:63d9653fb49765aca2e589bc",
+      "source_batch": 9,
+      "entry_index": 79,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701086"
+      ],
+      "key": "Character701086",
+      "source_text": "最多消耗{0}",
+      "source_fingerprint": "938b8caeaca1219502dac075e9c72a333e34fca218707117f40be62c5c2f96c6",
+      "current_text": "Tốn tối đa {0}",
+      "current_fingerprint": "1a7a4a2f94eb2a75960e25b102c0cf45242243bf0a3e89890998e44bc1d5773e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:7dab192ccae804ba8f40ed20",
+      "source_batch": 10,
+      "entry_index": 0,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Character701087"
+      ],
+      "key": "Character701087",
+      "source_text": "因在比赛中继续\n已消耗了闹钟",
+      "source_fingerprint": "e74ff7762c88bb0edc02cd94ee4f2f4bd2ea7404578e12066c96501d1c5e2b2f",
+      "current_text": "Đã dùng Đồng hồ\nđể tiếp tục cuộc đua",
+      "current_fingerprint": "9d47bc500642ad72d76c444606253c188846a7055d3166e77577223a7244cf4b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:526f2ab4982f8096f6356eb7",
+      "source_batch": 10,
+      "entry_index": 2,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle0003"
+      ],
+      "key": "Circle0003",
+      "source_text": "部长",
+      "source_fingerprint": "515f56cdff14dd3f73ac892b4e17b2471e028293ea1305058ce2ce964ef8ec99",
+      "current_text": "Trưởng",
+      "current_fingerprint": "c690ee48d0ce00b687d02d6d35286e029cf075070e62a60daf03c4ec4feb250d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f0f48b9bab33229ea9e1098c",
+      "source_batch": 10,
+      "entry_index": 5,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle0010"
+      ],
+      "key": "Circle0010",
+      "source_text": "认真游玩",
+      "source_fingerprint": "5b53b1798c3eb54758a83641101df993d40f42d8aec4f17716ed55a6fbd4f074",
+      "current_text": "Nghiêm túc",
+      "current_fingerprint": "35362c3a201305c6704aa61ea90a2c1633f9901e044eeeaff4c58096241f3256",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f9428015459f3ce079e9d4c4",
+      "source_batch": 10,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle0012"
+      ],
+      "key": "Circle0012",
+      "source_text": "经常游玩",
+      "source_fingerprint": "4c19fafec643794775af50469964894eb02a4520982c8cf37e06becb6c6d0f9b",
+      "current_text": "Chơi đều",
+      "current_fingerprint": "9db970aa931f7855edf0e1221ea57f74567aa836956893029b2a3f15f2654fdb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ddd1b6522c886e0af8177432",
+      "source_batch": 10,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle0021"
+      ],
+      "key": "Circle0021",
+      "source_text": "无指定",
+      "source_fingerprint": "b684cfe6f0c7411ef6732c6a21fdf160f2fc561ca8ad9b865919c0a8ab68e190",
+      "current_text": "Bất kỳ",
+      "current_fingerprint": "240c0e276d5f943e987e6a1677ba2003018be61097d5cf910e2b9a7546f827af",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:fdc8d3a8b6653ae2e6b8a76f",
+      "source_batch": 10,
+      "entry_index": 19,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle0042"
+      ],
+      "key": "Circle0042",
+      "source_text": "由于其为自动批准，可立即加入",
+      "source_fingerprint": "1f1ecd82581a72f1d9ff9b7bf7c850baffdf44821f8b650dfe3a4e7a0e7d9632",
+      "current_text": "CLB tự động phê duyệt nên có thể vào ngay",
+      "current_fingerprint": "07dc9402e7a57c7beb6279f1a3efaba7be653f60e67c12ed326256c7b850ba2a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:e002e2fecf848c217d628b6b",
+      "source_batch": 10,
+      "entry_index": 21,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle0044"
+      ],
+      "key": "Circle0044",
+      "source_text": "加入方针",
+      "source_fingerprint": "aac4ccae9455a79f5de37ba524abee9898a7a8e044b3393cab1074ef99129d0e",
+      "current_text": "Cách vào",
+      "current_fingerprint": "be51955ba66b7dfd9e3969bb6bbd970e7ac73bd8f4648a288c35cd9906e78628",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

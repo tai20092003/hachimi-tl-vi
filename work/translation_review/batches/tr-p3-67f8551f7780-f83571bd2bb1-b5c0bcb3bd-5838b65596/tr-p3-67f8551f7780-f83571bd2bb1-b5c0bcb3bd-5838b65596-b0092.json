@@ -1,0 +1,664 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0092",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:dbdb7905a35569b5a9453725",
+      "source_batch": 63,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop0115"
+      ],
+      "key": "Shop0115",
+      "source_text": "剩余时间",
+      "source_fingerprint": "568c1e74fb06b2e185bd42605eacf159e46417c93ab3ba9c0fe3d4ff49af44d2",
+      "current_text": "Còn lại",
+      "current_fingerprint": "b3edb1ba3d614cc089de17091b94e401337485eaff16129c8ebb2ecb6829385f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:38389eee28d55d5277ccb49e",
+      "source_batch": 63,
+      "entry_index": 56,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop0135"
+      ],
+      "key": "Shop0135",
+      "source_text": "显示详情",
+      "source_fingerprint": "448d5d3878d04127988f991a3950f39df6f68c97b8fa74d6e0b98062ac5c432a",
+      "current_text": "Xem chi tiết",
+      "current_fingerprint": "f6f88b0f5fb9ca0d5d9dab6616bf4f5138bdd952c5ed6708b361ffb52096d719",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c554da77a97f6560db80d7d3",
+      "source_batch": 63,
+      "entry_index": 60,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop0139"
+      ],
+      "key": "Shop0139",
+      "source_text": "付费宝石明细",
+      "source_fingerprint": "ca3363ba4676770c95c33bbc2561c531f3719ab38ff629656179fe3979293588",
+      "current_text": "Xem Jewel trả phí",
+      "current_fingerprint": "8de044a1f2c720fae22a3a2e5e15b5cbc89014cd21447def9a59456a59b50e8f",
+      "risk_flags": [
+        "source_bridge_term"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "currency.jewel.paid",
+          "preferred": "paid Jewels",
+          "accepted": [
+            "paid Jewel",
+            "paid Jewels",
+            "Jewel trả phí"
+          ],
+          "forbidden": [
+            "Jewel miễn phí",
+            "free Jewel",
+            "free Jewels"
+          ],
+          "matched_aliases": [
+            "付费宝石"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "有償ジュエル"
+          ],
+          "note": "Paid-Jewel wording is a fixed shop/account distinction. Scope to localize UI so generic paid/free prose is not captured."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa"
+    },
+    {
+      "uid": "zhcn:dd40947e9a9036824e68383a",
+      "source_batch": 63,
+      "entry_index": 62,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop0142"
+      ],
+      "key": "Shop0142",
+      "source_text": "没有购买的商品",
+      "source_fingerprint": "b0081a4e0849979e5af0794cc7e970907212f2db2ccdff50073275afb06e0dd1",
+      "current_text": "Không có món đã mua",
+      "current_fingerprint": "92d8fbf0c93167053921d972477cf54136d34f70b411fea9ee929632d493266c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:0368f9df2f901dfe61575072",
+      "source_batch": 63,
+      "entry_index": 73,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop0154"
+      ],
+      "key": "Shop0154",
+      "source_text": "DMM点数不足。\n要充值吗？",
+      "source_fingerprint": "3e9e69b6fde552924735ad73944d64e6d1fbb497a27e4b6b711aad8ae5cf46a6",
+      "current_text": "Không đủ điểm DMM.\nNạp thêm?",
+      "current_fingerprint": "48696b70003e4d30f1ab97fe677bed433541fd28a291b7a76b3dbb9192908b59",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:abb71ff28a049c53f1c37634",
+      "source_batch": 63,
+      "entry_index": 74,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop0155"
+      ],
+      "key": "Shop0155",
+      "source_text": "要消费DMM点数\n购买{0}吗？\n拥有DMM点数:{1}\n<color=#ff911c>此宝石仅能在DMM版使用。</color>",
+      "source_fingerprint": "578ec17e06e8156e0dcd960c96455b9370a196c0f189de12ea3be6e240d825ac",
+      "current_text": "Dùng điểm DMM\nmua {0}?\nĐiểm DMM đang có:{1}\n<color=#ff911c>Jewel này chỉ dùng được trên bản DMM.</color>",
+      "current_fingerprint": "b21301cdae5a1bb15b2653c411f29a382479d8bc1810b99a3a9b8633a69ab8a1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "currency.jewel",
+          "target_vi": "Jewel",
+          "matched_aliases": [
+            "宝石"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa"
+    },
+    {
+      "uid": "zhcn:1f8276eb58cc73936ccea3b6",
+      "source_batch": 64,
+      "entry_index": 4,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop137003"
+      ],
+      "key": "Shop137003",
+      "source_text": "要使用金币兑换所选物品吗？",
+      "source_fingerprint": "b5c2bdf245fcdb21c30b84dcf048322cafe0aa1fed93818afdc3435ca1c9afa1",
+      "current_text": "Dùng Monies đổi vật phẩm đã chọn?",
+      "current_fingerprint": "2980a9763f2115f29868e7f1366876dee11f2cc4187716b9abb862798ab94b51",
+      "risk_flags": [
+        "source_bridge_term"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "currency.monies",
+          "preferred": "Monies",
+          "accepted": [
+            "Monies"
+          ],
+          "forbidden": [
+            "xu",
+            "tiền vàng",
+            "đồng vàng"
+          ],
+          "matched_aliases": [
+            "金币"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "マニー"
+          ],
+          "note": "金币 is the zh-CN localization bridge for the game's Monies currency. Enforce it only in player-facing localize/UI data; ordinary story prose about gold, coins, or money must not be canonicalized to Monies."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d5b7bffbdea440c55b8682e1",
+      "source_batch": 64,
+      "entry_index": 8,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop137007"
+      ],
+      "key": "Shop137007",
+      "source_text": "因持有上限无法兑换",
+      "source_fingerprint": "dedbede1daf1635e76b58bea4390e794650a81f360ea9c0f37671e2d9055b8dc",
+      "current_text": "Đã có tối đa, không thể đổi",
+      "current_fingerprint": "aabe00cf4999a57bcdd5bee63f2ee961c1e64f2a77978f4bd809c74137f94d60",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:4b66563d2f9bb7bc2ae1b437",
+      "source_batch": 64,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop137008"
+      ],
+      "key": "Shop137008",
+      "source_text": "有物品因达到持有上限无法兑换",
+      "source_fingerprint": "ab45bf154ced53f10cdf883a29ac640c557bd7798897ce7274e6c3584d1f8516",
+      "current_text": "Có vật phẩm không thể đổi vì đã có tối đa",
+      "current_fingerprint": "90e91391c6bed10df7b6e00f2c96c05b993fb8764546881c8d50711f7bb51e9f",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:57a418210fdde8d5f7647f4c",
+      "source_batch": 64,
+      "entry_index": 13,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop137012"
+      ],
+      "key": "Shop137012",
+      "source_text": "限时商店已开放 <color=#ff911c>{0}</color> 次！",
+      "source_fingerprint": "3fb23388290c6cc7ccd328b2fcc574d3ca78c0aa84386796d64950f3044fdc59",
+      "current_text": "Shop giới hạn đã mở <color=#ff911c>{0}</color> lần!",
+      "current_fingerprint": "c508eb602a9d13bff5b7714d722e892b928e251a72300a5f1d59ecfb23afb257",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:61cc0999dc4eae0af6541eb3",
+      "source_batch": 64,
+      "entry_index": 20,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop408005"
+      ],
+      "key": "Shop408005",
+      "source_text": "兑换为相应物品。确定吗？",
+      "source_fingerprint": "235bde732dd486851f2aa1e21953830e0393794bff8cd8c5370a8a64a7c653be",
+      "current_text": "Đổi thành vật phẩm tương ứng?",
+      "current_fingerprint": "36c66bca0ae90a889ca678e5a0adae79f6860950a146a0c45efea7446a7b0ec9",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:54c997b34521c5a824b75f4f",
+      "source_batch": 64,
+      "entry_index": 21,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop408006"
+      ],
+      "key": "Shop408006",
+      "source_text": "由于兑换次数超过了设定次数，\n相应物品的单个兑换所需数量已改变",
+      "source_fingerprint": "a4f53e18fe1753d8913272068098823b7dd87ea79a708af9f70119101ef5f797",
+      "current_text": "Do số lần đổi vượt mức quy định,\nsố lượng cần để đổi mỗi vật phẩm đã thay đổi",
+      "current_fingerprint": "eea9731c771b58694342c91de25c2a0922fb272a329f529d7adb28576bc0b57d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:aa947faae9b320bec90119d3",
+      "source_batch": 64,
+      "entry_index": 25,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop408010"
+      ],
+      "key": "Shop408010",
+      "source_text": "{0} 使用期限\n至{1}",
+      "source_fingerprint": "39db51ff01032680c75ba4dec73a9eb3a52be1a2b144c3b9c6d85bf59d4b7556",
+      "current_text": "{0} Hạn dùng\nđến {1}",
+      "current_fingerprint": "4998e59b693c60a7408aaa620d4432c0e0030e3a8f4197c726d34abad69a63cb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:dad2de2e8b1d6f8d907b68b9",
+      "source_batch": 64,
+      "entry_index": 26,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop418001"
+      ],
+      "key": "Shop418001",
+      "source_text": "活动限定任务期限外",
+      "source_fingerprint": "574e05064f9192a7d7f40a2891bbf3226f66a56703e6e841218fd1386fe1c93d",
+      "current_text": "Nhiệm vụ sự kiện đã hết hạn",
+      "current_fingerprint": "cf7693585d931dfc155e4044931b0f3e7e0a93d1d5e252472e6868afb4ca1ca1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b91b90ae0b31f6cdef7d1484",
+      "source_batch": 64,
+      "entry_index": 28,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop420161"
+      ],
+      "key": "Shop420161",
+      "source_text": "结晶片兑换",
+      "source_fingerprint": "e1e8e45358819e17c702dd4115fe1cf90a644008d06fe3b1cc2773ba409b7f8e",
+      "current_text": "Đổi Crystal Shard",
+      "current_fingerprint": "717b0e42f9ffc16cc34475ce4bcb568985db2fa4ed6790e414c27e570ffaf55d",
+      "risk_flags": [
+        "very_long_target",
+        "source_bridge_term"
+      ],
+      "risk_score": 6,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "resource.crystal_shard",
+          "preferred": "Crystal Shards",
+          "accepted": [
+            "Crystal Shard",
+            "Crystal Shards"
+          ],
+          "forbidden": [
+            "Mảnh kết tinh",
+            "mảnh kết tinh"
+          ],
+          "matched_aliases": [
+            "结晶片"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "結晶片"
+          ],
+          "note": "Shop420161 is the Crystal Shard Exchange heading; exact-key scope avoids literal crystal-fragment prose."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:548330bd7f30d5cee78ad676",
+      "source_batch": 64,
+      "entry_index": 29,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop420162"
+      ],
+      "key": "Shop420162",
+      "source_text": "彩虹结晶片",
+      "source_fingerprint": "66d8e9efbf5c2ffed32232694bb6a1ff3d001599100e33af0f47cb8057cac174",
+      "current_text": "Rainbow Crystal Shard",
+      "current_fingerprint": "529e7d6f57b4789ae9cd31595d72805477906f95eb195f1bdd6a3268ad7e459d",
+      "risk_flags": [
+        "very_long_target",
+        "source_bridge_term"
+      ],
+      "risk_score": 6,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "resource.crystal_shard.rainbow",
+          "preferred": "Rainbow Crystal Shards",
+          "accepted": [
+            "Rainbow Crystal Shard",
+            "Rainbow Crystal Shards"
+          ],
+          "forbidden": [
+            "Mảnh kết tinh Cầu vồng",
+            "mảnh kết tinh cầu vồng"
+          ],
+          "matched_aliases": [
+            "彩虹结晶片"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "虹の結晶片"
+          ],
+          "note": "Shop420162 is the stable Rainbow Crystal Shard resource label."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:7a8197ffcf5161479929d1d9",
+      "source_batch": 64,
+      "entry_index": 30,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop420163"
+      ],
+      "key": "Shop420163",
+      "source_text": "金色结晶片",
+      "source_fingerprint": "41ae21dfbdc721c3773a10b53ce0a9b99d0b82e7f6609fea3c5c0ef4eca2595f",
+      "current_text": "Gold Crystal Shard",
+      "current_fingerprint": "69a6cc0d74c40e8eef0cfbbf53be4a63c827b90365a5e1ef689e3ae063f94ebf",
+      "risk_flags": [
+        "very_long_target",
+        "source_bridge_term"
+      ],
+      "risk_score": 6,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "resource.crystal_shard.gold",
+          "preferred": "Gold Crystal Shards",
+          "accepted": [
+            "Gold Crystal Shard",
+            "Gold Crystal Shards"
+          ],
+          "forbidden": [
+            "Mảnh kết tinh Vàng",
+            "mảnh kết tinh vàng"
+          ],
+          "matched_aliases": [
+            "金色结晶片"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "金の結晶片"
+          ],
+          "note": "Shop420163 is the stable Gold Crystal Shard resource label."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a8d59bfff36353370b8be752",
+      "source_batch": 64,
+      "entry_index": 37,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop497004"
+      ],
+      "key": "Shop497004",
+      "source_text": "{0}已生效\n将返回标题页面",
+      "source_fingerprint": "2819d38a4c43a7659b21a5dc10393a8a83adf3963328fc7a4f2026b0966b3481",
+      "current_text": "{0} đã có hiệu lực\nVề màn hình tiêu đề",
+      "current_fingerprint": "bac6ac8a72332e5ed8f388cbd26769f87e75f68e10a81eff8bb79a1c421383e4",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f990bba9755beb2fb72afad7",
+      "source_batch": 64,
+      "entry_index": 38,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop497005"
+      ],
+      "key": "Shop497005",
+      "source_text": "若购买情况未能反映，\n请点击恢复按钮",
+      "source_fingerprint": "0b126166389bd1a84c53e3744d3a6a03ea51c0fbe6d4913994a20c198cdf1600",
+      "current_text": "Nếu giao dịch chưa cập nhật,\nhãy nhấn nút Khôi phục",
+      "current_fingerprint": "3fbbd984cae11a39603afcb046288842ee30180ddffbac3a1c0b929c6fddd713",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:da66b95107419862f590d53a",
+      "source_batch": 64,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Shop497007"
+      ],
+      "key": "Shop497007",
+      "source_text": "恢复结果",
+      "source_fingerprint": "cefd7ff7acc9079db5bf317a2d467f04aa6ffaa9af992ed3f8675dabed24b880",
+      "current_text": "Kết quả",
+      "current_fingerprint": "43463f466f6c06c598f8c8a2e97d4abc7a8cb1ed27722c8366d709cd25e94bef",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

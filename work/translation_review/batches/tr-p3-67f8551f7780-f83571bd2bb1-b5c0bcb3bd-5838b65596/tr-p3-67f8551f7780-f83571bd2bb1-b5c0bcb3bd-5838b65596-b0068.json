@@ -1,0 +1,718 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0068",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:f35af8dfc0fbf83bf12422ea",
+      "source_batch": 46,
+      "entry_index": 64,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame619045"
+      ],
+      "key": "Outgame619045",
+      "source_text": "语音已解锁",
+      "source_fingerprint": "5ca3581fd9f36ba69b9edb8d600b6c3449cd871db0258cacc9eb7b7f3bd07807",
+      "current_text": "Đã mở thoại",
+      "current_fingerprint": "070954a5a50479025f764bb91152ed45beefe9fca073622c1dc37130c50f5f2b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:2337b5193b827e6f1180cb8e",
+      "source_batch": 46,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame619046"
+      ],
+      "key": "Outgame619046",
+      "source_text": "因亲密度条件未达成，无法使用画廊钥匙",
+      "source_fingerprint": "1787fdf3c37fbff028dd3c56981215588eab7877f42544ec6095bfceb7496ef4",
+      "current_text": "Không thể dùng Khóa Gallery vì chưa đủ mức Thân thiết",
+      "current_fingerprint": "ce2481df431b7d241efb41b3d14f9121845d94e03aeb5972ef0a34b57a30e110",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f8fea23f23a6840091a1d651",
+      "source_batch": 46,
+      "entry_index": 68,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame619049"
+      ],
+      "key": "Outgame619049",
+      "source_text": "与特定赛马娘在团队竞技场出赛",
+      "source_fingerprint": "58c3d14360d8f752298ae429de3a3942d27122ecaa06b3887ffd10255db9fe01",
+      "current_text": "Ra sân Team Trials cùng Mã Nương chỉ định",
+      "current_fingerprint": "dbfbdb7426de32d26c6aa7784027df4cd473e81eb96b0a1c29837dbb089c016d",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.system_label.b71bef4b1ba2",
+          "target_vi": "Team Trials",
+          "matched_aliases": [
+            "团队竞技场"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "806af95992a7c601182124bafe0acc4183ac51d11efee97aac504204e6223180"
+    },
+    {
+      "uid": "zhcn:74b80d803b51828115c9c1b3",
+      "source_batch": 46,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame619050"
+      ],
+      "key": "Outgame619050",
+      "source_text": "泛用因子数",
+      "source_fingerprint": "23543a632c4bd9a1f05e0225a7df43ef0779ec892159f8ae21108d87b1d6a74e",
+      "current_text": "Số Spark chung",
+      "current_fingerprint": "5e4ebd19c3f8290916be2bc07942d474fbdc827bf12013f3c33da0af1bbacad9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ecd6bbd70d630f92e83b1f61845aee5faf40a4669bcaf358b194c4cbc31933f1"
+    },
+    {
+      "uid": "zhcn:d42159ee56f68df61e6147d8",
+      "source_batch": 46,
+      "entry_index": 70,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame619051"
+      ],
+      "key": "Outgame619051",
+      "source_text": "因未持有服装，无法使用画廊钥匙",
+      "source_fingerprint": "3fbd5a5b1b7a09d545a5d09a97daae5552407109ad29cb06f71ed2bcc6c8c0af",
+      "current_text": "Không thể dùng Khóa Gallery vì chưa có trang phục",
+      "current_fingerprint": "bf8e31e2a5261d1021ef17ef415c0210ce2a3f686e882b01747e91ce2ed2a2b6",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:478c3a03a79c8a7d57463f42",
+      "source_batch": 46,
+      "entry_index": 71,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame619052"
+      ],
+      "key": "Outgame619052",
+      "source_text": "无法使用画廊钥匙",
+      "source_fingerprint": "1188db84eaf8fb2bd650207d98a8ec5e9831bb42a20d273bc55706f154b05c10",
+      "current_text": "Chưa thể dùng Khóa Gallery",
+      "current_fingerprint": "1d4bba143a8645272dc20bc2c2799e05c8b6780a2779befe2e601509d9aa8f31",
+      "risk_flags": [
+        "very_long_target",
+        "negation_capability_risk",
+        "absence_risk"
+      ],
+      "risk_score": 13,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:2fc96a1c3b7a35355fb06e32",
+      "source_batch": 46,
+      "entry_index": 73,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626002"
+      ],
+      "key": "Outgame626002",
+      "source_text": "可强化Lv",
+      "source_fingerprint": "0756c4d5ab867cf780660ddf9a952495ad4a5ce26000aaf5f1d752c4be1a09ca",
+      "current_text": "Lv nâng được",
+      "current_fingerprint": "38974bdb65a994d7d734e5533e2e3c2a8acb54154213e726dba5bbe2c061a1f6",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:95597c4caf2016f3a14a3e50",
+      "source_batch": 46,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626005"
+      ],
+      "key": "Outgame626005",
+      "source_text": "追加育成事件",
+      "source_fingerprint": "e70afce31304b544170bbd306b5cd0b15a327fdbbbad037b09efbd8e103b5ec7",
+      "current_text": "Sự kiện Career phụ",
+      "current_fingerprint": "02fd35710caee91d09ca440441df74b8d5b45c28739f58ff6d5257698bb4d99d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a1ff09ec637fa3ca377169f9",
+      "source_batch": 46,
+      "entry_index": 77,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626006"
+      ],
+      "key": "Outgame626006",
+      "source_text": "可获得回忆的赛马娘",
+      "source_fingerprint": "d6c4d33cb51c77b4753ce81171dbf13cf31923a4442787c96ee9a1c30f373a81",
+      "current_text": "Mã Nương nhận được Hồi ức",
+      "current_fingerprint": "acebe9867afecce4257a7ef7a51d2d6b9730b2c95ac3898e99c941c943ea4201",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:56093acbeb35997cedd6c1cb",
+      "source_batch": 46,
+      "entry_index": 78,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626007"
+      ],
+      "key": "Outgame626007",
+      "source_text": "如编入可获得回忆的赛马娘并取得胜利，\n可额外获得编入赛马娘的回忆",
+      "source_fingerprint": "951fb5cced1f8a6f7978bbb2268da3f974d36b0de052853d350fed37c04454cd",
+      "current_text": "Thắng khi đội hình có Mã Nương có thể nhận Hồi ức,\nbạn sẽ nhận thêm Hồi ức của Mã Nương đó",
+      "current_fingerprint": "a20412142118f370f95a1e1c9a5e684cb2cd9f9313854dc5a482c09a8b861b5b",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:8b3cd2109adb668d570b15ab",
+      "source_batch": 47,
+      "entry_index": 1,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626010"
+      ],
+      "key": "Outgame626010",
+      "source_text": "如用可获得回忆的赛马娘取得胜利，\n可额外获得该赛马娘<color=#FF911C>一次</color>回忆",
+      "source_fingerprint": "bdebb61a01481ecba3b3e51cd6da4eb061fdf2df40170078081c160c187711f3",
+      "current_text": "Thắng bằng Mã Nương có thể nhận Hồi ức,\nbạn sẽ nhận thêm <color=#FF911C>một</color> Hồi ức của Mã Nương đó",
+      "current_fingerprint": "20e8f2a1df6133cd42c46d5ec71fab6bb7fb3732d3153f3d7047f6fca2fa0f56",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:dba1e390799b764c34a41738",
+      "source_batch": 47,
+      "entry_index": 2,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626011"
+      ],
+      "key": "Outgame626011",
+      "source_text": "如用可获得回忆的赛马娘取得胜利，\n可额外获得该赛马娘<color=#FF911C>一次</color>回忆",
+      "source_fingerprint": "bdebb61a01481ecba3b3e51cd6da4eb061fdf2df40170078081c160c187711f3",
+      "current_text": "Thắng bằng Mã Nương có thể nhận Hồi ức,\nbạn sẽ nhận thêm <color=#FF911C>một</color> Hồi ức của Mã Nương đó",
+      "current_fingerprint": "20e8f2a1df6133cd42c46d5ec71fab6bb7fb3732d3153f3d7047f6fca2fa0f56",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:fbcc64d42a01d0a347c4ec04",
+      "source_batch": 47,
+      "entry_index": 3,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626012"
+      ],
+      "key": "Outgame626012",
+      "source_text": "没有已获得的赛马娘",
+      "source_fingerprint": "8314532f12460b5a22566410d22f113e72b142430e5b2cee40aa2ba86e05799c",
+      "current_text": "Chưa sở hữu Mã Nương nào",
+      "current_fingerprint": "cca96c64fc153270155978696b8e44a3306fbe79cbc0313f0ec879fe65e0c156",
+      "risk_flags": [
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:cf02a7f841f2451761b5e131",
+      "source_batch": 47,
+      "entry_index": 4,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626013"
+      ],
+      "key": "Outgame626013",
+      "source_text": "育成剧情一览",
+      "source_fingerprint": "b656d26bca07f6eae8a2d985f0919037848322b4de6f5bfeb08b6c4f395433ab",
+      "current_text": "Cốt truyện Career",
+      "current_fingerprint": "d498eed3532d6c69ec238ed43ba55fdb9533ecf27802b8400d74c04816227b85",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c25ec45347bb97e8882bcba6",
+      "source_batch": 47,
+      "entry_index": 5,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626014"
+      ],
+      "key": "Outgame626014",
+      "source_text": "剧情一览",
+      "source_fingerprint": "da2e380dc4b482cfe8ebf020e8f7b6c5afa767fe7790727b02d755dafdbb721f",
+      "current_text": "Cốt truyện",
+      "current_fingerprint": "2bfb7bc834aa635ae4e992ab61b34a6e493d39c4348e9b35eff622627074243a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:737af5c1f3f568019a4a3950",
+      "source_batch": 47,
+      "entry_index": 6,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626015"
+      ],
+      "key": "Outgame626015",
+      "source_text": "岛训练",
+      "source_fingerprint": "a4ab7b6b54254e5b8b3075b5db3e057d32116c17aec2cb99deec7be99dbdffa3",
+      "current_text": "Tập Đảo",
+      "current_fingerprint": "e2ff94f888747270934a08e1e64593f3f77ad515727caf9db351fbbcd8afdfa6",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b0c77952d5373766f0adafd9",
+      "source_batch": 47,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626016"
+      ],
+      "key": "Outgame626016",
+      "source_text": "岛速度",
+      "source_fingerprint": "54767bb7ca9a1ef321597acd49a3b8067aadbc55ab6291b9cdb215603827dbc1",
+      "current_text": "Đảo Speed",
+      "current_fingerprint": "610a6fc24246650d6be837ec78446f0378477d9be9ff3db6086b70f5465a3628",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b837ecf42313b474a5dc32e9",
+      "source_batch": 47,
+      "entry_index": 8,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626017"
+      ],
+      "key": "Outgame626017",
+      "source_text": "岛耐力",
+      "source_fingerprint": "3268c7c7b86b17323506934b98237d4d5aaae89d3e9796f02c947d2086ae1b3f",
+      "current_text": "Đảo Stamina",
+      "current_fingerprint": "d2909d223ada333407115f02e10c5075f1dc9c2a6a12612666d00a180ac441de",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.stamina",
+          "preferred": "Stamina",
+          "accepted": [
+            "Stamina"
+          ],
+          "forbidden": [
+            "Thể lực"
+          ],
+          "matched_aliases": [
+            "耐力"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version stat label; distinct from the training energy gauge."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fa9f2f05f16c48ac2408f149cbb88c3277fbd3383232b246ee6dcfff5cc5edd7"
+    },
+    {
+      "uid": "zhcn:ddabf696ac521848511838e4",
+      "source_batch": 47,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626018"
+      ],
+      "key": "Outgame626018",
+      "source_text": "岛力量",
+      "source_fingerprint": "731d9f51131fdd31d48e8b852f90c1dee0dd0fc019446cee3a0b1a1051168911",
+      "current_text": "Đảo Power",
+      "current_fingerprint": "e06ac7c09c22dcd3da207c21d35f18202a20659c221668bda1c72c35fb87a75a",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.stat.power",
+          "preferred": "Power",
+          "accepted": [
+            "Power"
+          ],
+          "forbidden": [
+            "Sức mạnh"
+          ],
+          "matched_aliases": [
+            "力量"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Power stat label. The zh-CN alias 力量 is ambiguous in ordinary prose and can also occur inside proper names such as 莱茵力量 (Rhein Kraft); known non-stat compounds, names, descriptive titles, and narrative/metaphorical phrases are explicitly excluded so physical or emotional strength is not normalized to the stat label."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "fd7fb3f6c3e4c52374d853e14a41b8708babd8566322598403f57e34c61f0fbc"
+    },
+    {
+      "uid": "zhcn:d1553198bce67b4fa7a82239",
+      "source_batch": 47,
+      "entry_index": 13,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Outgame626022"
+      ],
+      "key": "Outgame626022",
+      "source_text": "无人岛",
+      "source_fingerprint": "df40a0055ab29d8b1bf33099c7b8d1d46dcdf7970b23a0b8481e7de4cd1d67e9",
+      "current_text": "Đảo vắng",
+      "current_fingerprint": "0140cc4f496d082ae81e057ab5ace1d12e41c76eac40d8924292426b605d6500",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

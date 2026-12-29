@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0217",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:e2596aa2d7805f0645844f70",
+      "source_batch": 236,
+      "entry_index": 36,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1204"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲好调时与马娘对话",
+      "source_fingerprint": "31c51aaf3975c2c8fcd83656a111d9e63dcde33e657921e847ed4139c9e178d0",
+      "current_text": "Trò chuyện với Uma ở lượt đua mục tiêu, Mood Good",
+      "current_fingerprint": "ce51a5e58706063012daba01cfef0956cac0a82ce4d79fb4ff2b854def73b526",
+      "risk_flags": [
+        "very_long_target",
+        "locked_term_mismatch",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 16,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "7be6997546960c3183127c1ec6eb93a5decf68eb0f23cb78b4834ea696ba7668"
+    },
+    {
+      "uid": "zhcn:6a446dfe532de7fef8b5c265",
+      "source_batch": 236,
+      "entry_index": 37,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1205"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲普通时与马娘对话",
+      "source_fingerprint": "81fbe746aba5a6665ff0cbcf2feea95b918c6ae617394444f197a034a36f775d",
+      "current_text": "Trò chuyện với Uma ở lượt đua mục tiêu, Mood Normal",
+      "current_fingerprint": "02966edee87c4849268ab5e6dea492070b5796a7473e431aa2be857ca9952197",
+      "risk_flags": [
+        "very_long_target",
+        "locked_term_mismatch",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 16,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "7be6997546960c3183127c1ec6eb93a5decf68eb0f23cb78b4834ea696ba7668"
+    },
+    {
+      "uid": "zhcn:a6cf73071a37da86bf4b224d",
+      "source_batch": 236,
+      "entry_index": 38,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1206"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲不调时与马娘对话",
+      "source_fingerprint": "54e704333856462c6dfe4a2c15080e5b6708b291dafe3998a5f2fe9d6815917b",
+      "current_text": "Trò chuyện với Uma ở lượt đua mục tiêu, Mood Bad",
+      "current_fingerprint": "1e28bd89b54b0234c5f743e957117268588728318fa64050977fd9c72b13fa18",
+      "risk_flags": [
+        "locked_term_mismatch",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 13,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "7be6997546960c3183127c1ec6eb93a5decf68eb0f23cb78b4834ea696ba7668"
+    },
+    {
+      "uid": "zhcn:740b6533911c82baed231389",
+      "source_batch": 236,
+      "entry_index": 39,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1207"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲绝不调时与马娘对话",
+      "source_fingerprint": "ad01103807765b0768e922926c88f9f3a711d2a995d08aadbcd60326e3e233f3",
+      "current_text": "Trò chuyện với Uma ở lượt đua mục tiêu, Mood Awful",
+      "current_fingerprint": "9cdd8d5e8197ecdcb12bfb631b4d627efeeb14c2b152e83408f0fc27cb6059fe",
+      "risk_flags": [
+        "locked_term_mismatch",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 13,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "7be6997546960c3183127c1ec6eb93a5decf68eb0f23cb78b4834ea696ba7668"
+    },
+    {
+      "uid": "zhcn:efcc5d5b870f0fff3f31d733",
+      "source_batch": 236,
+      "entry_index": 53,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "14007"
+      ],
+      "key": null,
+      "source_text": "在抓娃娃游戏中获得巨大布娃娃而成功",
+      "source_fingerprint": "d2a03468e8f2146c9824a8c2b5c7143dcf1b7a9ce1d703ead08b4d2eba972221",
+      "current_text": "Gắp thú thành công, được thú nhồi bông khổng lồ",
+      "current_fingerprint": "a7fe9c9f502dd51f5cd81c8ea980f8fb26f3a69507db9a8c6f56eca8baa8d19f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:1f9870669032bd7350eea5a9",
+      "source_batch": 236,
+      "entry_index": 60,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1513"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲上佳时与马娘对话",
+      "source_fingerprint": "091fde585891d4f93814af1a63224c7ca54d57b6b53e9a068b4d02b8625e118c",
+      "current_text": "Nói với Uma ở lượt đua mục tiêu, Mood ở mức Good",
+      "current_fingerprint": "2e413d3ca92079dc1eb0e0d22fab247ce95244f3f6db72749f7ec2da6d9951ac",
+      "risk_flags": [
+        "locked_term_mismatch",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 13,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "mood.dec28.good",
+          "preferred": "Mood ở mức Good",
+          "accepted": [
+            "Mood ở mức Good"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "干劲上佳"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "5a0eb2edd62d0b1ebe0bb234afe7ef6875adf4ac61a86da3d065c601c598d9f6"
+    },
+    {
+      "uid": "zhcn:64af675d8d8568cafd9d56dd",
+      "source_batch": 236,
+      "entry_index": 61,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1514"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲不佳时与马娘对话",
+      "source_fingerprint": "93535066517c2d2dc16ee0d2eda1c0bfc6e95ac9bf2d8b0cfc0972586ef0cf4c",
+      "current_text": "Nói với Uma ở lượt đua mục tiêu, Mood ở mức Bad",
+      "current_fingerprint": "50621319e5ab3ea39c2410231c0e0d429eddd271bcd8d8a0f753dd6e51a6a44e",
+      "risk_flags": [
+        "locked_term_mismatch",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 13,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "mood.dec28.bad",
+          "preferred": "Mood ở mức Bad",
+          "accepted": [
+            "Mood ở mức Bad"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "干劲不佳"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "04d0385805bb5e8dadbf638e9cf9e7a07d43465a2614c0eafc423fba1a97d888"
+    },
+    {
+      "uid": "zhcn:f4d7065bf3c72624430a1a8c",
+      "source_batch": 236,
+      "entry_index": 62,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "1515"
+      ],
+      "key": null,
+      "source_text": "目标比赛回合干劲极差时与马娘对话",
+      "source_fingerprint": "bbc3e6817bf971c2a7743baa50ab5c2c378e3dd2c1e18a0fd49a01a5623084cb",
+      "current_text": "Nói với Uma ở lượt đua mục tiêu, Mood ở mức Awful",
+      "current_fingerprint": "d15c4cc886039d0e068c278f66f9e77c4f1491f968a9d2af105abebd920e6f62",
+      "risk_flags": [
+        "very_long_target",
+        "locked_term_mismatch",
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 16,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        },
+        {
+          "id": "mood.dec28.awful",
+          "preferred": "Mood ở mức Awful",
+          "accepted": [
+            "Mood ở mức Awful"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "干劲极差"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Exact category 171 condition sequence adjacent to existing 171/1517 Normal. Preserve existing game Mood tier vocabulary and limit to these keys."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "82c791ac43a5bced3f49fdefca35984d591ee0228d04ac130644f1a19419addb"
+    },
+    {
+      "uid": "zhcn:44f5ed42c3ba745d166eddf7",
+      "source_batch": 236,
+      "entry_index": 75,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "19004"
+      ],
+      "key": null,
+      "source_text": "群英月赛预选赛第1～第4场比赛参赛前",
+      "source_fingerprint": "2651a4829025d006ee4faf1674ddaf6320eddfa7e7fa4bad8d37f08f7ff61bf6",
+      "current_text": "Trước cuộc đua thứ 1～4 vòng loại Champions Meeting",
+      "current_fingerprint": "6846c6da2462227debb68f3379b710a0bf3830b86bd3aaf21f949a230771721c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        },
+        {
+          "id": "reviewed.event_name.764e225b8183",
+          "target_vi": "Champions Meeting",
+          "matched_aliases": [
+            "群英月赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "9a9a8a72a6f620e35283f7f23aad525eee28e67c48993276091b480839127290"
+    },
+    {
+      "uid": "zhcn:5535f4188f3e59c7885b5629",
+      "source_batch": 236,
+      "entry_index": 76,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "171",
+        "19005"
+      ],
+      "key": null,
+      "source_text": "群英月赛预选赛第5场比赛参赛前",
+      "source_fingerprint": "73433b82ee62ce830d6d74cc5cb8ddfa041232bb3e6158c7fe0793ab87fabed9",
+      "current_text": "Trước cuộc đua thứ 5 vòng loại Champions Meeting",
+      "current_fingerprint": "c74e43513394f6acf171a96f8a5d41810ebb1b04a884c7de463d30e22dce38f2",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        },
+        {
+          "id": "reviewed.event_name.764e225b8183",
+          "target_vi": "Champions Meeting",
+          "matched_aliases": [
+            "群英月赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "9a9a8a72a6f620e35283f7f23aad525eee28e67c48993276091b480839127290"
+    }
+  ]
+}

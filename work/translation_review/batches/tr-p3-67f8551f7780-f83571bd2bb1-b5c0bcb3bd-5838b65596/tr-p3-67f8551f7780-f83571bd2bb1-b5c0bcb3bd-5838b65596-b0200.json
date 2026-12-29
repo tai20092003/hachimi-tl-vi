@@ -1,0 +1,951 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0200",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:45e352992fac54f9d5d51e50",
+      "source_batch": 157,
+      "entry_index": 70,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "24"
+      ],
+      "key": null,
+      "source_text": "双脚还在成长中，在强负荷下发挥很不稳定，\\n参加比赛会感到疲劳",
+      "source_fingerprint": "cf543ef9b3ab719b566e2ad388d3b535f9fc743d099ac18749c408b7195ace68",
+      "current_text": "Đôi chân còn đang lớn, chịu tải nặng thì rất thiếu ổn định,\\nTham gia cuộc đua sẽ thấy mệt mỏi",
+      "current_fingerprint": "8c3d77eb4338ab776b5f0e94d598f28706d53665d340f37d88b074dc6bfac158",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:48d2f0532cd891520e76f2d5",
+      "source_batch": 157,
+      "entry_index": 72,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "26"
+      ],
+      "key": null,
+      "source_text": "今天好像有点儿幸运！　保护自己免受负面状态\\n影响1次，随后此状态消失",
+      "source_fingerprint": "7e9c432aeb47252b315e300d92afd088125c9a461fe59809740387b98b6a23cf",
+      "current_text": "Hôm nay có vẻ hơi may mắn!　Chặn trạng thái tiêu cực 1 lần,\\nsau đó trạng thái này biến mất",
+      "current_fingerprint": "b8000b6163aa0460bda34c1bc1ac6f9b5a5ce0e815d3e3a2f3199ab032dcf9fc",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:92926e70da178b391a8f8e4a",
+      "source_batch": 157,
+      "entry_index": 73,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "27"
+      ],
+      "key": null,
+      "source_text": "克服困难获得短距离重赏比赛4胜以上的话\\n能够与结下誓言的少女再会，获得力量",
+      "source_fingerprint": "47c22e6cb4c63e5208a69759c73f35fdea63e4dbb0a9429abfd09cc052de3385",
+      "current_text": "Nếu vượt khó, thắng từ 4 cuộc đua graded cự ly Sprint,\\nsẽ gặp lại cô gái đã cùng lập lời thề, được tiếp sức mạnh",
+      "current_fingerprint": "88b4edb70625abec52003b06405fabc0264fc6adc1a21a1c2d30816d621c9e96",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.distance.sprint",
+          "preferred": "Sprint",
+          "accepted": [
+            "Sprint"
+          ],
+          "forbidden": [
+            "Cự ly ngắn"
+          ],
+          "matched_aliases": [
+            "短距离"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        },
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "matched_aliases": [
+            "重赏"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1990624e357fc5a332c311b55519c3caf85767de54e155fd6c1b6057b74b16a5"
+    },
+    {
+      "uid": "zhcn:a8f8a40fe3d0d211ba647d4b",
+      "source_batch": 157,
+      "entry_index": 74,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "28"
+      ],
+      "key": null,
+      "source_text": "克服激战获得短距离重赏比赛7胜以上的话\\n能够与结下誓言的少女再会，获得力量",
+      "source_fingerprint": "4c06bebc99b20479725fc82fd1cbebf962a7ffcc4022eea754053a1095f2d23a",
+      "current_text": "Nếu vượt ác chiến, thắng từ 7 cuộc đua graded cự ly Sprint,\\nsẽ gặp lại cô gái đã cùng lập lời thề, được tiếp sức mạnh",
+      "current_fingerprint": "02ceaac8ca5fecfce5d298f90628067d4a5e782b3585f466ecb0a73bccebc62d",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.distance.sprint",
+          "preferred": "Sprint",
+          "accepted": [
+            "Sprint"
+          ],
+          "forbidden": [
+            "Cự ly ngắn"
+          ],
+          "matched_aliases": [
+            "短距离"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        },
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "matched_aliases": [
+            "重赏"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1990624e357fc5a332c311b55519c3caf85767de54e155fd6c1b6057b74b16a5"
+    },
+    {
+      "uid": "zhcn:4e94084ac0384ac13b6291ba",
+      "source_batch": 157,
+      "entry_index": 75,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "29"
+      ],
+      "key": null,
+      "source_text": "克服困难获得英里重赏比赛4胜以上的话\\n能够与结下誓言的少女再会，获得力量",
+      "source_fingerprint": "fd47fca4546a6e45946bd7f2c5da38846feb83b6f7d3d12525180d3531f852c5",
+      "current_text": "Nếu vượt khó, thắng từ 4 cuộc đua graded cự ly Mile,\\nsẽ gặp lại cô gái đã cùng lập lời thề, được tiếp sức mạnh",
+      "current_fingerprint": "8d17d88e110c16566689a9b65106206579df319c227acbaab07e08e8653c0f56",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        },
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "matched_aliases": [
+            "重赏"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "5302b1baa10884386801d721695aa191c653e1fbda019f62564e18367ef0c8cb"
+    },
+    {
+      "uid": "zhcn:7b4b9d9159ece48de253e949",
+      "source_batch": 157,
+      "entry_index": 77,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "30"
+      ],
+      "key": null,
+      "source_text": "克服激战获得英里重赏比赛7胜以上的话\\n能够与结下誓言的少女再会，获得力量",
+      "source_fingerprint": "ccea8e6d2cee80b14bce291e659975a0f5eee547cc27cc8e02ee897b75ce18db",
+      "current_text": "Nếu vượt ác chiến, thắng từ 7 cuộc đua graded cự ly Mile,\\nsẽ gặp lại cô gái đã cùng lập lời thề, được tiếp sức mạnh",
+      "current_fingerprint": "4fd22c900b0d57aed6adedf7db29417f1c4f2f29112e66cb0424e6d425dd58f0",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        },
+        {
+          "id": "race.graded",
+          "preferred": "graded",
+          "accepted": [
+            "graded",
+            "Graded"
+          ],
+          "forbidden": [
+            "trọng thưởng",
+            "Trọng thưởng"
+          ],
+          "matched_aliases": [
+            "重赏"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "In Uma Musume/Japanese racing, 重赏 denotes the graded-race category (G1/G2/G3), not a literal 'heavy reward'. Global/community player-facing English consistently calls these graded races. Keep the canonical alias as the modifier 'graded' so it composes naturally with the project's generic Cuộc đua label in longer Vietnamese strings."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "5302b1baa10884386801d721695aa191c653e1fbda019f62564e18367ef0c8cb"
+    },
+    {
+      "uid": "zhcn:919fbdb11c7fb6264cc7286d",
+      "source_batch": 158,
+      "entry_index": 1,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "35"
+      ],
+      "key": null,
+      "source_text": "在复苏的故乡作为舞台的决战中，为了开拓大家的未来\\n怀揣着对船桥的热爱，展现出坚定不移的力量",
+      "source_fingerprint": "a4e62580ea23ec48c0978b893d285f9ab37848d6abe0a6c6cf8b56ef5b3c7e0c",
+      "current_text": "Quyết chiến trên quê hương hồi sinh, mở lối tương lai cho mọi người,\\ncô mang theo tình yêu Funabashi và thể hiện sức mạnh kiên định",
+      "current_fingerprint": "27cf1777c0975f8c6cb6124936ef159bc85c67de26baede40c80edf83dca954b",
+      "risk_flags": [
+        "not_yet_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:29d67b1574ce0ce45fadc957",
+      "source_batch": 158,
+      "entry_index": 4,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "38"
+      ],
+      "key": null,
+      "source_text": "目标伴随着困难，想要克服考验证明自己的爱！\\n因为疼痛，在比赛中无法发挥全部实力。",
+      "source_fingerprint": "b32d5b6f36830505de1e834784654c76dda35d0d16e6212cc22e278f480dcd1b",
+      "current_text": "Mục tiêu gian nan, muốn vượt thử thách để chứng tỏ tình yêu!\\nVì đau, không thể phát huy hết thực lực trong cuộc đua.",
+      "current_fingerprint": "13847c8a35bd7ff0ae26048c01382b95a82c6a73f04717bb091ecf4754483dd9",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:905a1795616bc106480f9623",
+      "source_batch": 158,
+      "entry_index": 5,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "39"
+      ],
+      "key": null,
+      "source_text": "任凭冲动解放足以令所有人俯首称臣的末脚\\n胸怀对这一战的决意，发挥出全部实力",
+      "source_fingerprint": "0343b9b5ebf2b6e8ce54403b430002b84b0ce1ede805e475bb216873c309c9ab",
+      "current_text": "Theo thôi thúc, tung nước rút cuối đủ khiến tất cả cúi đầu,\\nmang quyết tâm cho trận này, phát huy toàn bộ thực lực",
+      "current_fingerprint": "2bac1233a68e76f3dc59042dcddc491a1ca623a0582c64ab73f9180741b413df",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:8015a4b1e289dc85b7256aad",
+      "source_batch": 158,
+      "entry_index": 7,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "143",
+        "44"
+      ],
+      "key": null,
+      "source_text": "英里赛是短期决战！抓不准节奏根本没法玩！好想回家……\n因动摇而脚步不稳，无法在英里赛事中发挥全力",
+      "source_fingerprint": "7a9e2c8e141d12a7f83983f0fce9c11f070e76f9a905b59e634588a3cdc4649b",
+      "current_text": "Đua Mile là đánh nhanh! Không bắt được nhịp là chịu! Muốn về nhà quá……\nDao động nên bước chân không vững, không thể dốc toàn lực ở cuộc đua Mile",
+      "current_fingerprint": "1dba10a60f7ad48785d265a42645cc77faa7b36dbd8298bebdd749ee92e0c713",
+      "risk_flags": [
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "赛事"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.distance.mile",
+          "preferred": "Mile",
+          "accepted": [
+            "Mile"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "英里"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version distance class."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "e97b0709d41efd40d658c6436dddbb4650716a074e57dce0f174eacc308e4dd1"
+    },
+    {
+      "uid": "zhcn:fec9006c762177fc2cc556c6",
+      "source_batch": 160,
+      "entry_index": 3,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "144",
+        "9046"
+      ],
+      "key": null,
+      "source_text": "彰显王者之道的日本首位三冠赛马娘",
+      "source_fingerprint": "6e55a3bfaababc25020507e94c7a5a40dd4230d1cae28b9db01f548da38909b3",
+      "current_text": "Mã Nương Triple Crown đầu tiên của Nhật Bản, thể hiện rõ vương đạo",
+      "current_fingerprint": "9b5e99f0f042004cb46ca2de639fce0eb533c13d7d4f137e705bb84c71149fe4",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        },
+        {
+          "id": "common.world.umamusume.profile_shorthand",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 contains character-profile taglines that use 马娘 inside generic 赛马娘 species references. Resolve the worker-reported short-token finding to the project world term Mã Nương without making 马娘 a global alias."
+        },
+        {
+          "id": "race.crown.generic_triple_crown_profile",
+          "preferred": "Triple Crown",
+          "accepted": [
+            "Triple Crown"
+          ],
+          "forbidden": [
+            "Tam Quan",
+            "Tam quan"
+          ],
+          "matched_aliases": [
+            "三冠"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Category 144 profile/title prose uses 三冠 as the generic Triple Crown achievement label. Keep the rule category-scoped so it cannot overmatch established compound crowns such as 经典三冠, 春古马三冠, or 秋古马三冠 elsewhere."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "9d4f3e247fc7b940c547faac951b71abd773fcd6344c61fd60a487f91dca8fd9"
+    },
+    {
+      "uid": "zhcn:0302fbda52f61f4fe83c5599",
+      "source_batch": 191,
+      "entry_index": 75,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "148",
+        "1"
+      ],
+      "key": null,
+      "source_text": "领队加成",
+      "source_fingerprint": "e29e3086de541f8b7bda7c498873d58e6c8efcedfb43c112bf65a058df42bd16",
+      "current_text": "Leader bonus",
+      "current_fingerprint": "277f42f1100424006131fe4f251500215a286135114bf35b6041e3857d453e36",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:10ecf7a6ba62c609c633c65e",
+      "source_batch": 192,
+      "entry_index": 1,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "148",
+        "8"
+      ],
+      "key": null,
+      "source_text": "支援卡应援加成",
+      "source_fingerprint": "d3933932b508403aa879ca1d179f4cfa4609fa27641c705a243e2fe02842f20e",
+      "current_text": "Bonus Support Card",
+      "current_fingerprint": "fd5a9aa402b0cc4b3b101e113eed33ea37bb41b73c1f22c0a3a0a8fc96f5fcb2",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:6d996ec794f48a63389806a2",
+      "source_batch": 193,
+      "entry_index": 11,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "15",
+        "103901"
+      ],
+      "key": null,
+      "source_text": "川上公主的特殊服装",
+      "source_fingerprint": "4778c66265db8573d3985ace1d2f9b42769fafed2dab0b64d7d28f61d7969178",
+      "current_text": "Đồ đặc biệt của Kawakami Princess",
+      "current_fingerprint": "96d5968f584be36874b8e48239bba004251ab3117b1b5adef6704230e507efb8",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "character.kawakami_princess",
+          "target_vi": "Kawakami Princess",
+          "matched_aliases": [
+            "川上公主"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "0feca778630faafb28ea980c4065d2e1250c0cd6e0a9e582369f1c5cba1c8144"
+    },
+    {
+      "uid": "zhcn:2be9307ae5c855f6cff5ae79",
+      "source_batch": 193,
+      "entry_index": 12,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "15",
+        "103943"
+      ],
+      "key": null,
+      "source_text": "川上公主的特殊服装",
+      "source_fingerprint": "4778c66265db8573d3985ace1d2f9b42769fafed2dab0b64d7d28f61d7969178",
+      "current_text": "Đồ đặc biệt của Kawakami Princess",
+      "current_fingerprint": "96d5968f584be36874b8e48239bba004251ab3117b1b5adef6704230e507efb8",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "character.kawakami_princess",
+          "target_vi": "Kawakami Princess",
+          "matched_aliases": [
+            "川上公主"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "0feca778630faafb28ea980c4065d2e1250c0cd6e0a9e582369f1c5cba1c8144"
+    },
+    {
+      "uid": "zhcn:31a8441b09f4bd8ba9bf7802",
+      "source_batch": 193,
+      "entry_index": 16,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "15",
+        "104101"
+      ],
+      "key": null,
+      "source_text": "樱花进王的特殊服装",
+      "source_fingerprint": "429fafb53091feb31296a8b4999ee9a5734369ef19e98acdec907a3a9aae8645",
+      "current_text": "Đồ đặc biệt của Sakura Bakushin O",
+      "current_fingerprint": "5367e31de158f3e6f70ca6ae96a4e5a3cecc530f854912d314962d7cca920ed8",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "character.sakura_bakushin_o",
+          "target_vi": "Sakura Bakushin O",
+          "matched_aliases": [
+            "樱花进王"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "8d09542bdecfd86cd2f511313f99dfd1726d8b8e228f7d60764b21f930ca6595"
+    },
+    {
+      "uid": "zhcn:1fc6100867162574d3c1fb31",
+      "source_batch": 193,
+      "entry_index": 17,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "15",
+        "104150"
+      ],
+      "key": null,
+      "source_text": "樱花进王的特殊服装",
+      "source_fingerprint": "429fafb53091feb31296a8b4999ee9a5734369ef19e98acdec907a3a9aae8645",
+      "current_text": "Đồ đặc biệt của Sakura Bakushin O",
+      "current_fingerprint": "5367e31de158f3e6f70ca6ae96a4e5a3cecc530f854912d314962d7cca920ed8",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "character.sakura_bakushin_o",
+          "target_vi": "Sakura Bakushin O",
+          "matched_aliases": [
+            "樱花进王"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "8d09542bdecfd86cd2f511313f99dfd1726d8b8e228f7d60764b21f930ca6595"
+    },
+    {
+      "uid": "zhcn:3f37af157bd8d7808ffd1fc0",
+      "source_batch": 193,
+      "entry_index": 44,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "15",
+        "105501"
+      ],
+      "key": null,
+      "source_text": "美丽周日的特殊服装",
+      "source_fingerprint": "0d8d68fac25e07805e896696cf47b0850142e49ffac900aa0fed09fae1a41faf",
+      "current_text": "Đồ đặc biệt của Marvelous Sunday",
+      "current_fingerprint": "e97f82acdb4bec4c7124b6a947c561c48827aab62d31735afd395a97c89355ab",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "character.marvelous_sunday",
+          "target_vi": "Marvelous Sunday",
+          "matched_aliases": [
+            "美丽周日"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "911e73e3146c0951c8e22adbab7093f3a16be1b8579e650eee185ebc3f36a713"
+    },
+    {
+      "uid": "zhcn:58b33c5913f902db1973db49",
+      "source_batch": 193,
+      "entry_index": 45,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "15",
+        "105601"
+      ],
+      "key": null,
+      "source_text": "待兼福来的特殊服装",
+      "source_fingerprint": "47247c066438c03da8c436390f6e50055bc321ad80d19ad4ba7b40e7c8b40d91",
+      "current_text": "Đồ đặc biệt của Matikanefukukitaru",
+      "current_fingerprint": "99e7fc9d025e9f2e038e8670794ecaa590cc0d0511277123261ee448f67faa18",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "character.matikanefukukitaru",
+          "target_vi": "Matikanefukukitaru",
+          "matched_aliases": [
+            "待兼福来"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "bc25c90f522031024a221807303c1267a22daa4898c47b730568c6f938761454"
+    },
+    {
+      "uid": "zhcn:0fabff5f3c502e5c4352940d",
+      "source_batch": 193,
+      "entry_index": 46,
+      "kind": "text_data",
+      "source_path": "text_data_dict.json",
+      "json_path": [
+        "15",
+        "105623"
+      ],
+      "key": null,
+      "source_text": "待兼福来的特殊服装",
+      "source_fingerprint": "47247c066438c03da8c436390f6e50055bc321ad80d19ad4ba7b40e7c8b40d91",
+      "current_text": "Đồ đặc biệt của Matikanefukukitaru",
+      "current_fingerprint": "99e7fc9d025e9f2e038e8670794ecaa590cc0d0511277123261ee448f67faa18",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "character.matikanefukukitaru",
+          "target_vi": "Matikanefukukitaru",
+          "matched_aliases": [
+            "待兼福来"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "bc25c90f522031024a221807303c1267a22daa4898c47b730568c6f938761454"
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0084",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:50fae2f8cc2eb435fe49a337",
+      "source_batch": 58,
+      "entry_index": 19,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0090"
+      ],
+      "key": "RoomMatch0090",
+      "source_text": "将登记观战此房间竞赛\n确定吗？",
+      "source_fingerprint": "2f594bca99b1f398c3bc2947bcdffdda93c05b0448c19e1a2dec223f0579593b",
+      "current_text": "Đăng ký xem Room Match này.\nBạn chắc chứ?",
+      "current_fingerprint": "f57cf2c67e7086436430b75b336ceafe43050ae2c90a451c6a5bbc6c3b9e2c6e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "mode.room_match",
+          "target_vi": "Room Match",
+          "matched_aliases": [
+            "房间竞赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "f9fb2149f925cc38c39194e7c463cf1be6a232a1b364a7f931ec8bf4f69f05a2"
+    },
+    {
+      "uid": "zhcn:1b084f548121985fd6173280",
+      "source_batch": 58,
+      "entry_index": 24,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0095"
+      ],
+      "key": "RoomMatch0095",
+      "source_text": "比赛详情",
+      "source_fingerprint": "43ae9953283547a252dc5c2c9c1e58d33fc9554e9d2ace4cea24fbeb05e0155e",
+      "current_text": "Chi tiết đua",
+      "current_fingerprint": "05fb1f8d96053528f840964eeb1d9fb801330eb7540762470703520077f441a5",
+      "risk_flags": [
+        "locked_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:74df342399233323841172a5",
+      "source_batch": 58,
+      "entry_index": 25,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0096"
+      ],
+      "key": "RoomMatch0096",
+      "source_text": "房间详情",
+      "source_fingerprint": "94c1158197207d171ec1ce9107b764932b0b73977a9f53ad7c52f26c6470d4ba",
+      "current_text": "Xem phòng",
+      "current_fingerprint": "4911ea526146e9309ace32842f2b0ba9b34e2907600733688751038e46509027",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:cb23c07a728d7977ad2e9395",
+      "source_batch": 58,
+      "entry_index": 26,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0097"
+      ],
+      "key": "RoomMatch0097",
+      "source_text": "出赛赛马娘",
+      "source_fingerprint": "04b3eb1779cc987cc491cea22cc502cd2bfff3316832eaaec201723a3eb650b8",
+      "current_text": "Mã Nương đua",
+      "current_fingerprint": "ca619a98304ac25824d09c2513fe29306bea5693101c3d737e8fbc3c611c55f7",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:aa189981335a8661c9f89d88",
+      "source_batch": 58,
+      "entry_index": 27,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0098"
+      ],
+      "key": "RoomMatch0098",
+      "source_text": "名次表",
+      "source_fingerprint": "fd8d072d890e9cff3a4dc4aadde06f81221ea8dedf11fc0b8d6dd91cca30b2d5",
+      "current_text": "Xếp hạng",
+      "current_fingerprint": "477e14398d87261cabcaca9a61a5342063d7ae5962628ffe65eab1e351dc30eb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:0d58a65ac279010f6f9641a9",
+      "source_batch": 58,
+      "entry_index": 32,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0103"
+      ],
+      "key": "RoomMatch0103",
+      "source_text": "将取消举办这个比赛\n确定吗？",
+      "source_fingerprint": "878a0c8c2700526f8e23ad1de3eff84fb648bc78a46aa1d9b7df616cc9e1f8c6",
+      "current_text": "Hủy tổ chức cuộc đua này.\nBạn chắc chứ?",
+      "current_fingerprint": "98076031902a600c6674c3789ec84179debd704a24e2808aff29ebf415c0ec15",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:d2635f32c9dfc2a5d9b00ddc",
+      "source_batch": 58,
+      "entry_index": 33,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0104"
+      ],
+      "key": "RoomMatch0104",
+      "source_text": "已取消比赛",
+      "source_fingerprint": "7e87a8295dc02544cdf0f19f427d7e74b77471c41cb1f5572022e12ebec3da92",
+      "current_text": "Đã hủy trận đua",
+      "current_fingerprint": "b35697f128cbd73d701a6b75ca2f3e7a56db882f462f0dba1dafbb42773e60d5",
+      "risk_flags": [
+        "locked_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:11c86e0ecbc5621eb78e78f8",
+      "source_batch": 58,
+      "entry_index": 36,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0107"
+      ],
+      "key": "RoomMatch0107",
+      "source_text": "将取消观战这个比赛\n确定吗？",
+      "source_fingerprint": "fefdc5402cbe9938c36f21ad2780658c8b01b2ede0a0e2685001a5b6dee836a9",
+      "current_text": "Hủy xem cuộc đua này.\nBạn chắc chứ?",
+      "current_fingerprint": "accf8b943330fe5d5f9860313f1702b73dcb49c7c690f08f602a195b39969096",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:9746ded6edebd4adaddf8275",
+      "source_batch": 58,
+      "entry_index": 39,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0110"
+      ],
+      "key": "RoomMatch0110",
+      "source_text": "保存的比赛已删除",
+      "source_fingerprint": "3134836744f23d43c1d2167c4ff0c299155c63644814f17260f8b3637c5af5bf",
+      "current_text": "Đã xóa cuộc đua đã lưu",
+      "current_fingerprint": "d0b89f4acad38697aedfa62e936214106e9fddd7840cd8557102ea028fe74965",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:7b0b21b040445ca3210d92b2",
+      "source_batch": 58,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0111"
+      ],
+      "key": "RoomMatch0111",
+      "source_text": "开赛准备完毕24小时后<color=#ff9900>自动删除</color>\n更新时也有可能<color=#ff9900>删除比赛</color>",
+      "source_fingerprint": "f9ac235304c29f064b244ec5c6c63aab484ecf9416e2853a9a137b313f4bcc20",
+      "current_text": "<color=#ff9900>Tự động xóa</color> sau 24 giờ từ khi đã sẵn sàng đua\nKhi cập nhật, <color=#ff9900>cuộc đua cũng có thể bị xóa</color>",
+      "current_fingerprint": "23d79ff5b572833f6b3db35ea88d288a8e232007c1a51f6600e30456872352bf",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:219326cf64a9f2b9e4c2b304",
+      "source_batch": 58,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0112"
+      ],
+      "key": "RoomMatch0112",
+      "source_text": "<color=#ff9900>开赛准备完毕！</color>",
+      "source_fingerprint": "bfcdef82fa979398d828ba26ce56c34060185952b9f15df03515d10c2543f732",
+      "current_text": "<color=#ff9900>Đã sẵn sàng đua!</color>",
+      "current_fingerprint": "377667a998621da237b2fd9f1f77c2b8cd70e20c49aea161e92ab576d61d6047",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:fd68576b60120869eb0387a7",
+      "source_batch": 58,
+      "entry_index": 42,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0113"
+      ],
+      "key": "RoomMatch0113",
+      "source_text": "已参赛",
+      "source_fingerprint": "d3fe0cf1655189fee816674b26be0ce44a1a1a6ad4dda292e3a5bf01a775e8ba",
+      "current_text": "Đã dự",
+      "current_fingerprint": "4173c911c2ac8354b3c7af55db269f38507b3c87979bc5bb98ce840077bb9e13",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c29c207aad65b1124a370f8a",
+      "source_batch": 58,
+      "entry_index": 43,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0114"
+      ],
+      "key": "RoomMatch0114",
+      "source_text": "请输入8位比赛ID",
+      "source_fingerprint": "acc0570138c32aa68ffc7170097c7c6a8d1ab0356a97a8d4baa78d11cd3d3e53",
+      "current_text": "Nhập ID cuộc đua 8 số",
+      "current_fingerprint": "65d9d85002f36ab7ad10b188a3d4517d2c07f5656554b6a85fadbd7cec372d0d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:38c8106ef739481e6221d1f5",
+      "source_batch": 58,
+      "entry_index": 50,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0121"
+      ],
+      "key": "RoomMatch0121",
+      "source_text": "登记・保存比赛",
+      "source_fingerprint": "653b78d0cc932a2c00cdcf850fd91b25315cb7bf8c0e8d77b33dcd9373ca65e9",
+      "current_text": "Cuộc đua đăng ký・lưu",
+      "current_fingerprint": "e2ba5464e1df5d3358c0d3f3f3fd157d76a04ffe776d0531cce50e66ce06b2cd",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:be2e5304b617e326d3985b29",
+      "source_batch": 58,
+      "entry_index": 61,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0132"
+      ],
+      "key": "RoomMatch0132",
+      "source_text": "没有已保存的比赛",
+      "source_fingerprint": "12ac09d9ad8e598ceb1f01be730966057630e6099bf28ae400cf59959f50a980",
+      "current_text": "Không có cuộc đua đã lưu",
+      "current_fingerprint": "87e09d0a29aed04b7d464ef37c0b4a0d4781e619b5e929c15cf729f8e15227b1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:a9ebdd48ac7b2aa25fe3907b",
+      "source_batch": 58,
+      "entry_index": 62,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0133"
+      ],
+      "key": "RoomMatch0133",
+      "source_text": "登记比赛",
+      "source_fingerprint": "b4b0a512fcfc21796327bf56de03a36decd2addfcaf117337c4215f25d94610c",
+      "current_text": "Đăng ký đua",
+      "current_fingerprint": "65114490787b72f9f7a31c3e134820747f3e448727f26bfe9f682c6748c613a1",
+      "risk_flags": [
+        "locked_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:d32df0d226cfd26f5853ba65",
+      "source_batch": 58,
+      "entry_index": 63,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0134"
+      ],
+      "key": "RoomMatch0134",
+      "source_text": "保存比赛",
+      "source_fingerprint": "185f340935f1285f5aefd49a965be98e97966663695340d69f5cbcea6d2022cb",
+      "current_text": "Đua đã lưu",
+      "current_fingerprint": "32fd9dda11790e72dd6524016c9024dfb3055832c3129ee16918bb251f8c44fb",
+      "risk_flags": [
+        "locked_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:ee3424d5aa34e61f31e2664c",
+      "source_batch": 58,
+      "entry_index": 65,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0136"
+      ],
+      "key": "RoomMatch0136",
+      "source_text": "此比赛已经结束",
+      "source_fingerprint": "5a828a99ed3cc213c2dcc53139a5b54fdde3599bf62cfbc8f3176e035534ee8b",
+      "current_text": "Cuộc đua này đã hết",
+      "current_fingerprint": "48a7ac3b31a2671c31a74eba68a2f7c51e73ce68ac11a53fc2d0e818a76a7133",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:6a0ea3bc3fae210a6f478573",
+      "source_batch": 58,
+      "entry_index": 66,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0137"
+      ],
+      "key": "RoomMatch0137",
+      "source_text": "比赛观战",
+      "source_fingerprint": "7146f080760b1733b8f63d629ba88cab47b2e661211fe834c6910225d90aeb77",
+      "current_text": "Xem đua",
+      "current_fingerprint": "12aefce4db6205496ade4f61e77b0a941910a8405cd89c8d9c09b7cf9facfb04",
+      "risk_flags": [
+        "locked_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": false
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:d8ea790faab8a94f9c3e5d91",
+      "source_batch": 58,
+      "entry_index": 67,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "RoomMatch0138"
+      ],
+      "key": "RoomMatch0138",
+      "source_text": "参加比赛",
+      "source_fingerprint": "2ac7824d098fcd425714ada5e902a64e668fd713c6bb3af2af323c43bc1a2599",
+      "current_text": "Dự cuộc đua",
+      "current_fingerprint": "b91bbecd0fd160cd355141fc49884912478f57d3ddc3f78e05aa730b1d31631c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    }
+  ]
+}

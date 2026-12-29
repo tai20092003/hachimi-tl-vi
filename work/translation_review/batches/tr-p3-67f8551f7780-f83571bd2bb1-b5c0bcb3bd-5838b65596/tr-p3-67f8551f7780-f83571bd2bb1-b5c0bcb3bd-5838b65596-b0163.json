@@ -1,0 +1,663 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0163",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:945313a26448fe9799ab92f0",
+      "source_batch": 108,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4240002"
+      ],
+      "key": "TrainingChallenge4240002",
+      "source_text": "考试评价",
+      "source_fingerprint": "8640aa19eb56055ee02fc6e5e27a70c9ce1e172028e9565fac20fc0d0c1029b3",
+      "current_text": "Đánh giá thi",
+      "current_fingerprint": "df189d80b6b52fde6ed19d55a2259c3226d4cf7a91184975980353420169b84a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:29492663fe640df86270f6f7",
+      "source_batch": 108,
+      "entry_index": 78,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4240004"
+      ],
+      "key": "TrainingChallenge4240004",
+      "source_text": "相应分数加成",
+      "source_fingerprint": "f27b2596a41b5a736386b7582e503107469b8d5730fad29390f7b967f293d505",
+      "current_text": "Bonus điểm",
+      "current_fingerprint": "651f162b10e30ec87c880df8d9394751846da5b5960e472cb1993f774ab373ad",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:3990cbdcfdfdac0262bca0ab",
+      "source_batch": 108,
+      "entry_index": 79,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge4240005"
+      ],
+      "key": "TrainingChallenge4240005",
+      "source_text": "接受此考试吗？",
+      "source_fingerprint": "31490430b756ff2dc2afa843c9c85df7d7c9282257c76f5c60641a9ce2f337cc",
+      "current_text": "Tham gia kỳ thi này?",
+      "current_fingerprint": "41a27563818c52dd0395755e751a93a582d6a22838a65bf238e3f4b68c59d589",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:1e1361934e9f4d3f18457069",
+      "source_batch": 109,
+      "entry_index": 4,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge424010"
+      ],
+      "key": "TrainingChallenge424010",
+      "source_text": "这是在本次活动中完成育成的殿堂赛马娘的得分排名",
+      "source_fingerprint": "efc0ad0a920c3601e88a4440ee5d2d58abd0a252ae437b535b5aa4811a0b7d18",
+      "current_text": "BXH điểm của Veteran Umamusume đã xong Career trong sự kiện này",
+      "current_fingerprint": "875890028ec5f042440616c2e9ec6afd8c933005d923401e7cb5d735a70a0d62",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "system.veteran_umamusume",
+          "preferred": "Veteran Umamusume",
+          "accepted": [
+            "Veteran Umamusume"
+          ],
+          "forbidden": [
+            "Mã Nương Điện Danh Vọng",
+            "Mã Nương Đại sảnh Danh vọng",
+            "Mã Nương Danh vọng"
+          ],
+          "matched_aliases": [
+            "殿堂赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Official Cygames Global news https://umamusume.com/news/1214/ (Champions Meeting), https://umamusume.com/news/1233/ (Spark Research) and https://umamusume.com/news/1241/ (Transfer Requests) explicitly use Veteran Umamusume for the trained-character system. Japanese official race event guide https://umamusume.jp/contents/game/raceevent/?t=3 denotes the same concept 殿堂入りウマ娘. All 106 pinned e7776e4 exact Chinese compound occurrences reviewed across four source paths; not a Hall of Fame award or generic Mã Nương. Preserve separate generic world aliases."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ab19200fb5596a10bc47a2ec4dbc15305f0e432fd81e05cf468122c8026d139e"
+    },
+    {
+      "uid": "zhcn:47c60656bca30c3c8b7f756f",
+      "source_batch": 109,
+      "entry_index": 5,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge424011"
+      ],
+      "key": "TrainingChallenge424011",
+      "source_text": "活动开始",
+      "source_fingerprint": "61dfc49cb438a7c825832e8ca78c2880d1c1b95c21301df349aafe076ab1797c",
+      "current_text": "Mở sự kiện",
+      "current_fingerprint": "38e05e8ab50f05eb6e89876025d6b7ddd685f23e8f36c2b1fd03d6da8031a193",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d8e23021b2d4a0bfa25d5d3a",
+      "source_batch": 109,
+      "entry_index": 7,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge508001"
+      ],
+      "key": "TrainingChallenge508001",
+      "source_text": "可以挑战的考试项目已解锁。\n请在「变更考试」处\n选择考试。",
+      "source_fingerprint": "5a4e83bf74468148ee3060928bbcca6c098de55db67cf081a150fbe8c68b2df2",
+      "current_text": "Đã mở khóa kỳ thi có thể thử thách.\nHãy chọn kỳ thi tại\n「Đổi kỳ thi」.",
+      "current_fingerprint": "477dd73d3aff94f137efd9c6049aacc05ceb43f58a3c9e25953cd7ccddb1ddc5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:e5c2b343f146fc37a58f6635",
+      "source_batch": 109,
+      "entry_index": 9,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge508003"
+      ],
+      "key": "TrainingChallenge508003",
+      "source_text": "可以挑战的考试项目已解锁。\n请在「考试一览」处\n选择考试。",
+      "source_fingerprint": "2ea9b23a724591125c3ff240e2e6978660e1c3269517029fe113a90a8b9619e4",
+      "current_text": "Đã mở khóa kỳ thi có thể thử thách.\nHãy chọn kỳ thi tại\n「Xem kỳ thi」.",
+      "current_fingerprint": "28356642a41f7715e6b3700dfbb9eb2df7aba4c70435761c0d04c98c1ddc7a83",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:bb45cd174f24f814faa99858",
+      "source_batch": 109,
+      "entry_index": 10,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge508010"
+      ],
+      "key": "TrainingChallenge508010",
+      "source_text": "变更考试",
+      "source_fingerprint": "312124ba2229bd2f2e8394216d34001f8a92d086477e38997b2b16c0d6d0107a",
+      "current_text": "Đổi kỳ thi",
+      "current_fingerprint": "76648de8ed1986461c2f6f25b247900c11d64a1090be7dde612e1bf853ccb153",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:e45ed96d463b9c86624ef757",
+      "source_batch": 109,
+      "entry_index": 13,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480001"
+      ],
+      "key": "TrainingChallenge6480001",
+      "source_text": "领放课程",
+      "source_fingerprint": "071aef24b724bfa70baee0584517f122bb0eb30fea63c0eb5a1d0c484aa388b2",
+      "current_text": "Front Runner",
+      "current_fingerprint": "5fe6dab21510ea7e07d720081ace91b16d514fd6e7e4bb5a763db9b95dd27fe8",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.style.front_runner",
+          "preferred": "Front Runner",
+          "accepted": [
+            "Front Runner",
+            "Front"
+          ],
+          "forbidden": [
+            "Nige"
+          ],
+          "matched_aliases": [
+            "领放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; Front is acceptable in cramped UI."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "229147660e5c7c7984496b5ce3c78e66bae5dfe66113df3f27929a2f400713f9"
+    },
+    {
+      "uid": "zhcn:dbe056865783db50aee787fb",
+      "source_batch": 109,
+      "entry_index": 14,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480002"
+      ],
+      "key": "TrainingChallenge6480002",
+      "source_text": "先行课程",
+      "source_fingerprint": "bf55e70f70748afc2010ce3e8dd7bf1449c007189f2b56a5c12822f82cc210a8",
+      "current_text": "Pace Chaser",
+      "current_fingerprint": "739b3dcc3f91ccff8989223441a14f7212a7fb5a487df2a9e59b85b61167b3f7",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.style.pace_chaser",
+          "preferred": "Pace Chaser",
+          "accepted": [
+            "Pace Chaser",
+            "Pace"
+          ],
+          "forbidden": [
+            "Senko"
+          ],
+          "matched_aliases": [
+            "先行"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; Pace is acceptable in cramped UI."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "be3cfe5d08ae0c29a1f97ef36416a16669113f188fb3d23311efb40d2ed02260"
+    },
+    {
+      "uid": "zhcn:dc28accfcd11eab8fac648e7",
+      "source_batch": 109,
+      "entry_index": 15,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480003"
+      ],
+      "key": "TrainingChallenge6480003",
+      "source_text": "居中课程",
+      "source_fingerprint": "bd1df73fbf4d407dd8d5a309ecf66be48f9454905e9e9cc5787edfb74e3cbd78",
+      "current_text": "Late Surger",
+      "current_fingerprint": "ef771621189a6b883e8aa9c106bc9f6eb4d21bad13b44bd1611ed28d19df80df",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.style.late_surger",
+          "preferred": "Late Surger",
+          "accepted": [
+            "Late Surger",
+            "Late"
+          ],
+          "forbidden": [
+            "Sashi"
+          ],
+          "matched_aliases": [
+            "居中"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; Late is acceptable in cramped UI."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "647043ebb74811eb1ee13f6313a8a92b6851a1fd54a08d9d1d6bec895153c7b2"
+    },
+    {
+      "uid": "zhcn:3a90d472f18cd2b86a4e70e5",
+      "source_batch": 109,
+      "entry_index": 16,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480004"
+      ],
+      "key": "TrainingChallenge6480004",
+      "source_text": "追赶课程",
+      "source_fingerprint": "0badd7d797c4fb9b82a159ba27d3025910e58b52b6dcadf4775f9a703c2d7980",
+      "current_text": "End Closer",
+      "current_fingerprint": "e3a4d441f761d912692f9cf986b3cf13ca8c8188d7120ce20eca9360543a9746",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.style.end_closer",
+          "preferred": "End Closer",
+          "accepted": [
+            "End Closer",
+            "End"
+          ],
+          "forbidden": [
+            "Oikomi"
+          ],
+          "matched_aliases": [
+            "追赶"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version running-style label; End is acceptable in cramped UI."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "10b8003f57a2d2b8279f10ec04c6b3e3dd1c8642fe9161417098be511e279eb5"
+    },
+    {
+      "uid": "zhcn:7ff9e8224baece7c35caf663",
+      "source_batch": 109,
+      "entry_index": 24,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480012"
+      ],
+      "key": "TrainingChallenge6480012",
+      "source_text": "{0}的排名",
+      "source_fingerprint": "7ba927792ffa78cd059a5a90cd490d1e6ea81d1bb6a2e4c7731838af785b50b8",
+      "current_text": "Hạng của {0}",
+      "current_fingerprint": "31ff6c2c2ef75b786fbb6c88a2deef91295d2487dfce2339b75b248cf359acba",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:15b694e60909137b8ac4a17a",
+      "source_batch": 109,
+      "entry_index": 25,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480013"
+      ],
+      "key": "TrainingChallenge6480013",
+      "source_text": "当前排名",
+      "source_fingerprint": "908a8f7cb660b76c6436d85a5a9a9585b65386ec5e9849d1e7172c19098734d5",
+      "current_text": "Hạng hiện tại",
+      "current_fingerprint": "301e3dc097ebd2cff13ea8113884fba9999a8450748a1b245694ce1ff28794fc",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:2923e2034ec98c8205176699",
+      "source_batch": 109,
+      "entry_index": 26,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480014"
+      ],
+      "key": "TrainingChallenge6480014",
+      "source_text": "更改报名赛马娘",
+      "source_fingerprint": "b62b62da8d44b0863e5371691f3f08bfa0913a9f4bc36fb76162ab47db10db14",
+      "current_text": "Đổi Mã Nương đăng ký",
+      "current_fingerprint": "6435b7a661b1f770fc5c6a961fedfc5ee23a6cc825a5f37bae0344aaa3500293",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:01744916a43128fe8ec510be",
+      "source_batch": 109,
+      "entry_index": 31,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480019"
+      ],
+      "key": "TrainingChallenge6480019",
+      "source_text": "报名赛马娘确认",
+      "source_fingerprint": "12e065e9fd15339867eafb2832acfae2e0c3c3c2b28ffb087fc72c175c55aebd",
+      "current_text": "Xác nhận Uma đăng ký",
+      "current_fingerprint": "d851b0e76b16b3ab6234b418b3823f4bffe545410c3268a88ce44702ce3f07bf",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:896b61f1263c0f155b7aa58a",
+      "source_batch": 109,
+      "entry_index": 38,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480026"
+      ],
+      "key": "TrainingChallenge6480026",
+      "source_text": "已达到更改次数上限",
+      "source_fingerprint": "01cdee35d3430b3b0593cf7122ab09b76d42c0322b59874d7cd4b1ae79ead24b",
+      "current_text": "Đã đạt số lần đổi tối đa",
+      "current_fingerprint": "86c4c924fa6daa9216aa24666b8e0bf3a341e85d906507c053422d6b8779141e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:72f6444b05f73f174fe2c44a",
+      "source_batch": 109,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480028"
+      ],
+      "key": "TrainingChallenge6480028",
+      "source_text": "当前排名",
+      "source_fingerprint": "908a8f7cb660b76c6436d85a5a9a9585b65386ec5e9849d1e7172c19098734d5",
+      "current_text": "Hạng hiện tại",
+      "current_fingerprint": "301e3dc097ebd2cff13ea8113884fba9999a8450748a1b245694ce1ff28794fc",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:72aaa0847b063252322d1f98",
+      "source_batch": 109,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480033"
+      ],
+      "key": "TrainingChallenge6480033",
+      "source_text": "排行榜的分数与排名将每隔一段时间更新",
+      "source_fingerprint": "dcd7b1d9848027514539535d6cedef61112fa972ede66580b4284e18cc040613",
+      "current_text": "Điểm và thứ hạng trên BXH sẽ được cập nhật định kỳ",
+      "current_fingerprint": "157e80b95fff1e9abddb3c0a64dda7923d8e232f6a1cf64bb56aa6ca781a090a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:90e7e5d6c6c9752f8b88d7c1",
+      "source_batch": 109,
+      "entry_index": 50,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TrainingChallenge6480038"
+      ],
+      "key": "TrainingChallenge6480038",
+      "source_text": "在育成的考试中争取高评价吧！\n收集试炼币兑换道具！",
+      "source_fingerprint": "a39daf2f04da443f8b6f06ac21b7515abbfe182395e0eb37835343442a0e5f11",
+      "current_text": "Hãy giành đánh giá cao ở kỳ thi Career!\nGom Xu Thử thách để đổi vật phẩm!",
+      "current_fingerprint": "e6bcb6438ef4e22449141507b5e3390d9b77e4edbe0b3def0085f67e1ea69648",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0096",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:3f1436b61c08ce8567de75b9",
+      "source_batch": 66,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0167"
+      ],
+      "key": "SingleMode0167",
+      "source_text": "连续3回合以上参加比赛的话，\n将会造成干劲低下等情况，请注意",
+      "source_fingerprint": "aa5a36911dd6055a650aaaffbe58258efa8d72f5b688b0e73b1da999d7083f53",
+      "current_text": "Nếu dự cuộc đua liên tiếp từ 3 lượt trở lên,\nsẽ gặp bất lợi như giảm Mood, hãy lưu ý",
+      "current_fingerprint": "9daa122631d05bfd4b2ce733315d759fb6111a880c14cc6e232953aa292fbe22",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Mood is the generic player-facing やる気 / 干劲 state. The exact zh-CN Skill title 干劲十足 (JP 意気込み十分) is a distinct Skill identity and must not inherit the generic Mood matcher by substring."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "state.mood",
+          "preferred": "Mood",
+          "accepted": [
+            "Mood"
+          ],
+          "forbidden": [
+            "Tinh thần",
+            "Hứng khởi"
+          ],
+          "matched_aliases": [
+            "干劲"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "やる気"
+          ],
+          "note": "干劲 is the zh-CN bridge for the player-facing Mood state. Do not normalize it to generic Vietnamese wording such as 'Tinh thần' or 'Hứng khởi'."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "7be6997546960c3183127c1ec6eb93a5decf68eb0f23cb78b4834ea696ba7668"
+    },
+    {
+      "uid": "zhcn:aaef10ff1f758a98188f110e",
+      "source_batch": 66,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0169"
+      ],
+      "key": "SingleMode0169",
+      "source_text": "出道前",
+      "source_fingerprint": "b15e52c0c1a48ee5532489e008cf39117552575ed7ef825b503a95403741cc4a",
+      "current_text": "Chưa đua",
+      "current_fingerprint": "86c12c8a05e14845282743cd7658a9ce21a0339fe9345e9cf74cc8c1b42097a7",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:6f376ce80962f0a7d5bd8192",
+      "source_batch": 66,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0189"
+      ],
+      "key": "SingleMode0189",
+      "source_text": "已自动编组",
+      "source_fingerprint": "280e6db38adb445f04af15df48d50ef19b492ae2b7914e2408fa66a14cf6afab",
+      "current_text": "Đã tự động xếp",
+      "current_fingerprint": "3d1a8e5986ccbdce4ff268d6d4480cf6bb511523acc2de33fcf68aa8256a577d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:4082e2d8b55e83013bc45ab1",
+      "source_batch": 66,
+      "entry_index": 54,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0192"
+      ],
+      "key": "SingleMode0192",
+      "source_text": "主线故事解锁",
+      "source_fingerprint": "3ee785241d7a40ae24456e6f702487e417924ac95ea830d833eeb0fa79fea21b",
+      "current_text": "Mở truyện chính",
+      "current_fingerprint": "56185aa9ad6cc5f9d778ed1033642aee2088d1c64859e35448149d66c130557b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:3fa57f47c815981c04022ed3",
+      "source_batch": 66,
+      "entry_index": 56,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0194"
+      ],
+      "key": "SingleMode0194",
+      "source_text": "赛马娘剧情解锁",
+      "source_fingerprint": "78e9289c15792587859a8a117cf78bb75ece13e49b2eb63cdcefc8e933ec5533",
+      "current_text": "Mở truyện Mã Nương",
+      "current_fingerprint": "74082fc95a643a847e8fcaff1d05d7315cc87016185d408d71c966a62799861a",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:1e86500d2479de39a94e67e4",
+      "source_batch": 66,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0219"
+      ],
+      "key": "SingleMode0219",
+      "source_text": "要消耗{1} 个{0}\n购买闹钟吗？",
+      "source_fingerprint": "f4f01bbc19fef523582de71f12336798bffe5b72cdb81e94e9a9c2b8421f24bf",
+      "current_text": "Tiêu {1} {0} mua\nđồng hồ báo thức?",
+      "current_fingerprint": "70252f60f0b8993faf91298037b2c49edcaf74954f1679f115e82d4965bd0bb8",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b18d5920c7aadb48d191ca71",
+      "source_batch": 66,
+      "entry_index": 79,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0223"
+      ],
+      "key": "SingleMode0223",
+      "source_text": "距离下个目标还有{0}回合！\n加油！",
+      "source_fingerprint": "112f2f9058c339bdae9f107bebc140e14b1373ec2feb7ed0bc5b7535e602b2e7",
+      "current_text": "Còn {0} lượt đến mục tiêu tiếp theo!\nCố lên!",
+      "current_fingerprint": "0bb2302943aa4d08ca29a94fc27461bf8659e8fd6d0ffcaf5f4c41f148c70305",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:5377d3446003ce03b3b86adf",
+      "source_batch": 67,
+      "entry_index": 0,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0224"
+      ],
+      "key": "SingleMode0224",
+      "source_text": "目标达成数",
+      "source_fingerprint": "a71716ff69cd784321b5a5ca11e074fd0b9f5f79c1821303162f668e994bb5ba",
+      "current_text": "Mục tiêu đã đạt",
+      "current_fingerprint": "9c807ef4f3eb7ec230346a03af1422ad03019de63049f74ac53f4f3d12d21bbc",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:008ad0476e622783dd0f24d3",
+      "source_batch": 67,
+      "entry_index": 6,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0230"
+      ],
+      "key": "SingleMode0230",
+      "source_text": "不获得技能返回主页\n确定吗？",
+      "source_fingerprint": "c904382b1b3aec394177e7e719aad4165e982d752da79f7812283063fb7c01db",
+      "current_text": "Về trang chủ mà không nhận Skill\nBạn chắc chứ?",
+      "current_fingerprint": "e35526a5acc63aa5738e3143392bc89285644c58554f7aac51f73b6bd39c865b",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1386ca3819704974ee19a5b5081d84ea264215fa3b33e0ec7713a531b3cf8c72"
+    },
+    {
+      "uid": "zhcn:95483283efcf3166430644c4",
+      "source_batch": 67,
+      "entry_index": 8,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0232"
+      ],
+      "key": "SingleMode0232",
+      "source_text": "出赛条件达成！",
+      "source_fingerprint": "ebd72f75b79c9b470e9ecde65031de2ee0094dcb4b019dc8b9798a63f77202dc",
+      "current_text": "Đã đủ điều kiện ra sân!",
+      "current_fingerprint": "6e6d6972c2c0ab5d47c5c14fadf5df418218e72980aff523fcee0beda8cbd66a",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:c1abd576ec59b43352ab4949",
+      "source_batch": 67,
+      "entry_index": 11,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0236"
+      ],
+      "key": "SingleMode0236",
+      "source_text": "{0}中取得{1}次首位",
+      "source_fingerprint": "fe146f0a2c6f1eca145ceacbfb12daa8f5c76a8a603dc0925dfe68f1c387a159",
+      "current_text": "Hạng nhất {1} lần trong {0}",
+      "current_fingerprint": "d74d649c5b40330f26149d17302a1354f446c9cfb58daa6cdae5fc6fa052e8cc",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f07364bf0a450641ea6bcdf5",
+      "source_batch": 67,
+      "entry_index": 14,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0239"
+      ],
+      "key": "SingleMode0239",
+      "source_text": "与{0}的牵绊",
+      "source_fingerprint": "961391fa9615c6326f51f62e10059395a0550a0a8085535d2b7b7bd404b01398",
+      "current_text": "Gắn kết với {0}",
+      "current_fingerprint": "0ed149bf084b19b65cbdc9e900f5e93f2c8599f40c400800d9eef61055c0cec5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:716a4e967906439b81da2f08",
+      "source_batch": 67,
+      "entry_index": 15,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0240"
+      ],
+      "key": "SingleMode0240",
+      "source_text": "在此画面内无法选择",
+      "source_fingerprint": "61695e6a460654d30b400c1ba6efe3065bc9d62c38c18c51f97deb573b88c2b6",
+      "current_text": "Không thể chọn ở màn hình này",
+      "current_fingerprint": "d8ecf2422f4e50476acdafca5ba0eea697b4e656a19bc36c1942d55581a028a6",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ca7def96518924f754c0eb6f",
+      "source_batch": 67,
+      "entry_index": 18,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0243"
+      ],
+      "key": "SingleMode0243",
+      "source_text": "已无法再分配给此技能",
+      "source_fingerprint": "be545c7dba31838f87fd3e0f2ec69d1b856981412f35d581425ce2c0f45de041",
+      "current_text": "Không thể thêm cho Skill này",
+      "current_fingerprint": "15f0f679de9c56458a36dc41230614d34f3e0c7392a13ec5211b2916949f1428",
+      "risk_flags": [
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1386ca3819704974ee19a5b5081d84ea264215fa3b33e0ec7713a531b3cf8c72"
+    },
+    {
+      "uid": "zhcn:8b759317e149896d5ee637ee",
+      "source_batch": 67,
+      "entry_index": 20,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0245"
+      ],
+      "key": "SingleMode0245",
+      "source_text": "育成结束确认",
+      "source_fingerprint": "0a3a1f74206bd31cffb586f1edb8fdc9e5033cf2c31b314e1d323ae381f7a1b4",
+      "current_text": "Kết thúc Career?",
+      "current_fingerprint": "f319384a3994029dd2911c9a2f22d36bb52f45e565eaf8a57286c2a587674443",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:dc757670cb2e369e8a372e1d",
+      "source_batch": 67,
+      "entry_index": 21,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0246"
+      ],
+      "key": "SingleMode0246",
+      "source_text": "休息确认",
+      "source_fingerprint": "0e7e38aa00c0431ae7d2857cc8607451422c7442dc67960386b26583536e1aaf",
+      "current_text": "Nghỉ ngơi?",
+      "current_fingerprint": "82b54ab0ca0976670ab48e99063ec85a8d2c17537e05571ca2e0cb1d3f0e053f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:aff5a37f53ac49cc9573022a",
+      "source_batch": 67,
+      "entry_index": 22,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0247"
+      ],
+      "key": "SingleMode0247",
+      "source_text": "要进行休息<color=#ff9900>回复体力</color>吗？",
+      "source_fingerprint": "6cab4fabef71ec2c1f6c577d01bdce2f15cbbed0b523e65e3b75bc0a35de0fa1",
+      "current_text": "Nghỉ ngơi để <color=#ff9900>hồi Energy</color>?",
+      "current_fingerprint": "1ceb5b5c50c03f90c1f77549e962899b0bb191afdd18013cc9895b06e6f2cc11",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a89465131d7416b9ef9865bf",
+      "source_batch": 67,
+      "entry_index": 23,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0248"
+      ],
+      "key": "SingleMode0248",
+      "source_text": "保健室确认",
+      "source_fingerprint": "b881f5dd380b021116532cc08eb419cec24ba2a3ae90f5bbda9430e2c3c612d7",
+      "current_text": "Đến phòng y tế?",
+      "current_fingerprint": "0fe7b4bc70eba747af159f533a6a767150105317fc036fc1ac6a45cfda632bee",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:421b6b106201261dc9cf4094",
+      "source_batch": 67,
+      "entry_index": 24,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0249"
+      ],
+      "key": "SingleMode0249",
+      "source_text": "要去保健室吗？",
+      "source_fingerprint": "24169f0386e1c7f28180b994412129074c39841f03f4d9786c9320f3221e36c0",
+      "current_text": "Đến phòng y tế?",
+      "current_fingerprint": "0fe7b4bc70eba747af159f533a6a767150105317fc036fc1ac6a45cfda632bee",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d21464ae4e09b275eeefbab7",
+      "source_batch": 67,
+      "entry_index": 31,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0256"
+      ],
+      "key": "SingleMode0256",
+      "source_text": "外出确认",
+      "source_fingerprint": "45e45489efb5e6e4f09230db978d844134e1790c2d1d6f9447a81bd54c7537fe",
+      "current_text": "Ra ngoài?",
+      "current_fingerprint": "cd63791e157dcae46c5c7d8321844131e7b056109b884ba5a6e24e30290fb0bf",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

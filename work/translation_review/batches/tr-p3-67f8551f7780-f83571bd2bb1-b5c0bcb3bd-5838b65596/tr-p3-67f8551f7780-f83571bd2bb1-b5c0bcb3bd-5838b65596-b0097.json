@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0097",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:5a365527804613e10a419fe3",
+      "source_batch": 67,
+      "entry_index": 32,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0257"
+      ],
+      "key": "SingleMode0257",
+      "source_text": "要外出吗？",
+      "source_fingerprint": "0a25360a9372ab5480ee51ba66d973a20f2897eb596ab3fb978b10b401973287",
+      "current_text": "Ra ngoài?",
+      "current_fingerprint": "cd63791e157dcae46c5c7d8321844131e7b056109b884ba5a6e24e30290fb0bf",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:104b8e7da4248d4be4b6dfec",
+      "source_batch": 67,
+      "entry_index": 34,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0259"
+      ],
+      "key": "SingleMode0259",
+      "source_text": "预约比赛开赛",
+      "source_fingerprint": "9465c3dfd0164d77724e33a567a2356eb42b266200bf756ee8198ca50158cd83",
+      "current_text": "Dự cuộc đua đã đặt",
+      "current_fingerprint": "eae40c2d69a4c853b301fff053e24c38a27e4d2585ea06f2cf6d8d440f796452",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:fa695b78842c6e9dd03eeba0",
+      "source_batch": 67,
+      "entry_index": 37,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0262"
+      ],
+      "key": "SingleMode0262",
+      "source_text": "缩短版",
+      "source_fingerprint": "b453c6c5e5053b58c694a6c80018663bb88793936cbe003772bf8f8aa04c08c1",
+      "current_text": "Rút gọn",
+      "current_fingerprint": "40911610d59566fb4c5a40b0ef803adbc7f0ec45441bb59975a06123fb297e5e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a7cf4318bdb1d8bb75359aca",
+      "source_batch": 67,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0265"
+      ],
+      "key": "SingleMode0265",
+      "source_text": "育成中赛马娘",
+      "source_fingerprint": "7bd123d5f4dfa1c5459982a5c6d355c155684bfff65def356722ebcca5e9dbce",
+      "current_text": "Mã Nương ở Career",
+      "current_fingerprint": "587346522077d9429a0d60e64e0bd25ceb4e9f7b31b17816d404bdb529d93c78",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:12d10ccb4b0bd8c7ab8fc3bc",
+      "source_batch": 67,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0271"
+      ],
+      "key": "SingleMode0271",
+      "source_text": "第1：{0:#,0}人",
+      "source_fingerprint": "e04118d2951edc962eb12dc57a031a511f124efe683e53ed188722aa6b79d038",
+      "current_text": "Thứ 1: {0:#,0} người",
+      "current_fingerprint": "320beac1d3390f1c65c49ff25f9999f4a8147a37013416b8e3ab810356a90d76",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:fa773fdbb1ee9ff78434fb9f",
+      "source_batch": 67,
+      "entry_index": 46,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0272"
+      ],
+      "key": "SingleMode0272",
+      "source_text": "第2：{0:#,0}人",
+      "source_fingerprint": "2af6ef3e53235323705dd4a9d5b666186ad0dcb7281c774023f41e683dc7b60d",
+      "current_text": "Thứ 2: {0:#,0} người",
+      "current_fingerprint": "0286313e0d0b75459f2b7a280c53c039b5ea91a6e8a222263bc4b3184aa7b2f1",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d0ec794d28cd6ee5df6ba37c",
+      "source_batch": 67,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0273"
+      ],
+      "key": "SingleMode0273",
+      "source_text": "第3：{0:#,0}人",
+      "source_fingerprint": "ebac2bd48a821fdce43ac710b6d37610c1ed9ff62a218e3b41d17d204ebd80e9",
+      "current_text": "Thứ 3: {0:#,0} người",
+      "current_fingerprint": "42f6f075d23ecb027417faeb9108c384d51d998ba2d546497b07bdbea3ea4ed8",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f983791452d6976026b2a315",
+      "source_batch": 67,
+      "entry_index": 48,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0274"
+      ],
+      "key": "SingleMode0274",
+      "source_text": "第4：{0:#,0}人",
+      "source_fingerprint": "3c958b4a8b1cb983e0324a6547c66676912f95332bf0f5b2e2f75f82cb2925d6",
+      "current_text": "Thứ 4: {0:#,0} người",
+      "current_fingerprint": "a64c601cac5542ec8443278e05641708f4754b055c53a4c5fdd78091f8059700",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:708fb6f9f4fcd10e5203ce76",
+      "source_batch": 67,
+      "entry_index": 49,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0275"
+      ],
+      "key": "SingleMode0275",
+      "source_text": "第5：{0:#,0}人",
+      "source_fingerprint": "41a5dc159ba9b800fe1038f503e5c9cd49d6d251a9b25313ca0e054f09aec7ec",
+      "current_text": "Thứ 5: {0:#,0} người",
+      "current_fingerprint": "e630be0cc0645f374dbc75eb8a9f20306e8da1e5858314bfe01dec44f5f00677",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:28c8dc3664aaacc64dceec2c",
+      "source_batch": 67,
+      "entry_index": 53,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0279"
+      ],
+      "key": "SingleMode0279",
+      "source_text": "变更预约比赛",
+      "source_fingerprint": "f2c7a6f5fe64035dc71a60e4e4847cce83fb7eed52def80220b2ce5e49299176",
+      "current_text": "Đổi lịch cuộc đua",
+      "current_fingerprint": "dde13a0bdf7c713fa3308b264e6b086ef44e6eb11f7e18269c1edb767099d1cc",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:17539f92e65a14906e518ed5",
+      "source_batch": 67,
+      "entry_index": 54,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0280"
+      ],
+      "key": "SingleMode0280",
+      "source_text": "正在预约这个比赛，要变更吗？",
+      "source_fingerprint": "cf8dc40f7ed443b5af4c5ce46759db1cbd8888fc5a879e11b03c3adc66713910",
+      "current_text": "Đã đặt lịch cuộc đua này, thay đổi?",
+      "current_fingerprint": "00eb77589ddad174a00cf07ca9b1bc72c90cc3d0ec8177c937e6adf05fd07d77",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:c8f079181f9de4c6d8f5c58d",
+      "source_batch": 67,
+      "entry_index": 57,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0283"
+      ],
+      "key": "SingleMode0283",
+      "source_text": "要将下面的卡组信息重置吗？",
+      "source_fingerprint": "dcabec03ed470ef4f9489bdfff5cf00f34201e41ab57653c9dd0e8195af1439d",
+      "current_text": "Đặt lại thông tin bộ bài bên dưới?",
+      "current_fingerprint": "e0026d1b8157cff7231ac75f2be6f203b8dc989f9005de2f85a1b7b2a2efd418",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ff303eec80c7664f44c272cd",
+      "source_batch": 67,
+      "entry_index": 58,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0284"
+      ],
+      "key": "SingleMode0284",
+      "source_text": "重置后，卡组信息无法恢复。",
+      "source_fingerprint": "1baef9676e8238806384ea287cc4673276a3f280ab9ff43b8f87b941e9071952",
+      "current_text": "Đặt lại rồi sẽ không thể khôi phục bộ bài.",
+      "current_fingerprint": "1f07b25691e2fe5053ceb7614f7433f87e1f991e93acd95aa0f3c0b133ab5ecc",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ed9590eb2fc22fb7f92f75b1",
+      "source_batch": 67,
+      "entry_index": 59,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0286"
+      ],
+      "key": "SingleMode0286",
+      "source_text": "支援卡编组",
+      "source_fingerprint": "31ccba1784f7e7ce29dd19b8d915967637def8eeed4fe9474a5687a7900bee05",
+      "current_text": "Bộ Support Card",
+      "current_fingerprint": "b695ec919858b38c6bf2ea8ddc5cf253b0e51e7b14675723eaef093c70b915dc",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:4bab40b191955b7b812d6e31",
+      "source_batch": 67,
+      "entry_index": 60,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0287"
+      ],
+      "key": "SingleMode0287",
+      "source_text": "选择继承赛马娘",
+      "source_fingerprint": "b406a01e4ed0da17ba45393215ad5de8134f7faa7c34d946e9800d52c99492cd",
+      "current_text": "Chọn Uma kế thừa",
+      "current_fingerprint": "de810d3a6a78cd35760f8c01daf3eeafcafcf597c4fdde6cbe89ac66391e6b2e",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:7cff9bc024ff3b946ba7fd32",
+      "source_batch": 67,
+      "entry_index": 62,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0290"
+      ],
+      "key": "SingleMode0290",
+      "source_text": "确定吗？",
+      "source_fingerprint": "8eb18f219cbbca4361e8677cb7465f329063bd7b3bfefb2069b9691dc1e50ca8",
+      "current_text": "Chắc chứ?",
+      "current_fingerprint": "afc0773cb6075fde2291963bce22e99020acf68ae5201e9258ae0161436ca54b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:8cde13b76c038364ebb5b501",
+      "source_batch": 67,
+      "entry_index": 64,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0292"
+      ],
+      "key": "SingleMode0292",
+      "source_text": "进行中的数据将被删除，\n已消耗的TP也不会返还",
+      "source_fingerprint": "b8644b04dbe1aebfd627ee236a6094a6b761c2e27438683923e491ddaacbea34",
+      "current_text": "Dữ liệu đang chơi sẽ bị xóa,\nTP đã tiêu không được hoàn lại",
+      "current_fingerprint": "e69d034e169c8df236f6af4a99fc97bb55ed15cafef209eb2b7f5f42a52d2eeb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:965368712a6c281df74b69dc",
+      "source_batch": 67,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0298"
+      ],
+      "key": "SingleMode0298",
+      "source_text": "<color=#FF6D26>继承效果已触发</color>！",
+      "source_fingerprint": "4ad1267a414a54783e659864ec679683dfe98736a763e778de9c0c56a5dc2f42",
+      "current_text": "<color=#FF6D26>Kế thừa đã kích hoạt</color>!",
+      "current_fingerprint": "19a52e80e26adc9505606dcfed5083122a4b6e2124ffa2cef608a48c048e7c6a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b68efec87e03b1f020396d39",
+      "source_batch": 67,
+      "entry_index": 72,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0305"
+      ],
+      "key": "SingleMode0305",
+      "source_text": "<color=#FF6D26>{0}的继承效果</color>！",
+      "source_fingerprint": "54e8e482c12fc0f6c6dede257dfa18ce200aac20bc4a4ebcf6681ae318767d16",
+      "current_text": "<color=#FF6D26>Hiệu ứng kế thừa {0}</color>!",
+      "current_fingerprint": "32dfc965f7ac3c533a59c2ef4fb709b34031a8287aa269c2a5785a0385562412",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:7ce1c9b16275d7a7468915bc",
+      "source_batch": 67,
+      "entry_index": 73,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "SingleMode0306"
+      ],
+      "key": "SingleMode0306",
+      "source_text": "{0}因子生效！",
+      "source_fingerprint": "9fa8701fc4606ac49d97ea80548ee3c1cd7091cdb5c167d45d9a8a184d6e6daf",
+      "current_text": "Spark {0} kích hoạt!",
+      "current_fingerprint": "6b27bb95838049cdbe3e59808d2716a016393124cbd011cf27ef28ff0167bf1d",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "ecd6bbd70d630f92e83b1f61845aee5faf40a4669bcaf358b194c4cbc31933f1"
+    }
+  ]
+}

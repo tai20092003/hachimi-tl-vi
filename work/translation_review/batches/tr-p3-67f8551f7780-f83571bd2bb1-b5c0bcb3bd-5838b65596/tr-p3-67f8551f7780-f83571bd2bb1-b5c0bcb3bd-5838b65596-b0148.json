@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0148",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:6911ebd6c0f3f16b52e65e1f",
+      "source_batch": 99,
+      "entry_index": 15,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story400111"
+      ],
+      "key": "Story400111",
+      "source_text": "已取消故事标记",
+      "source_fingerprint": "fd86d556c836075ef6325169f7ec39b81c7b1c2cf6c5d209b7765169bdcfad29",
+      "current_text": "Đã hủy dấu truyện",
+      "current_fingerprint": "981330e16241d5a64aae726c720685e54643ea6da99cf2413d75d23dae10a856",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:529040a4d2c32446e8b28380",
+      "source_batch": 99,
+      "entry_index": 31,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story4080015"
+      ],
+      "key": "Story4080015",
+      "source_text": "古马级中长距离",
+      "source_fingerprint": "27c0623fd53ba5555004381ab2a51336fca9136f6c86ccde85a1083f86a3dfc2",
+      "current_text": "Senior: Medium/Long",
+      "current_fingerprint": "c0cb898e258608b1f8cb2986884ae55b7a3ea8951f65d83d161265d622b4077e",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.distance.long",
+          "preferred": "Long",
+          "accepted": [
+            "Long"
+          ],
+          "forbidden": [
+            "Cự ly dài"
+          ],
+          "matched_aliases": [
+            "长距离"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version Long distance class. The zh-CN alias 长距离 must not fire as a substring inside the distinct 超长距离 compound used by super-long-distance Skill labels. Match a separate ordinary 长距离 occurrence when present."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "c2a111d7826280e0ce851e5b7eb2ce69d8918e1241f9b2d49180f02f499decab"
+    },
+    {
+      "uid": "zhcn:59325d82d0aaf20c81ec998d",
+      "source_batch": 99,
+      "entry_index": 33,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story4080017"
+      ],
+      "key": "Story4080017",
+      "source_text": "因已保存CM视频，无法移籍",
+      "source_fingerprint": "9aa364553f26c65f287c14d9c78a2312c86f53a3524528ae8ee21f58b69f8d16",
+      "current_text": "Không thể chuyển đi vì đã lưu video CM",
+      "current_fingerprint": "6dbc76204c17c83cc56a0d5785724201917bb201f29699da7883fd5e064fe6ca",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:e9002e6079ba06b9e740b7ed",
+      "source_batch": 99,
+      "entry_index": 35,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story4080019"
+      ],
+      "key": "Story4080019",
+      "source_text": "以下赛马娘已育成超过30天\n是否要解除保存？",
+      "source_fingerprint": "79e67419cde56da59471ea12dacc1e6ab24e2b522c007e14c507d72c68285d14",
+      "current_text": "Mã Nương dưới đây đã huấn luyện\nhơn 30 ngày. Bạn muốn bỏ lưu chứ?",
+      "current_fingerprint": "1d26e3c56246615a6c1f8c26a729a77c51965a8c0a4d307c70783829a3d8fad1",
+      "risk_flags": [
+        "community_term",
+        "upper_bound_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:002e3fc54d90c9125104c7ed",
+      "source_batch": 99,
+      "entry_index": 39,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story4080023"
+      ],
+      "key": "Story4080023",
+      "source_text": "未保存的CM视频将在育成后30天自动删除",
+      "source_fingerprint": "8ef734cb5ff8f208ff03ff00543cb655af883e9b34fcbf9dc2d9d87d8edf364f",
+      "current_text": "Video CM chưa lưu sẽ tự xóa 30 ngày sau huấn luyện",
+      "current_fingerprint": "9af383e45151b4bc3a0412bceda02c8c3b8bf6d71a97958ac1f638fe3527238b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:570b62a7e345b528aa051b02",
+      "source_batch": 99,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story4180001"
+      ],
+      "key": "Story4180001",
+      "source_text": "故事解锁",
+      "source_fingerprint": "4f76340d39c4c24a37aa491b658d20eb5bb87eda35a4a735a2f2c0157417b86b",
+      "current_text": "Mở truyện",
+      "current_fingerprint": "1590200519f637978ceca43e02805220fbefac2629898b466e73f8e330512398",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:e36cb0c41639ddefb5530512",
+      "source_batch": 99,
+      "entry_index": 42,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story4180003"
+      ],
+      "key": "Story4180003",
+      "source_text": "故事数",
+      "source_fingerprint": "6e1874bf08959f169eb88ac1eb1dadbdc9f97a69aecc1d831ef233f1948d5a65",
+      "current_text": "Số truyện",
+      "current_fingerprint": "aaaaa81de2e58e166623638296d20294256aac5d583108b62d35479de0afc615",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:6e4524b8d944e6c304c5aa20",
+      "source_batch": 99,
+      "entry_index": 43,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story4230001"
+      ],
+      "key": "Story4230001",
+      "source_text": "从赛马娘身上<color=#FF911C>继承了对特别周的心意</color>！",
+      "source_fingerprint": "7ac27dd3e201bb578ca561d19bd714acee429088de8899a3803a86ef974fe8f0",
+      "current_text": "Đã <color=#FF911C>kế thừa tâm ý với Special Week</color> từ Mã Nương!",
+      "current_fingerprint": "b114ae73f2337e2bbfe0b5368cbcd2288dad7421fecf5a1f7aaccd885fe27005",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:ed18605690105c3214b3e7af",
+      "source_batch": 99,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story467002"
+      ],
+      "key": "Story467002",
+      "source_text": "无特别效果",
+      "source_fingerprint": "63bbd51cc05ce886840e966e6d0e7c85520039b15bd7da274a408b3e45919d6b",
+      "current_text": "Không có hiệu ứng",
+      "current_fingerprint": "259934312856c2f8b966309d71d9d53fef3b54d807ef60c5482a0616f9d7c2e5",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:5726aa821cc85e244227df16",
+      "source_batch": 99,
+      "entry_index": 46,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story467003"
+      ],
+      "key": "Story467003",
+      "source_text": "　　　　　服装变更设定不适用于本场比赛",
+      "source_fingerprint": "3652beb0faf0a1153b670598ab63e0a4961f266450d6888f8629830123094284",
+      "current_text": "　　　　　Đổi trang phục không áp dụng cho cuộc đua này",
+      "current_fingerprint": "60ea9f1537892ce0259a290dfc5157613a83b92dda3d00e06dcf810b52c4a35c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:ef23c3504c24365484b16514",
+      "source_batch": 99,
+      "entry_index": 49,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story508001"
+      ],
+      "key": "Story508001",
+      "source_text": "目标比赛中追加了<color=#ff5f8d>{0}</color>",
+      "source_fingerprint": "d2a0d7985a507025579d4308053332cfe1dcea33722219c9984a9b4ed42bb1d8",
+      "current_text": "Cuộc đua mục tiêu: thêm <color=#ff5f8d>{0}</color>",
+      "current_fingerprint": "f06dabd2a193f2160263f332a09833a0047dde48f384542ba43d390bdebd485e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:d04e8d71811f7df869195ba0",
+      "source_batch": 99,
+      "entry_index": 50,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story511001"
+      ],
+      "key": "Story511001",
+      "source_text": "奖励获得条件",
+      "source_fingerprint": "944b98b9b2673b03cd77e7a1d8dc4e633fc5a8bf9b93dd8f537bddb297fb98cc",
+      "current_text": "Điều kiện nhận quà",
+      "current_fingerprint": "e72173228bb898705267ae1827300c0afe2315709fba1e31e3bbdc0b183ace6d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ea94628dddedfeb71bc4e484",
+      "source_batch": 99,
+      "entry_index": 55,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story511006"
+      ],
+      "key": "Story511006",
+      "source_text": "视频播放确认",
+      "source_fingerprint": "c7d7be323519847720c70dce4173a862958093b040d9caf8a1eb5903ce063721",
+      "current_text": "Xác nhận mở video",
+      "current_fingerprint": "04d8cc0a866d45df0d5680eb38d8a77138db0d3285595f22b7526d65a4fedfd4",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:1eb099143737b08be43e80a5",
+      "source_batch": 99,
+      "entry_index": 57,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story570002"
+      ],
+      "key": "Story570002",
+      "source_text": "此场景中无法选择",
+      "source_fingerprint": "a4d828cacb535dc6b1a679d56d5e0b02613e266071d946821ff8102c52cb1f68",
+      "current_text": "Cảnh này không thể chọn",
+      "current_fingerprint": "d8b2cb41acc6dbbdcd7ca379fd35cd1d77553c74cac396d2d25ef35e7b744b57",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ef3ecef52703473783187d12",
+      "source_batch": 99,
+      "entry_index": 61,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Story626003"
+      ],
+      "key": "Story626003",
+      "source_text": "{0} {1}\n在 {2} {3} 中获胜",
+      "source_fingerprint": "60bd2fd71e6f7fcf9d976ebaf5e279636e6d27f3f74fadcd01869e0b3f115ac5",
+      "current_text": "{0} {1}\nThắng ở {2} {3}",
+      "current_fingerprint": "42a10d878e25cdbd15d63893dad041bc40f882524dfb3009459585a706efd683",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:0bd1d91b093f584bcf819a87",
+      "source_batch": 99,
+      "entry_index": 67,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0003"
+      ],
+      "key": "StoryEvent0003",
+      "source_text": "支援卡活动加成",
+      "source_fingerprint": "641a23cdbb7140aadda2dc063b65f83b8d4d71f77a3092075cd0ba0db6b38791",
+      "current_text": "Bonus từ Support Card",
+      "current_fingerprint": "403f310c27f8aca23c383a6f76ceedc5c5120e1309960934afea235d838eba76",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:0046219456cc093bf9b8be0a",
+      "source_batch": 99,
+      "entry_index": 68,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0004"
+      ],
+      "key": "StoryEvent0004",
+      "source_text": "已获得全部奖励",
+      "source_fingerprint": "aa68fe8f3060e036c3716cc5ae599f01e9fdcae04c4f23eebb1a8d33a3a9a5bb",
+      "current_text": "Đã nhận hết thưởng",
+      "current_fingerprint": "82a36bed9dfd09f6b4ca471e84f7ce17af39121632d8847f2cf53a4fd745996a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:04098a587f70fa841df1af1d",
+      "source_batch": 99,
+      "entry_index": 72,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0008"
+      ],
+      "key": "StoryEvent0008",
+      "source_text": "所需点数",
+      "source_fingerprint": "aeb4b96a17f918f1dd91f5d33a59034b8888ec981b7993af245a438656bcf63f",
+      "current_text": "Điểm cần có",
+      "current_fingerprint": "13618ee007bf9da079cd155ff84fa0a939683c19546b1aeb4173d13b000e13ec",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:8feead29513ebacf09d6e570",
+      "source_batch": 99,
+      "entry_index": 75,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0011"
+      ],
+      "key": "StoryEvent0011",
+      "source_text": "活动点数奖励",
+      "source_fingerprint": "d51704ed7af1ba4f13aab54f87f7efff6e4af0e4e56232d1ff5d6d6b3f2641c5",
+      "current_text": "Quà Điểm sự kiện",
+      "current_fingerprint": "04373de7d4ab9120864a2bccac794a9b22aa48dc4db5896ee30e22dd77a06c2f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:5e293557e7e3ef456060907d",
+      "source_batch": 99,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "StoryEvent0012"
+      ],
+      "key": "StoryEvent0012",
+      "source_text": "活动点数加成详情",
+      "source_fingerprint": "7b12307fb84233461e0153f523652f86faec9ad66bee140b8c601acb2cc6f411",
+      "current_text": "Xem bonus Điểm sự kiện",
+      "current_fingerprint": "2457f2eb2faaa2eddf1af5ec5f1fe477417c868358d2e869c67b70418252748a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

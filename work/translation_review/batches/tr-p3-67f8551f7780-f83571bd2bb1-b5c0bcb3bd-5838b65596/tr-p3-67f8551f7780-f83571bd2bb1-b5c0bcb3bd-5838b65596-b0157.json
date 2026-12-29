@@ -1,0 +1,573 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0157",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:67b4413981b41bee87ef1632",
+      "source_batch": 104,
+      "entry_index": 66,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium0102"
+      ],
+      "key": "TeamStadium0102",
+      "source_text": "到达张数",
+      "source_fingerprint": "7f43327b4fd752e803cf8dddab2e832ec10001b75e7f826a84ef54397897a275",
+      "current_text": "Số thẻ đạt",
+      "current_fingerprint": "5a9cd54fb78a6d9c1ffc0fd1d05cc059cac93a737d48c1a816a2bd944f22fb1a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d0daa14a0b8a880e9d560aa2",
+      "source_batch": 104,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium352001"
+      ],
+      "key": "TeamStadium352001",
+      "source_text": "比赛开始后将不能更改缩短版的设定",
+      "source_fingerprint": "fad12c7df6c168c709f38c8f3f4ab07fd7e67fddc65df70d44a706d3ea89165d",
+      "current_text": "Khi Cuộc đua bắt đầu, không thể đổi cài đặt bản rút gọn",
+      "current_fingerprint": "52da01cf640b314b40357002c37fbfd9277a3c35a97769826e7a7b4aa3826332",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:8b91ce5801a742f1ac0f4e27",
+      "source_batch": 104,
+      "entry_index": 78,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium352003"
+      ],
+      "key": "TeamStadium352003",
+      "source_text": "编入现在选择的赛马娘的话，\n将从队伍中移除以上赛马娘。确定吗？",
+      "source_fingerprint": "34350ecee4924b34ca3f827ccdadac9a8f77d961c3d80101ef4b6d09671f9cbd",
+      "current_text": "Nếu đưa Mã Nương đang chọn vào đội,\ncác Mã Nương trên sẽ rời đội. Bạn chắc chứ?",
+      "current_fingerprint": "474aa7ec80666c4d6cef746d93e208047cb0665f320409137cdf39621dd391af",
+      "risk_flags": [
+        "community_term",
+        "lower_bound_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:766dca168401efe61fd23798",
+      "source_batch": 104,
+      "entry_index": 79,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium352004"
+      ],
+      "key": "TeamStadium352004",
+      "source_text": "没有参赛记录",
+      "source_fingerprint": "af53f247f4d583b1aea48a6b91d806a54313a88518dad08eb0a3eb6d598d57fb",
+      "current_text": "Không có lượt đua",
+      "current_fingerprint": "ec321a880489c12a8816c10007b2d6bde559c8d2e20d9e5fd014bff65e805fcc",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ac16090bc76089942ef973db",
+      "source_batch": 105,
+      "entry_index": 3,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "TeamStadium608001"
+      ],
+      "key": "TeamStadium608001",
+      "source_text": "训练员奖章",
+      "source_fingerprint": "02586d35bff63c652f644ff3062eed5eb6c3a4e3059b6da0d978f6635f0a8b17",
+      "current_text": "Huy hiệu Trainer",
+      "current_fingerprint": "632e45f05f1554c5026068f0d80ba8ba580894b3579f84df51237b5c1784f2a0",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:c719ef35e31635f79d780c3b",
+      "source_batch": 105,
+      "entry_index": 12,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0009"
+      ],
+      "key": "Title0009",
+      "source_text": "■未成年（18歳未満）の方へ■",
+      "source_fingerprint": "e566171ef4e8b0a1807a5e53bea1302193154f0776b870f0cd2de53d30334c4d",
+      "current_text": "■Dành cho người chưa đủ 18 tuổi■",
+      "current_fingerprint": "f8b94668786748d4f400a00dfb69c2c8b7b64d6ea351c240bcff7abf3aa64e06",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:236ee034ebd7edacd0db5bec",
+      "source_batch": 105,
+      "entry_index": 27,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0024"
+      ],
+      "key": "Title0024",
+      "source_text": "请在确认了使用条款和隐私条款基础上\n点击『同意』按钮",
+      "source_fingerprint": "46c9fb239482bc653a1929d81710cef90790d26e8b09eb71dc30ca3bcd813152",
+      "current_text": "Hãy xác nhận Điều khoản sử dụng và\nChính sách quyền riêng tư rồi nhấn 『Đồng ý』",
+      "current_fingerprint": "42b3e92cc4a763e5cbf596c27e1f1f6a0feb409b40b423fb546f780fc88c9e2d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:194274dcb0c57bdd033010c4",
+      "source_batch": 105,
+      "entry_index": 29,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0026"
+      ],
+      "key": "Title0026",
+      "source_text": "一键下载",
+      "source_fingerprint": "489bfca57068c0f89555fbb20668cd02e38be7fa3d52a239c6dedc1a2934e7d0",
+      "current_text": "Tải một chạm",
+      "current_fingerprint": "fd8c0097ede2d70629d0c833382edbf5a0f0c79482c7bdeeb21723c1edc5611a",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:6d818934471f1defa658aa55",
+      "source_batch": 105,
+      "entry_index": 30,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0027"
+      ],
+      "key": "Title0027",
+      "source_text": "不存在可下载的游戏数据。",
+      "source_fingerprint": "8ed2f40edba7da0a6f2cda95e58afd4ae59e8bc5f0e0218484caf41d234ca833",
+      "current_text": "Không có dữ liệu nào để tải xuống.",
+      "current_fingerprint": "bcfb3aae2844ad0343b26ed5231c7eb6d34097d9cc1d9db321eebc459ef23601",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:267e5140e93fdd6efcefd690",
+      "source_batch": 105,
+      "entry_index": 35,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0032"
+      ],
+      "key": "Title0032",
+      "source_text": "进行数据修复有时可以提升运行流畅度。\n游戏中的数据不会被删除。\n\n修复数据时会返回标题，并重新下载数据。\n返回标题可能需要一些时间。\n请勿在数据修复过程中关闭应用。\n另外，根据网络状况，数据下载可能会需要较长时间。\n\n是否要进行数据修复？",
+      "source_fingerprint": "f8a8cba3404a0641aaef1e4b35038d72758b5f19ef69b8c7be47524563dd8746",
+      "current_text": "Sửa dữ liệu đôi khi có thể giúp trò chơi chạy mượt hơn.\nDữ liệu trong trò chơi sẽ không bị xóa.\n\nKhi sửa dữ liệu, trò chơi sẽ về màn hình tiêu đề và tải lại dữ liệu.\nViệc về màn hình tiêu đề có thể mất một chút thời gian.\nKhông đóng ứng dụng trong quá trình sửa dữ liệu.\nNgoài ra, tùy tình trạng mạng, việc tải dữ liệu có thể mất nhiều thời gian.\n\nSửa dữ liệu?",
+      "current_fingerprint": "aa3aa229156f1be86fc76ebd78d83762c601a8bb261f7ea22955528a63258af4",
+      "risk_flags": [
+        "very_long_target",
+        "increase_direction_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d8a3f43809f6986ab956c40d",
+      "source_batch": 105,
+      "entry_index": 39,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0036"
+      ],
+      "key": "Title0036",
+      "source_text": "删除用户数据",
+      "source_fingerprint": "3701c41c690f8bac3b624ef1df97f2b2c91a49e4c22e73e726bab5b35a691786",
+      "current_text": "Xóa dữ liệu chơi",
+      "current_fingerprint": "ec70bbe383d9f86289ea8cdf3ba9f82be191d52d815626a82ed1643f9293d36d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:7778de7cde672450897cbe86",
+      "source_batch": 105,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0037"
+      ],
+      "key": "Title0037",
+      "source_text": "删除用户数据后可重新开始\n<color=#ff3300>※未进行连携的用户数据将无法恢复</color>",
+      "source_fingerprint": "0796165a03b44f57632af4a0e2f37fe41756730c0303c9929e805c3fd9ddbb44",
+      "current_text": "Xóa dữ liệu người dùng để có thể bắt đầu lại\n<color=#ff3300>※Dữ liệu chưa liên kết sẽ không thể khôi phục</color>",
+      "current_fingerprint": "bc5ca03178ae5221ad6f2a16b024cee854fe9a67dda356e5bf186f7e19572779",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ffae96be67970286799e20af",
+      "source_batch": 105,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0038"
+      ],
+      "key": "Title0038",
+      "source_text": "下载所有数据",
+      "source_fingerprint": "8d3c34179d2c1d0ec2c4a065f8cdb48730792801016ee64162e279ec419e0282",
+      "current_text": "Tải mọi dữ liệu",
+      "current_fingerprint": "18faa4630a0ff14b361f57d5a8f94848954d2387e8025e38bf8cd8007f057be7",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:781dfe828b0126355335d714",
+      "source_batch": 105,
+      "entry_index": 46,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0043"
+      ],
+      "key": "Title0043",
+      "source_text": "用户数据已删除",
+      "source_fingerprint": "d5fdcee30a8561face134d7f827763a6b2ed47ca8d4b5d0ae20f0a96841a9901",
+      "current_text": "Đã xóa dữ liệu chơi",
+      "current_fingerprint": "4c5a01151d558b660568c1694ceb620c46de64c552312f0a79e2662b8a125e5e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f9b1fee6b778e54188e4be84",
+      "source_batch": 105,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0044"
+      ],
+      "key": "Title0044",
+      "source_text": "已删除的用户数据无法恢复",
+      "source_fingerprint": "1b09a72130dd68daf3241d907f947160bb280bd068faef8f9a543599ad6ec6ea",
+      "current_text": "Dữ liệu chơi đã xóa không thể lấy lại",
+      "current_fingerprint": "99e8e47b1477212eab06244f69ae64ff8e07e649a053335f821f541a4f8bbacb",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:dd451b6090b878cec3a608ec",
+      "source_batch": 105,
+      "entry_index": 48,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0045"
+      ],
+      "key": "Title0045",
+      "source_text": "教程确认",
+      "source_fingerprint": "912971b8a95e005b65362bef88c7d6e0cb8d523ca9bbcb3b5b6d499a51221ad3",
+      "current_text": "Hướng dẫn",
+      "current_fingerprint": "986946214dd5bb9e219b52dffbf7d2921a71ffde51948beccd8bd55a9f7fbdc3",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:02387ee4337b622eaeea32f6",
+      "source_batch": 105,
+      "entry_index": 49,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0046"
+      ],
+      "key": "Title0046",
+      "source_text": "要跳过教程吗？",
+      "source_fingerprint": "b10f7bddcb6e5f9109a77173a7f2c862e1887ce20c87947d280608a2b1fc9010",
+      "current_text": "Bỏ qua hướng dẫn?",
+      "current_fingerprint": "d6bc1f4472059f26f4b6d0faf8a8bf39e0f799a90f2c7e94dec368cfdad63b77",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:1afbdfd5a563ffb57016935b",
+      "source_batch": 105,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0048"
+      ],
+      "key": "Title0048",
+      "source_text": "不跳过",
+      "source_fingerprint": "a957d1a9cdd89d693c886896c5e8776375199283f300d3c0438c060bcb50dc17",
+      "current_text": "Vẫn xem",
+      "current_fingerprint": "21adc57f3412817d790b5f388a2091da35504a1b2a8aa5ca2438bf80175944b8",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:ce6d222ed26674b62c406744",
+      "source_batch": 105,
+      "entry_index": 55,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0052"
+      ],
+      "key": "Title0052",
+      "source_text": "根据网络状况有时会耗费一定时间。\n推荐在Wi-Fi环境下载。",
+      "source_fingerprint": "6174e25fbc1b1eafe176df94abdb9d14ecdcf184fbde6365ac0eb92d8155943b",
+      "current_text": "Tùy tình trạng mạng, có thể mất một chút thời gian.\nNên tải xuống qua Wi-Fi.",
+      "current_fingerprint": "a5aeb424a3fb4803b5a36ea89a7f4da6402a713f2b39c5cb8eab594463b025d9",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:9f2389af5c429074e10a367a",
+      "source_batch": 105,
+      "entry_index": 59,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Title0056"
+      ],
+      "key": "Title0056",
+      "source_text": "准备发布中",
+      "source_fingerprint": "dada493abd33bbc259573904ebceac24bec1a5e699e32aea6fc12cd91d8806d7",
+      "current_text": "Sắp phát hành",
+      "current_fingerprint": "a240a7f91f693d9c9f8d052f05cc99200202df31ffdb6fd5fec260a836e4e911",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

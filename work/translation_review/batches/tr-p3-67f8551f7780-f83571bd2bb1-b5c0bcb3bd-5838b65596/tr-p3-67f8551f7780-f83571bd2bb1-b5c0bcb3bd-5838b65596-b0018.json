@@ -1,0 +1,622 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0018",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:6a565158ce2a431088831b33",
+      "source_batch": 13,
+      "entry_index": 16,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle249008"
+      ],
+      "key": "Circle249008",
+      "source_text": "没有分享的练习伙伴",
+      "source_fingerprint": "22e79dee82a038850d92c460e9c18a0e2171e98e4eb617c74c908fb8f675334c",
+      "current_text": "Không có bạn tập chia sẻ",
+      "current_fingerprint": "ecd645114910b4d715168de13e154d79fbdbb15767335d00a7ac3230b62f4b15",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:94472e3cb132b5bb2198872c",
+      "source_batch": 13,
+      "entry_index": 17,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle249009"
+      ],
+      "key": "Circle249009",
+      "source_text": "分享中",
+      "source_fingerprint": "132eab1ab0ec8094f75fe80677ab185a62fd6042cdaaf0b568a00e07b262c67d",
+      "current_text": "Đã chia sẻ",
+      "current_fingerprint": "66bba8631f6ae5075f667915885026f229840777de337a7c0dd592bd845dfd4f",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:e250f9a84e4f0209a2f06e69",
+      "source_batch": 13,
+      "entry_index": 19,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle249011"
+      ],
+      "key": "Circle249011",
+      "source_text": "获取赛马娘信息错误",
+      "source_fingerprint": "6731b41d59ce8dce5d9f2986a2b84b11415d437b0c81925d9ed06b4126d7117d",
+      "current_text": "Lỗi thông tin Mã Nương",
+      "current_fingerprint": "8c92af576d556c249a7b97cd52253c8e59e76b97881d6347a24978aa908ceeb7",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:521251043f7337a9edbf0326",
+      "source_batch": 13,
+      "entry_index": 20,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle249012"
+      ],
+      "key": "Circle249012",
+      "source_text": "无法取得赛马娘信息",
+      "source_fingerprint": "c715d30208acc329752cfd7c5ae3997ea1ae9d0cc43da1943e0c7a62017cdc82",
+      "current_text": "Không tải được thông tin Uma",
+      "current_fingerprint": "5725a005e6e616004ac433ae4b5e0bc9264206ec77d9a660a1977cad17c22ecc",
+      "risk_flags": [
+        "very_long_target",
+        "community_term",
+        "community_term_mismatch",
+        "negation_capability_risk",
+        "absence_risk"
+      ],
+      "risk_score": 21,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:a5c802db780951a119dd2bf0",
+      "source_batch": 13,
+      "entry_index": 22,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle249014"
+      ],
+      "key": "Circle249014",
+      "source_text": "无效的投稿",
+      "source_fingerprint": "17a092d056df7d8f67e72cbc31ddd418787de120883056a8019e7f0e4a7744a6",
+      "current_text": "Bài không hợp lệ",
+      "current_fingerprint": "d6c4fbcec8e95d028c21cb63a1cea59640e8a36fbccc3c6af6b328af26ca8bdd",
+      "risk_flags": [
+        "very_long_target",
+        "absence_risk"
+      ],
+      "risk_score": 8,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:b22fe72375ea5299ff12ecab",
+      "source_batch": 13,
+      "entry_index": 28,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle400104"
+      ],
+      "key": "Circle400104",
+      "source_text": "要向以下玩家送出育成道具吗\n仅显示可赠送的训练员",
+      "source_fingerprint": "dd741dce613d901332b021c96510a987cc1f29c27fe8d8d89cbcbd8c88765025",
+      "current_text": "Tặng vật phẩm Career cho người sau đây?\nChỉ hiện Trainer có thể nhận quà",
+      "current_fingerprint": "9b1bac8db10c363665c8c820930ae71876e2545158f099796fbe2f361b71edae",
+      "risk_flags": [
+        "community_term",
+        "upper_bound_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:3baa543d755008fb19a27a1f",
+      "source_batch": 13,
+      "entry_index": 29,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle400105"
+      ],
+      "key": "Circle400105",
+      "source_text": "赠送数",
+      "source_fingerprint": "f22474891c8c4ff2f4eff2c1a4f0aec06236c3746888d7aad44b31bb8525de4c",
+      "current_text": "Số tặng",
+      "current_fingerprint": "f80261ca8b89947c05d5434bf4ef7e1b3e6cccd92e13329f071969425d852d81",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:24bb9a2033ede86cdde526f0",
+      "source_batch": 13,
+      "entry_index": 31,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle400107"
+      ],
+      "key": "Circle400107",
+      "source_text": "一并赠送",
+      "source_fingerprint": "4f5b74990a9388789b80aa98709d47b0d52c44577c46dddd0e88208dfaeed6c2",
+      "current_text": "Tặng gộp",
+      "current_fingerprint": "9d183ebc861101d9bdf60fddb1ecbfcc984a0a51b5267776f2fcba53f677db79",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d5cec8689a17d952c48f8eb0",
+      "source_batch": 13,
+      "entry_index": 33,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle400109"
+      ],
+      "key": "Circle400109",
+      "source_text": "没有一并赠送的对象",
+      "source_fingerprint": "5461c19b9c3253d7e8c5962eb8de4645a756c722026145bee731a0193f839fd0",
+      "current_text": "Không có ai để tặng gộp",
+      "current_fingerprint": "8492ec78118579aafd00a362a9f5c243cb36c1ca618b2f4b40fb14a468c854a6",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:aa1949aaf5e8f1591a10314d",
+      "source_batch": 13,
+      "entry_index": 35,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483001"
+      ],
+      "key": "Circle483001",
+      "source_text": "社团名片",
+      "source_fingerprint": "874e41093821c947c01442e4027e5090e64ea3ab9e6d2fe4d9d34c1b3b96170c",
+      "current_text": "Thẻ CLB",
+      "current_fingerprint": "219a373843f68d85b44472c4a9c658809d1b64e2e8952a52b0225aec42f08cec",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:f5e387b7d38a5a10251337dc",
+      "source_batch": 13,
+      "entry_index": 36,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483002"
+      ],
+      "key": "Circle483002",
+      "source_text": "设定中的社团名片",
+      "source_fingerprint": "d4b649791585880cad1a9cc84e56c14e1fcd1f26118ad49044cb78117680c4f0",
+      "current_text": "Thẻ CLB đang dùng",
+      "current_fingerprint": "f80e614eda2d0a75963eb8fe526c5b1f74131f26d471f53eb5cd24cadc8ba4d5",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:42f20c2200947abfb1b8b5fb",
+      "source_batch": 13,
+      "entry_index": 37,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483003"
+      ],
+      "key": "Circle483003",
+      "source_text": "正在招募社团成员。让我们一起享受赛马娘的乐趣吧！",
+      "source_fingerprint": "bf89332628deff95d5166ed8f24bab95dd9ed74d95ba8402d66f1e050cc5c161",
+      "current_text": "Đang tuyển thành viên CLB. Cùng tận hưởng thế giới Mã Nương nhé!",
+      "current_fingerprint": "b091e458723e4d261719959789f6f94e2cc2de1b938d3578a4fa6d7a5ddcd638",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:99074dc80c4ab86861ec9210",
+      "source_batch": 13,
+      "entry_index": 38,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483004"
+      ],
+      "key": "Circle483004",
+      "source_text": "赛马娘 赛马娘游戏 赛马娘社团成员招募",
+      "source_fingerprint": "9358f98d2df2e1a6e4235069cf3c0bc38163056b80851fce6c5da1dc0bba41ad",
+      "current_text": "Mã Nương Game Mã Nương Tuyển thành viên CLB Uma",
+      "current_fingerprint": "45fd9f32db74b2bd2ff93e6e0fe6734b3ae0b9cc1187f4cc0d144f86931f3842",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:a03bb0598731444793e84036",
+      "source_batch": 13,
+      "entry_index": 39,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483005"
+      ],
+      "key": "Circle483005",
+      "source_text": "{0}年{1}月\n社团排名",
+      "source_fingerprint": "526e7c1b9f09680c96bfd2b55e0b23d7bb61643a74255790d97b90340a599b81",
+      "current_text": "Tháng {1}/{0}\nHạng CLB",
+      "current_fingerprint": "df27f4a307e90b9aeafa350b874bf8178cf4c4d0ad8792edc300cc87bd9a926c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:67048da38a0ee292a972022d",
+      "source_batch": 13,
+      "entry_index": 43,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483009"
+      ],
+      "key": "Circle483009",
+      "source_text": "社团数据获取失败",
+      "source_fingerprint": "5d6a551950d507613f21b72f1e43d44c8c26c6e1e2ebc17b7ec0c844e208c096",
+      "current_text": "Lỗi lấy dữ liệu CLB",
+      "current_fingerprint": "9d10bb28eec414cac80a4672b5e2c0303fbe2efc5dcb7e2514097d3d14d22e44",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:d9e55323477f3e838950ce9b",
+      "source_batch": 13,
+      "entry_index": 48,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483014"
+      ],
+      "key": "Circle483014",
+      "source_text": "已申请过加入社团\n\n不能向多个社团提出申请\n可在社团界面取消申请",
+      "source_fingerprint": "ebf8d5100002c8e129e14792f05cdae83cca84978b67307bdcd1935dbcb57233",
+      "current_text": "Đã đăng ký gia nhập một CLB\n\nKhông thể đăng ký nhiều CLB\nCó thể hủy đăng ký ở màn hình CLB",
+      "current_fingerprint": "3c0f049c1ba425c8b6d58f73c521f9aad44b36fd8fef676e0d90b2097b637e7f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a6b16381030c8d77c70a65f0",
+      "source_batch": 13,
+      "entry_index": 50,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483016"
+      ],
+      "key": "Circle483016",
+      "source_text": "未参加\n社团排名",
+      "source_fingerprint": "8ccc6310c741db45bfc09d25a6be2f9b10888566383f0e543bd2b2a342091d59",
+      "current_text": "Chưa dự\nHạng CLB",
+      "current_fingerprint": "45dc5358ecfb22a2209bc79b416da12b4bde7f25c487eecdbc7c2e14b8731d36",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:04fa7435822df01a7bc9c9bf",
+      "source_batch": 13,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483017"
+      ],
+      "key": "Circle483017",
+      "source_text": "未解锁社团",
+      "source_fingerprint": "2257420724961639ef6cba49aaa4d685f5b9170d15ec981e35c072c8fa09a098",
+      "current_text": "Chưa mở CLB",
+      "current_fingerprint": "421e0467c1e51d68599e0f9124475facb978e099b6fa58200b42da2770e1766c",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:a92f9ce984a0cace5f7d5ca6",
+      "source_batch": 13,
+      "entry_index": 52,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483018"
+      ],
+      "key": "Circle483018",
+      "source_text": "需要解锁社团\n队伍等级到达E3后将解锁社团",
+      "source_fingerprint": "98ca1ac3499d836e4e178e71b144a4b33ac7e5d16b3d7a055a67885a617cb543",
+      "current_text": "Cần mở khóa CLB\nCLB mở khóa khi Hạng đội đạt E3",
+      "current_fingerprint": "13787ddaf896a8be21f7d16ab27f0d3ea458b8c7b9a2231728c07c32335d199d",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:9d2a562cfc6e9184b38ef4a4",
+      "source_batch": 13,
+      "entry_index": 54,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Circle483020"
+      ],
+      "key": "Circle483020",
+      "source_text": "请求确认",
+      "source_fingerprint": "bc25dab6a88f01e03ca9a065e01cd26e30e3a262d50ff47d4f1f9923b2b98d5f",
+      "current_text": "Gửi yêu cầu?",
+      "current_fingerprint": "8125ea260ee59619f5fc6ceb2e72b83aa9c43c23cfae51098536f492e28f49f4",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0034",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:4a22dc15824438b70da9947e",
+      "source_batch": 25,
+      "entry_index": 23,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408037"
+      ],
+      "key": "Heroes408037",
+      "source_text": "有比赛不满足英雄技能的生效条件",
+      "source_fingerprint": "f4632f9856a4a0c02d7bc347fe43814dd2ccf24034cd61c48e51519f55f3214c",
+      "current_text": "Có cuộc đua không đủ điều kiện kích hoạt Hero Skill",
+      "current_fingerprint": "682d1c67d5c5cafe63643ed56e670a28a1b9f72d82d14e4ca21292e874f2834f",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "event.loh.hero_skill",
+          "preferred": "Hero Skill",
+          "accepted": [
+            "Hero Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng Anh hùng"
+          ],
+          "matched_aliases": [
+            "英雄技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named League of Heroes mechanic."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "562d15cccdeb15dbca1677e1afd240437b828076ae2a63b21325d36e64efb15b"
+    },
+    {
+      "uid": "zhcn:67e7fe33f7680cbd56d7fd43",
+      "source_batch": 25,
+      "entry_index": 24,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408038"
+      ],
+      "key": "Heroes408038",
+      "source_text": "使用<color=#ff9900>英雄技能对应道具</color>\n可以使技能生效",
+      "source_fingerprint": "0a79e1e2e66fb7956a0c2952bbeaa40b4faf1ceda5d0d52c16bed0289939e5bb",
+      "current_text": "Dùng <color=#ff9900>vật phẩm ứng với Hero Skill</color>\nđể kích hoạt Skill",
+      "current_fingerprint": "c707350a2d82ddfa3ecabfc5ce72bf11b809f6a511fa37084a9a1c007d07245b",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.skill.generic",
+          "preferred": "Skill",
+          "accepted": [
+            "Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng"
+          ],
+          "matched_aliases": [
+            "技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic gameplay label stays English. This does not mean individual skill names stay English."
+        },
+        {
+          "id": "event.loh.hero_skill",
+          "preferred": "Hero Skill",
+          "accepted": [
+            "Hero Skill"
+          ],
+          "forbidden": [
+            "Kỹ năng Anh hùng"
+          ],
+          "matched_aliases": [
+            "英雄技能"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named League of Heroes mechanic."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "f2188312331fa4b3fad6fbb5c8a0bc9cd4bb74fa0135e2011282eed3e40e1e6f"
+    },
+    {
+      "uid": "zhcn:7759d2d44df13a1ef4873bcb",
+      "source_batch": 25,
+      "entry_index": 27,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408041"
+      ],
+      "key": "Heroes408041",
+      "source_text": "在英雄联赛中让{0}展现出令所有人\n都认同其英雄身份的表现{1}次吧",
+      "source_fingerprint": "300f59b3565bd2a2e0a8807c796569e1b36788d64cb46505f041c2353dd017ac",
+      "current_text": "Trong League of Heroes, giúp {0} thể hiện\nđể mọi người công nhận là Anh hùng {1} lần",
+      "current_fingerprint": "00faccc007abbf86e4cb28c289062505475ea5da027398cc49607af4d4682c26",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.league_of_heroes.hero_league_alias",
+          "preferred": "League of Heroes",
+          "accepted": [
+            "League of Heroes",
+            "LoH"
+          ],
+          "forbidden": [
+            "Hero League",
+            "Liên minh Anh hùng"
+          ],
+          "matched_aliases": [
+            "英雄联赛"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Worker evidence uses zh-CN 英雄联赛 for the same named event already canonicalized as League of Heroes. Keep the established global event rule unchanged and bridge this alias only within localize_dict.json so generic 英雄/联赛 prose cannot inherit the event name."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "c781a5fb798b8b8a3890bc16eaaf237ce5473170c4eea4f119c408d01d2ba3d8"
+    },
+    {
+      "uid": "zhcn:ed2100a9c53125293658a1a3",
+      "source_batch": 25,
+      "entry_index": 29,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408043"
+      ],
+      "key": "Heroes408043",
+      "source_text": "已到12时\n\n已获得联赛入场券\n比赛专用道具的使用次数已被重置",
+      "source_fingerprint": "664f7023c2b9d3bbb3cc59b802019b109afc18047a601e97ed20f920a5d75f32",
+      "current_text": "Đã đến 12 giờ\n\nĐã nhận vé vào League of Heroes\nĐã đặt lại số lượt dùng vật phẩm cuộc đua",
+      "current_fingerprint": "4eea645ec7e24bb20c2d18968ddff78ffec26a75726aebae89fd7e922de99829",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:1ede27ffdde654ed52cbffef",
+      "source_batch": 25,
+      "entry_index": 32,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408046"
+      ],
+      "key": "Heroes408046",
+      "source_text": "称号可于主要阶段排名发表后获得",
+      "source_fingerprint": "a0b77cb448ea079eefd5851a239b54023279c198254b45d415d29b3d482a3211",
+      "current_text": "Nhận danh hiệu sau khi công bố xếp hạng Main Stage",
+      "current_fingerprint": "f186c0f6864f1b382802a3d3e210e865120e592f7828eb648766be5a3225cc01",
+      "risk_flags": [
+        "very_long_target",
+        "community_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.loh.main_stage",
+          "preferred": "Main Stage",
+          "accepted": [
+            "Main Stage"
+          ],
+          "forbidden": [
+            "Giai đoạn chính"
+          ],
+          "matched_aliases": [
+            "主要阶段"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named League of Heroes stage."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1422cb2d238f6fee6d70c6a59b5978e0cd21554562124bbded38dde2861cc071"
+    },
+    {
+      "uid": "zhcn:825f0a78f078e00baf94751e",
+      "source_batch": 25,
+      "entry_index": 35,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408049"
+      ],
+      "key": "Heroes408049",
+      "source_text": "要播放\n\n英雄联赛 特别阶段\n\n{0}集团\n参加比赛（第{1}场比赛）吗？",
+      "source_fingerprint": "75a47cfb7c586e825440ef63698eb647dfbd81d6a1701d2bf2d250801d589a1c",
+      "current_text": "Bạn muốn xem\n\nLeague of Heroes Extra Stage\n\nNhóm {0}\nCuộc đua tham gia (trận thứ {1})?",
+      "current_fingerprint": "a6361f4eba87ebed24dddbc07a60515400c7e737385c7ef0278518c7ad3296da",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "event.loh.extra_stage",
+          "preferred": "Extra Stage",
+          "accepted": [
+            "Extra Stage"
+          ],
+          "forbidden": [
+            "Giai đoạn đặc biệt"
+          ],
+          "matched_aliases": [
+            "特别阶段"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named League of Heroes stage."
+        },
+        {
+          "id": "event.league_of_heroes.hero_league_alias",
+          "preferred": "League of Heroes",
+          "accepted": [
+            "League of Heroes",
+            "LoH"
+          ],
+          "forbidden": [
+            "Hero League",
+            "Liên minh Anh hùng"
+          ],
+          "matched_aliases": [
+            "英雄联赛"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Worker evidence uses zh-CN 英雄联赛 for the same named event already canonicalized as League of Heroes. Keep the established global event rule unchanged and bridge this alias only within localize_dict.json so generic 英雄/联赛 prose cannot inherit the event name."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "b2d433da7601259b908065b3511e98ab9236229ab2cf8221ab3e4548b7506942"
+    },
+    {
+      "uid": "zhcn:356df33871e4cdac312a0677",
+      "source_batch": 25,
+      "entry_index": 37,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408051"
+      ],
+      "key": "Heroes408051",
+      "source_text": "参赛者专用比赛演出设置",
+      "source_fingerprint": "ad3be2098cebc8079cdb92048069f12514e045525c5a6b484d46dc23b60189c0",
+      "current_text": "Cài đặt cảnh Cuộc đua của người dự",
+      "current_fingerprint": "4000c97e38220f8804e32e8fae5bcf99c0e68d2f9b506fe157b3adcaa0d82989",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:93667d67dd9997f14f16d524",
+      "source_batch": 25,
+      "entry_index": 38,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408052"
+      ],
+      "key": "Heroes408052",
+      "source_text": "参赛者专用比赛演出",
+      "source_fingerprint": "393ee7fea39770db04030b40aea1785e441021e9626a73ce164e9d77605379ab",
+      "current_text": "Cảnh Cuộc đua của người dự",
+      "current_fingerprint": "eec9b861e1e615d5e666f0961064da83db1eb7f10ceb978159a2c3b2f8075fb8",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "race.generic",
+          "target_vi": "Cuộc đua",
+          "matched_aliases": [
+            "比赛"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "979f23f0d0f60547b2f12efea4a4cbf51431673cc2e2f73067c2317c78ebf28c"
+    },
+    {
+      "uid": "zhcn:a98e74dd38172684f1a9dbe2",
+      "source_batch": 25,
+      "entry_index": 40,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408054"
+      ],
+      "key": "Heroes408054",
+      "source_text": "相机设置中",
+      "source_fingerprint": "cb0d7fcd1dab86128370859f16ab3c6abceb7faa6be7107aaad0ae89fa8e800e",
+      "current_text": "Đang cài camera",
+      "current_fingerprint": "0ac73b7e410d1ae97647185649d5e39c1b97eb399c61cbf6e1d53e9e54e129fb",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:1a8f0c7330788584d025a094",
+      "source_batch": 25,
+      "entry_index": 41,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes408055"
+      ],
+      "key": "Heroes408055",
+      "source_text": "排名统计期间后无法更改",
+      "source_fingerprint": "58c3b8648807b3d23ef5152aa9aa7de2324bb8e0028f1733dbcb46477c3aba0e",
+      "current_text": "Không thể đổi sau kỳ tính hạng",
+      "current_fingerprint": "16501c1c0f9c0565cb05495afbf76c0796946f7e4541c5333834c88eb4930ae6",
+      "risk_flags": [
+        "absence_risk"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:50b92d2531df9fe6e4f298a9",
+      "source_batch": 25,
+      "entry_index": 42,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes467001"
+      ],
+      "key": "Heroes467001",
+      "source_text": "英雄联赛\n特别奖励的<color=#ff9900>领取截止日期临近</color>",
+      "source_fingerprint": "7161d10eefa7b8e4a81e777278e8cae92cb1e82be52e24397299dc6a9a833a60",
+      "current_text": "League of Heroes\n<color=#ff9900>Sắp hết hạn nhận</color> phần thưởng đặc biệt",
+      "current_fingerprint": "0ed52d26458d6e83a32d314268cae35817731da5ab8aaef05d67110709d9d20a",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.league_of_heroes.hero_league_alias",
+          "preferred": "League of Heroes",
+          "accepted": [
+            "League of Heroes",
+            "LoH"
+          ],
+          "forbidden": [
+            "Hero League",
+            "Liên minh Anh hùng"
+          ],
+          "matched_aliases": [
+            "英雄联赛"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Worker evidence uses zh-CN 英雄联赛 for the same named event already canonicalized as League of Heroes. Keep the established global event rule unchanged and bridge this alias only within localize_dict.json so generic 英雄/联赛 prose cannot inherit the event name."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "c781a5fb798b8b8a3890bc16eaaf237ce5473170c4eea4f119c408d01d2ba3d8"
+    },
+    {
+      "uid": "zhcn:65a67d501555519691d26f3d",
+      "source_batch": 25,
+      "entry_index": 43,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes467002"
+      ],
+      "key": "Heroes467002",
+      "source_text": "截止日期通知",
+      "source_fingerprint": "5aa93a71f1b85cefdfc740d2fb694e3790229dc905246718f51f403837b0ce5e",
+      "current_text": "Thông báo hạn cuối",
+      "current_fingerprint": "71a8342c4f77e3f27522d1d9018d62b946da773ac7dbf2df48e90b09db167ee9",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:678476131d5fb0dcd2a9395c",
+      "source_batch": 25,
+      "entry_index": 45,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes467004"
+      ],
+      "key": "Heroes467004",
+      "source_text": "超过截止日期后将无法申请领取奖励\n或重新填写已输入的内容",
+      "source_fingerprint": "4c16b0ec0bcf3495975bbfade4308945c1176c0994e4e26fa8f7ac718de7aea9",
+      "current_text": "Sau hạn chót, không thể đăng ký nhận thưởng\nhoặc nhập lại nội dung đã điền",
+      "current_fingerprint": "e741b369f368076c66fa6576b837eb68d76cf315f38ad7f8e432ee5495735acf",
+      "risk_flags": [
+        "absence_risk",
+        "exceeds_risk"
+      ],
+      "risk_score": 10,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:49af9085e3605f2bd5ef26f3",
+      "source_batch": 25,
+      "entry_index": 46,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes467005"
+      ],
+      "key": "Heroes467005",
+      "source_text": "为了领取奖励，是否启动浏览器\n访问官方网站？",
+      "source_fingerprint": "98df875013d42adc6e40ae1a5f8f96f88f1bd1a4617bcbeb5db0eea9582dc917",
+      "current_text": "Mở trình duyệt, vào trang chính thức\nđể nhận phần thưởng?",
+      "current_fingerprint": "a2fa5ee40783e380a2abddb3e6b9c40f3d58fa4fd182fc7ae0630348a2e36741",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:8a7a094060a512d4c7e0f7a8",
+      "source_batch": 25,
+      "entry_index": 47,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes467006"
+      ],
+      "key": "Heroes467006",
+      "source_text": "最终排名第1～96名的训练员，\n我们将为您寄送实物特别奖励！",
+      "source_fingerprint": "e94f853883e0819e1fe97a4e75c80748f83c3a2088d0578aecbef57d3255804f",
+      "current_text": "Các Trainer hạng 1～96 chung cuộc\nsẽ được gửi hiện vật thưởng đặc biệt!",
+      "current_fingerprint": "aa7256135894082190e0bf19f50a3ecdaa6df7eb7ce7fcf3d9cffdc08eb40869",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "60e3a2617bc5939089684c7a34f2ec825d3ae50f962288500497baf332bc91e0"
+    },
+    {
+      "uid": "zhcn:fe2de218995225b90e247097",
+      "source_batch": 25,
+      "entry_index": 48,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes467007"
+      ],
+      "key": "Heroes467007",
+      "source_text": "获得特别奖励！",
+      "source_fingerprint": "a7307f6eea10827866e443f931960820eb6a17f7d38b4f157d4e0006c9f499b5",
+      "current_text": "Đã nhận thưởng đặc biệt!",
+      "current_fingerprint": "5fa0b1a2d3d73484de5261217713b35763236495d478b755588d5b518b5ce6e6",
+      "risk_flags": [
+        "very_long_target"
+      ],
+      "risk_score": 3,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:23a7099255f079ed48d03db0",
+      "source_batch": 25,
+      "entry_index": 49,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes467008"
+      ],
+      "key": "Heroes467008",
+      "source_text": "由于在主赛段中进入了前96名，\n<color=#ff9900>您可以获得特别奖励！</color>\n\n领取指南将于日后发布，\n请在那之后进行确认！",
+      "source_fingerprint": "b0936aa8f5d511c4a78ad3ab28c0da820cd870ccb57126301db225bb4ed2582d",
+      "current_text": "Vì đã lọt vào top 96 ở Main Stage,\n<color=#ff9900>bạn được nhận phần thưởng đặc biệt!</color>\n\nHướng dẫn nhận thưởng sẽ công bố sau,\nhãy kiểm tra khi đó!",
+      "current_fingerprint": "ac210a1bd8e00856ce1a08c2321cb65d90e75691bef122c66f46f03877a54b52",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.loh.main_stage",
+          "preferred": "Main Stage",
+          "accepted": [
+            "Main Stage"
+          ],
+          "forbidden": [
+            "Giai đoạn chính"
+          ],
+          "matched_aliases": [
+            "主赛段"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named League of Heroes stage."
+        },
+        {
+          "id": "event.loh.main_stage.main_segment_alias",
+          "preferred": "Main Stage",
+          "accepted": [
+            "Main Stage"
+          ],
+          "forbidden": [
+            "Giai đoạn chính"
+          ],
+          "matched_aliases": [
+            "主赛段"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "League of Heroes zh-CN alias 主赛段 names the Main Stage. Keep the existing Heroes-key rule unchanged and bridge this worker-reported alias only within localize_dict.json so unrelated prose cannot inherit the event-stage meaning."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "08b737ba918c7f607974fd75617216569477139f56b2a17ec9b76870671937ac"
+    },
+    {
+      "uid": "zhcn:6000c7e5e7eb5abc5f8cae7e",
+      "source_batch": 25,
+      "entry_index": 51,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes497001"
+      ],
+      "key": "Heroes497001",
+      "source_text": "可随时在队伍编组中修改队伍名",
+      "source_fingerprint": "5e3aacc804141450baab49c1a23d47507e08ac4afb47e0f724774f13b6519aba",
+      "current_text": "Có thể đổi tên đội mọi lúc ở phần lập đội",
+      "current_fingerprint": "42db410a3f57a5fbc9e4e2c6f3a8f4c3f4689daab842742fe79dce643895b93f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:8c2dad18505f12365d5e84fc",
+      "source_batch": 25,
+      "entry_index": 57,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes511004"
+      ],
+      "key": "Heroes511004",
+      "source_text": "已被编入英雄联赛中，无法移籍",
+      "source_fingerprint": "7d0b213c6692277fa2749ba752662cb8d722408d4515fc7beb69a27f0501340c",
+      "current_text": "Đã vào League of Heroes, không thể chuyển",
+      "current_fingerprint": "d040bd3584ce58c89aaf8357eadea3b672ed57f7bbdab4e6081fceb892406fd2",
+      "risk_flags": [
+        "community_term",
+        "absence_risk"
+      ],
+      "risk_score": 7,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "event.league_of_heroes.hero_league_alias",
+          "preferred": "League of Heroes",
+          "accepted": [
+            "League of Heroes",
+            "LoH"
+          ],
+          "forbidden": [
+            "Hero League",
+            "Liên minh Anh hùng"
+          ],
+          "matched_aliases": [
+            "英雄联赛"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Worker evidence uses zh-CN 英雄联赛 for the same named event already canonicalized as League of Heroes. Keep the established global event rule unchanged and bridge this alias only within localize_dict.json so generic 英雄/联赛 prose cannot inherit the event name."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "c781a5fb798b8b8a3890bc16eaaf237ce5473170c4eea4f119c408d01d2ba3d8"
+    },
+    {
+      "uid": "zhcn:d8f6a5d017a2d8ee4f078576",
+      "source_batch": 25,
+      "entry_index": 60,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Heroes511007"
+      ],
+      "key": "Heroes511007",
+      "source_text": "获得量",
+      "source_fingerprint": "6d54cf3d631a35e9e7c0e4bc87f9c434b797af2f4cdb9d63e63e9572a7a787bc",
+      "current_text": "Nhận được",
+      "current_fingerprint": "96151ffccd311373a5ebdb9a2a129c345c5641e099494d905a90ebcd2ded97d6",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    }
+  ]
+}

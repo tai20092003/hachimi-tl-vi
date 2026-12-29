@@ -1,0 +1,878 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596",
+  "batch_id": "tr-p3-67f8551f7780-f83571bd2bb1-b5c0bcb3bd-5838b65596-b0029",
+  "context_snapshot_sha256": "b5c0bcb3bd9ee5c45e7bedf49c8f8d6ad35c3ceb3c35f528c6381a63c684a967",
+  "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+  "review_generation": "retrospective-canonical-full-review",
+  "context_mode": "embedded-first-lazy-extra",
+  "items": [
+    {
+      "uid": "zhcn:3e9a2756036f8828f5bde716",
+      "source_batch": 22,
+      "entry_index": 53,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424001"
+      ],
+      "key": "Gacha424001",
+      "source_text": "即使1次使用10张，也不会必得★2以上赛马娘",
+      "source_fingerprint": "6bfd68e665ea3570a6ee1b4555f356a09b7df4aa0abb31f1cdd43c4999f990da",
+      "current_text": "Dùng 10 vé 1 lượt cũng không chắc có Mã Nương ★2 trở lên",
+      "current_fingerprint": "85132c751a53c0bb2a5598ddbb2dcc783ff70799fb00bca60783a5e8b4dd5218",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "79d2a4c468b17b08c88bb72e0e8b659155d995a27aa5a5d2210a0715010509d3"
+    },
+    {
+      "uid": "zhcn:268ef79ebbe852ecf648b707",
+      "source_batch": 22,
+      "entry_index": 54,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424002"
+      ],
+      "key": "Gacha424002",
+      "source_text": "即使1次使用10张，也不会必得SR以上支援卡",
+      "source_fingerprint": "142fb7438b229e42eda748afbe47ff75d05d1796661f9d9b42dc458ab6e88a6a",
+      "current_text": "Dùng 10 vé 1 lượt cũng không chắc có Support Card SR trở lên",
+      "current_fingerprint": "4041aca58c68a4ffeca982f26fe856721a9b70a63b0f35ba1f979b3ed3a15926",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:0ad722d6cedc913798e3b095",
+      "source_batch": 22,
+      "entry_index": 56,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424004"
+      ],
+      "key": "Gacha424004",
+      "source_text": "赛马娘奖池切换",
+      "source_fingerprint": "7bca62850b62f8a19c43bbba00da132c3846f2c4fb865ef4ecef390a0ba9feab",
+      "current_text": "Đổi Chiêu mộ Uma",
+      "current_fingerprint": "01c4ea6bed8fb5fe6ea927bf59a50d4a9c57e6b5cd911618d7601242d16b8887",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "876e72984fccba94fa3a69c8236837a3d3c6d251753d108243fe5a8432666035"
+    },
+    {
+      "uid": "zhcn:f48c7fa94d1604fdb3d29ea1",
+      "source_batch": 22,
+      "entry_index": 57,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424005"
+      ],
+      "key": "Gacha424005",
+      "source_text": "选择中的赛马娘奖池",
+      "source_fingerprint": "a1a7ce14ca7d06389d38e9ef506c93d7e5f3d3daba7d39de8aaf497ffd6eb6f4",
+      "current_text": "Chiêu mộ Mã Nương đã chọn",
+      "current_fingerprint": "2743b4240b9e376c346695c62c4ff1ba2e7bb13980b46c2c97015a53ce68fbb6",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "876e72984fccba94fa3a69c8236837a3d3c6d251753d108243fe5a8432666035"
+    },
+    {
+      "uid": "zhcn:d8e517810465f2033f0210b4",
+      "source_batch": 22,
+      "entry_index": 58,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424006"
+      ],
+      "key": "Gacha424006",
+      "source_text": "赛马娘奖池已切换",
+      "source_fingerprint": "2124ed035d28a7b432ca704d31c6c39e46b7b7e72bbb3f13e5614add89fba511",
+      "current_text": "Đã đổi Chiêu mộ Uma",
+      "current_fingerprint": "b4da1c1d4e745f66a4873ba1bb7a45589aa1bb4593b0ad0182270859934568f9",
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "876e72984fccba94fa3a69c8236837a3d3c6d251753d108243fe5a8432666035"
+    },
+    {
+      "uid": "zhcn:16c617be7a126eada0d95c00",
+      "source_batch": 22,
+      "entry_index": 59,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424007"
+      ],
+      "key": "Gacha424007",
+      "source_text": "本组奖池还剩{0}次！",
+      "source_fingerprint": "ca9de92ef77e73c923e342d4ed272ff2a16fb6f456ab8dccbd0c9d0b242ff67d",
+      "current_text": "Nhóm Chiêu mộ còn {0} lượt!",
+      "current_fingerprint": "a9a2c7d46e4e25d687982819dc8666ca8b900a80a0a14270e0f3c5dc562e4d58",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:070214f3010c1d439c83fc7a",
+      "source_batch": 22,
+      "entry_index": 60,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424008"
+      ],
+      "key": "Gacha424008",
+      "source_text": "本组奖池，还可再抽奖{0}次",
+      "source_fingerprint": "93a5976c177472580f4dad84be5d5cc7c9b1ba54c7194dc900df05ae12f888a6",
+      "current_text": "Nhóm Chiêu mộ còn quay được {0} lượt",
+      "current_fingerprint": "b8e86768088d55299f80b7f952d00d379cc818ae2ec82724dfcfca20f1315030",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:516a73dab58f0a9c1c653d44",
+      "source_batch": 22,
+      "entry_index": 61,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424009"
+      ],
+      "key": "Gacha424009",
+      "source_text": "奖池切换",
+      "source_fingerprint": "d6eb31cfa5b9c1b483000996c5bc9454988f3ca50abbe6591ad4173bb532fbec",
+      "current_text": "Đổi Chiêu mộ",
+      "current_fingerprint": "62c2f569cf4312626bf92d0698fa15e5c871e0a58222250a5ca9f4c5de2f3463",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:59fc130b4bcc3ac0b8287f79",
+      "source_batch": 22,
+      "entry_index": 63,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424011"
+      ],
+      "key": "Gacha424011",
+      "source_text": "奖池已切换",
+      "source_fingerprint": "d5d7563eec7c860e59f85b17c1f18cece82352f9cde0dc711f91912df2035ba6",
+      "current_text": "Đã đổi Chiêu mộ",
+      "current_fingerprint": "e52a0425498e527dddceec32b4fb3e445aad26c73ba0ee2fc4f79ba1831d346b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:3456b5ef8573950545289d42",
+      "source_batch": 22,
+      "entry_index": 64,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha424012"
+      ],
+      "key": "Gacha424012",
+      "source_text": "选择中的奖池",
+      "source_fingerprint": "cdb204a18c08a50b2a82e86d768eed5aa655ed532c020c155a32274bd255ca3b",
+      "current_text": "Chiêu mộ đã chọn",
+      "current_fingerprint": "401b39e1cd27e82457ec8b35adaa296af7c83cc678bcb3b49275c4beb69506db",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:f23b287e45f94c3c8700cfc9",
+      "source_batch": 22,
+      "entry_index": 66,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha425001"
+      ],
+      "key": "Gacha425001",
+      "source_text": "分组选择奖池",
+      "source_fingerprint": "829b5b693c649df4c4af5564d3d1c94876bd6b1fe847a431154cc612601b02cc",
+      "current_text": "Chiêu mộ theo nhóm",
+      "current_fingerprint": "82ab10b2f3eb5169b74e4f83a93bdd80f65a1b288077e15ecfcba3d41ed0343b",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:4245a47e19422f3e7cf84194",
+      "source_batch": 22,
+      "entry_index": 67,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha425002"
+      ],
+      "key": "Gacha425002",
+      "source_text": "「{0}」\n<color=#ff9900>可从分组中选择{1}次喜欢的奖池</color>\n并进行抽奖",
+      "source_fingerprint": "26597e8b37e31a7f3bd23f95e6b21c7dec21c6cdb91ede5826c0bf3b9f804795",
+      "current_text": "「{0}」\n<color=#ff9900>Chọn được Chiêu mộ ưa thích từ nhóm {1} lần</color>\nrồi quay",
+      "current_fingerprint": "6bc375086de2ba649b95597f88e7bd68ad2cfa1791974796ace895c582ff3616",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:dc467ea16239c618a9c20ae7",
+      "source_batch": 22,
+      "entry_index": 69,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha497002"
+      ],
+      "key": "Gacha497002",
+      "source_text": "关于支付・提供期限・退款",
+      "source_fingerprint": "41bef6d8912a938ac99e224641d879e58726bbf9ad59ba1295dd2dbe4c35273d",
+      "current_text": "Thanh toán・hạn cung cấp・hoàn tiền",
+      "current_fingerprint": "9edbf750885b6e29554cc1b409a2e82331604dbb65d8b93864e77bcc8a38886f",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": null
+    },
+    {
+      "uid": "zhcn:47d616c2b963d97958bab35a",
+      "source_batch": 22,
+      "entry_index": 71,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha497005"
+      ],
+      "key": "Gacha497005",
+      "source_text": "券奖池已切换",
+      "source_fingerprint": "1a3f84c4541ff29fd18acf9b44ca5bad97a65957abf363766a2f655c8916c2e5",
+      "current_text": "Đã đổi Chiêu mộ Vé",
+      "current_fingerprint": "4ca6575d31a8ae582a8d2ee9b8b25588848156b86b08057c573b6942ea2c266e",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:a21c5c5f8166f7ae8823a60f",
+      "source_batch": 22,
+      "entry_index": 72,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha497006"
+      ],
+      "key": "Gacha497006",
+      "source_text": "选择中的券奖池",
+      "source_fingerprint": "1a5994c77edd99c660f46753fa2d260d3650c30f7f11b8c4e4eda61c53281bd0",
+      "current_text": "Chiêu mộ Vé đã chọn",
+      "current_fingerprint": "5846f40501f81ead9521335e1e6696ca8240691546bfd705cc3cc73334369b16",
+      "risk_flags": [],
+      "risk_score": 0,
+      "locked_terms": [
+        {
+          "id": "reviewed.source_bridge.ae9ecc8e8014",
+          "target_vi": "Chiêu mộ",
+          "matched_aliases": [
+            "奖池"
+          ],
+          "present": true
+        }
+      ],
+      "community_terms": [],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "97550d96944c9f6314bc3131e7ec802b3889543d5a2b21227f68437e318cff48"
+    },
+    {
+      "uid": "zhcn:694bd8b18c56d5e865e7c97c",
+      "source_batch": 22,
+      "entry_index": 73,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha511001"
+      ],
+      "key": "Gacha511001",
+      "source_text": "可从<color=#ff911c>兑换列表</color>中与指定支援卡等进行兑换",
+      "source_fingerprint": "1405b2284e5552220c5d9cc287c62e99b6c35c81bddd4d378c91ab3d0a37aaca",
+      "current_text": "Đổi Support Card chỉ định, v.v. từ <color=#ff911c>Danh sách đổi</color>",
+      "current_fingerprint": "577b6a823e5dd9ae6c32eae69bbc150f68b461fd9eea53bdf79930eb77844c4f",
+      "risk_flags": [
+        "community_term",
+        "source_bridge_term"
+      ],
+      "risk_score": 5,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [
+        {
+          "id": "system.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "ja": [
+            "サポートカード"
+          ],
+          "note": "支援卡 is the zh-CN bridge for the player-facing Support Card term. Preserve Support Card instead of translating it literally into Vietnamese."
+        }
+      ],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": "7528ca807e861c19bb97e6c4756bb78a6365c384a644c548aca3a82781a2d82c",
+      "canonical_findings": [],
+      "item_context_sha256": "ab0fdc7eb455787d09739d772f2051d1fed2d7a804c16c684be08a118a001ece"
+    },
+    {
+      "uid": "zhcn:04dd2c6977bb0bfff2dd4a15",
+      "source_batch": 22,
+      "entry_index": 75,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha511003"
+      ],
+      "key": "Gacha511003",
+      "source_text": "由于已达最大性能解放，将被送至保管室",
+      "source_fingerprint": "746fc3ce879d8022104048d2446e233f68d4a8c395334545a133afa11d3c17e1",
+      "current_text": "Performance Release đã tối đa nên sẽ gửi vào Kho",
+      "current_fingerprint": "da0f90136e76cc08cd6d022d1e8785c8c6ad46b871efae0a0898f12d0cae7be2",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "support.performance_release.localize",
+          "preferred": "Performance Release",
+          "accepted": [
+            "Performance Release"
+          ],
+          "forbidden": [
+            "mở khóa tiềm năng",
+            "Mở khóa tiềm năng",
+            "giải phóng hiệu năng",
+            "Giải phóng hiệu năng"
+          ],
+          "matched_aliases": [
+            "性能解放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support-card progression system introduced with the 4.5th-anniversary support-card overhaul: JP 上限解放 was replaced by 性能解放, with support effects applied by release stage. Use Performance Release to distinguish this support-card mechanic from trainee Potential."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1c086e135492722f18e52c4a2dc73ed58efed604e8fab0ffc380072cd6ccc565"
+    },
+    {
+      "uid": "zhcn:1cacd5200fa689c4eddc47e0",
+      "source_batch": 22,
+      "entry_index": 76,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha511004"
+      ],
+      "key": "Gacha511004",
+      "source_text": "由于已达最大性能解放，已被送至保管室",
+      "source_fingerprint": "dcb402b3c39dbc1e70e602dc0743adf1f82b3fc19c52aa616fc632e8a73c59fa",
+      "current_text": "Performance Release đã tối đa nên đã gửi vào Kho",
+      "current_fingerprint": "0123f97617183842006f82992961e1cecab533c12ac2eb95ad92f97caf4ce85c",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "support.performance_release.localize",
+          "preferred": "Performance Release",
+          "accepted": [
+            "Performance Release"
+          ],
+          "forbidden": [
+            "mở khóa tiềm năng",
+            "Mở khóa tiềm năng",
+            "giải phóng hiệu năng",
+            "Giải phóng hiệu năng"
+          ],
+          "matched_aliases": [
+            "性能解放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support-card progression system introduced with the 4.5th-anniversary support-card overhaul: JP 上限解放 was replaced by 性能解放, with support effects applied by release stage. Use Performance Release to distinguish this support-card mechanic from trainee Potential."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1c086e135492722f18e52c4a2dc73ed58efed604e8fab0ffc380072cd6ccc565"
+    },
+    {
+      "uid": "zhcn:a715798ad39075fb28f33736",
+      "source_batch": 22,
+      "entry_index": 77,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha511005"
+      ],
+      "key": "Gacha511005",
+      "source_text": "<atlas=PreIn sprite=utx_ico_notice_00/>由于已达最大性能解放，将被送至保管室",
+      "source_fingerprint": "d0e7cc206b49cf058d3c4d38c4e24048dfd87a3da463696f61764fd713a0ebee",
+      "current_text": "<atlas=PreIn sprite=utx_ico_notice_00/>Performance Release đã tối đa nên sẽ gửi vào Kho",
+      "current_fingerprint": "112a8827fcf1e70cd0e815cbd151511e9ff5e571ae3551e0946f850725dd719b",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "support.performance_release.localize",
+          "preferred": "Performance Release",
+          "accepted": [
+            "Performance Release"
+          ],
+          "forbidden": [
+            "mở khóa tiềm năng",
+            "Mở khóa tiềm năng",
+            "giải phóng hiệu năng",
+            "Giải phóng hiệu năng"
+          ],
+          "matched_aliases": [
+            "性能解放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support-card progression system introduced with the 4.5th-anniversary support-card overhaul: JP 上限解放 was replaced by 性能解放, with support effects applied by release stage. Use Performance Release to distinguish this support-card mechanic from trainee Potential."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1c086e135492722f18e52c4a2dc73ed58efed604e8fab0ffc380072cd6ccc565"
+    },
+    {
+      "uid": "zhcn:7e3730b65bb2b2778255a24a",
+      "source_batch": 22,
+      "entry_index": 78,
+      "kind": "localize",
+      "source_path": "localize_dict.json",
+      "json_path": [
+        "Gacha511006"
+      ],
+      "key": "Gacha511006",
+      "source_text": "<atlas=PreIn sprite=utx_ico_notice_00/>由于已达最大性能解放，已被送至保管室",
+      "source_fingerprint": "893482cf85889f7d0dd2b33100f80cc562d26505fe79cf9999a905654571c842",
+      "current_text": "<atlas=PreIn sprite=utx_ico_notice_00/>Performance Release đã tối đa nên đã gửi vào Kho",
+      "current_fingerprint": "7ae3f639bc81f84634017e13d949ce600a61c6761d1231ed96c4d55add8c5ae9",
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "locked_terms": [],
+      "community_terms": [
+        {
+          "id": "support.performance_release.localize",
+          "preferred": "Performance Release",
+          "accepted": [
+            "Performance Release"
+          ],
+          "forbidden": [
+            "mở khóa tiềm năng",
+            "Mở khóa tiềm năng",
+            "giải phóng hiệu năng",
+            "Giải phóng hiệu năng"
+          ],
+          "matched_aliases": [
+            "性能解放"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Support-card progression system introduced with the 4.5th-anniversary support-card overhaul: JP 上限解放 was replaced by 性能解放, with support effects applied by release stage. Use Performance Release to distinguish this support-card mechanic from trainee Potential."
+        }
+      ],
+      "skill_name_canonical": null,
+      "source_bridge_terms": [],
+      "source_bridge_risks": [],
+      "source_bridge_policy_sha256": null,
+      "canonical_findings": [],
+      "item_context_sha256": "1c086e135492722f18e52c4a2dc73ed58efed604e8fab0ffc380072cd6ccc565"
+    }
+  ]
+}
