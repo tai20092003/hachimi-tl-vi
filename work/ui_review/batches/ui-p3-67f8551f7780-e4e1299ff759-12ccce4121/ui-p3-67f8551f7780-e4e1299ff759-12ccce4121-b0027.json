@@ -1,0 +1,803 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "ui-p3-67f8551f7780-e4e1299ff759-12ccce4121",
+  "batch_id": "ui-p3-67f8551f7780-e4e1299ff759-12ccce4121-b0027",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "terminology_snapshot_sha256": "12ccce412184bed421f4bf0fe45cddd20d8b2151dd67eff6ce166acd09cc460a",
+  "review_generation": "full-semantic-community-reset",
+  "items": [
+    {
+      "key": "Heroes511143",
+      "path": [
+        "Heroes511143"
+      ],
+      "source_text": "距离接受马赞结束",
+      "source_fingerprint": "0abde8b80ebfc8c2615b506abcd4a06e9863b0a8a70c4bcaf9632c32d054eae8",
+      "source_batch": 27,
+      "uid": "zhcn:702c26c528d5cdbeb7cb8619",
+      "current_text": "Đến khi hết Uma Like!",
+      "current_fingerprint": "24779c5c0b05fbdc1b6512e0a34c94675d6043d88dbd02cd5728051c8bb880df",
+      "source_visual_width": 8.0,
+      "current_visual_width": 10.98,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "event.loh.uma_like",
+          "preferred": "Uma Like!",
+          "accepted": [
+            "Uma Like!"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "马赞"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Player-facing feature name."
+        },
+        {
+          "id": "common.uma_like.localize_alias",
+          "preferred": "Uma Like!",
+          "accepted": [
+            "Uma Like!"
+          ],
+          "forbidden": [
+            "thích",
+            "Thích"
+          ],
+          "matched_aliases": [
+            "马赞"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The project already canonicalizes JP ウマいね！ / zh-CN 马赞 as the player-facing feature Uma Like! inside League of Heroes. Worker evidence shows the same zh-CN alias in Home music UI, where generic Vietnamese thích loses the named feature identity. Keep the existing Heroes-key rule intact and bridge only 马赞 within localize_dict.json."
+        }
+      ]
+    },
+    {
+      "key": "Heroes511161",
+      "path": [
+        "Heroes511161"
+      ],
+      "source_text": "称号「英雄奇谭」详情",
+      "source_fingerprint": "43a34db450ef414639e7c4598930a0f2e2440818fd937eac181a6b1650bf42f9",
+      "source_batch": 27,
+      "uid": "zhcn:163a2efd30bcd4e123fcb0a7",
+      "current_text": "Chi tiết 「Anh Hùng Kỳ Đàm」",
+      "current_fingerprint": "85b64d0875048926ff0ab87026448292c0fb204da580eb974e2972d0957361fb",
+      "source_visual_width": 8.76,
+      "current_visual_width": 13.43,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "event.league_of_heroes.heroic_tale_title",
+          "preferred": "Anh Hùng Kỳ Đàm",
+          "accepted": [
+            "Anh Hùng Kỳ Đàm"
+          ],
+          "forbidden": [
+            "Heroic Tale"
+          ],
+          "matched_aliases": [
+            "英雄奇谭"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "League of Heroes event-limited title label. Existing reviewed corpus and generated regressions consistently use Anh Hùng Kỳ Đàm across the Heroes511 UI family; scope is restricted to that family so unrelated narrative uses of 英雄奇谭 are unaffected."
+        }
+      ]
+    },
+    {
+      "key": "Heroes585002",
+      "path": [
+        "Heroes585002"
+      ],
+      "source_text": "参赛赛马娘一览",
+      "source_fingerprint": "ff2c19b8070a5bf8a88db0de16cda1fae6ec9ec4ec2db78c9739ca08d2a3fdec",
+      "source_batch": 27,
+      "uid": "zhcn:b9c6e003e414a208a826c4a5",
+      "current_text": "Mã Nương dự đua",
+      "current_fingerprint": "eff4c44af612ee72fc418dfb74335d812844d0c80a9793475d89658b0a8d58b8",
+      "source_visual_width": 7.0,
+      "current_visual_width": 7.95,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Heroes679006",
+      "path": [
+        "Heroes679006"
+      ],
+      "source_text": "主赛段前96名奖励",
+      "source_fingerprint": "f3e3c3691ae4ccea8955041448ef9c0b9fbece5a6bfab079e57bd7859c61aaf9",
+      "source_batch": 27,
+      "uid": "zhcn:3b79b08f54b618fc0ebcde9e",
+      "current_text": "Quà TOP 96 Main Stage",
+      "current_fingerprint": "134b8244ffbca6b966237929939fbb6b508d43ca8b5d9bb2abf37b39da937ac0",
+      "source_visual_width": 8.16,
+      "current_visual_width": 11.18,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "event.loh.main_stage",
+          "preferred": "Main Stage",
+          "accepted": [
+            "Main Stage"
+          ],
+          "forbidden": [
+            "Giai đoạn chính"
+          ],
+          "matched_aliases": [
+            "主赛段"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named League of Heroes stage."
+        },
+        {
+          "id": "event.loh.main_stage.main_segment_alias",
+          "preferred": "Main Stage",
+          "accepted": [
+            "Main Stage"
+          ],
+          "forbidden": [
+            "Giai đoạn chính"
+          ],
+          "matched_aliases": [
+            "主赛段"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "League of Heroes zh-CN alias 主赛段 names the Main Stage. Keep the existing Heroes-key rule unchanged and bridge this worker-reported alias only within localize_dict.json so unrelated prose cannot inherit the event-stage meaning."
+        }
+      ]
+    },
+    {
+      "key": "Heroes679007",
+      "path": [
+        "Heroes679007"
+      ],
+      "source_text": "主赛段排名奖励",
+      "source_fingerprint": "2dd96c320a5e7e866c68a5483cbb63b8b82ced839c09b3a9df9621446f880992",
+      "source_batch": 27,
+      "uid": "zhcn:3845f3bc9d001c8d4eb43668",
+      "current_text": "Quà hạng Main Stage",
+      "current_fingerprint": "01259fd7aa6ad086508bd215ea755320077e2cb879b2f2a6c93edffd78da810c",
+      "source_visual_width": 7.0,
+      "current_visual_width": 10.27,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "event.loh.main_stage",
+          "preferred": "Main Stage",
+          "accepted": [
+            "Main Stage"
+          ],
+          "forbidden": [
+            "Giai đoạn chính"
+          ],
+          "matched_aliases": [
+            "主赛段"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Named League of Heroes stage."
+        },
+        {
+          "id": "event.loh.main_stage.main_segment_alias",
+          "preferred": "Main Stage",
+          "accepted": [
+            "Main Stage"
+          ],
+          "forbidden": [
+            "Giai đoạn chính"
+          ],
+          "matched_aliases": [
+            "主赛段"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "League of Heroes zh-CN alias 主赛段 names the Main Stage. Keep the existing Heroes-key rule unchanged and bridge this worker-reported alias only within localize_dict.json so unrelated prose cannot inherit the event-stage meaning."
+        }
+      ]
+    },
+    {
+      "key": "Home0012",
+      "path": [
+        "Home0012"
+      ],
+      "source_text": "支援卡一览",
+      "source_fingerprint": "02dac5fa8f5960b6103a98b47d9eb646037f26a7eebddfe54f787409a422eb6d",
+      "source_batch": 28,
+      "uid": "zhcn:d2b18bb48439f23c5e933b6a",
+      "current_text": "Support Card",
+      "current_fingerprint": "85148403795aee06769927e00085518ad6f08c7c65320a7e0648e821df20f251",
+      "source_visual_width": 5.0,
+      "current_visual_width": 6.71,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ]
+    },
+    {
+      "key": "Home424014",
+      "path": [
+        "Home424014"
+      ],
+      "source_text": "马赞记录",
+      "source_fingerprint": "37a7cac3a5229eb7b082a0d1caca9042228e999aae67f396d623651a8baca87d",
+      "source_batch": 28,
+      "uid": "zhcn:616c87f069ba6624cf06eded",
+      "current_text": "Sổ Uma Like!",
+      "current_fingerprint": "37c74153c80a3c2a6a189f0c03870172cd4337141d49ccd63d6dd282880bf6f2",
+      "source_visual_width": 4.0,
+      "current_visual_width": 6.26,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.uma_like.localize_alias",
+          "preferred": "Uma Like!",
+          "accepted": [
+            "Uma Like!"
+          ],
+          "forbidden": [
+            "thích",
+            "Thích"
+          ],
+          "matched_aliases": [
+            "马赞"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "The project already canonicalizes JP ウマいね！ / zh-CN 马赞 as the player-facing feature Uma Like! inside League of Heroes. Worker evidence shows the same zh-CN alias in Home music UI, where generic Vietnamese thích loses the named feature identity. Keep the existing Heroes-key rule intact and bridge only 马赞 within localize_dict.json."
+        }
+      ]
+    },
+    {
+      "key": "Job497025",
+      "path": [
+        "Job497025"
+      ],
+      "source_text": "没有可巡演的赛马娘",
+      "source_fingerprint": "9cc315ad8d05c571ed7259cd9d8af5d6c78a2c93ec461458ab200c8c5be3b000",
+      "source_batch": 29,
+      "uid": "zhcn:d1d564d0c938515438a3c9b2",
+      "current_text": "Không có Mã Nương đi tour",
+      "current_fingerprint": "852be88972193214ded87bb2cee74af3c12d4417537e0f5410469f85aa9b9ba9",
+      "source_visual_width": 9.0,
+      "current_visual_width": 13.25,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Job497028",
+      "path": [
+        "Job497028"
+      ],
+      "source_text": "请选择要巡演的赛马娘",
+      "source_fingerprint": "2c00b70910028d11a0e1d3dcbd6a0dc193d0b36aef8245bfd529ef5127a7e65c",
+      "source_batch": 30,
+      "uid": "zhcn:407f7646f7208a9058c512a4",
+      "current_text": "Chọn Mã Nương đi tour",
+      "current_fingerprint": "e30eb811cf292fc0d00f84e032a28cc277bee48d6ea99dc0d18ea1c972c026d7",
+      "source_visual_width": 10.0,
+      "current_visual_width": 11.18,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Jobs408012",
+      "path": [
+        "Jobs408012"
+      ],
+      "source_text": "参加赛马娘选择",
+      "source_fingerprint": "9d37df95ed1e1234bf2b5f9c347d843a05416db1d2f177c065757715e055737a",
+      "source_batch": 30,
+      "uid": "zhcn:0124b932e286308dcf7a8707",
+      "current_text": "Chọn Mã Nương dự",
+      "current_fingerprint": "df1a31b20008220d902d2ed0cbe99e11e6c7d520c0055374cfe3fface0af0b3a",
+      "source_visual_width": 7.0,
+      "current_visual_width": 8.53,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Jobs600006",
+      "path": [
+        "Jobs600006"
+      ],
+      "source_text": "没有符合的赛马娘",
+      "source_fingerprint": "945d3163a38cbaa4a9e9d9ede9040975de951a787c8efeeac25978630c0608fc",
+      "source_batch": 31,
+      "uid": "zhcn:a867d8067aa141ac2d7d9287",
+      "current_text": "Không có Mã Nương hợp",
+      "current_fingerprint": "4f57a4319dff7c0fd3f44c443cad962bc5c91de3fda3c68ffdf73b6068dfe5f7",
+      "source_visual_width": 8.0,
+      "current_visual_width": 11.18,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "LiveTheater0009",
+      "path": [
+        "LiveTheater0009"
+      ],
+      "source_text": "演唱赛马娘",
+      "source_fingerprint": "8760308fe646c27ec42689213289e18009cc79bd6bc515d3943efe00a85f87a3",
+      "source_batch": 31,
+      "uid": "zhcn:f9a2b6ddbb3dadc0bdcae110",
+      "current_text": "Mã Nương hát",
+      "current_fingerprint": "e37980e2757bf762838e5dfacca0ef8fd635f654c564eb47f841fef54b24604f",
+      "source_visual_width": 5.0,
+      "current_visual_width": 6.46,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "LiveTheater0032",
+      "path": [
+        "LiveTheater0032"
+      ],
+      "source_text": "的赛马娘进行演唱",
+      "source_fingerprint": "68b0e1590314b35250bba65ef0a882d3b44b025495fa989c65eed490244f06a8",
+      "source_batch": 32,
+      "uid": "zhcn:044bdf7ad7ac61ccca4b3826",
+      "current_text": "Mã Nương đó sẽ hát",
+      "current_fingerprint": "4e381a9b77d00af3e365b4221da8109105b4803fb9a9f29eb903c615bb8d3f23",
+      "source_visual_width": 8.0,
+      "current_visual_width": 9.44,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "LiveTheater400102",
+      "path": [
+        "LiveTheater400102"
+      ],
+      "source_text": "对其他赛马娘也适用",
+      "source_fingerprint": "580abdfd050952e90618140a0c01a76bd7b89d006b3b7a51a3a24592b26740f2",
+      "source_batch": 32,
+      "uid": "zhcn:953ce56bf8fcdf626d068090",
+      "current_text": "Dùng cho cả Mã Nương khác",
+      "current_fingerprint": "af4138d535c1f430d2a5172263b9ec3066dafa29bfd074f4d55c7d3cf212f622",
+      "source_visual_width": 9.0,
+      "current_visual_width": 13.25,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Outgame0025",
+      "path": [
+        "Outgame0025"
+      ],
+      "source_text": "看板赛马娘设定",
+      "source_fingerprint": "d5d91ad355af4ce089079e6692c617982ce03d450a0d6bf68e0ed7e3cc9aca0b",
+      "source_batch": 34,
+      "uid": "zhcn:3591caf3d051e1f0613ac61b",
+      "current_text": "Đặt Mã Nương đại diện",
+      "current_fingerprint": "121a1f6da13ac9d482b5267a1e5aaac21993d64784eb98e0175f8e1b790e1765",
+      "source_visual_width": 7.0,
+      "current_visual_width": 11.18,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Outgame0048",
+      "path": [
+        "Outgame0048"
+      ],
+      "source_text": "训练员信息",
+      "source_fingerprint": "1261fd33ceddd990f250c61e7527eeb9fd99fc2273049d04acce29d091627e6f",
+      "source_batch": 34,
+      "uid": "zhcn:2ec88de89a4ab833426f1b4a",
+      "current_text": "Hồ sơ Trainer",
+      "current_fingerprint": "9d5a850790dcbe9387f16c4d5529ba3c53cdab4f0cb5b01f3587380f114ec772",
+      "source_visual_width": 5.0,
+      "current_visual_width": 7.04,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ]
+    },
+    {
+      "key": "Outgame0077",
+      "path": [
+        "Outgame0077"
+      ],
+      "source_text": "获胜的赛马娘",
+      "source_fingerprint": "7e66f565bb30a27797b09cc275e2b1fa1c4a3b805b0a3e48bc7dc88f035bc8a8",
+      "source_batch": 34,
+      "uid": "zhcn:fb38ef79d1a8b28c22a5e135",
+      "current_text": "Mã Nương thắng",
+      "current_fingerprint": "3f44747cea51e5e85fc86e1acfea627e665953b1b1b613c7ce762482244729ee",
+      "source_visual_width": 6.0,
+      "current_visual_width": 7.62,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Outgame0124",
+      "path": [
+        "Outgame0124"
+      ],
+      "source_text": "赛马娘名搜索",
+      "source_fingerprint": "91ec4ee45f52339ec1ee6788a0f5d8b83bc4c8ed5214ac42f1bd1af914339157",
+      "source_batch": 34,
+      "uid": "zhcn:c0f5294830483449218026f1",
+      "current_text": "Tìm tên Mã Nương",
+      "current_fingerprint": "310711b786e7a87371c327bfbcd2fb7782c2ee3950c16fb6ad41a991ff5b1f2e",
+      "source_visual_width": 6.0,
+      "current_visual_width": 8.53,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Outgame0176",
+      "path": [
+        "Outgame0176"
+      ],
+      "source_text": "可确认赛马娘的秘密",
+      "source_fingerprint": "a81cc8fa5d56dbc99187c34d2d92837098f999cb5429a0c753c87ddd90f225d5",
+      "source_batch": 35,
+      "uid": "zhcn:bab4926cf8cc841d361a0292",
+      "current_text": "Xem được bí mật Mã Nương",
+      "current_fingerprint": "7c414e8a72c9cade3e95ea28120b8e6d46816061bfae483ff12e18f803c2bd15",
+      "source_visual_width": 9.0,
+      "current_visual_width": 12.67,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Outgame0233",
+      "path": [
+        "Outgame0233"
+      ],
+      "source_text": "选择好友的支援卡",
+      "source_fingerprint": "5533afa2101540ee29acf0ea8f1193d956fa563d1cd4c47e7d03593d99f33bdb",
+      "source_batch": 35,
+      "uid": "zhcn:5b37f88fbf2b9ce454943bfc",
+      "current_text": "Lấy Support Card bạn bè",
+      "current_fingerprint": "cb7d9e92d456e4e0612c5c1bdeb86f935122d4b2d496fbecebc9e9cdfa9d50c7",
+      "source_visual_width": 8.0,
+      "current_visual_width": 12.34,
+      "risk_flags": [
+        "community_term"
+      ],
+      "risk_score": 2,
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ]
+    }
+  ]
+}

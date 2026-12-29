@@ -1,0 +1,766 @@
+{
+  "schema_version": 1,
+  "policy_version": 3,
+  "plan_id": "ui-p3-67f8551f7780-e4e1299ff759-12ccce4121",
+  "batch_id": "ui-p3-67f8551f7780-e4e1299ff759-12ccce4121-b0003",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "source_queue_git_commit": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "terminology_snapshot_sha256": "12ccce412184bed421f4bf0fe45cddd20d8b2151dd67eff6ce166acd09cc460a",
+  "review_generation": "full-semantic-community-reset",
+  "items": [
+    {
+      "key": "SingleMode648003",
+      "path": [
+        "SingleMode648003"
+      ],
+      "source_text": "赛马娘契合度",
+      "source_fingerprint": "5ecb667402bce01f87fda1b59c1e2a91bf884b4913f65f298912c4c440c9ef6d",
+      "source_batch": 76,
+      "uid": "zhcn:a4941be30c6248ce07e93374",
+      "current_text": "Độ tương hợp Uma",
+      "current_fingerprint": "8e8f03a1f2e1509f3f31d88fdb677aa8223347b77a1958ac719c502d180493d6",
+      "source_visual_width": 6.0,
+      "current_visual_width": 8.53,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioArc0053",
+      "path": [
+        "SingleModeScenarioArc0053"
+      ],
+      "source_text": "已无法再分配给此海外适性",
+      "source_fingerprint": "a7878381604d094ebafa99a7e6c2c2c8b0d4adc5ee4ec55e5eb6cc0920b975ed",
+      "source_batch": 78,
+      "uid": "zhcn:76d16b3a65d2ca6a628109ff",
+      "current_text": "Không thể cộng Overseas Aptitude nữa",
+      "current_fingerprint": "b548d9e1fca7d047b4899e204d8fc828eab74e02665bacb79ef6f22d94889929",
+      "source_visual_width": 12.0,
+      "current_visual_width": 19.63,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.aptitude",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "适性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version system term."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioArc0073",
+      "path": [
+        "SingleModeScenarioArc0073"
+      ],
+      "source_text": "训练/SS竞赛效果",
+      "source_fingerprint": "66e2df919a1699e24e7113869b1b351388408e2706f093d0af33222757f0739c",
+      "source_batch": 78,
+      "uid": "zhcn:40dbd33ce1b9e171b5f2d554",
+      "current_text": "Hiệu ứng luyện/SS Match",
+      "current_fingerprint": "518fddee2cdb6985778099663207c68b47155ece99d5f05f8cee963efaa25477",
+      "source_visual_width": 7.54,
+      "current_visual_width": 12.39,
+      "risk_flags": [
+        "overflow_risk",
+        "slash_compound"
+      ],
+      "risk_score": 8,
+      "community_terms": []
+    },
+    {
+      "key": "SingleModeScenarioCook425089",
+      "path": [
+        "SingleModeScenarioCook425089"
+      ],
+      "source_text": "效果将会根据料理Pt<color=#ff911c>提升</color>",
+      "source_fingerprint": "1704775e7b1616edec3a5da29e99512367ee3a91a1657474ac354e9ea8a35672",
+      "source_batch": 82,
+      "uid": "zhcn:775b0b3895a28494231cc129",
+      "current_text": "Hiệu ứng <color=#ff911c>tăng</color> theo Cooking Points",
+      "current_fingerprint": "e74c949b4cd866551bb23fed0ee88d8297e8945899131fc03c2e8cedf9817065",
+      "source_visual_width": 11.16,
+      "current_visual_width": 17.89,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "scenario.great_food_festival.cooking_points",
+          "preferred": "Cooking Points",
+          "accepted": [
+            "Cooking Points"
+          ],
+          "forbidden": [
+            "Pt Món ăn",
+            "Pt Nấu ăn",
+            "Điểm nấu ăn"
+          ],
+          "matched_aliases": [
+            "料理Pt"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Great Food Festival uses the recurring JP system label お料理Pt/料理Pt for the scenario's cooking score. Established English scenario references consistently call the same mechanic Cooking Points. Bridge only the explicit 料理Pt alias in localize_dict.json; generic cooking prose remains unaffected."
+        }
+      ]
+    },
+    {
+      "key": "SingleModeScenarioOnsen419014",
+      "path": [
+        "SingleModeScenarioOnsen419014"
+      ],
+      "source_text": "挖掘力由各项参数的等级及\n继承因子等因素决定",
+      "source_fingerprint": "5ed4c752d14c45083ff439d4e8c15fe1c09e0d8343e9708056601ced730c5491",
+      "source_batch": 89,
+      "uid": "zhcn:cf8e262c23a7cf1cc0469ebb",
+      "current_text": "Lực khai quật tùy theo cấp từng chỉ số và\ncác yếu tố như Spark kế thừa",
+      "current_fingerprint": "7c5bd8c334024fbf5eece441f4c446c40d31921561a808be2e1748be8ef3b5bc",
+      "source_visual_width": 12.0,
+      "current_visual_width": 21.53,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.spark.localize_ui",
+          "preferred": "Spark",
+          "accepted": [
+            "Spark",
+            "Sparks"
+          ],
+          "forbidden": [
+            "Nhân tố",
+            "nhân tố",
+            "Factor",
+            "factor"
+          ],
+          "matched_aliases": [
+            "因子"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Observed localize_dict occurrences are Spark/Legacy UI. Story/assets are intentionally outside this source-path guard."
+        }
+      ]
+    },
+    {
+      "key": "Story1260001",
+      "path": [
+        "Story1260001"
+      ],
+      "source_text": "选择继承赛马娘",
+      "source_fingerprint": "b406a01e4ed0da17ba45393215ad5de8134f7faa7c34d946e9800d52c99492cd",
+      "source_batch": 98,
+      "uid": "zhcn:b0d60cd026488fbfe77f0e8d",
+      "current_text": "Chọn Uma kế thừa",
+      "current_fingerprint": "de810d3a6a78cd35760f8c01daf3eeafcafcf597c4fdde6cbe89ac66391e6b2e",
+      "source_visual_width": 7.0,
+      "current_visual_width": 8.53,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "StoryEvent124004",
+      "path": [
+        "StoryEvent124004"
+      ],
+      "source_text": "拥有的活动加成支援卡",
+      "source_fingerprint": "ff2a8ead47e14ee178c7fdf975b78e963cdb4f653d651630eba5327c60c16d72",
+      "source_batch": 100,
+      "uid": "zhcn:a796daac1a2b20b32043d914",
+      "current_text": "Support Card bonus sự kiện đã có",
+      "current_fingerprint": "fb1b6553c5c6abeedb0743a0ea9a1d542bcec69725e13839264209b11e71411a",
+      "source_visual_width": 10.0,
+      "current_visual_width": 17.06,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.support_card",
+          "preferred": "Support Card",
+          "accepted": [
+            "Support Card"
+          ],
+          "forbidden": [
+            "Thẻ hỗ trợ"
+          ],
+          "matched_aliases": [
+            "支援卡"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common player-facing Uma Musume term; preserve Support Card in English."
+        }
+      ]
+    },
+    {
+      "key": "TeamBuilding400118",
+      "path": [
+        "TeamBuilding400118"
+      ],
+      "source_text": "对象赛马娘",
+      "source_fingerprint": "3e457a0d51115b3d2798a7931f982afd2939df73e908be7058aaf27aaeead910",
+      "source_batch": 102,
+      "uid": "zhcn:06d4162aa1d54aed971a2457",
+      "current_text": "Uma mục tiêu",
+      "current_fingerprint": "66a9ec93f332286c118e655468c997324f5f16503bfe37e25a85fbe5fb676b3b",
+      "source_visual_width": 5.0,
+      "current_visual_width": 6.46,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "TrainerSkill194020",
+      "path": [
+        "TrainerSkill194020"
+      ],
+      "source_text": "没有发动中的训练员能力",
+      "source_fingerprint": "4c6803d6751f431f7442088bca13f253fc70d183e8519c4571c2de9c5e8d457a",
+      "source_batch": 106,
+      "uid": "zhcn:de924d624fe95e60b95f7c52",
+      "current_text": "Không có Năng lực Trainer nào bật",
+      "current_fingerprint": "34bb44b7253c93f5be68d7dcf78af8fb2e9259a697cdfe99fce2784e2a08e127",
+      "source_visual_width": 11.0,
+      "current_visual_width": 17.64,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ]
+    },
+    {
+      "key": "TrainerSkill194021",
+      "path": [
+        "TrainerSkill194021"
+      ],
+      "source_text": "没有未发动的训练员能力",
+      "source_fingerprint": "76c918ff2c44d773839300b7f0353ababa183fc43ab6d9e6cf0d6509563efced",
+      "source_batch": 106,
+      "uid": "zhcn:c46791ab94f27d4b3f56e03c",
+      "current_text": "Không có Năng lực Trainer chưa bật",
+      "current_fingerprint": "da74e84c460d264879feb7ac25f4d3434811252356f8d7af1603b534aff5ce19",
+      "source_visual_width": 11.0,
+      "current_visual_width": 18.22,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ]
+    },
+    {
+      "key": "TrainerSkill608020",
+      "path": [
+        "TrainerSkill608020"
+      ],
+      "source_text": "训练员能力发动选择确认",
+      "source_fingerprint": "61509a3110da19d7ec3a11abace26feca4c6ab0ed54994d7216a881e5d4f8c6e",
+      "source_batch": 107,
+      "uid": "zhcn:052c9f174c016ba2cbdc9ec5",
+      "current_text": "Xác nhận chọn bật Năng lực Trainer",
+      "current_fingerprint": "3f39c4e60ed11cd28bc54388c983933a6e2dd47541c0e299fcdaa475bc072535",
+      "source_visual_width": 11.0,
+      "current_visual_width": 18.22,
+      "risk_flags": [
+        "overflow_risk",
+        "wide_label",
+        "community_term"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.trainer",
+          "preferred": "Trainer",
+          "accepted": [
+            "Trainer"
+          ],
+          "forbidden": [
+            "Huấn luyện viên"
+          ],
+          "matched_aliases": [
+            "训练员"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version player terminology."
+        }
+      ]
+    },
+    {
+      "key": "TrainingChallenge4080006",
+      "path": [
+        "TrainingChallenge4080006"
+      ],
+      "source_text": "选择报名赛马娘",
+      "source_fingerprint": "2520a089ba5be7730edfd958fa5bf49798e060a0642bf0619e712ac2922a6b2f",
+      "source_batch": 107,
+      "uid": "zhcn:5cf913223b51479c4af5aea3",
+      "current_text": "Chọn Uma đăng ký",
+      "current_fingerprint": "f3287e8fc64e0c8e7ce55f8894955db6228b61d7640ec5da507d3e3cfd809532",
+      "source_visual_width": 7.0,
+      "current_visual_width": 8.53,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "TrainingChallenge6480019",
+      "path": [
+        "TrainingChallenge6480019"
+      ],
+      "source_text": "报名赛马娘确认",
+      "source_fingerprint": "12e065e9fd15339867eafb2832acfae2e0c3c3c2b28ffb087fc72c175c55aebd",
+      "source_batch": 109,
+      "uid": "zhcn:01744916a43128fe8ec510be",
+      "current_text": "Xác nhận Uma đăng ký",
+      "current_fingerprint": "d851b0e76b16b3ab6234b418b3823f4bffe545410c3268a88ce44702ce3f07bf",
+      "source_visual_width": 7.0,
+      "current_visual_width": 10.6,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "TransferEvent0012",
+      "path": [
+        "TransferEvent0012"
+      ],
+      "source_text": "已移籍的赛马娘",
+      "source_fingerprint": "22f717ddd44e6b0dd74e36c42e1f39b0e3d0ea0a24519355be945d9fa629dc69",
+      "source_batch": 109,
+      "uid": "zhcn:ec73ffb073624697072ddf5c",
+      "current_text": "Uma đã chuyển đi",
+      "current_fingerprint": "61ed97a8aa32b2f24ba7031522cdaac474547e605f1dc67a3bc8af427842e5a4",
+      "source_visual_width": 7.0,
+      "current_visual_width": 8.53,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "TransferEvent0023",
+      "path": [
+        "TransferEvent0023"
+      ],
+      "source_text": "可移籍的赛马娘",
+      "source_fingerprint": "fdbd6d7c4bea7f4d3c0500ab4b3dd285fcb4322a0a6bdc023a07346e5eb8a220",
+      "source_batch": 109,
+      "uid": "zhcn:d4a79adc3487b4c3d71240a5",
+      "current_text": "Uma có thể chuyển đi",
+      "current_fingerprint": "51dd7fff043a80d80289c5daff3adf46a593fad2c6b15b0fd668126051b2b54b",
+      "source_visual_width": 7.0,
+      "current_visual_width": 10.6,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "TransferEvent0027",
+      "path": [
+        "TransferEvent0027"
+      ],
+      "source_text": "移籍此赛马娘",
+      "source_fingerprint": "07c4d8b4bfed6fb7a82f372c3304facd517ac6b42983e3a3eeb02f1986707425",
+      "source_batch": 109,
+      "uid": "zhcn:af6fa9b5adb88fa038e08816",
+      "current_text": "Chuyển Uma này đi",
+      "current_fingerprint": "68aa119ae7ee00e5851332373b2bf68508b22375b5e957e7ff03232b32a5673d",
+      "source_visual_width": 6.0,
+      "current_visual_width": 9.11,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "UltimateRace0005",
+      "path": [
+        "UltimateRace0005"
+      ],
+      "source_text": "对象赛马娘",
+      "source_fingerprint": "3e457a0d51115b3d2798a7931f982afd2939df73e908be7058aaf27aaeead910",
+      "source_batch": 110,
+      "uid": "zhcn:e553ee303bccd086fbdf05d9",
+      "current_text": "Uma mục tiêu",
+      "current_fingerprint": "66a9ec93f332286c118e655468c997324f5f16503bfe37e25a85fbe5fb676b3b",
+      "source_visual_width": 5.0,
+      "current_visual_width": 6.46,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "UltimateRace0008",
+      "path": [
+        "UltimateRace0008"
+      ],
+      "source_text": "强敌赛马娘",
+      "source_fingerprint": "6ed67e9d0360200a29b0ced8a53bc14a928310c73cafac2c3fe3f6b6e315a615",
+      "source_batch": 110,
+      "uid": "zhcn:a097d49543027d373832dbf2",
+      "current_text": "Uma đáng gờm",
+      "current_fingerprint": "d62fe383ebd8f2b99e49a5c39072bf4c3b66f68df124f9dd0ff0632685e5feb2",
+      "source_visual_width": 5.0,
+      "current_visual_width": 6.46,
+      "risk_flags": [
+        "community_term",
+        "community_term_mismatch"
+      ],
+      "risk_score": 8,
+      "community_terms": [
+        {
+          "id": "common.world.umamusume",
+          "preferred": "Mã Nương",
+          "accepted": [
+            "Mã Nương"
+          ],
+          "forbidden": [
+            "Uma Musume"
+          ],
+          "matched_aliases": [
+            "赛马娘"
+          ],
+          "accepted_present": false,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Generic 赛马娘 is the project world/species term Mã Nương, but it must not fire inside established ウマ娘ステークス race-name forms represented by 赛马娘锦标."
+        }
+      ]
+    },
+    {
+      "key": "Character0039",
+      "path": [
+        "Character0039"
+      ],
+      "source_text": "场地资质",
+      "source_fingerprint": "5fb80203b01784aa8fd8c000a8f84e3a89c0fe188b2f2c4134fce6b6ab6252d6",
+      "source_batch": 6,
+      "uid": "zhcn:bb434b9908c3b29e32de6e90",
+      "current_text": "Aptitude sân",
+      "current_fingerprint": "67bb203d117e0c593fffdcf08c1b51d41a569175b3ae86972e5f688a7e545b76",
+      "source_visual_width": 4.0,
+      "current_visual_width": 6.71,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term"
+      ],
+      "risk_score": 7,
+      "community_terms": [
+        {
+          "id": "common.aptitude.zhcn_variant",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [
+            "Độ thích nghi",
+            "độ thích nghi",
+            "Thích nghi",
+            "thích nghi"
+          ],
+          "matched_aliases": [
+            "资质"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "zh-CN localize UI uses 适应性 and 资质 as variants for the player-facing Aptitude system. Scope is restricted to localize_dict so generic adaptability prose elsewhere is not captured."
+        }
+      ]
+    },
+    {
+      "key": "Character0043",
+      "path": [
+        "Character0043"
+      ],
+      "source_text": "马场适性",
+      "source_fingerprint": "a2ae2db2b6f3862e009f7f5af561d935b832d20e6ab5a41de3c4f875fc79ce2b",
+      "source_batch": 6,
+      "uid": "zhcn:9ae6f9f70f0c7386cf9635f5",
+      "current_text": "Aptitude sân",
+      "current_fingerprint": "67bb203d117e0c593fffdcf08c1b51d41a569175b3ae86972e5f688a7e545b76",
+      "source_visual_width": 4.0,
+      "current_visual_width": 6.71,
+      "risk_flags": [
+        "overflow_risk",
+        "community_term"
+      ],
+      "risk_score": 7,
+      "community_terms": [
+        {
+          "id": "common.aptitude",
+          "preferred": "Aptitude",
+          "accepted": [
+            "Aptitude"
+          ],
+          "forbidden": [],
+          "matched_aliases": [
+            "适性"
+          ],
+          "accepted_present": true,
+          "forbidden_present": false,
+          "require_accepted": true,
+          "basis": "Common EN-version system term."
+        }
+      ]
+    }
+  ]
+}
