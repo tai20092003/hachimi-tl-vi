@@ -606,6 +606,14 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
         "b6a1d8fa4d4d8d063bc82859e953d0c8fbe6d41cb21c1b7bd1834bde6a9d110a",
         (("黑色宝石", ("currency.jewel",)),),
     ),
+    ("text_data_dict.json", "181", "501060118"): (
+        "0addc7b7366d8733078dd0a997b46e6c0a579fa83d2ba0b53867eb6cfabe101e",
+        (("成为力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "181", "501063309"): (
+        "62b1f8fd3fc2d77c46535defed6d1390047c4e7e3f149f988059c0489bcb351e",
+        (("最長距離", ("common.distance.long",)),),
+    ),
     ("text_data_dict.json", "181", "501085702"): (
         "fe7a1f401f395e22f925ac993ae2005f3e766297467d885b44d69c9e88e61cda",
         (("红宝石", ("currency.jewel",)),),
@@ -634,6 +642,18 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
         "7562f534162db709bccb3068d257b4fc486ebb3692dc83b6cc3bab10bbdeb323",
         (("信念に屈して", ("character.identity.1095",)),),
     ),
+    ("text_data_dict.json", "181", "830222002"): (
+        "ea88fe0ee71f0d46ec1b3fa5408768754355a94698ef56e026c3a4add3b8672f",
+        (("プライドと根性", ("common.stat.guts",)),),
+    ),
+    ("text_data_dict.json", "191", "81"): (
+        "4278a73edc13eae80b32cfe2cee118c3c5887915f8fbe1611b060ceb1ea1bcf3",
+        (("期待与干劲", ("common.state.mood", "state.mood", "state.motivation",)),),
+    ),
+    ("text_data_dict.json", "202", "11202"): (
+        "107535337bc2cbe3004915bd7cc6fe993cd7615936d973e466f5577c7dd62f91",
+        (("鼓起干劲", ("common.state.mood", "state.mood", "state.motivation",)),),
+    ),
     ("text_data_dict.json", "204", "1308"): (
         "5e18e29c2964d6c5f79d54d9fdb871c3fb0d3890c8e30b57efa71c67ec73d07d",
         (("どんな追い込みを", ("common.style.end_closer",)),),
@@ -646,17 +666,93 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
         "5e18e29c2964d6c5f79d54d9fdb871c3fb0d3890c8e30b57efa71c67ec73d07d",
         (("どんな追い込みを", ("common.style.end_closer",)),),
     ),
+    ("text_data_dict.json", "204", "607"): (
+        "66e197fc547bfe798b59d4a9457987b0f83005936499b41686211cdb5dd35c78",
+        (("充满干劲", ("common.state.mood", "state.mood", "state.motivation",)),),
+    ),
+    ("text_data_dict.json", "205", "593"): (
+        "3c8000d64f7ebe6cfc0c8093cdd4c9a7ddb46e79342b45742928cb4b623d2d86",
+        (("自信与干劲", ("common.state.mood", "state.mood", "state.motivation",)),),
+    ),
     ("text_data_dict.json", "205", "715"): (
         "3c8000d64f7ebe6cfc0c8093cdd4c9a7ddb46e79342b45742928cb4b623d2d86",
         (("自信与干劲", ("common.state.mood", "state.mood", "state.motivation",)),),
+    ),
+    ("text_data_dict.json", "216", "20011"): (
+        "d24018344d7a0b2c9fde5311e3f96bdff99bc3e1a2c56b12aa23b0faadead5d4",
+        (("梦幻的跑法", ("common.style", "style.generic",)),),
+    ),
+    ("text_data_dict.json", "228", "1"): (
+        "2632d5bf7a662f65b47fa2cdccee317c4d3938e5c9fdecbc7d2cc983e034d819",
+        (("充满力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "228", "247"): (
+        "60fcb5bd49d7bd712245717a967b40ad67fce2ce9b29760d5ed8bbf342be508f",
+        (("化遗憾为力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "228", "417"): (
+        "3acf3eff89393652dab56b4f8eef7c11f90b9fb088aadbb22e721c706e296589",
+        (("涌出力量", ("common.stat.power", "stat.power",)),),
     ),
     ("text_data_dict.json", "231", "1579"): (
         "0ba384e7ce5364cf74b543b16a9d949d46a5fa1da68d2f24e65e7f6733489ea1",
         (("圣女的力量", ("common.stat.power", "stat.power",)),),
     ),
+    ("text_data_dict.json", "231", "933"): (
+        "d9786811ca614da14ed2d6115953acaa4265b6795fca5f0f792a3f99092a7c85",
+        (("你的跑法很可爱", ("common.style", "style.generic",)),),
+    ),
+    ("text_data_dict.json", "231", "936"): (
+        "d9786811ca614da14ed2d6115953acaa4265b6795fca5f0f792a3f99092a7c85",
+        (("你的跑法很可爱", ("common.style", "style.generic",)),),
+    ),
+    ("text_data_dict.json", "232", "1257"): (
+        "b4b73be1c5a947f35f4599711d858bc5b86106edb5a82f0390a583e45c8eea7e",
+        (("力量就涌上来", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "1260"): (
+        "b4b73be1c5a947f35f4599711d858bc5b86106edb5a82f0390a583e45c8eea7e",
+        (("力量就涌上来", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "1263"): (
+        "b699fdf8b5763f18042904a5b643536f37be7a73e22971ae47d5bf8ff282b6f8",
+        (("主君身边的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "1265"): (
+        "b699fdf8b5763f18042904a5b643536f37be7a73e22971ae47d5bf8ff282b6f8",
+        (("主君身边的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "1310"): (
+        "2e53d2c427b75c47108629b651bdbea1516257f271343daf4f915e076528e0e5",
+        (("给了我力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "1312"): (
+        "2e53d2c427b75c47108629b651bdbea1516257f271343daf4f915e076528e0e5",
+        (("给了我力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "136"): (
+        "0b4405180b8d0b2234f1c4ae3f7438cad9a0421f927191c05d2eba4e5593780b",
+        (("祭典的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "152"): (
+        "51106a65bdbdf7a4feead303eb7291f96edd37a95e165c8de53d2edab47dd6af",
+        (("化为力量", ("common.stat.power", "stat.power",)),),
+    ),
     ("text_data_dict.json", "232", "1579"): (
         "7c3860ce0c6f9910a12fa07e43037b360b971385ff7dbd38f33dbbe426e688d7",
         (("带来神圣光芒的力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "349"): (
+        "6edd2f188c6b24f516c203809bab4f4335d8a33433dd7950add96d1e876b62e1",
+        (("把干劲也一起", ("common.state.mood", "state.mood", "state.motivation",)),),
+    ),
+    ("text_data_dict.json", "232", "577"): (
+        "6edd2f188c6b24f516c203809bab4f4335d8a33433dd7950add96d1e876b62e1",
+        (("把干劲也一起", ("common.state.mood", "state.mood", "state.motivation",)),),
+    ),
+    ("text_data_dict.json", "232", "645"): (
+        "7be33cfa97a922e3bc448105a6a87273e8d9374a708e96a50cb0a4a5e3459b75",
+        (("大贤者的力量", ("common.stat.power", "stat.power",)),),
     ),
     ("text_data_dict.json", "232", "759"): (
         "626f145d18b82919f9c6e858902cb46491bc558b82ed2b010935a957896ddbf8",
@@ -665,6 +761,34 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
     ("text_data_dict.json", "232", "797"): (
         "7be33cfa97a922e3bc448105a6a87273e8d9374a708e96a50cb0a4a5e3459b75",
         (("力量加持", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "232", "911"): (
+        "626f145d18b82919f9c6e858902cb46491bc558b82ed2b010935a957896ddbf8",
+        (("储蓄力量", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "26", "20002"): (
+        "c318d2d5b21a2f2c6a318b95dbe638eedd7c90ac7d51825fd656d3b088095644",
+        (("赛马娘奖池", ("common.world.umamusume", "world.umamusume",)),),
+    ),
+    ("text_data_dict.json", "26", "20004"): (
+        "a69fe1f4f124168f47ca478801a3987fc3371aa32e37ff01644fef78c7b8440b",
+        (("赛马娘奖池", ("common.world.umamusume", "world.umamusume",)),),
+    ),
+    ("text_data_dict.json", "26", "20006"): (
+        "c20cda835d66670c421c19e6e2bd1dcec2be6e2c985e8025cb0dcd2638e6a086",
+        (("赛马娘奖池", ("common.world.umamusume", "world.umamusume",)),),
+    ),
+    ("text_data_dict.json", "26", "20008"): (
+        "fa62d3810922d2bf26dc2ca9e6ca171f6cba5535a37dfab813903825ed566c5f",
+        (("赛马娘奖池", ("common.world.umamusume", "world.umamusume",)),),
+    ),
+    ("text_data_dict.json", "26", "20010"): (
+        "9d5347184aa7ad92cd1329f70b804e0d167e8675f2860806824b60fcd7077850",
+        (("赛马娘奖池", ("common.world.umamusume", "world.umamusume",)),),
+    ),
+    ("text_data_dict.json", "26", "20012"): (
+        "398efc9983d114f29807b171ba0808a022337b68f735735fd344cc4ccc3f4c1e",
+        (("赛马娘奖池", ("common.world.umamusume", "world.umamusume",)),),
     ),
     ("text_data_dict.json", "260", "1072"): (
         "112baa6ee57ecaa3b067eb856cb6f232e207edba1888d98c1b4d1a4d2edfb706",
@@ -702,6 +826,22 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
         "924cbeab5e193720bcd0e3c86156947af2eeb3f5b00c9a28c49e371b4b53264b",
         (("全马力全开的干劲", ("common.state.mood", "state.mood", "state.motivation",)),),
     ),
+    ("text_data_dict.json", "464", "293"): (
+        "189d344732b78d316fe4d5c80f97efd67842736b0a9e23b6043fca87ab7a29bc",
+        (("充满力量的甩汤", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "464", "297"): (
+        "cbbcb92e9b228bfcb8b5bc137950545b46c9ef5e432fbe53a2723056e2738076",
+        (("力量感", ("stat.power",)),),
+    ),
+    ("text_data_dict.json", "464", "309"): (
+        "0ec1c18b807278609cf5280a4b4a830bdd5ada172124903f669a1e5c9151f8ce",
+        (("充满力量的甩汤", ("common.stat.power", "stat.power",)),),
+    ),
+    ("text_data_dict.json", "464", "319"): (
+        "1653cc8092b2384704f2ee914acdbf2e2fedd40ca4541f02936fa1d02949a12d",
+        (("给了我力量", ("common.stat.power", "stat.power",)),),
+    ),
     ("text_data_dict.json", "59", "8277"): (
         "16f4c557ed283c72184ac5f2477eebeca3486a41db8282b672c17d8569efd372",
         (("长距离跑者", ("common.distance.long", "distance.long",)),),
@@ -717,6 +857,10 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
     ("text_data_dict.json", "59", "9180"): (
         "c2ba3018d3fa61f77847dfd6bd837d9aac7a503bc0974a8e30da38b424f37e24",
         (("荣誉先驱", ("reviewed.skill_name.a280593f3925",)),),
+    ),
+    ("text_data_dict.json", "65", "100608"): (
+        "ed3b9f793a09e57e18f509cc037b315e259078f034273db214d50701c7370417",
+        (("比赛开始", ("race.generic",)),),
     ),
     ("text_data_dict.json", "69", "8004"): (
         "77b28a9f520b9397c2952ca96efcb3146e2de90dab625fd0ee43ae52f4f4f2dc",

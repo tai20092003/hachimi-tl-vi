@@ -219,6 +219,34 @@ def _verified_skill_title_target(source: str, source_path: str | None, json_path
 _VERIFIED_LEVEL_UP_COUNTS = {"在农田中累计提升蔬菜Lv100次": "100"}
 
 
+# Exact pinned prose that carries one 万/亿 amount. The amount must be written with
+# its natural Vietnamese magnitude ("13,8 tỷ", "10 triệu"); every other number
+# in the source has to stay as it is.
+_VERIFIED_PROSE_AMOUNTS = {
+    ("232", "1005"): ("希望能到达──「FTL」的境界。\\n因为我「想探索」138亿光年的彼端。", "13,8 tỷ"),
+    ("232", "1008"): ("希望能到达──「FTL」的境界。\\n因为我「想探索」138亿光年的彼端。", "13,8 tỷ"),
+    ("66", "730001"): ("在4.5周年纪念活动中，\\n频道订阅人数达到100万", "1 triệu"),
+    ("66", "730002"): ("在4.5周年纪念活动中，\\n频道订阅人数达到1000万", "10 triệu"),
+    ("66", "730003"): ("在4.5周年纪念活动中，\\n频道订阅人数达到1亿", "100 triệu"),
+}
+
+
+def _verified_prose_amount(source: str, source_path: str | None, json_path: list[Any] | None) -> str | None:
+    if source_path != "text_data_dict.json":
+        return None
+    record = _VERIFIED_PROSE_AMOUNTS.get(tuple(map(str, json_path or [])))
+    return record[1] if record is not None and record[0] == source else None
+
+
+def _prose_amount_matches(source: str, target: str, amount: str) -> bool:
+    found = list(re.finditer(rf"(?<![\d.,+\-]){re.escape(amount)}(?!\w)", target))
+    if len(found) != 1:
+        return False
+    rest_source = re.sub(r"\d+[万亿]", "", source)
+    rest_target = target[:found[0].start()] + target[found[0].end():]
+    return numeric_token_counts(rest_source) == numeric_token_counts(rest_target)
+
+
 def is_verified_unit_scope(
     source: str, *, source_path: str | None = None, json_path: list[Any] | None = None,
 ) -> bool:
@@ -226,7 +254,7 @@ def is_verified_unit_scope(
         source_path == "localize_dict.json" and source in _HISTORICAL_JRA_CLASSES
     ) or (
         source_path == "text_data_dict.json" and source in _VERIFIED_LEVEL_UP_COUNTS
-    ) or (
+    ) or _verified_prose_amount(source, source_path, json_path) is not None or (
         source == _TITLE and source_path == "text_data_dict.json"
         and tuple(map(str, json_path or [])) == ("181", "501007703")
     )
@@ -254,6 +282,9 @@ def verified_unit_equivalence(
         return target.strip().casefold() == _HISTORICAL_JRA_CLASSES[source].casefold()
     if source_path == "text_data_dict.json" and source in _VERIFIED_LEVEL_UP_COUNTS:
         return numeric_token_counts(target) == Counter([_VERIFIED_LEVEL_UP_COUNTS[source]]) and "lần" in target
+    prose_amount = _verified_prose_amount(source, source_path, json_path)
+    if prose_amount is not None:
+        return _prose_amount_matches(source, target, prose_amount)
     if source != _TITLE or source_path != "text_data_dict.json":
         return False
     if tuple(map(str, json_path or [])) != ("181", "501007703"):
