@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "plan_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519",
+  "batch_id": "tr-p3-67f8551f7780-cf24257a8991-b5c0bcb3bd-f87ca81519-b0050",
+  "claim_id": "trc-claude-cloud-20261228-b0050-054047",
+  "worker_id": "claude-cloud-20261228",
+  "reviewed_at": "2026-12-29T05:41:36.246Z",
+  "completed_count": 20,
+  "decisions": [
+    {
+      "uid": "zhcn:8f6627dc21fd4da3bbcdacc4",
+      "source_fingerprint": "48de827e994235cc2995d0d083785a13b1919dfc12391ab50fade792135b1ad5",
+      "current_fingerprint": "7684eef97b7b91a80d6220deee1878f743d42c153b2afd6100752aecfb8b6640",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Đúng trạng thái đang bảo trì tính năng nạp, trùng 1/904.",
+      "terminology_basis": "宝石 → Jewel",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:acbc2f3cf7189e401f240476",
+      "source_fingerprint": "48de827e994235cc2995d0d083785a13b1919dfc12391ab50fade792135b1ad5",
+      "current_fingerprint": "7684eef97b7b91a80d6220deee1878f743d42c153b2afd6100752aecfb8b6640",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Đúng trạng thái đang bảo trì tính năng nạp, trùng 1/904 và 1/905.",
+      "terminology_basis": "宝石 → Jewel",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:00e29680c07c3212c30854b1",
+      "source_fingerprint": "48de827e994235cc2995d0d083785a13b1919dfc12391ab50fade792135b1ad5",
+      "current_fingerprint": "97607d9019ff468fbf18297eaf7ecf71b2262fd1f8352ca6336fcd48b34027eb",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Đúng nghĩa; \"đang được bảo trì\" chỉ khác một chữ với 1/904, không lệch nghĩa.",
+      "terminology_basis": "宝石 → Jewel",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:4ad6c78a04517b25e89e6469",
+      "source_fingerprint": "91867d545ff95988ab7dff1bbf3c45764efec668a4b7001df9d288304070147a",
+      "current_fingerprint": "02313b68fd1d652d1feb5ccacf7e74db8a6134b39e8ef5d04172854a263a8bef",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Đủ hai đối tượng Jewel và vật phẩm khác, đúng 购买 = mua chứ không phải nạp.",
+      "terminology_basis": "宝石 → Jewel",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:673eb92f7cd6579eb5be4ac3",
+      "source_fingerprint": "6d6e99452fe0ce8fe46c852686fd9bce975f518438815072ae403427330e72d5",
+      "current_fingerprint": "8d4eb63c82f1bbcd8993129c7dc7e36aa1fa136da587885d8edc8e4e9bfbc8f7",
+      "item_context_sha256": "f21aee15b104ea5274eb0c2fabb709bdb3c68e10f2b3c0852675aa10674bf448",
+      "action": "defer",
+      "reason": "Số 30 và 5 đúng, nhưng 进入殿堂的赛马娘 là cùng hệ thống với 殿堂赛马娘 đã khoá Veteran Umamusume; cần chốt alias trước khi giữ \"Điện Danh Vọng\".",
+      "terminology_basis": "宝石 → Jewel; 殿堂赛马娘 = Veteran Umamusume (term_registry)",
+      "canonical_finding": {
+        "kind": "source_bridge",
+        "source_zh_cn": "进入殿堂的赛马娘",
+        "suggested_target_vi": "Veteran Umamusume",
+        "concept": "Cách viết zh-CN khác của 殿堂入りウマ娘 (nhân vật đã hoàn thành Career và được lưu lại)",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "殿堂赛马娘 đã khoá là Veteran Umamusume, nhưng biến thể 进入殿堂的赛马娘 chưa có alias nên cùng một hệ thống đang mang hai tên: Veteran Umamusume và Mã Nương vào Điện Danh Vọng (Character0063, 0325, 0328, 570001, 626003; text_data 10/256).",
+        "confidence": "medium"
+      },
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:5384e799701d63320c6d2933",
+      "source_fingerprint": "1534dbae4c8f107d0e8716f724cae40436ae07f6b9e8664447fcf60ae85e5544",
+      "current_fingerprint": "a4ae289c75fc9d3679269e245091bc6e29bc91859e0fd9253fd3696676d54022",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "defer",
+      "reason": "Điều kiện và số lượng đúng, nhưng tên thẻ 重新获得因子通行证 đang có bốn cách gọi trong repo; người chơi không khớp được \"Vé thông hành\" với tên trong cửa hàng.",
+      "terminology_basis": "宝石 → Jewel; 因子 → Spark",
+      "canonical_finding": {
+        "kind": "system_label",
+        "source_zh_cn": "重新获得因子通行证",
+        "suggested_target_vi": "Thẻ nhận lại Spark",
+        "concept": "Tên thẻ có thời hạn mua trong cửa hàng để nhận lại Spark, khác với vé dùng một lần 23/260 Vé nhận lại Spark",
+        "match_mode": "contains",
+        "scope": "auto",
+        "reason": "Cùng một sản phẩm đang có bốn tên: Thẻ nhận lại Spark (SingleMode539035), Vé Nhận lại Spark (text_data 42/107, 49/107, 49/164), Thẻ nhận lại Nhân tố (42/164), Vé thông hành Nhận lại Spark (10/260); tên Vé Nhận lại Spark còn trùng với vé dùng một lần 23/260.",
+        "confidence": "medium"
+      },
+      "confidence": "medium"
+    },
+    {
+      "uid": "zhcn:1197d2c7a9ea52d9f216a58f",
+      "source_fingerprint": "51e30241ae6134e846d335cb476843bb37b420419fd6b99bc5e25c0f0b2696f1",
+      "current_fingerprint": "e3ba112f8648257d9ce32a2615ff7f65b861fefdab01ae64a8d6ab5f315e7dec",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Mô tả chính vật phẩm Jewel; đủ hình cà rốt, sắc cầu vồng, sức mạnh kỳ diệu.",
+      "terminology_basis": "宝石 → Jewel",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:89d2848cb1a8b006e27b9a2d",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:e719ef838ce986db039819c9",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:8c9057a54b26e6720d4c3513",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c55fffefa9d78bf18eee8e88",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:fd94e466f4c1a85a346ab46b",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:dbdb2541f4afa103d13b080f",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:6d04c8b00b6be27ba6abed56",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:1c956f7833fff1bb084a3ce9",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:76ad80f96fd9d0bd6a16753b",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:112cb74ed077af72c56c2f97",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c6421bb4c0ace150a1d42f5c",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "78713e94722dd6db7aac600aecc9b2dc644aeab28b8ee2fddd0df759eec5e864",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Chiêu mộ\" khớp đa số dòng nhóm 13 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:c9069fac56401b90601d5558",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "366f69c513627a41e512fcdec15edddf4e22d8776a3a7c1e2985fa325ddf8882",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Gacha\" khớp nhãn Gacha0004 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    },
+    {
+      "uid": "zhcn:29274639d02803253801d0ff",
+      "source_fingerprint": "aff4c54b43bfc5f1b48818c1e127f60700948e09c0668f4bcb53e3aecc4d2959",
+      "current_fingerprint": "366f69c513627a41e512fcdec15edddf4e22d8776a3a7c1e2985fa325ddf8882",
+      "item_context_sha256": "4f7367b7db72ab9492bcf32cac220f6031f15f2c79fdce463c5533674b4fdeaa",
+      "action": "keep",
+      "reason": "Giữ giới hạn quay một lần và chỉ dùng Jewel trả phí; \"Gacha\" khớp nhãn Gacha0004 và là bản đã duyệt cho uid này.",
+      "terminology_basis": "宝石 → Jewel; 抽奖 đứng riêng chưa có quy tắc khoá",
+      "confidence": "high"
+    }
+  ]
+}
