@@ -210,3 +210,19 @@ def test_merge_and_plan_builder_share_one_terminology_snapshot(tmp_path: Path) -
     for rel in build_ui_review_plan._TERM_PATHS:
         _write(tmp_path / rel, {"path": rel})
     assert merge_ui_review.terminology_snapshot_hash(tmp_path) == build_ui_review_plan.terminology_snapshot_hash(tmp_path)
+
+
+def test_ui_term_matching_respects_rule_scope() -> None:
+    from scripts.build_ui_review_plan import _load_community_terms, community_term_matches
+
+    terms = _load_community_terms(Path(__file__).resolve().parents[1])
+    for key, source, target in (
+        ("SingleMode0364", "体力<color=#FF6D26>已满</color>", "Energy <color=#FF6D26>đã đầy</color>"),
+        ("Outgame352014", "普通", "Thường"),
+        ("Common608004", "马娘计划", "Uma Plan"),
+    ):
+        bad = [
+            m["id"] for m in community_term_matches(key, source, target, terms)
+            if m["forbidden_present"] or (m["require_accepted"] and not m["accepted_present"])
+        ]
+        assert bad == [], (key, bad)

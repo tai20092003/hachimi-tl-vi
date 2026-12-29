@@ -12,10 +12,14 @@ try:
         is_review_candidate, load_json, risk_flags, risk_score,
         text_fingerprint, utc_now, visual_width, write_json,
     )
+    from scripts.translation_review_common import community_term_matches as scoped_community_term_matches
 except ModuleNotFoundError:
     from ui_review_common import (  # type: ignore[no-redef]
         is_review_candidate, load_json, risk_flags, risk_score,
         text_fingerprint, utc_now, visual_width, write_json,
+    )
+    from translation_review_common import (  # type: ignore[no-redef]
+        community_term_matches as scoped_community_term_matches,
     )
 
 UI_REVIEW_POLICY_VERSION = 3
@@ -109,31 +113,15 @@ def _load_community_terms(repo_root: Path) -> list[dict[str, Any]]:
 def community_term_matches(
     key: str, source: str, target: str, terms: list[dict[str, Any]]
 ) -> list[dict[str, Any]]:
-    result: list[dict[str, Any]] = []
-    normalized_target = _norm(target)
-    for term in terms:
-        prefixes = [str(v) for v in term.get("key_prefixes", []) if str(v)]
-        if prefixes and not any(key.startswith(prefix) for prefix in prefixes):
-            continue
-        aliases = [str(v) for v in term.get("source_aliases", []) if str(v)]
-        if not aliases or not any(alias in source for alias in aliases):
-            continue
-        accepted = list(dict.fromkeys(
-            [str(v) for v in term.get("accepted", []) if str(v)]
-            + [str(v) for v in term.get("compact", []) if str(v)]
-        ))
-        forbidden = [str(v) for v in term.get("forbidden", []) if str(v)]
-        result.append({
-            "id": str(term.get("id", "")),
-            "preferred": str(term.get("preferred", "")),
-            "accepted": accepted,
-            "forbidden": forbidden,
-            "accepted_present": any(_norm(v) in normalized_target for v in accepted),
-            "forbidden_present": any(_norm(v) in normalized_target for v in forbidden),
-            "require_accepted": bool(term.get("require_accepted", True)),
-            "basis": str(term.get("basis", "")),
-        })
-    return result
+    """Match UI terms with the same scope rules as the translation guard.
+
+    Terms carry source_paths, key_exact, json_path_prefixes, match_mode and
+    exclusions. Ignoring them here made e.g. the category-131 Stamina rule
+    reject correct Energy labels in localize_dict.json.
+    """
+    return scoped_community_term_matches(
+        key, source, target, terms, source_path="localize_dict.json", json_path=[key]
+    )
 
 
 def _term_risk(matches: list[dict[str, Any]]) -> tuple[list[str], int]:
