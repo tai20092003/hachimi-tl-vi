@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved merging the independently reviewed held shards of worker claude-code-20261227 on 2026-12-29T04:45Z.",
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01578-s00",
+  "snapshot": "a7a1646b2d794250948f4cbd6839dd2ef1a61103",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0015/batch-01578-s00.json",
+    "git_blob": "0cb7882a99b96404526884d991860c9fae904b11"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0015/batch-01578-s00.json",
+    "git_blob": "c2c74b445a807033d5a1541fb6327ddd356c367e"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01578.json",
+    "git_blob": "a4b57955af704f29d3cc47b15e07185a7a3179d7"
+  },
+  "policy_snapshot": "a7a1646b2d794250948f4cbd6839dd2ef1a61103",
+  "glossary_tree": "a5759b8d73d01204ad50923fe77cf519436132a3",
+  "guard_source_tree": "c4a23e2e81cdb3b425ca8083d853e84e83f62695",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "cad61ba225b358ae988c95dcdd241aa5a5b407722f896acc2c5148f9d0eef370",
+  "reviewer_id": "claude-cloud-20261228-independent",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:683a1857ef96b485b481cf1b",
+      "entry_index": 0,
+      "source_fingerprint": "2ddb80c63143920fb1b4f4dd1577bfbdd050bc58c9616c634611f2e83ebb888a",
+      "original_target_sha256": "122fb7490e14a41249dae1e99974f42ff3428fd46137a94ff14717e8a2f1d38b",
+      "candidate_target_sha256": "6ef1d10c9d02cc136bed22d3a7f964a4f0fb354304bf8f6ebe5f00aba92a6c3b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "dấu phẩy chen giữa chủ ngữ và vị ngữ (bản đã gộp không có)"
+    },
+    {
+      "uid": "zhcn:d0a21beceeacfd921f5487db",
+      "entry_index": 1,
+      "source_fingerprint": "64498bde8322fd2d1b159b3569fe1d72b1433840a10f5fbc3d85f1fb242a425f",
+      "original_target_sha256": "2a6ac6af30706717b51414de56a918b572360f87d49b7c964c22540dad3be49f",
+      "candidate_target_sha256": "47ac50d07ab1812ea92bb7091dcd7e2894fb4dee4ad935929791aac478e43fdb",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "A glossary alias matched ordinary prose; exact span scoped, natural wording restored."
+    },
+    {
+      "uid": "zhcn:896bfe2366901571fddff781",
+      "entry_index": 2,
+      "source_fingerprint": "bd068611e1a8eed078b138a30d07c955341053de294355f42f0171ecf020b979",
+      "original_target_sha256": "49e49695680a9009618967224cd5b499b205936f94e8bc4a8a51ad1f25801cbf",
+      "candidate_target_sha256": "27fc8066b1a43bb7431d920053f6b72f471f375c58c6a5e9fab075d73768e1dd",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "A glossary alias matched ordinary prose; exact span scoped, natural wording restored."
+    },
+    {
+      "uid": "zhcn:73803080799a7da2e5bc00d1",
+      "entry_index": 3,
+      "source_fingerprint": "75cf81de12a84c0bee52ad36e326ff7c927cff82234f9d0c7299a3b320999e0e",
+      "original_target_sha256": "6ee0a1599fc9310d8cfec8a6507b054eb1432e54ab88a18b9ae6169e6aa2cf78",
+      "candidate_target_sha256": "6ee0a1599fc9310d8cfec8a6507b054eb1432e54ab88a18b9ae6169e6aa2cf78",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:ebba138363736259f5c46734",
+      "entry_index": 4,
+      "source_fingerprint": "878676916b1cfa6b61dac3f92d7d08f57b85687d8f233efe518e8ff58a0c13e1",
+      "original_target_sha256": "3ec87d91450cdf95ac837725c7f6e6ee14ea5a953d16dd6938e200bebd1cad87",
+      "candidate_target_sha256": "3ec87d91450cdf95ac837725c7f6e6ee14ea5a953d16dd6938e200bebd1cad87",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:eb269b9ed80b0856ee3fa88b",
+      "entry_index": 5,
+      "source_fingerprint": "17c278360a4d3ece8a15faea0dbc14fbdc94099b7ec4b802cb12b1c8f99dafc6",
+      "original_target_sha256": "f3518fa4b99e392fb9419fefc44323fffd8c5120b3070d7297c8bf2d4c1559d9",
+      "candidate_target_sha256": "f3518fa4b99e392fb9419fefc44323fffd8c5120b3070d7297c8bf2d4c1559d9",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:f68b3c8e97ed9ce36eec1ae3",
+      "entry_index": 6,
+      "source_fingerprint": "c005d7a190378437f2d406117bf9545a4d18af36bf4d66833b6d27a23e7db574",
+      "original_target_sha256": "55fa36bbe3d49f4d05b77526fb4ec0aa7ad7950ab8dc8b8a3222fc5c34f10945",
+      "candidate_target_sha256": "55fa36bbe3d49f4d05b77526fb4ec0aa7ad7950ab8dc8b8a3222fc5c34f10945",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:556d2284bcaa58d72ea4a529",
+      "entry_index": 7,
+      "source_fingerprint": "a7da0d9abe78f07b08c8b650c8da4d05f093ff64e12b9890be991cd1864838be",
+      "original_target_sha256": "a291e9ee45b77f1d0e5182f8d60ba36e656b90a645c30a7d1bc6418ddfe31126",
+      "candidate_target_sha256": "4a571e9702c1becbdd15e463da2815a39d1930d1aa9ed58bc5ebe9dd1e81363e",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "A glossary alias matched ordinary prose; exact span scoped, natural wording restored."
+    },
+    {
+      "uid": "zhcn:e89f287378f8bed5971cb6b7",
+      "entry_index": 8,
+      "source_fingerprint": "85582d07ec8d5e8638843158465e1379d51661a64b260d7a736be2cdb90c189f",
+      "original_target_sha256": "dc360503a21179c944c860eabc6538ff0e972677a38610192878c3c893903c30",
+      "candidate_target_sha256": "dc360503a21179c944c860eabc6538ff0e972677a38610192878c3c893903c30",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:0c28a98d00bb78fcfb2e8ab5",
+      "entry_index": 9,
+      "source_fingerprint": "dd1848c5a76d5b723ea59c98c665b35eb3fb37f21c32ba3ec41fce360393c976",
+      "original_target_sha256": "e8b0895835a011dfdf957b67e2eaf6b0c32b0a23a59291148058616986f4d37b",
+      "candidate_target_sha256": "51d351b7f247097697f9d2cd846adadb5531b93c60f0a931a2e235e4ce5cad92",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "A glossary alias matched ordinary prose; exact span scoped, natural wording restored."
+    },
+    {
+      "uid": "zhcn:8ec249cf45e27a5cdf5deb96",
+      "entry_index": 10,
+      "source_fingerprint": "7e7339c1b34d6d4c3a2415c76cab2d9a31492be5b00da152cef9006e66963335",
+      "original_target_sha256": "8588a02baad659ec83603fde691340b1a21771b6d7e56583bc83144d52a839e2",
+      "candidate_target_sha256": "8588a02baad659ec83603fde691340b1a21771b6d7e56583bc83144d52a839e2",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:858d7f0c2e52a03684e13e32",
+      "entry_index": 11,
+      "source_fingerprint": "6a4694a8d14b9ef1e76d768bfc280ffb6396991342ce4e8ca1ccc9726c5bc568",
+      "original_target_sha256": "8f96a40f853da8a42b7210b773a272fe166ec147cc722ffd17f901c8bfb9bf8b",
+      "candidate_target_sha256": "8f96a40f853da8a42b7210b773a272fe166ec147cc722ffd17f901c8bfb9bf8b",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:722736fc25fc6ad799cd48e1",
+      "entry_index": 12,
+      "source_fingerprint": "2f1307097f957568958052dedef260e58196e9c21ea809259b95dd2996dd405c",
+      "original_target_sha256": "79ab48110381b33b113ee03c3932a3342db54a391afc554afae1a37e0eea47d9",
+      "candidate_target_sha256": "79ab48110381b33b113ee03c3932a3342db54a391afc554afae1a37e0eea47d9",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:35cb774d90c94f0e9cadf4c0",
+      "entry_index": 13,
+      "source_fingerprint": "05a49645ab801e4ffe70f4d33fbbe0578c64ba7aa1c2f0035f7f9c4790229a53",
+      "original_target_sha256": "c5e4fc6809ffd7b190f4f428458c3e0626fedc48bae428feb3b31bcd638804a7",
+      "candidate_target_sha256": "c5e4fc6809ffd7b190f4f428458c3e0626fedc48bae428feb3b31bcd638804a7",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:86da4d4867c24ba9f7ec7870",
+      "entry_index": 14,
+      "source_fingerprint": "3cc9cd95a128319974cce2f7907b63845be4f23ebad87303cc37f42bd01e3bde",
+      "original_target_sha256": "502ceed5684eb66b2fc3a4d9fd853d7d4766bc5a7cf1f9a0116790f07ddce93b",
+      "candidate_target_sha256": "502ceed5684eb66b2fc3a4d9fd853d7d4766bc5a7cf1f9a0116790f07ddce93b",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:ceb1171a119df592982d7866",
+      "entry_index": 15,
+      "source_fingerprint": "52719ab2af5ad001b90ef0332b97c517630a82a65dcf387870d2b714253afff3",
+      "original_target_sha256": "2fa84e27a0861086d9716fc53c6e8b99b9ae99cc46cec687599e3e6bb3ee3b9d",
+      "candidate_target_sha256": "4bfa9e762e862c10123afa011d623effbe57718229d65e8a8a10c3d6adbb0216",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "L'Arc代表交流战 ở phần giao diện là \"Trận giao lưu đại diện L'Arc\"; \"cuộc giao đấu các đại diện\" lệch tên và rườm"
+    },
+    {
+      "uid": "zhcn:6bb5773eb22beaedffbdf22e",
+      "entry_index": 16,
+      "source_fingerprint": "fe46ade91f47bb2c44d316bb5f31ee8350d7522b0eca41f5857275571e9d32eb",
+      "original_target_sha256": "05bb505feaacd165344e0b71348f32713a16b0dff7cc8b7e9d3f0ebc5ffb1e24",
+      "candidate_target_sha256": "91410483b96b3367f9fec9fc85383e28c2d015a8038d8eb2957a29a38d1aff88",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "L'Arc代表交流战 ở phần giao diện là \"Trận giao lưu đại diện L'Arc\"; \"cuộc giao đấu các đại diện\" lệch tên và rườm"
+    },
+    {
+      "uid": "zhcn:1aa1490ecc3e80ed0d01d7ba",
+      "entry_index": 17,
+      "source_fingerprint": "924b4c08c56486a9287894a65406df804327d40ebfe283116025bff680d806e2",
+      "original_target_sha256": "6b05c13cc9e4de11404da429531fe139043427d1ecd0e246a407ad5d435e5cba",
+      "candidate_target_sha256": "a90a303f384e1d44dcfe045ed7344dc412d2698aedb94abc678811fa5e399a6c",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "L'Arc代表交流战 ở phần giao diện là \"Trận giao lưu đại diện L'Arc\"; \"cuộc giao đấu các đại diện\" lệch tên và rườm"
+    },
+    {
+      "uid": "zhcn:0120fd3786edd008cbffe38c",
+      "entry_index": 18,
+      "source_fingerprint": "7cd60ddf088a7edbda8318ca6ebb63246d6eac0cadf7c46682818a88dc73900f",
+      "original_target_sha256": "fff73b3082fea5915a8672fe23eb4921027905d4ec97518bba82e1d218388fb3",
+      "candidate_target_sha256": "64f342baad44e203f47da3668ffac8b0df85e3cd35a4e276d5b231079f0d4ce0",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "L'Arc代表交流战 ở phần giao diện là \"Trận giao lưu đại diện L'Arc\"; \"cuộc giao đấu các đại diện\" lệch tên và rườm"
+    },
+    {
+      "uid": "zhcn:aaa120f699c77d297786ad08",
+      "entry_index": 19,
+      "source_fingerprint": "4bc90fd10aa07180b1104afa8b518e38950402440642b879dcd6657efacb52c8",
+      "original_target_sha256": "54093776436eb6a192a197fc728389003e518f5c98b54f8b488e33f3d2b6984c",
+      "candidate_target_sha256": "29c2277bd6147f5dad7cd0406dbff99bd4b18b6247f8fba70edfad6c2de61a56",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "前哨战 là trận dạo đầu, không phải \"tiền đề\""
+    }
+  ]
+}

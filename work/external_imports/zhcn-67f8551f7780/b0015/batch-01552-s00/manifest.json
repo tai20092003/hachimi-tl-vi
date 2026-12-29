@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_complete",
+  "import_allowed": true,
+  "approver": "repository_owner",
+  "approval_ref": "Repository owner approved merging the independently reviewed held shards of worker claude-code-20261227 on 2026-12-29T04:45Z.",
+  "epoch": "zhcn-67f8551f7780",
+  "task_id": "batch-01552-s00",
+  "snapshot": "a7a1646b2d794250948f4cbd6839dd2ef1a61103",
+  "source_pin": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "original_marker": {
+    "path": "work/parallel/zhcn-67f8551f7780/completed/b0015/batch-01552-s00.json",
+    "git_blob": "55162c1d7c2546607ce07887a9a8238d8fe1ce67"
+  },
+  "original_result": {
+    "path": "work/parallel/zhcn-67f8551f7780/results/b0015/batch-01552-s00.json",
+    "git_blob": "24d4f007d4003e4dce57cf4eb8a300879aee9782"
+  },
+  "source_batch": {
+    "path": "work/source_batches/batch-01552.json",
+    "git_blob": "aae60edfb5d92046aa78e2a8b0a358d680a05b48"
+  },
+  "policy_snapshot": "a7a1646b2d794250948f4cbd6839dd2ef1a61103",
+  "glossary_tree": "a5759b8d73d01204ad50923fe77cf519436132a3",
+  "guard_source_tree": "c4a23e2e81cdb3b425ca8083d853e84e83f62695",
+  "global_context_blobs": {
+    "GAME_CONTEXT.md": "6714c65b51f554733c978c5c277d223cffd5ae99",
+    "TRANSLATION_REVIEW.md": "fbc02c7ccc7f34e14f26cc18c0c505ae72616991"
+  },
+  "candidate_result_sha256": "5b2675c4b0da2586a71bf2a4baf2fa9dce8930b6db6aa8518ae9de74ea35f1e6",
+  "reviewer_id": "claude-cloud-20261228-independent",
+  "origin_worker_id": "claude-code-20261227",
+  "review_decisions": [
+    {
+      "uid": "zhcn:fdb0e82a9fc7a57bb2c1847f",
+      "entry_index": 0,
+      "source_fingerprint": "1dc121572edc8593a76db6dbbcb0ae3f56f84fdc6b7b5b54d632d4155776ca88",
+      "original_target_sha256": "79eb6c7d1327f217eb717b4e6a1e57b9eeb16404a58e7d818294d0068a7630d8",
+      "candidate_target_sha256": "79eb6c7d1327f217eb717b4e6a1e57b9eeb16404a58e7d818294d0068a7630d8",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:8637e83be9c1f264cc69c4ec",
+      "entry_index": 1,
+      "source_fingerprint": "43357c79a83082e3d73365ed79d8626d60949496d99bbcf4e6c2d81d44aea6b6",
+      "original_target_sha256": "1ce7ce76714d605a7a60b89533674bf21e11bbb512a9efeb2cf4604e255a4926",
+      "candidate_target_sha256": "77bb2161c8d0651cc7d849630944283714513cc2fcaded2150a2be4caa135cc6",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 ở 01551 (60 dòng) là 'nhà vô địch cả hai giải Mile lớn', shard này lệch"
+    },
+    {
+      "uid": "zhcn:20a56b306e32cbf438139bec",
+      "entry_index": 2,
+      "source_fingerprint": "b5b9248bb89259f58b2cb9acd2b263824f4243d20ccb77f4af721a8df880331b",
+      "original_target_sha256": "bca7a321c0811c83533d6ed931d48215114f1d23810edb8f5f9677149bf82651",
+      "candidate_target_sha256": "9edcedc3a041ce44d1b415d95cd887ef7765ed72b731485864a1d3e18fa9a4ef",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "lệch danh hiệu với 01551; 十分有可能 bị dịch quá thành 'khả năng rất cao'"
+    },
+    {
+      "uid": "zhcn:dbc2fcf071b16482e03bb802",
+      "entry_index": 3,
+      "source_fingerprint": "21bcc3163f666b15da4512888b13fd7162ad6b29fe358bf6da8edc1d5125d58e",
+      "original_target_sha256": "5d5ca73a4df0c9c2b838406e10379d124a4bff4ae553c51ecf4121499ece0761",
+      "candidate_target_sha256": "e97553b1199050c6d887d2503cd8fb6dd378b3743e6ef0b1b83ddcacd000178d",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:b6b854bf91bf8d78ddc3904f",
+      "entry_index": 4,
+      "source_fingerprint": "06cb57d4fc3560cc958401a30d8a41e436a8dd73d75ffef4bf8da533f3a3f798",
+      "original_target_sha256": "6ed7d3a97b1ebdb591d4de4bac57f4a233a6afe9b93ad32c52092cd2062e8830",
+      "candidate_target_sha256": "ada2c9400283581410a8aa7052aa857afd974c58c8ad1e5a310a82c7bd87f083",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "lệch danh hiệu với 01551; 十分有可能 bị dịch quá thành 'khả năng rất cao'"
+    },
+    {
+      "uid": "zhcn:a320b45119fe0072be47d2e0",
+      "entry_index": 5,
+      "source_fingerprint": "117768edeeb8cd9fa9b1de42304627bc2551561251409723192c842c8830ddf9",
+      "original_target_sha256": "7389509418ae3216411e72798cb9f76b4c7292994ba3c10c64f48ea5a628ba4b",
+      "candidate_target_sha256": "2da6a86d7c9dbaa082adb4cccacca7e5a99761e987f855181ea3f453b89fd1b0",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:595636f28e7c40c77c57fe72",
+      "entry_index": 6,
+      "source_fingerprint": "68e15ce9dcb74195dd384dbdff9289c4f4dd94930e9d00be8aae0219a8bc9c84",
+      "original_target_sha256": "9f1e4089cf3b3cb303195c1fe457b31f379f37d9d3b758582acab415e83ae155",
+      "candidate_target_sha256": "fe7d9212342489a66c1779a91ca9fde65393f4ecfc7376b6b369ffd73561a3a6",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:b1b81b076b4a4ebbadb293ae",
+      "entry_index": 7,
+      "source_fingerprint": "e395acd2d78710462b27dc87dd62525db9f61d0035e70d4e5e8a044e787222db",
+      "original_target_sha256": "303ef2ef7510f9b14811201171a1c440d1d49a04f17441567cb6374336138c96",
+      "candidate_target_sha256": "4f62253b0532b12dee6ff220febf3101f433a2e8ef31f18ecb69d070294eda9b",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:d72684ee347f5864886a851c",
+      "entry_index": 8,
+      "source_fingerprint": "50b3b30fbe9aed922f396597f430792ba619a4d5261783600efb58358235a868",
+      "original_target_sha256": "9fb64281a15ab63cfc47eac5926f4e53d7026f8a2bc40253e70d0fd463ba0c2e",
+      "candidate_target_sha256": "804b5280cc34e378182a7dd93e08e7cedd821ce920007d5a9930c1e59d6d86d2",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:298d19ef60e49c0eec7296f3",
+      "entry_index": 9,
+      "source_fingerprint": "01f701c87644c60dc8b26ebfbd85bf13a836b74df93330624ba345189ca0bdf4",
+      "original_target_sha256": "5ba29dc4c300f5b49c945be740c9e5be6f271e818a79b1f757e2bb9eb387ad6b",
+      "candidate_target_sha256": "012a76ef448e35e36de80eae9a9e85e3ea6c6bf32af841325147810b718a5e0d",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:3b57a0ab81e62036421f0686",
+      "entry_index": 10,
+      "source_fingerprint": "1f25415952e730f4e60e4824abc3033e3c906dfbff0509745ba30bf0e384fd93",
+      "original_target_sha256": "7fe434166a5e392e5cfaddf8a0296b3b47d5c5e2793df06d9d7cc004e80e75b8",
+      "candidate_target_sha256": "8102da2a3d73a3697038854bd042c49dbcd47c5eaad0aac1f02b55d3f4ab0a01",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "cùng nguồn với 01551-s01#38 nhưng dịch khác; 'đi tiên phong' sát chữ"
+    },
+    {
+      "uid": "zhcn:554ac24b67d032fea3ad1daf",
+      "entry_index": 11,
+      "source_fingerprint": "0c799dc15915647f1fbbb38fe76b6e5dd2a47e9a43b6033b02176fbe4850e1d6",
+      "original_target_sha256": "827900928a9bd7013aba3b72dbf803b1e9deec45141f2d93b2d74c6ce0effcd9",
+      "candidate_target_sha256": "8112fe96e4e8bae6c41cd41ec91e59326d690f8b18dee2ebc1e2eaa2a56d2af9",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:f49f399239ac554fb4a1fc90",
+      "entry_index": 12,
+      "source_fingerprint": "81e5cc9906d13842c0f85278d116a4d9613b560f71502006eb16b3dee6bc8b42",
+      "original_target_sha256": "b5c586a324516a5eb5c5af818a00d408fa601b836249400fd9d77d6b63f7aaa6",
+      "candidate_target_sha256": "83fcc6ff92ca84f2e4e999eeb9a31ba0fd96b4ea9f2a447350bb731645b52c77",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:f77690aa088670bd53a49d35",
+      "entry_index": 13,
+      "source_fingerprint": "25cb777cff123c0435923923484b5e67ec4f30d9cb768916c76edf9e25dcf0c9",
+      "original_target_sha256": "25fdd1efb71c22e626097bbf22abce63977db29cadc0607af206ccfc196342fc",
+      "candidate_target_sha256": "923b6093731db37ead5d05055c86368d390b770a1f66f588afaec944c294e843",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:554e75f1b9efe7ffe6bbf474",
+      "entry_index": 14,
+      "source_fingerprint": "4b7ed58f914c9b202d402ebf37630bc574226176f4d4a0f9a108814c631fde1b",
+      "original_target_sha256": "889eac0a76bae0b69e0e2769c36672bcebb489566180c1f88049fd6dbf098e9c",
+      "candidate_target_sha256": "3cf9c94b837af047099341f38d01fd06f002f41a242c88b83e7db1c4c847aee8",
+      "current_target_sha256": null,
+      "semantic_decision": "revise",
+      "reason": "两大英里战霸者 lệch với 'nhà vô địch cả hai giải Mile lớn' ở 01551"
+    },
+    {
+      "uid": "zhcn:14a552beca8fe6c7b2c792f7",
+      "entry_index": 15,
+      "source_fingerprint": "88b71517ef4ad50316a9979d6d04bb75dc46d913d3f98d40c1e531fec07acb4e",
+      "original_target_sha256": "a3cb6526203419c6518cf8eceb4805ea597b430a468e74a28dff322050f82428",
+      "candidate_target_sha256": "a3cb6526203419c6518cf8eceb4805ea597b430a468e74a28dff322050f82428",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:b4cc0499e7135f27120f332e",
+      "entry_index": 16,
+      "source_fingerprint": "76d64b0e41fbf21466fe60232055dddfb73af62944ca03a449ed53fff777cd4d",
+      "original_target_sha256": "fe7814dbdc6416b557da8c851af92fa41bcd3ccf0ec7445d3d8f8704a61490a4",
+      "candidate_target_sha256": "fe7814dbdc6416b557da8c851af92fa41bcd3ccf0ec7445d3d8f8704a61490a4",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:e517ee6f00a423e6aa1a5222",
+      "entry_index": 17,
+      "source_fingerprint": "61f1799f06c88c069b1bf8d381c3d00b6ba28d485feb8d5a764476e78d7c4fb6",
+      "original_target_sha256": "7c7d81c99bc05d091a683dedf9bebfb805c3ad45aa00805261ad5da4702a1460",
+      "candidate_target_sha256": "7c7d81c99bc05d091a683dedf9bebfb805c3ad45aa00805261ad5da4702a1460",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:dde2b0bb9ceb48c4bb60f74f",
+      "entry_index": 18,
+      "source_fingerprint": "8053026f634491f1b39fa053a77f062379800a863ccbf00b2437e5de11b26ccc",
+      "original_target_sha256": "dd55b9210659a236fbb8caf14070756d2b0a1ac2d845d8e859967b29b243251a",
+      "candidate_target_sha256": "dd55b9210659a236fbb8caf14070756d2b0a1ac2d845d8e859967b29b243251a",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    },
+    {
+      "uid": "zhcn:6a9aaade7635d883174dbd70",
+      "entry_index": 19,
+      "source_fingerprint": "fdf4a0ba0fdd89cd21d7a197df37a2416721838454bed4008d3cd13dd6952bb9",
+      "original_target_sha256": "cab6d218bc9ac41abee681b1e23e4567a512ba5aced9fa46eeca5a79b492a411",
+      "candidate_target_sha256": "cab6d218bc9ac41abee681b1e23e4567a512ba5aced9fa46eeca5a79b492a411",
+      "current_target_sha256": null,
+      "semantic_decision": "keep",
+      "reason": "Read against the exact pinned source: meaning, speaker, terms, numbers and layout match; no change needed."
+    }
+  ]
+}
