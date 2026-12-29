@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from hachimi_tl_vi.parallel import structural_qa
+from hachimi_tl_vi.ui_compact_scope import is_reviewed_compact_label
 
 try:
     from scripts.ui_review_common import load_json, text_fingerprint, utc_now, visual_width, write_json
@@ -148,7 +149,13 @@ def _validate_result(
                 accepted = [str(value) for value in match.get("accepted", [])]
                 if forbidden and _contains_any(candidate_text, forbidden):
                     errors.append(f"{key}: uses forbidden/noncanonical wording for {term_id}")
-                if bool(match.get("require_accepted", True)) and accepted and not _contains_any(candidate_text, accepted):
+                if (
+                    bool(match.get("require_accepted", True)) and accepted and not _contains_any(candidate_text, accepted)
+                    and not is_reviewed_compact_label(
+                        str(item.get("source_text", "")), candidate_text, str(term_id),
+                        source_path="localize_dict.json", json_path=[key],
+                    )
+                ):
                     errors.append(f"{key}: must preserve an accepted player-facing form for {term_id}")
 
         normalized.append({

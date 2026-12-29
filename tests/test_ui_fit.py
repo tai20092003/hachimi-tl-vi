@@ -82,3 +82,15 @@ def test_guard_accepts_only_the_reviewed_compact_wording() -> None:
     assert guard.validate("未选择赛马娘", "Chưa chọn Uma nào", **where) == []
     assert guard.validate("未选择赛马娘", "Chưa có Uma", **where)
     assert guard.validate("未选择赛马娘", "Chưa chọn Uma nào", **{**where, "json_path": ["Other"], "key": "Other"})
+
+
+def test_review_merge_honours_the_same_exact_scope() -> None:
+    from scripts.merge_translation_review import _embedded_term_defer_reasons
+
+    item = {
+        "uid": "u", "source_path": "localize_dict.json", "json_path": ["Jobs600018"], "source_text": "未选择赛马娘",
+        "community_terms": [{"id": "common.world.umamusume", "accepted": ["Mã Nương"], "require_accepted": True}],
+    }
+    decision = {"terminology_basis": "x"}
+    assert _embedded_term_defer_reasons(item, "Chưa chọn Uma nào", decision) == []
+    assert _embedded_term_defer_reasons(item, "Chưa có Uma", decision) == ["community_term_mismatch"]

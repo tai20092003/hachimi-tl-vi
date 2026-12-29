@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from hachimi_tl_vi.parallel import set_json_path, structural_qa
+from hachimi_tl_vi.ui_compact_scope import is_reviewed_compact_label
 
 try:
     from scripts.review_finding_resolution import refresh_review_resolutions
@@ -170,6 +171,14 @@ def _load_batch(repo_root: Path, plan_id: str, batch_id: str) -> tuple[dict[str,
     return plan, batch
 
 
+def _reviewed_compact(item: dict[str, Any], candidate: str, term: dict[str, Any]) -> bool:
+    """Same exact-label scope as the translation guard (ui_compact_scope)."""
+    return is_reviewed_compact_label(
+        str(item.get("source_text", "")), candidate, str(term.get("id", "")),
+        source_path=item.get("source_path"), json_path=item.get("json_path"),
+    )
+
+
 def _validate_terms(item: dict[str, Any], candidate: str, decision: dict[str, Any], errors: list[str]) -> None:
     term_sensitive = bool(item.get("locked_terms") or item.get("community_terms") or item.get("skill_name_canonical"))
     if term_sensitive:
@@ -179,7 +188,7 @@ def _validate_terms(item: dict[str, Any], candidate: str, decision: dict[str, An
 
     for term in item.get("locked_terms", []):
         expected = str(term.get("target_vi", ""))
-        if expected and not contains_any(candidate, [expected]):
+        if expected and not contains_any(candidate, [expected]) and not _reviewed_compact(item, candidate, term):
             errors.append(f"{item['uid']}: locked term {term.get('id')} requires {expected!r}")
 
     for term in item.get("community_terms", []):
@@ -187,7 +196,10 @@ def _validate_terms(item: dict[str, Any], candidate: str, decision: dict[str, An
         accepted = [str(v) for v in term.get("accepted", []) if str(v)]
         if forbidden and contains_any(candidate, forbidden):
             errors.append(f"{item['uid']}: forbidden wording survives for {term.get('id')}")
-        if bool(term.get("require_accepted", True)) and accepted and not contains_any(candidate, accepted):
+        if (
+            bool(term.get("require_accepted", True)) and accepted and not contains_any(candidate, accepted)
+            and not _reviewed_compact(item, candidate, term)
+        ):
             errors.append(f"{item['uid']}: accepted player-facing form required for {term.get('id')}")
 
     skill = item.get("skill_name_canonical")
@@ -211,7 +223,7 @@ def _embedded_term_defer_reasons(
 
     for term in item.get("locked_terms", []):
         expected = str(term.get("target_vi", ""))
-        if expected and not contains_any(candidate, [expected]):
+        if expected and not contains_any(candidate, [expected]) and not _reviewed_compact(item, candidate, term):
             reasons.append("locked_term_mismatch")
 
     for term in item.get("community_terms", []):
@@ -219,7 +231,10 @@ def _embedded_term_defer_reasons(
         accepted = [str(v) for v in term.get("accepted", []) if str(v)]
         if forbidden and contains_any(candidate, forbidden):
             reasons.append("community_forbidden_wording")
-        if bool(term.get("require_accepted", True)) and accepted and not contains_any(candidate, accepted):
+        if (
+            bool(term.get("require_accepted", True)) and accepted and not contains_any(candidate, accepted)
+            and not _reviewed_compact(item, candidate, term)
+        ):
             reasons.append("community_term_mismatch")
 
     skill = item.get("skill_name_canonical")
