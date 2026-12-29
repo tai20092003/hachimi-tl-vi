@@ -94,3 +94,14 @@ def test_review_merge_honours_the_same_exact_scope() -> None:
     decision = {"terminology_basis": "x"}
     assert _embedded_term_defer_reasons(item, "Chưa chọn Uma nào", decision) == []
     assert _embedded_term_defer_reasons(item, "Chưa có Uma", decision) == ["community_term_mismatch"]
+
+
+@pytest.mark.parametrize("path,key,source,good,bad", [
+    ("text_data_dict.json", ["10", "260"], "可于未购买重新获得因子通行证时使用。", "Dùng được khi chưa mua Thẻ nhận lại Spark.", "Dùng được khi chưa mua Vé nhận lại Spark."),
+    ("localize_dict.json", ["Character0325"], "进入殿堂的赛马娘", "Veteran Umamusume", "Mã Nương vào Điện Danh Vọng"),
+    ("localize_dict.json", ["SingleMode508070"], "未获得灵感", "Chưa nhận Inspiration", "Chưa có Skill Hint"),
+])
+def test_terms_resolved_with_the_fit_pass(path: str, key: list[str], source: str, good: str, bad: str) -> None:
+    guard = TranslationQualityGuard(ROOT / "glossary")
+    assert guard.validate(source, good, key=key[0], source_path=path, json_path=key) == []
+    assert guard.validate(source, bad, key=key[0], source_path=path, json_path=key)

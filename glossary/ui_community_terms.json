@@ -912,7 +912,9 @@
         "赛马娘，Pretty Derby",
         "赛马娘名鉴",
         "殿堂赛马娘",
-        "殿堂入りウマ娘"
+        "殿堂入りウマ娘",
+        "进入殿堂的赛马娘",
+        "殿堂入选的赛马娘"
       ]
     },
     {
@@ -18211,6 +18213,76 @@
       ],
       "match_mode": "contains",
       "invalidation_scope": "item"
+    },
+    {
+      "id": "common_ui.spark_reroll_pass",
+      "category": "common_ui",
+      "source_aliases": [
+        "重新获得因子通行证",
+        "因子再次获得通行证"
+      ],
+      "preferred": "Thẻ nhận lại Spark",
+      "compact": [],
+      "accepted": [
+        "Thẻ nhận lại Spark"
+      ],
+      "forbidden": [
+        "Vé thông hành Nhận lại Spark"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json",
+        "text_data_dict.json"
+      ],
+      "basis": "The timed shop pass (通行证). It is a different product from the single-use ticket 重新获得因子票券 (Vé nhận lại Spark), so the two must not share a name."
+    },
+    {
+      "id": "system.veteran_umamusume.entered_hall",
+      "category": "system",
+      "source_aliases": [
+        "进入殿堂的赛马娘"
+      ],
+      "preferred": "Veteran Umamusume",
+      "compact": [],
+      "accepted": [
+        "Veteran Umamusume"
+      ],
+      "forbidden": [
+        "Điện Danh Vọng"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json",
+        "text_data_dict.json"
+      ],
+      "exclude_source_contains": [
+        "房间竞赛",
+        "育成完毕后",
+        "LEVEL",
+        "来提升进入殿堂"
+      ],
+      "basis": "Another zh-CN wording of 殿堂入りウマ娘, the saved result of a finished Career, already locked as Veteran Umamusume under 殿堂赛马娘."
+    },
+    {
+      "id": "common_ui.inheritance_log.no_inspiration",
+      "category": "common_ui",
+      "source_aliases": [
+        "未获得灵感"
+      ],
+      "preferred": "Chưa nhận Inspiration",
+      "compact": [],
+      "accepted": [
+        "Chưa nhận Inspiration"
+      ],
+      "forbidden": [
+        "Hint"
+      ],
+      "require_accepted": true,
+      "source_paths": [
+        "localize_dict.json"
+      ],
+      "match_mode": "exact",
+      "basis": "SingleMode508070 closes the inheritance block SingleMode508037-508069 and heads its log (508071 第{0}次 {1}, 508073 {0}提升了): 灵感 is the inheritance event Inspiration, not a Skill Hint."
     }
   ]
 }
