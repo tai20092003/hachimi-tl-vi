@@ -113,6 +113,25 @@ Examples of generic compacting:
 | 历史 | Lịch sử Gacha | **Lịch sử** when already on the Gacha screen |
 | 每日1次 | 1 ngày 1 lần | **1 lần/ngày** |
 
+## Measured fit check
+
+`scripts/check_ui_fit.py` measures interface text with the advance widths of the font the client release embeds, tags hidden and diacritics included, line by line. A line has room for the widest of:
+
+- the width rule above, applied to the original line;
+- the width of the line that the English pack [UmaTL/hachimi-tl-en](https://github.com/UmaTL/hachimi-tl-en) already ships at the same key (its widths only; its text is neither stored here nor shown to translators);
+- for `text_data`, the 95th-percentile width of that category, with 10% tolerance.
+
+Skill descriptions (`text_data` category 48) are measured as wrapped text: at most 4 lines of 18 em.
+
+- Draft: `python scripts/check_ui_fit.py --entries draft.json` with a list of `{source_path, json_path, source_text, translation}`.
+- Repository: `python scripts/check_ui_fit.py`. `tests/test_ui_fit.py` fails when shipped interface text gets wider than its room.
+
+When a line is too wide, shorten the wording first and keep its meaning, tags, placeholders, numbers and line count. Do not rely on the client shrinking the type. `reviewed_wide` in `glossary/ui_fit_limits.json` lists names and locked terms that cannot get shorter without losing meaning, each capped at its reviewed width; add to it only after a second reader agrees.
+
+Exact labels that shorten `Mã Nương` to `Uma` or drop `Cuộc đua` are listed in `src/hachimi_tl_vi/ui_compact_scope.py`. Change a listed label and its row together.
+
+The check is an estimate from font and text widths, not a screenshot. It does not cover text drawn inside images, and story, home dialogue, voice captions and race commentary are outside it.
+
 ## Control budgets
 
 When layout metadata is known, use these targets:
@@ -145,7 +164,7 @@ For every short `localize` entry:
 4. reject Vietnamese calques when an accepted player-facing English/Romanized form exists;
 5. if this is an individual skill name, apply the skill-name localization policy instead of the generic keep-English rule;
 6. consult `ui_short_forms.json`;
-7. compare visual width to the source line;
+7. compare visual width to the source line and run `scripts/check_ui_fit.py --entries`;
 8. remove redundant context and slash compounds;
 9. ensure source newline count is unchanged;
 10. prefer the shortest natural wording that preserves action and canonical terminology.

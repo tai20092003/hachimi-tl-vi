@@ -310,6 +310,10 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
         "d332a3ec9662f2658f9e5b0a23958c68def95ff30a46e6fe741d573b3b9cd705",
         (("赛马娘 芦毛灰姑娘", ("common.world.umamusume", "world.umamusume",)),),
     ),
+    ("hashed_dict.json", "16239526686326689647"): (
+        "d4feea7613ceadbb93b135991e3096fee082efa91ba468107de9c36e99a46d0d",
+        (("莫名其妙", ("character.identity.1096", "character.no_reason",)),),
+    ),
     ("race_jikkyo_comment_dict.json", "2014"): (
         "900a0ec92e3750fd20478c8d68181e2038d1a25988e071b8aca0c9f36d62de86",
         (("第三冠", ("reviewed.system_label.1e2d530a6eb9",)), ("精彩的跑法", ("common.style", "style.generic",)),),

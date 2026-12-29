@@ -10,6 +10,7 @@ from .numeric_unit_identity import (
     numeric_token_counts,
     verified_unit_equivalence,
 )
+from .ui_compact_scope import is_reviewed_compact_label
 import json
 from pathlib import Path
 import re
@@ -250,7 +251,12 @@ class TranslationQualityGuard:
             term_id = str(term.get("id", "unknown"))
             if forbidden and _contains_any(forbidden_view, forbidden):
                 errors.append(f"community_forbidden:{term_id}")
-            if bool(term.get("require_accepted", True)) and accepted and not _contains_any(target, accepted):
+            if (
+                bool(term.get("require_accepted", True)) and accepted and not _contains_any(target, accepted)
+                and not is_reviewed_compact_label(
+                    source, target, term_id, source_path=source_path, json_path=json_path,
+                )
+            ):
                 errors.append(f"community_required:{term_id}")
 
         for term in self.term_registry.get("terms", []):
@@ -280,7 +286,9 @@ class TranslationQualityGuard:
             # older locked mapping for the same source alias.
             if any(alias in community_aliases for alias in matched):
                 continue
-            if not _contains_any(target, [expected]):
+            if not _contains_any(target, [expected]) and not is_reviewed_compact_label(
+                source, target, str(term.get("id", "unknown")), source_path=source_path, json_path=json_path,
+            ):
                 errors.append(f"locked_term_required:{term.get('id', 'unknown')}")
 
         bridge_term_matched = False
