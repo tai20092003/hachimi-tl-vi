@@ -8,7 +8,7 @@ import pytest
 
 from hachimi_tl_vi.translation_guard import TranslationQualityGuard
 from hachimi_tl_vi.ui_compact_scope import _COMPACT_LABELS, is_reviewed_compact_label
-from hachimi_tl_vi.ui_fit import INTERFACE_FILES, UiFit
+from hachimi_tl_vi.ui_fit import CAPTION_FILES, INTERFACE_FILES, UiFit
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -18,7 +18,7 @@ def fit() -> UiFit:
     return UiFit(ROOT / "glossary")
 
 
-@pytest.mark.parametrize("name", INTERFACE_FILES)
+@pytest.mark.parametrize("name", (*INTERFACE_FILES, *CAPTION_FILES))
 def test_shipped_interface_text_fits(fit: UiFit, name: str) -> None:
     document = json.loads((ROOT / "localized_data" / name).read_text(encoding="utf-8"))
     problems = [f"{'/'.join(p)}: {t!r} is {why}" for p, t, why in fit.check_document(name, document)]
@@ -105,3 +105,14 @@ def test_terms_resolved_with_the_fit_pass(path: str, key: list[str], source: str
     guard = TranslationQualityGuard(ROOT / "glossary")
     assert guard.validate(source, good, key=key[0], source_path=path, json_path=key) == []
     assert guard.validate(source, bad, key=key[0], source_path=path, json_path=key)
+
+
+def test_captions_are_measured_by_rows(fit: UiFit) -> None:
+    voice, commentary = "character_system_text_dict.json", "race_jikkyo_message_dict.json"
+    assert fit.check(voice, ["1001", "90001"], "Chào buổi sáng!\r\nHôm nay cũng nhờ Trainer nhé.") is None
+    assert fit.check(voice, ["1001", "90001"], "Chào buổi sáng! " * 12)
+    assert fit.column_rows("a" * 30 + " " + "b" * 14, 45) == 1
+    assert fit.column_rows("a" * 30 + " " + "b" * 15, 45) == 2
+    assert fit.column_rows("%a_h_pop1", 16) == 1
+    assert fit.check(commentary, ["1"], "một\nhai\nba\nbốn") is None
+    assert fit.check(commentary, ["1"], "một\nhai\nba\nbốn\nnăm")

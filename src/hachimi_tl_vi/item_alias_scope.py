@@ -170,6 +170,10 @@ _VERIFIED_CHARACTER_SYSTEM_ALIAS_SPANS = {
 # Key: (source file, *json path). One record may hold several exact spans, each with its own
 # rule ids; every span must occur exactly once in the fingerprinted source.
 _VERIFIED_PROSE_ALIAS_SPANS = {
+    ("character_system_text_dict.json", "1025", "91004"): (
+        "bf1dc7fa8cbcd81010c6c334875fe84a4e1460641bd220703827c8c17937306f",
+        (("飞尘", ("reviewed.skill_name.d042985f1d0c",)),),
+    ),
     ("character_system_text_dict.json", "1044", "10000"): (
         "468a1df3837ae96753ae80da60fc1c600c7fc6f26b829612cd5b263602ef6fc6",
         (("真是莫名其妙", ("character.identity.1096", "character.no_reason",)),),
@@ -221,6 +225,10 @@ _VERIFIED_PROSE_ALIAS_SPANS = {
     ("character_system_text_dict.json", "1068", "91023"): (
         "b3a91fc38981feb9ffe98cf65d1674e79627da00d1242e99d7db6839e386c7a9",
         (("明天的吉兆", ("character.identity.1083", "character.symboli_kris_s",)),),
+    ),
+    ("character_system_text_dict.json", "1068", "91229"): (
+        "f9734cc204399bc04d2aa15cc804437ccde7b0bd7ebaffabbff31bf9b6404a64",
+        (("宝石", ("currency.jewel",)),),
     ),
     ("character_system_text_dict.json", "1069", "10003"): (
         "b6b490db27ff311c043c913df902485aec1d0f856253b0d719d31fd1eeabc632",

@@ -130,7 +130,9 @@ When a line is too wide, shorten the wording first and keep its meaning, tags, p
 
 Exact labels that shorten `Mã Nương` to `Uma` or drop `Cuộc đua` are listed in `src/hachimi_tl_vi/ui_compact_scope.py`. Change a listed label and its row together.
 
-The check is an estimate from font and text widths, not a screenshot. It does not cover text drawn inside images, and story, home dialogue, voice captions and race commentary are outside it.
+The check is an estimate from font and text widths, not a screenshot. It does not cover text drawn inside images, and story and home dialogue are outside it.
+
+Voice captions (`character_system_text`) and race commentary (`race_jikkyo_*`) are measured by rows: a caption may not need more rows than the original fills in the same family of boxes, and commentary is wrapped at 45 columns like the client does, at most 3 rows for comments and 4 for messages.
 
 ## Control budgets
 

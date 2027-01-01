@@ -19,6 +19,10 @@ _PLACEHOLDER_RE = re.compile(
 )
 _NEWLINE_RE = re.compile(r"\\n|\r\n|\n|\r")
 INTERFACE_FILES = ("localize_dict.json", "hashed_dict.json", "text_data_dict.json")
+CAPTION_FILES = ("character_system_text_dict.json", "race_jikkyo_comment_dict.json", "race_jikkyo_message_dict.json")
+# A runner's name or value fills these in at run time.
+_COMMENTARY_VARIABLE_RE = re.compile(r"%[a-z]+(?:_[a-z0-9]+)*|\$\([^)]*\)")
+_COMMENTARY_VARIABLE_COLUMNS = "x" * 16
 
 
 def line_budget(source_width: float) -> float:
@@ -84,13 +88,42 @@ class UiFit:
             return None
         return category["wider"].get(keys[1], category["usual"])
 
+    @staticmethod
+    def column_rows(text: str, columns: int) -> int:
+        """Rows after the client's own wrapper, which counts columns instead of em."""
+        rows = 0
+        for line in _NEWLINE_RE.split(_COMMENTARY_VARIABLE_RE.sub(_COMMENTARY_VARIABLE_COLUMNS, _TAG_RE.sub("", text))):
+            used, count = 0, 1
+            for word in line.split(" "):
+                size = sum(
+                    0 if unicodedata.combining(c) else 2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in word
+                )
+                if used and used + 1 + size > columns:
+                    count, used = count + 1, size
+                else:
+                    used += size + (1 if used else 0)
+            rows += count
+        return rows
+
+    def _check_caption(self, source_path: str, keys: list[str], text: str) -> str | None:
+        box = self.limits["captions"][source_path]
+        if "columns" in box:
+            rows, allowed, unit = self.column_rows(text, box["columns"]), box["rows"], f"{box['columns']} columns"
+        else:
+            voice = keys[-1]
+            em, allowed = box["wider"].get("/".join(keys)) or box["boxes"].get(f"{len(voice)}:{voice[:2]}", box["default"])
+            rows, unit = self.wrapped_lines(text, em), f"{em} em"
+        return None if rows <= allowed else f"{rows} rows at {unit}, room for {allowed}"
+
     def check(
         self, source_path: str, json_path: list[Any], text: str, *, source_text: str | None = None,
     ) -> str | None:
         """Return why ``text`` does not fit, or None. ``source_text`` covers new keys."""
+        keys = list(map(str, json_path))
+        if source_path in CAPTION_FILES:
+            return self._check_caption(source_path, keys, text)
         if source_path not in INTERFACE_FILES:
             return None
-        keys = list(map(str, json_path))
         reviewed = self.limits["reviewed_wide"].get(source_path, {}).get("/".join(keys))
         category = keys[0] if source_path == "text_data_dict.json" else None
         wrap = self.limits["wrapped_categories"].get(category or "")

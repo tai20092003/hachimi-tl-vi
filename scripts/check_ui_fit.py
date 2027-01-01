@@ -1,4 +1,4 @@
-"""Report interface text that is wider than its control.
+"""Report interface and caption text that does not fit its control.
 
 Without --entries it measures the checked-out localized_data. With --entries it
 measures a worker's draft: a JSON list of {source_path, json_path, source_text,
@@ -10,7 +10,7 @@ import argparse
 import json
 from pathlib import Path
 
-from hachimi_tl_vi.ui_fit import INTERFACE_FILES, UiFit
+from hachimi_tl_vi.ui_fit import CAPTION_FILES, INTERFACE_FILES, UiFit
 
 
 def main() -> int:
@@ -28,7 +28,7 @@ def main() -> int:
             if reason:
                 problems.append({"file": entry["source_path"], "path": entry["json_path"], "text": text, "reason": reason})
     else:
-        for name in INTERFACE_FILES:
+        for name in (*INTERFACE_FILES, *CAPTION_FILES):
             document = json.loads((args.repo_root / "localized_data" / name).read_text(encoding="utf-8"))
             problems += [{"file": name, "path": p, "text": t, "reason": r} for p, t, r in fit.check_document(name, document)]
     print(json.dumps({"too_wide": len(problems), "items": problems}, ensure_ascii=False, indent=2))
