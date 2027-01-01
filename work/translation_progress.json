@@ -6,16 +6,16 @@
   "source_language": "zh-CN",
   "target_language": "vi",
   "source_batch_branch": "source-zhcn",
-  "source_batch_ref": "ecbf88fa6b3ed92cae1a0e001a88ea0946c8e13f",
+  "source_batch_ref": "c964eaafccaf1ed86930a5b5b1c253395d4c2c6d",
   "source_batch_manifest": "work/source_batches/manifest.json",
   "source_batch_path_pattern": "work/source_batches/batch-{batch:05d}.json",
   "source_total_entries": 1158825,
   "source_total_chars": 16542363,
-  "queued_entries": 149378,
-  "queued_source_chars": 2732233,
-  "deferred_entries": 1009447,
+  "queued_entries": 167152,
+  "queued_source_chars": 2998276,
+  "deferred_entries": 991673,
   "batch_size": 80,
-  "queue_total_batches": 1868,
+  "queue_total_batches": 2091,
   "translated_batches": [
     1,
     2,
@@ -785,6 +785,7 @@
   },
   "notes": "Continuous parallel worker mode. Batch 1 is already translated and represented by a legacy merged marker. Batches 2-1643 are safe dictionary-only parallel assignments on the pinned source snapshot. Each worker owns one active batch at a time, but after completing it must immediately claim another available batch and continue while capacity remains. Tail batches are reserved for later asset-specific handling. Story/home remain deferred to a separate context-aware deduplicated phase.",
   "short_batches": {
-    "1645": 40
+    "1645": 40,
+    "1868": 58
   }
 }

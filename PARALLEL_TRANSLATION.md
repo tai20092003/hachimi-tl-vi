@@ -238,7 +238,9 @@ Rules for entries under `assets/home/data/` and `assets/story/data/` (the waves 
 
 - Translate whole scenes. A batch lists a file's lines in path order, so read the full file in `work/source_templates/<source_path>` of the pinned queue commit and keep one pair of pronouns per pair of speakers through the scene.
 - `name` entries are speaker names: use the canonical spelling in `glossary/characters.json`, never a translated meaning.
-- The box shows three rows. Break the lines yourself, one to three rows, whatever the source's row count; each row at most 21 em and 40 columns. `python scripts/check_ui_fit.py --entries draft.json` measures a draft.
+- Break the lines yourself, whatever the source's row count. Home and most story files: one to three rows of at most 21 em and 40 columns. Main, character and event story (`story/data/02`, `04`, `09`): one or two rows of at most 31 em and 60 columns. Answer buttons: one row, 20.5 em and 38 columns. Titles: one row, 22 em and 42 columns.
+- `color_text_info_list` repeats words that are coloured inside the block's `text`. It is not in the queue: aggregation empties it, and the wave's maintainer fills in the same words as they stand in the translated text.
+- `python scripts/check_ui_fit.py --entries draft.json` measures a draft.
 - Gameplay labels are ordinary words in conversation ("力量" is strength, "干劲" is being keen, a phrase that equals a Skill title is just a phrase) and the guard leaves them alone unless a Skill title is quoted. Names, Trainer, Mã Nương and numbers are still enforced.
 - A second reader checks every scene before its shards are marked complete.
 - Aggregation keeps a file in `work/asset_staging/` until all of its lines are translated, then moves it to `localized_data/`. Never add an untranslated template to `localized_data/` by hand.

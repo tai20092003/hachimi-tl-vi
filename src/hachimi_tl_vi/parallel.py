@@ -6,7 +6,7 @@ from typing import Any
 
 from .bridge_credit import normalize_verified_bridge_credit
 from .skill_restriction_tags import verified_skill_restriction_tag
-from .story_dialogue_scope import newline_count_allowed
+from .story_dialogue_scope import BRACKETED_NAME_RE, is_dialogue, newline_count_allowed
 
 _BRACE_PLACEHOLDER_RE = re.compile(r"\{[^{}\r\n]+\}")
 _PRINTF_PLACEHOLDER_RE = re.compile(r"%(?:\d+\$)?[-+0 #]*\d*(?:\.\d+)?[sdif]")
@@ -33,6 +33,8 @@ def structural_qa(
     source, errors = normalize_verified_bridge_credit(
         source, target, source_path=source_path, json_path=json_path,
     )
+    if is_dialogue(source_path, json_path):
+        source = BRACKETED_NAME_RE.sub(r"＜\1＞", source)
     source_tokens = runtime_token_counters(source)
     target_tokens = runtime_token_counters(target)
     restriction = verified_skill_restriction_tag(

@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "epoch": "zhcn-67f8551f7780-w3",
+  "source_repo": "Hachimi-Hachimi/tl-zh-cn",
+  "source_branch_at_sync": "dev",
+  "source_language": "zh-CN",
+  "target_language": "vi",
+  "source_commit": "67f8551f77807292cebd2b20b2c752b652393835",
+  "source_queue_git_commit": "c964eaafccaf1ed86930a5b5b1c253395d4c2c6d",
+  "source_batch_pattern": "work/source_batches/batch-{batch:05d}.json",
+  "source_batch_size": 80,
+  "task_size": 20,
+  "checkpoint_every_entries": 5,
+  "lease_minutes": 45,
+  "first_parallel_batch": 1869,
+  "queue_total_batches": 2091,
+  "queued_entries": 167152,
+  "queued_source_chars": 2998276,
+  "legacy_completed_batches": [],
+  "task_id_pattern": "batch-{batch:05d}-s{shard:02d}",
+  "group_rule": "group = b + zero_pad(floor(batch / 100), 4)",
+  "roots": {
+    "claims": "work/parallel/zhcn-67f8551f7780-w3/claims",
+    "results": "work/parallel/zhcn-67f8551f7780-w3/results",
+    "completed": "work/parallel/zhcn-67f8551f7780-w3/completed",
+    "aggregated": "work/parallel/zhcn-67f8551f7780-w3/aggregated"
+  },
+  "translation_passes": [
+    "semantic_translation",
+    "vietnamese_fluency_and_terminology_review",
+    "placeholder_markup_newline_qa"
+  ],
+  "notes": "Extends zhcn-67f8551f7780-w2 on the same pinned source. The queue commit keeps every earlier batch unchanged, adds this wave after them and carries the upstream files under work/source_templates. Dialogue files stay in work/asset_staging until every line is translated. Dialogue rules: PARALLEL_TRANSLATION.md, Home and story dialogue.",
+  "extends_epoch": "zhcn-67f8551f7780-w2",
+  "wave": {
+    "first_batch": 1869,
+    "wave_entries": 17774,
+    "wave_source_chars": 266043,
+    "wave_by_kind": {
+      "story": 17774
+    },
+    "wave_files": 190
+  }
+}

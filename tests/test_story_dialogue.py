@@ -32,6 +32,8 @@ def guard() -> TranslationQualityGuard:
     ("可爱度1.4亿分！", "Dễ thương 140 triệu điểm!"),
     ("真的太莫名其妙了！", "Vô lý hết sức!"),
     ("小栗帽，吃饭了。", "Oguri, ăn cơm thôi."),
+    ("Shiraoki是啥啊？\r\n（Shiraoki：1951年出生的牝马，特别周的外高祖母）", "Shiraoki là gì vậy?"),
+    ("『阪神赛马娘S』我输给你了", "『Hanshin Uma Musume Stakes』 tôi đã thua cậu"),
 ])
 def test_everyday_words_are_free_in_dialogue_only(guard, source, target) -> None:
     assert guard.validate(source, target, source_path=HOME, json_path=TEXT) == []
@@ -69,6 +71,19 @@ def test_dialogue_rows_fit_the_box() -> None:
     assert fit.check(HOME, TEXT, "1\n2\n3\n4")
 
 
+def test_main_story_box_is_wide_and_two_rows() -> None:
+    fit = UiFit(ROOT / "glossary")
+    main = "assets/story/data/02/0001/storytimeline_020001021.json"
+    line = "Cậu bình tĩnh được sao khi cả đội sắp biến mất vậy hả!?"
+    assert fit.check(main, TEXT, f"{line}\n{line}") is None
+    assert fit.check(HOME, TEXT, line) and fit.check(main, TEXT, "1\n2\n3")
+    choice = ["text_block_list", 0, "choice_data_list", 1]
+    assert fit.check(main, choice, "Em cứ bình tĩnh đã nào") is None and fit.check(main, choice, line)
+    assert fit.check(main, ["title"], line)
+    assert structural_qa("队伍<天狼星>集合", "Đội ＜Sirius＞ tập hợp", source_path=main, json_path=TEXT)["passed"]
+    assert not structural_qa("<username>，早", "Chào buổi sáng", source_path=main, json_path=TEXT)["passed"]
+
+
 def test_shipped_dialogue_is_complete_and_fits() -> None:
     fit = UiFit(ROOT / "glossary")
     for name in fit.dialogue_files(ROOT / "localized_data"):
@@ -77,6 +92,12 @@ def test_shipped_dialogue_is_complete_and_fits() -> None:
         for block in document["text_block_list"]:
             speaker = block.get("name") or ""
             assert not any("\u4e00" <= char <= "\u9fff" for char in speaker + (block.get("text") or "")), name
+
+
+def test_untranslated_highlights_are_emptied() -> None:
+    document = {"text_block_list": [{"text": "Chào mừng đến Winning Live!", "color_text_info_list": ["胜者舞台", "Winning Live"]}, {"text": "A"}]}
+    aggregator.clear_untranslated_highlights(document)
+    assert document["text_block_list"][0]["color_text_info_list"] == ["", "Winning Live"]
 
 
 def upstream(root: Path) -> Path:

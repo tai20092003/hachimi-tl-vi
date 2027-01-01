@@ -13,7 +13,7 @@ import re
 import unicodedata
 from typing import Any, Iterator
 
-from .story_dialogue_scope import DIALOGUE_PREFIXES, MAX_DIALOGUE_ROWS, is_dialogue
+from .story_dialogue_scope import DIALOGUE_PREFIXES, dialogue_box, is_dialogue
 
 _TAG_RE = re.compile(r"<[^<>\r\n]+>")
 _PLACEHOLDER_RE = re.compile(
@@ -22,9 +22,6 @@ _PLACEHOLDER_RE = re.compile(
 _NEWLINE_RE = re.compile(r"\\n|\r\n|\n|\r")
 INTERFACE_FILES = ("localize_dict.json", "hashed_dict.json", "text_data_dict.json")
 CAPTION_FILES = ("character_system_text_dict.json", "race_jikkyo_comment_dict.json", "race_jikkyo_message_dict.json")
-# Home and story dialogue boxes: 21 em at the client's 42 px text, three rows.
-DIALOGUE_BOX_EM = 21
-DIALOGUE_BOX_COLUMNS = 40
 # A runner's name or value fills these in at run time.
 _COMMENTARY_VARIABLE_RE = re.compile(r"%[a-z]+(?:_[a-z0-9]+)*|\$\([^)]*\)")
 _COMMENTARY_VARIABLE_COLUMNS = "x" * 16
@@ -110,14 +107,14 @@ class UiFit:
             rows += count
         return rows
 
-    def _check_dialogue(self, text: str) -> str | None:
-        """Home files switch the client's wrapper off, so every break must be in the text."""
+    def _check_dialogue(self, text: str, rows: int, em: float, columns: int) -> str | None:
+        """These files switch the client's wrapper off, so every break must be in the text."""
         lines = text.split("\n")
-        if len(lines) > MAX_DIALOGUE_ROWS:
-            return f"{len(lines)} rows, room for {MAX_DIALOGUE_ROWS}"
+        if len(lines) > rows:
+            return f"{len(lines)} rows, room for {rows}"
         for number, line in enumerate(lines, 1):
-            if self.column_rows(line, DIALOGUE_BOX_COLUMNS) > 1 or self.wrapped_lines(line, DIALOGUE_BOX_EM) > 1:
-                return f"row {number} is wider than {DIALOGUE_BOX_EM} em or {DIALOGUE_BOX_COLUMNS} columns"
+            if self.column_rows(line, columns) > 1 or self.wrapped_lines(line, em) > 1:
+                return f"row {number} is wider than {em:g} em or {columns} columns"
         return None
 
     def _check_caption(self, source_path: str, keys: list[str], text: str) -> str | None:
@@ -138,7 +135,7 @@ class UiFit:
         if source_path in CAPTION_FILES:
             return self._check_caption(source_path, keys, text)
         if is_dialogue(source_path, keys):
-            return self._check_dialogue(text)
+            return self._check_dialogue(text, *dialogue_box(source_path, keys))
         if source_path not in INTERFACE_FILES:
             return None
         reviewed = self.limits["reviewed_wide"].get(source_path, {}).get("/".join(keys))

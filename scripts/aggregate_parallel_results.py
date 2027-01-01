@@ -56,6 +56,15 @@ def open_asset_target(repo_root: Path, epoch: dict[str, Any], source_path: str) 
     }
 
 
+def clear_untranslated_highlights(document: dict[str, Any]) -> None:
+    """Highlighted words are not queued. An empty one is skipped by the client; a Chinese one is not."""
+    for block in document.get("text_block_list") or []:
+        words = block.get("color_text_info_list")
+        if words:
+            text = block.get("text") or ""
+            block["color_text_info_list"] = [word if word and word in text else "" for word in words]
+
+
 def git_show_json(repo_root: Path, ref: str, path: str) -> Any:
     proc = subprocess.run(
         ["git", "-C", str(repo_root), "show", f"{ref}:{path}"],
@@ -590,6 +599,7 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
         if staged["pending"]:
             write_json(staging_path, staged)
         else:
+            clear_untranslated_highlights(docs[path])
             write_json(path, docs[path])
             staging_path.unlink(missing_ok=True)
     report["assets_completed"] = sum(not staged["pending"] for staged in staged_assets.values())

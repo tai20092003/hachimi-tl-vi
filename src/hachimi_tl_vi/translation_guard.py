@@ -10,7 +10,7 @@ from .numeric_unit_identity import (
     numeric_token_counts,
     verified_unit_equivalence,
 )
-from .story_dialogue_scope import ORDINARY_WORD_NAME_IDS, is_dialogue, is_ordinary_speech, is_shared_speaker, names_speaker, numbers_reworded
+from .story_dialogue_scope import ORDINARY_WORD_NAME_IDS, is_dialogue, is_ordinary_speech, is_shared_speaker, names_speaker, numbers_reworded, without_footnote, without_race_title_words
 from .ui_compact_scope import is_reviewed_compact_label
 import json
 from pathlib import Path
@@ -219,6 +219,9 @@ class TranslationQualityGuard:
         )
         errors.extend(bridge_credit_errors)
 
+        dialogue = is_dialogue(source_path, json_path)
+        if dialogue:
+            source = without_footnote(source)
         source_numbers = numeric_token_counts(source)
         numeric_view = target
         # These three Spark records refer to a named skill, not a quantity of
@@ -245,11 +248,12 @@ class TranslationQualityGuard:
         numeric_matches = verified_unit_equivalence(
             source, target, source_path=source_path, json_path=json_path,
         ) if unit_scope else source_numbers == target_numbers
-        dialogue = is_dialogue(source_path, json_path)
         short_names = dialogue or is_shared_speaker(source, source_path, json_path)
         if not numeric_matches and not (dialogue and numbers_reworded(source)):
             errors.append("numeric_token_mismatch")
 
+        if dialogue:
+            source = without_race_title_words(source, target)
         community_matches = self._community_matches(source, key, source_path, json_path)
         forbidden_view = self._without_quoted_skill_titles(source, target)
         community_aliases = {
