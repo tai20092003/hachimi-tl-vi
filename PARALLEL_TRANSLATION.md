@@ -232,6 +232,17 @@ Preserve exactly:
 - intended newline structure;
 - numeric values.
 
+## Home and story dialogue
+
+Rules for entries under `assets/home/data/` and `assets/story/data/` (the waves opened with `scripts/promote_deferred_wave.py`):
+
+- Translate whole scenes. A batch lists a file's lines in path order, so read the full file in `work/source_templates/<source_path>` of the pinned queue commit and keep one pair of pronouns per pair of speakers through the scene.
+- `name` entries are speaker names: use the canonical spelling in `glossary/characters.json`, never a translated meaning.
+- The box shows three rows. Break the lines yourself, one to three rows, whatever the source's row count; each row at most 21 em and 40 columns. `python scripts/check_ui_fit.py --entries draft.json` measures a draft.
+- Gameplay labels are ordinary words in conversation ("力量" is strength, "干劲" is being keen, a phrase that equals a Skill title is just a phrase) and the guard leaves them alone unless a Skill title is quoted. Names, Trainer, Mã Nương and numbers are still enforced.
+- A second reader checks every scene before its shards are marked complete.
+- Aggregation keeps a file in `work/asset_staging/` until all of its lines are translated, then moves it to `localized_data/`. Never add an untranslated template to `localized_data/` by hand.
+
 ## Required review passes
 
 Before marking an entry reviewed:

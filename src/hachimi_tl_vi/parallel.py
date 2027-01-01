@@ -6,6 +6,7 @@ from typing import Any
 
 from .bridge_credit import normalize_verified_bridge_credit
 from .skill_restriction_tags import verified_skill_restriction_tag
+from .story_dialogue_scope import newline_count_allowed
 
 _BRACE_PLACEHOLDER_RE = re.compile(r"\{[^{}\r\n]+\}")
 _PRINTF_PLACEHOLDER_RE = re.compile(r"%(?:\d+\$)?[-+0 #]*\d*(?:\.\d+)?[sdif]")
@@ -49,7 +50,7 @@ def structural_qa(
     for key in source_tokens:
         if source_tokens[key] != target_tokens[key]:
             errors.append(f"{key} differ")
-    if source.count("\n") != target.count("\n"):
+    if source.count("\n") != target.count("\n") and not newline_count_allowed(source_path, json_path, source, target):
         errors.append("newline count differs")
     return {
         "passed": not errors,

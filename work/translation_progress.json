@@ -6,16 +6,16 @@
   "source_language": "zh-CN",
   "target_language": "vi",
   "source_batch_branch": "source-zhcn",
-  "source_batch_ref": "e7776e4e30a54a2cbc8cd85cf8a59684d70523ee",
+  "source_batch_ref": "ecbf88fa6b3ed92cae1a0e001a88ea0946c8e13f",
   "source_batch_manifest": "work/source_batches/manifest.json",
   "source_batch_path_pattern": "work/source_batches/batch-{batch:05d}.json",
   "source_total_entries": 1158825,
   "source_total_chars": 16542363,
-  "queued_entries": 131560,
-  "queued_source_chars": 2468909,
-  "deferred_entries": 1027265,
+  "queued_entries": 149378,
+  "queued_source_chars": 2732233,
+  "deferred_entries": 1009447,
   "batch_size": 80,
-  "queue_total_batches": 1645,
+  "queue_total_batches": 1868,
   "translated_batches": [
     1,
     2,
@@ -783,5 +783,8 @@
     ],
     "completed_batches": 244
   },
-  "notes": "Continuous parallel worker mode. Batch 1 is already translated and represented by a legacy merged marker. Batches 2-1643 are safe dictionary-only parallel assignments on the pinned source snapshot. Each worker owns one active batch at a time, but after completing it must immediately claim another available batch and continue while capacity remains. Tail batches are reserved for later asset-specific handling. Story/home remain deferred to a separate context-aware deduplicated phase."
+  "notes": "Continuous parallel worker mode. Batch 1 is already translated and represented by a legacy merged marker. Batches 2-1643 are safe dictionary-only parallel assignments on the pinned source snapshot. Each worker owns one active batch at a time, but after completing it must immediately claim another available batch and continue while capacity remains. Tail batches are reserved for later asset-specific handling. Story/home remain deferred to a separate context-aware deduplicated phase.",
+  "short_batches": {
+    "1645": 40
+  }
 }

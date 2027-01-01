@@ -28,8 +28,9 @@ def main() -> int:
             if reason:
                 problems.append({"file": entry["source_path"], "path": entry["json_path"], "text": text, "reason": reason})
     else:
-        for name in (*INTERFACE_FILES, *CAPTION_FILES):
-            document = json.loads((args.repo_root / "localized_data" / name).read_text(encoding="utf-8"))
+        root = args.repo_root / "localized_data"
+        for name in (*INTERFACE_FILES, *CAPTION_FILES, *fit.dialogue_files(root)):
+            document = json.loads((root / name).read_text(encoding="utf-8"))
             problems += [{"file": name, "path": p, "text": t, "reason": r} for p, t, r in fit.check_document(name, document)]
     print(json.dumps({"too_wide": len(problems), "items": problems}, ensure_ascii=False, indent=2))
     return 1 if problems else 0

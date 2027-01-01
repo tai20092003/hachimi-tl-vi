@@ -10,6 +10,7 @@ from .numeric_unit_identity import (
     numeric_token_counts,
     verified_unit_equivalence,
 )
+from .story_dialogue_scope import ORDINARY_WORD_NAME_IDS, is_dialogue, is_ordinary_speech, is_shared_speaker, names_speaker, numbers_reworded
 from .ui_compact_scope import is_reviewed_compact_label
 import json
 from pathlib import Path
@@ -158,7 +159,7 @@ class TranslationQualityGuard:
             matched = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
             if matched is None:
                 matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
-            if matched:
+            if matched and not (is_dialogue(source_path, json_path) and is_ordinary_speech(term, matched, source)):
                 matches.append({"term": term, "aliases": matched})
         return matches
 
@@ -177,6 +178,16 @@ class TranslationQualityGuard:
             if title and quoted in target and any(f"「{alias}」" in source for alias in _strings(term.get("zh_cn"))):
                 target = target.replace(quoted, "「」")
         return target
+
+    def _regressions_for(self, source: str) -> list[dict[str, Any]]:
+        """Regression memory by source text; rebuilt when the memory is replaced."""
+        if getattr(self, "_regression_owner", None) is not self.regressions:
+            index: dict[str, list[dict[str, Any]]] = {}
+            for raw in self.regressions.get("entries", []):
+                if isinstance(raw, dict):
+                    index.setdefault(str(raw.get("source_text", "")), []).append(raw)
+            self._regression_owner, self._regression_index = self.regressions, index
+        return self._regression_index.get(source, [])
 
     def _exact_skill_target(self, source: str) -> str | None:
         stripped = source.strip()
@@ -234,7 +245,9 @@ class TranslationQualityGuard:
         numeric_matches = verified_unit_equivalence(
             source, target, source_path=source_path, json_path=json_path,
         ) if unit_scope else source_numbers == target_numbers
-        if not numeric_matches:
+        dialogue = is_dialogue(source_path, json_path)
+        short_names = dialogue or is_shared_speaker(source, source_path, json_path)
+        if not numeric_matches and not (dialogue and numbers_reworded(source)):
             errors.append("numeric_token_mismatch")
 
         community_matches = self._community_matches(source, key, source_path, json_path)
@@ -280,11 +293,13 @@ class TranslationQualityGuard:
             matched = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
             if matched is None:
                 matched = [alias for alias in aliases if _alias_matches(alias_source, alias, mode)]
-            if not matched:
+            if not matched or (dialogue and is_ordinary_speech(term, matched, source)):
                 continue
             # Documented precedence: player-facing community rules override an
             # older locked mapping for the same source alias.
             if any(alias in community_aliases for alias in matched):
+                continue
+            if short_names and str(term.get("category")) in {"character", "character_name"} and names_speaker(target, expected):
                 continue
             if not _contains_any(target, [expected]) and not is_reviewed_compact_label(
                 source, target, str(term.get("id", "unknown")), source_path=source_path, json_path=json_path,
@@ -305,7 +320,7 @@ class TranslationQualityGuard:
             matched = explicit_dialogue_stat_aliases(source, aliases, term, source_path)
             if matched is None:
                 matched = [alias for alias in aliases if _alias_matches(mask_alias_occurrences(source, term, source_path=source_path, json_path=json_path), alias, mode)]
-            if not matched:
+            if not matched or (dialogue and is_ordinary_speech(term, matched, source)):
                 continue
             bridge_term_matched = True
             term_id = str(term.get("id", "unknown"))
@@ -338,6 +353,8 @@ class TranslationQualityGuard:
             for char_id, raw in character_map.items():
                 if not isinstance(raw, dict) or raw.get("identity_status") != "verified_game_id":
                     continue
+                if dialogue and str(char_id) in ORDINARY_WORD_NAME_IDS:
+                    continue
                 canonical = _normalize_character_name(str(raw.get("canonical", "")).strip())
                 if not canonical:
                     continue
@@ -351,16 +368,11 @@ class TranslationQualityGuard:
                 )
                 if not any(_alias_matches(alias_source, alias) for alias in aliases):
                     continue
-                if not _contains_any(target, [canonical]):
+                if not _contains_any(target, [canonical]) and not (short_names and names_speaker(target, canonical)):
                     errors.append(f"character_name_required:{char_id}")
 
-        for raw in self.regressions.get("entries", []):
-            if not isinstance(raw, dict):
-                continue
-            regression_source = str(raw.get("source_text", ""))
+        for raw in self._regressions_for(source):
             regression_uid = str(raw.get("uid", ""))
-            if regression_source != source:
-                continue
             if regression_uid and uid and regression_uid != uid:
                 # Source-level rejected forms are still useful across repeated UI
                 # strings, but UID-specific memory gets exact identity matching.

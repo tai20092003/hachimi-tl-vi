@@ -191,6 +191,8 @@ Serial queue-maintenance must:
 - validate before publication;
 - make the next wave claimable through ordinary translation workers.
 
+`scripts/promote_deferred_wave.py` does this in two deterministic steps: `queue` extends a checkout of the pinned queue commit (old batches unchanged, new batches and upstream files added; push it as its own branch), `epoch` writes the new epoch and progress metadata on main. Every wave is its own epoch with `extends_epoch` pointing at the previous one.
+
 Repeat Phase 3 ↔ Phase 4 until deferred entries are zero and pinned source coverage reaches the source total.
 
 ## Phase 5 — post-completion full-corpus audits

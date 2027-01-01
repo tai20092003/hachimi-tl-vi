@@ -65,7 +65,8 @@ jobs:
             # aggregation_report.json is an ephemeral diagnostic generated on
             # every run; timestamp-only churn is not canonical inventory.
             rm -f work/aggregation_report.json
-            git add localized_data index.json work/parallel
+            mkdir -p work/asset_staging
+            git add localized_data index.json work/parallel work/asset_staging
             if git diff --cached --quiet; then
               echo "changed=false" >> "$GITHUB_OUTPUT"
               exit 0

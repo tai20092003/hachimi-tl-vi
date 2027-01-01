@@ -13,6 +13,8 @@ import re
 import unicodedata
 from typing import Any, Iterator
 
+from .story_dialogue_scope import DIALOGUE_PREFIXES, MAX_DIALOGUE_ROWS, is_dialogue
+
 _TAG_RE = re.compile(r"<[^<>\r\n]+>")
 _PLACEHOLDER_RE = re.compile(
     r"\{[^{}\r\n]+\}|%(?:\d+\$)?[-+0 #]*\d*(?:\.\d+)?[sdif]|\$\([^\)\r\n]+\)|\$[A-Za-z_]\w*"
@@ -20,6 +22,9 @@ _PLACEHOLDER_RE = re.compile(
 _NEWLINE_RE = re.compile(r"\\n|\r\n|\n|\r")
 INTERFACE_FILES = ("localize_dict.json", "hashed_dict.json", "text_data_dict.json")
 CAPTION_FILES = ("character_system_text_dict.json", "race_jikkyo_comment_dict.json", "race_jikkyo_message_dict.json")
+# Home and story dialogue boxes: 21 em at the client's 42 px text, three rows.
+DIALOGUE_BOX_EM = 21
+DIALOGUE_BOX_COLUMNS = 40
 # A runner's name or value fills these in at run time.
 _COMMENTARY_VARIABLE_RE = re.compile(r"%[a-z]+(?:_[a-z0-9]+)*|\$\([^)]*\)")
 _COMMENTARY_VARIABLE_COLUMNS = "x" * 16
@@ -105,6 +110,16 @@ class UiFit:
             rows += count
         return rows
 
+    def _check_dialogue(self, text: str) -> str | None:
+        """Home files switch the client's wrapper off, so every break must be in the text."""
+        lines = text.split("\n")
+        if len(lines) > MAX_DIALOGUE_ROWS:
+            return f"{len(lines)} rows, room for {MAX_DIALOGUE_ROWS}"
+        for number, line in enumerate(lines, 1):
+            if self.column_rows(line, DIALOGUE_BOX_COLUMNS) > 1 or self.wrapped_lines(line, DIALOGUE_BOX_EM) > 1:
+                return f"row {number} is wider than {DIALOGUE_BOX_EM} em or {DIALOGUE_BOX_COLUMNS} columns"
+        return None
+
     def _check_caption(self, source_path: str, keys: list[str], text: str) -> str | None:
         box = self.limits["captions"][source_path]
         if "columns" in box:
@@ -122,6 +137,8 @@ class UiFit:
         keys = list(map(str, json_path))
         if source_path in CAPTION_FILES:
             return self._check_caption(source_path, keys, text)
+        if is_dialogue(source_path, keys):
+            return self._check_dialogue(text)
         if source_path not in INTERFACE_FILES:
             return None
         reviewed = self.limits["reviewed_wide"].get(source_path, {}).get("/".join(keys))
@@ -140,6 +157,14 @@ class UiFit:
         measured = self.width(text)
         return None if measured <= allowed + 0.011 else f"{measured:.2f} em, room for {allowed:.2f}"
 
+    @staticmethod
+    def dialogue_files(localized_root: Path) -> list[str]:
+        """Home and story files present in a checkout, relative to localized_data."""
+        return sorted(
+            path.relative_to(localized_root).as_posix()
+            for prefix in DIALOGUE_PREFIXES for path in (localized_root / prefix).rglob("*.json")
+        )
+
     def check_document(self, source_path: str, document: Any) -> Iterator[tuple[list[str], str, str]]:
         for path, text in _leaves(document):
             problem = self.check(source_path, path, text)
@@ -151,5 +176,8 @@ def _leaves(node: Any, path: tuple[str, ...] = ()) -> Iterator[tuple[list[str], 
     if isinstance(node, dict):
         for key, value in node.items():
             yield from _leaves(value, (*path, str(key)))
+    elif isinstance(node, list):
+        for index, value in enumerate(node):
+            yield from _leaves(value, (*path, str(index)))
     elif isinstance(node, str):
         yield list(path), node

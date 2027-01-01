@@ -28,9 +28,12 @@ def _load(path: Path, default=None):
     return legacy.load(path, {} if default is None else default)
 
 
-def _batch_entry_count(batch: int, queued: int, batch_size: int, total_batches: int) -> int:
+def _batch_entry_count(batch: int, queued: int, batch_size: int, total_batches: int, short_batches: dict | None = None) -> int:
     if batch < 1 or batch > total_batches or batch_size <= 0:
         return 0
+    # The last batch of every earlier wave keeps its own shorter length.
+    if short_batches and str(batch) in short_batches:
+        return int(short_batches[str(batch)])
     if batch < total_batches:
         return batch_size
     return max(0, queued - batch_size * (total_batches - 1)) or batch_size
@@ -139,6 +142,7 @@ def _fully_covered_batches(
     total_batches: int,
     task_size: int,
     excluded: set[int],
+    short_batches: dict | None = None,
 ) -> set[int]:
     shards: dict[int, set[int]] = defaultdict(set)
     for batch, shard in task_keys:
@@ -146,7 +150,7 @@ def _fully_covered_batches(
             shards[batch].add(shard)
     complete: set[int] = set()
     for batch, present in shards.items():
-        count = _batch_entry_count(batch, queued, batch_size, total_batches)
+        count = _batch_entry_count(batch, queued, batch_size, total_batches, short_batches)
         expected = math.ceil(count / task_size) if count else 0
         if expected and set(range(expected)).issubset(present):
             complete.add(batch)
@@ -166,6 +170,7 @@ def translation(root: Path, now: datetime):
     epoch_path = state.get("current_epoch_metadata")
     epoch = _load(root / str(epoch_path)) if epoch_path else {}
     task_size = int(epoch.get("task_size") or 20)
+    short_batches = p.get("short_batches") or {}
 
     merged = _legacy_merged(root, source_commit)
     legacy_completed = _legacy_completed(root, source_commit)
@@ -198,7 +203,7 @@ def translation(root: Path, now: datetime):
     canonical_entries = sum(merged.values()) + sum(parallel_aggregated.values())
     pending_legacy_batches = legacy_worker_batches - merged_batches
     pending_legacy_entries = sum(
-        _batch_entry_count(batch, queued, batch_size, batches) for batch in pending_legacy_batches
+        _batch_entry_count(batch, queued, batch_size, batches, short_batches) for batch in pending_legacy_batches
     )
     worker_entries = (
         sum(merged.values())
@@ -210,11 +215,11 @@ def translation(root: Path, now: datetime):
 
     parallel_worker_full = _fully_covered_batches(
         set(parallel_completed), queued=queued, batch_size=batch_size,
-        total_batches=batches, task_size=task_size, excluded=merged_batches,
+        total_batches=batches, task_size=task_size, excluded=merged_batches, short_batches=short_batches,
     )
     parallel_merged_full = _fully_covered_batches(
         set(parallel_aggregated), queued=queued, batch_size=batch_size,
-        total_batches=batches, task_size=task_size, excluded=merged_batches,
+        total_batches=batches, task_size=task_size, excluded=merged_batches, short_batches=short_batches,
     )
     worker_batches = legacy_worker_batches | parallel_worker_full
     canonical_batches = merged_batches | parallel_merged_full
@@ -225,6 +230,10 @@ def translation(root: Path, now: datetime):
         warnings.append(
             f"translation_progress.translated_entries={metadata_done} differs from artifact-derived canonical_entries={canonical_entries}"
         )
+    # A later wave starts after the queue it extends; the legacy baseline is
+    # recorded only on the first epoch of the chain.
+    while epoch.get("extends_epoch"):
+        epoch = _load(root / "work/parallel" / str(epoch["extends_epoch"]) / "epoch.json")
     first_parallel = int(epoch.get("first_parallel_batch") or 1)
     explicit_legacy = {int(x) for x in (epoch.get("legacy_completed_batches") or [])}
     effective_epoch_legacy = set(range(1, max(first_parallel, 1))) | explicit_legacy

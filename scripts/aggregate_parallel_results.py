@@ -15,10 +15,12 @@ try:
     from scripts.source_queue_recovery import accepted_recovered_queue_refs
     from scripts.parallel_completion_admission import completion_hold_reasons
     from scripts.reviewed_external_import import IMPORT_ORIGIN, admit_reviewed_external_import, load_import_policy
+    from scripts.sync_hachimi_source import iter_asset_string_leaves
 except ModuleNotFoundError:
     from source_queue_recovery import accepted_recovered_queue_refs
     from parallel_completion_admission import completion_hold_reasons
     from reviewed_external_import import IMPORT_ORIGIN, admit_reviewed_external_import, load_import_policy
+    from sync_hachimi_source import iter_asset_string_leaves
 
 
 def load_json(path: Path) -> Any:
@@ -28,6 +30,30 @@ def load_json(path: Path) -> Any:
 def write_json(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+
+
+STAGING_ROOT = Path("work/asset_staging")
+TEMPLATE_ROOT = "work/source_templates"
+
+
+def open_asset_target(repo_root: Path, epoch: dict[str, Any], source_path: str) -> dict[str, Any] | None:
+    """Staged copy of a story/home file that is still partly untranslated.
+
+    The pinned queue commit carries the upstream file. It stays in the staging
+    area, with the list of slots still holding source text, until every slot is
+    translated, so a half-finished wave never ships Chinese text.
+    """
+    staged = repo_root / STAGING_ROOT / source_path
+    if staged.exists():
+        return load_json(staged)
+    try:
+        document = git_show_json(repo_root, epoch["source_queue_git_commit"], f"{TEMPLATE_ROOT}/{source_path}")
+    except (subprocess.CalledProcessError, ValueError):
+        return None
+    return {
+        "schema_version": 1, "epoch": epoch["epoch"], "source_path": source_path,
+        "pending": [path for path, _ in iter_asset_string_leaves(document)], "document": document,
+    }
 
 
 def git_show_json(repo_root: Path, ref: str, path: str) -> Any:
@@ -354,6 +380,8 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
     }
     docs: dict[Path, Any] = {}
     dirty_docs: set[Path] = set()
+    staged_assets: dict[Path, dict[str, Any]] = {}
+    pinned_batches: dict[tuple[str, str], Any] = {}
     applied_locators: set[tuple[str, str]] = set()
     imported_locators: set[tuple[str, str]] = set()
 
@@ -426,7 +454,12 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
             batch = int(result["batch"])
             source_batch_path = epoch["source_batch_pattern"].format(batch=batch)
             if source_batch is None:
-                source_batch = git_show_json(repo_root, epoch["source_queue_git_commit"], source_batch_path)
+                # Shards of one batch arrive together; keep only the latest batch.
+                pinned_key = (epoch["source_queue_git_commit"], source_batch_path)
+                if pinned_key not in pinned_batches:
+                    pinned_batches.clear()
+                    pinned_batches[pinned_key] = git_show_json(repo_root, *pinned_key)
+                source_batch = pinned_batches[pinned_key]
         except Exception as exc:  # noqa: BLE001 - report and leave task untouched
             report["invalid_tasks"].append({"task_id": marker.get("task_id"), "errors": [f"cannot load pinned source batch: {exc}"]})
             continue
@@ -483,12 +516,17 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
 
         blocked: list[str] = []
         task_docs: dict[Path, Any] = {}
+        task_staged: dict[Path, dict[str, Any]] = {}
         for op in operations:
             target_path = localized_root / op["source_path"]
             if target_path not in docs and target_path not in task_docs:
                 if target_path.exists():
                     task_docs[target_path] = load_json(target_path)
                 elif str(op["source_path"]).startswith("assets/"):
+                    if (staged := open_asset_target(repo_root, epoch, op["source_path"])) is not None:
+                        task_staged[target_path] = staged
+                        task_docs[target_path] = staged["document"]
+                        continue
                     blocked.append(f"source template not present for {op['source_path']}")
                 else:
                     task_docs[target_path] = {}
@@ -510,9 +548,14 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
 
         for path, document in task_docs.items():
             docs.setdefault(path, document)
+        staged_assets.update(task_staged)
         for op in operations:
             target_path = localized_root / op["source_path"]
             set_json_path(docs[target_path], op["json_path"], op["target_text"])
+            if target_path in staged_assets:
+                pending = staged_assets[target_path]["pending"]
+                if op["json_path"] in pending:
+                    pending.remove(op["json_path"])
             dirty_docs.add(target_path)
 
         aggregated_marker = {
@@ -539,7 +582,18 @@ def aggregate(repo_root: Path, *, allow_reviewed_external_imports: bool = False)
         report["aggregated_entries"] += len(operations)
 
     for path in sorted(dirty_docs):
-        write_json(path, docs[path])
+        staged = staged_assets.get(path)
+        if staged is None:
+            write_json(path, docs[path])
+            continue
+        staging_path = repo_root / STAGING_ROOT / staged["source_path"]
+        if staged["pending"]:
+            write_json(staging_path, staged)
+        else:
+            write_json(path, docs[path])
+            staging_path.unlink(missing_ok=True)
+    report["assets_completed"] = sum(not staged["pending"] for staged in staged_assets.values())
+    report["assets_staged"] = sum(bool(staged["pending"]) for staged in staged_assets.values())
 
     report["summary"] = {
         "completed_markers_seen": len(markers),
